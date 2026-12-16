@@ -1,0 +1,312 @@
+import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { exerciceParId } from '../data'
+import { etapes, nombreExercices, type Etape, type Position } from '../logic/deroule'
+import type { Seance } from '../logic/generateur'
+import { chargerPreferences, enregistrerPreferences } from '../storage/preferencesSeance'
+import { bip, debloquerSon, parler, taire } from './voix'
+import { lien } from './useRoute'
+
+const Animation3D = lazy(() => import('./Animation3D'))
+
+const SECTIONS = { echauffement: 'Échauffement', corps: 'Séance', retourAuCalme: 'Retour au calme' }
+
+function dosageParle(p: Position): string {
+  const b = p.bloc
+  const series = b.series > 1 ? `Série ${p.serie} sur ${b.series}. ` : ''
+  const effort = b.secondes ? `${b.secondes} secondes` : `${b.repetitions} répétitions`
+  return `${series}${effort}${b.parCote ? ' de chaque côté' : ''}.`
+}
+
+function chrono(sec: number) {
+  const s = Math.max(0, Math.ceil(sec))
+  return s >= 60 ? `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}` : String(s)
+}
+
+function duree(sec: number) {
+  const m = Math.floor(sec / 60)
+  const s = Math.round(sec % 60)
+  return m > 0 ? `${m} min ${String(s).padStart(2, '0')} s` : `${s} s`
+}
+
+/** Garde l'écran allumé pendant la séance (si le navigateur le permet). */
+function useEcranAllume(actif: boolean) {
+  useEffect(() => {
+    if (!actif || !('wakeLock' in navigator)) return
+    let verrou: WakeLockSentinel | null = null
+    const demander = () => {
+      navigator.wakeLock.request('screen').then((v) => (verrou = v)).catch(() => {})
+    }
+    demander()
+    const surVisibilite = () => document.visibilityState === 'visible' && demander()
+    document.addEventListener('visibilitychange', surVisibilite)
+    return () => {
+      document.removeEventListener('visibilitychange', surVisibilite)
+      void verrou?.release().catch(() => {})
+    }
+  }, [actif])
+}
+
+function Visuel({ position }: { position: Position }) {
+  const ex = exerciceParId.get(position.bloc.exerciceId)!
+  if (!ex.animation) {
+    return (
+      <div className="consignes-guidee">
+        <ol>{ex.execution.map((t, i) => <li key={i}>{t}</li>)}</ol>
+      </div>
+    )
+  }
+  return (
+    <Suspense fallback={<div className="anim-absente">Chargement…</div>}>
+      <Animation3D key={ex.id} anim={ex.animation} principaux={ex.musclesPrincipaux} compact />
+    </Suspense>
+  )
+}
+
+export default function SeanceGuidee({ seance }: { seance: Seance | null }) {
+  const liste = useMemo(() => (seance ? etapes(seance) : []), [seance])
+  const [index, setIndex] = useState(-1) // -1 : écran « Prêt ? »
+  const [reste, setReste] = useState(0)
+  const [pause, setPause] = useState(false)
+  const [voix, setVoix] = useState(() => chargerPreferences().voix)
+  const [fini, setFini] = useState(false)
+  const [faits, setFaits] = useState<Set<number>>(new Set())
+  const [actif, setActif] = useState(0) // secondes d'effort et de repos (hors pauses)
+  const voixRef = useRef(voix)
+  voixRef.current = voix
+
+  useEcranAllume(index >= 0 && !fini)
+  useEffect(() => {
+    enregistrerPreferences({ ...chargerPreferences(), voix })
+    if (!voix) taire()
+  }, [voix])
+  useEffect(() => () => taire(), [])
+
+  const dire = useCallback((t: string) => voixRef.current && parler(t), [])
+  const etape: Etape | undefined = liste[index]
+
+  const terminer = useCallback(() => {
+    setFini(true)
+    dire('Séance terminée. Bravo !')
+    if (document.fullscreenElement) void document.exitFullscreen().catch(() => {})
+  }, [dire])
+
+  const allerA = useCallback(
+    (i: number) => {
+      if (i >= liste.length) return terminer()
+      const e = liste[Math.max(0, i)]
+      setIndex(Math.max(0, i))
+      setReste(e.type === 'effort' ? (e.secondes ?? 0) : e.secondes)
+      // annonces vocales
+      if (e.type === 'preparation') {
+        const ex = exerciceParId.get(e.prochain.bloc.exerciceId)!
+        dire(`Préparez-vous. On commence par ${ex.nom}.`)
+      } else if (e.type === 'effort') {
+        const ex = exerciceParId.get(e.bloc.exerciceId)!
+        dire(`${ex.nom}. ${dosageParle(e)}`)
+      } else {
+        const ex = exerciceParId.get(e.prochain.bloc.exerciceId)!
+        dire(e.nouvelExercice ? `Repos, ${e.secondes} secondes. Ensuite : ${ex.nom}.` : `Repos, ${e.secondes} secondes.`)
+      }
+    },
+    [liste, dire, terminer],
+  )
+
+  const terminerEtape = useCallback(() => {
+    if (etape?.type === 'effort') setFaits((f) => new Set(f).add(etape.numero))
+    allerA(index + 1)
+  }, [etape, index, allerA])
+
+  // minuteur
+  useEffect(() => {
+    if (!etape || pause || fini) return
+    let dernier = performance.now()
+    const id = window.setInterval(() => {
+      const maintenant = performance.now()
+      const dt = (maintenant - dernier) / 1000
+      dernier = maintenant
+      setActif((a) => a + dt)
+      const chronometre = etape.type !== 'effort' || etape.secondes !== undefined
+      if (!chronometre) return
+      setReste((r) => {
+        const n = r - dt
+        const avant = Math.ceil(r)
+        const apres = Math.ceil(n)
+        if (apres !== avant) {
+          const total = etape.type === 'effort' ? etape.secondes! : etape.secondes
+          if (apres === 10 && total > 15) dire('10 secondes')
+          if (apres <= 3 && apres >= 1) bip()
+          if (etape.type === 'effort' && etape.bloc.parCote && apres === Math.round(total / 2)) dire('Changez de côté')
+        }
+        if (n <= 0) {
+          bip(true)
+          window.setTimeout(terminerEtape, 0)
+          return 0
+        }
+        return n
+      })
+    }, 200)
+    return () => window.clearInterval(id)
+  }, [etape, pause, fini, dire, terminerEtape])
+
+  // télécommande ou clavier : espace = pause / série faite, flèches = retour / passer
+  useEffect(() => {
+    const surTouche = (ev: KeyboardEvent) => {
+      if (index < 0 || fini) return
+      if (ev.key === ' ' || ev.key === 'Enter') {
+        ev.preventDefault()
+        if (etape?.type === 'effort' && etape.secondes === undefined) terminerEtape()
+        else setPause((p) => !p)
+      } else if (ev.key === 'ArrowRight') passer()
+      else if (ev.key === 'ArrowLeft') retour()
+    }
+    window.addEventListener('keydown', surTouche)
+    return () => window.removeEventListener('keydown', surTouche)
+  })
+
+  if (!seance || liste.length === 0) {
+    return (
+      <section className="page-vide">
+        <p>Aucune séance en cours.</p>
+        <a className="bouton-principal" href={lien.seance}>Générer une séance</a>
+      </section>
+    )
+  }
+
+  function passer() {
+    // passer l'exercice : on va à la transition vers l'exercice suivant (ou à l'exercice si on y est déjà)
+    if (!etape) return
+    if (etape.type === 'repos' && etape.nouvelExercice) return allerA(index + 1)
+    if (etape.type === 'preparation') return allerA(index + 1)
+    let i = index + 1
+    while (i < liste.length && !(liste[i].type === 'repos' && (liste[i] as { nouvelExercice: boolean }).nouvelExercice)) i++
+    if (i >= liste.length) return terminer()
+    allerA(i)
+  }
+
+  function retour() {
+    if (index <= 0) return allerA(0)
+    allerA(index - 1)
+  }
+
+  const plein = async () => {
+    try {
+      if (document.fullscreenElement) await document.exitFullscreen()
+      else await document.documentElement.requestFullscreen()
+    } catch {
+      /* non disponible */
+    }
+  }
+
+  if (fini) {
+    const exs = [...faits].sort((a, b) => a - b)
+    const tous = [...seance.echauffement, ...seance.corps, ...seance.retourAuCalme]
+    return (
+      <section className="recap">
+        <h1>Séance terminée 🎉</h1>
+        <p className="gros">{duree(actif)} · {exs.length} exercice{exs.length > 1 ? 's' : ''} sur {nombreExercices(seance)}</p>
+        <ul>
+          {tous.map((b, i) => (
+            <li key={i} className={faits.has(i + 1) ? 'fait' : 'saute'}>
+              {faits.has(i + 1) ? '✓' : '–'} {exerciceParId.get(b.exerciceId)!.nom}
+            </li>
+          ))}
+        </ul>
+        <p className="aide">Rien n'est enregistré : ce récapitulatif disparaît en quittant la page.</p>
+        <div className="commandes">
+          <a className="bouton-principal" href={lien.seance}>Retour à ma séance</a>
+          <a className="puce" href={lien.catalogue}>Exercices</a>
+        </div>
+      </section>
+    )
+  }
+
+  if (index < 0) {
+    const premier = liste[0].type === 'preparation' ? liste[0].prochain : null
+    return (
+      <section className="pret">
+        <h1>Prêt ?</h1>
+        <p className="gros">
+          {nombreExercices(seance)} exercices · environ {seance.parametres.duree} min
+        </p>
+        {premier && <p>On commence par : <strong>{exerciceParId.get(premier.bloc.exerciceId)!.nom}</strong></p>}
+        <label className="case-voix">
+          <input type="checkbox" checked={voix} onChange={(e) => setVoix(e.target.checked)} /> Annonces vocales
+        </label>
+        <button
+          className="bouton-principal enorme"
+          onClick={() => {
+            debloquerSon()
+            allerA(0)
+          }}
+        >
+          ▶ C'est parti
+        </button>
+        <p className="aide">Astuce télé : le bouton ⛶ passe en plein écran. Écran du téléphone maintenu allumé pendant la séance.</p>
+        <a href={lien.seance} className="retour">← Modifier la séance</a>
+      </section>
+    )
+  }
+
+  const position: Position = etape.type === 'effort' ? etape : etape.prochain
+  const ex = exerciceParId.get(position.bloc.exerciceId)!
+  const enRepetitions = etape.type === 'effort' && etape.secondes === undefined
+  const titre =
+    etape.type === 'effort' ? ex.nom : etape.type === 'preparation' ? 'Préparez-vous' : 'Repos'
+
+  return (
+    <section className={`guidee ${etape.type}`}>
+      <header className="haut-guidee">
+        <span>
+          {SECTIONS[position.section]} · exercice {position.numero}/{nombreExercices(seance)}
+        </span>
+        <div className="outils">
+          <button className="rond" onClick={() => setVoix(!voix)} aria-label={voix ? 'Couper la voix' : 'Activer la voix'}>
+            {voix ? '🔊' : '🔇'}
+          </button>
+          <button className="rond" onClick={plein} aria-label="Plein écran">⛶</button>
+          <a className="rond" href={lien.seance} aria-label="Quitter la séance" onClick={() => taire()}>✕</a>
+        </div>
+      </header>
+
+      <div className="corps-guidee">
+        <div className="infos-guidee">
+          <h1 className="titre-guidee">{titre}</h1>
+          {etape.type === 'effort' && position.bloc.series > 1 && (
+            <p className="serie">Série {position.serie} / {position.bloc.series}</p>
+          )}
+          {enRepetitions ? (
+            <>
+              <p className="minuteur">
+                {position.bloc.repetitions}
+                <small> rép.{position.bloc.parCote ? ' par côté' : ''}</small>
+              </p>
+              <button className="bouton-principal enorme" onClick={terminerEtape}>✓ Série faite</button>
+            </>
+          ) : (
+            <p className={`minuteur ${reste <= 3 ? 'urgent' : ''}`}>{chrono(reste)}</p>
+          )}
+          {etape.type !== 'effort' && (
+            <p className="ensuite">
+              Ensuite : <strong>{ex.nom}</strong>
+              <span>
+                {position.bloc.series > 1 ? `Série ${position.serie}/${position.bloc.series} · ` : ''}
+                {position.bloc.secondes ? `${position.bloc.secondes} s` : `${position.bloc.repetitions} rép.`}
+                {position.bloc.parCote ? ' par côté' : ''}
+              </span>
+            </p>
+          )}
+        </div>
+        <div className="visuel-guidee">
+          <Visuel position={position} />
+        </div>
+      </div>
+
+      <footer className="bas-guidee">
+        <button className="commande" onClick={retour}>◀ Retour</button>
+        <button className="commande principale" onClick={() => setPause(!pause)}>{pause ? '▶ Reprendre' : '❚❚ Pause'}</button>
+        <button className="commande" onClick={passer}>Passer ▶</button>
+      </footer>
+      {pause && <div className="voile-pause" onClick={() => setPause(false)}>En pause · touche pour reprendre</div>}
+    </section>
+  )
+}

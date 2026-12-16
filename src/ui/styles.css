@@ -119,3 +119,83 @@ button, input, select { font: inherit; color: inherit; }
 .commandes { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 8px; }
 .vitesse { display: inline-flex; align-items: center; gap: 8px; color: var(--texte-2); font-size: 0.9rem; }
 .vitesse input { width: 130px; accent-color: var(--accent); }
+
+/* Générateur */
+.generateur h1, .recap h1, .pret h1 { font-size: clamp(1.8rem, 5vw, 2.8rem); margin: 0 0 14px; }
+.bouton-principal {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 56px; padding: 12px 26px; border-radius: 14px; border: none; cursor: pointer;
+  background: var(--accent); color: #fff; font-weight: 700; font-size: 1.1rem; text-decoration: none;
+}
+.bouton-principal.enorme { min-height: 72px; font-size: clamp(1.3rem, 3.5vmin, 2.2rem); padding: 14px 40px; }
+.generateur > .bouton-principal { width: 100%; max-width: 420px; margin: 8px 0 18px; }
+.plan h2 { font-size: 1.15rem; margin: 22px 0 8px; color: var(--accent); }
+.duree-section { color: var(--texte-2); font-weight: 400; font-size: 0.9rem; }
+.resume-seance { color: var(--texte-2); }
+.liste-plan { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.liste-plan li {
+  display: grid; grid-template-columns: 1fr auto; grid-template-areas: 'nom bouton' 'dosage bouton';
+  align-items: center; gap: 2px 10px; background: var(--carte); border-radius: 12px; padding: 10px 12px 10px 16px;
+}
+.nom-plan { grid-area: nom; font-weight: 600; text-decoration: none; }
+.dosage-plan { grid-area: dosage; color: var(--texte-2); font-size: 0.9rem; }
+.liste-plan .puce { grid-area: bouton; }
+.puce.petite { min-height: 44px; padding: 6px 12px; font-size: 0.9rem; }
+.lancer { width: 100%; max-width: 420px; margin-top: 22px; }
+.page-vide, .pret, .recap { max-width: 640px; margin: 0 auto; padding: 24px 16px; text-align: center; }
+.pret { display: flex; flex-direction: column; align-items: center; gap: 14px; min-height: 100vh; justify-content: center; }
+.gros { font-size: clamp(1.2rem, 3.5vmin, 2rem); }
+.case-voix { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; font-size: 1.1rem; }
+.case-voix input { width: 24px; height: 24px; accent-color: var(--accent); }
+.recap ul { list-style: none; padding: 0; text-align: left; display: inline-block; margin: 10px 0; }
+.recap li { padding: 4px 0; font-size: 1.1rem; }
+.recap li.saute { color: var(--texte-2); }
+.recap .commandes { justify-content: center; }
+
+/* Séance guidée : lisible à 3 m */
+.guidee {
+  position: fixed; inset: 0; z-index: 30; background: #000; color: #fff;
+  display: grid; grid-template-rows: auto 1fr auto;
+}
+.haut-guidee {
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  padding: 8px 14px; font-size: clamp(0.95rem, 2.4vmin, 1.5rem); color: #cfcfcf;
+}
+.outils { display: flex; gap: 8px; }
+.rond {
+  width: 48px; height: 48px; border-radius: 50%; border: 1px solid #444; background: #151515; color: #fff;
+  display: inline-flex; align-items: center; justify-content: center; text-decoration: none; font-size: 1.2rem; cursor: pointer;
+}
+.corps-guidee { display: grid; grid-template-columns: 1fr; gap: 10px; padding: 0 14px; min-height: 0; overflow: auto; }
+.infos-guidee { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 4px; }
+.titre-guidee { font-size: clamp(1.8rem, 7vmin, 5rem); margin: 0; line-height: 1.1; }
+.repos .titre-guidee, .preparation .titre-guidee { color: #8fdcb1; }
+.serie { font-size: clamp(1.2rem, 4vmin, 2.6rem); margin: 0; color: #ffc46e; font-weight: 700; }
+.minuteur {
+  font-size: clamp(5rem, 26vmin, 16rem); font-weight: 800; margin: 0; line-height: 1;
+  font-variant-numeric: tabular-nums; letter-spacing: -0.02em;
+}
+.minuteur small { font-size: 0.3em; font-weight: 600; letter-spacing: 0; }
+.minuteur.urgent { color: var(--accent); }
+.ensuite { font-size: clamp(1.1rem, 3.6vmin, 2.2rem); margin: 6px 0 0; display: flex; flex-direction: column; gap: 2px; }
+.ensuite span { color: #bdbdbd; font-size: 0.8em; }
+.visuel-guidee { min-height: 0; }
+.anim3d.compact { margin: 0; }
+.anim3d.compact .scene3d { height: min(42vh, 520px); background: radial-gradient(circle at 50% 40%, #1c1c1c, #070707); border-color: #222; }
+.anim3d.compact .legende { font-size: clamp(0.95rem, 2.4vmin, 1.5rem); text-align: center; color: #ddd; }
+.consignes-guidee { font-size: clamp(1rem, 2.6vmin, 1.6rem); color: #ddd; max-width: 900px; margin: 0 auto; }
+.consignes-guidee li { margin: 6px 0; }
+.bas-guidee { display: grid; grid-template-columns: 1fr 1.3fr 1fr; gap: 10px; padding: 10px 14px 16px; }
+.commande {
+  min-height: 64px; border-radius: 14px; border: 1px solid #444; background: #151515; color: #fff;
+  font-size: clamp(1rem, 2.8vmin, 1.6rem); font-weight: 600; cursor: pointer;
+}
+.commande.principale { background: #2a2a2a; }
+.voile-pause {
+  position: absolute; inset: 0; background: rgba(0, 0, 0, 0.75); display: flex; align-items: center; justify-content: center;
+  font-size: clamp(1.6rem, 6vmin, 4rem); font-weight: 700; cursor: pointer;
+}
+@media (orientation: landscape) and (min-width: 700px) {
+  .corps-guidee { grid-template-columns: 1fr 1fr; align-items: center; }
+  .anim3d.compact .scene3d { height: min(62vh, 720px); }
+}

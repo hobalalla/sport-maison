@@ -1,9 +1,16 @@
+import { useState } from 'react'
 import { lien, useRoute } from './useRoute'
 import Catalogue from './Catalogue'
 import Fiche from './Fiche'
+import Generateur from './Generateur'
+import SeanceGuidee from './SeanceGuidee'
+import type { Seance } from '../logic/generateur'
 
 export default function App() {
   const route = useRoute()
+  // la séance générée reste en mémoire tant que la page est ouverte (rien n'est enregistré)
+  const [seance, setSeance] = useState<Seance | null>(null)
+  if (route.page === 'guidee') return <SeanceGuidee seance={seance} />
   return (
     <>
       <header className="entete">
@@ -16,7 +23,7 @@ export default function App() {
       <main className="page">
         {route.page === 'catalogue' && <Catalogue />}
         {route.page === 'exercice' && <Fiche key={route.id} id={route.id} />}
-        {route.page === 'seance' && <p>Séance à venir.</p>}
+        {route.page === 'seance' && <Generateur seance={seance} setSeance={setSeance} />}
       </main>
     </>
   )

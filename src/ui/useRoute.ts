@@ -5,11 +5,13 @@ export type Route =
   | { page: 'catalogue' }
   | { page: 'exercice'; id: string }
   | { page: 'seance' }
+  | { page: 'guidee' }
 
 function lire(): Route {
   const h = window.location.hash.replace(/^#\/?/, '')
   const [page, id] = h.split('/')
   if (page === 'exercice' && id) return { page: 'exercice', id: decodeURIComponent(id) }
+  if (page === 'seance' && id === 'go') return { page: 'guidee' }
   if (page === 'seance') return { page: 'seance' }
   return { page: 'catalogue' }
 }
@@ -31,4 +33,5 @@ export const lien = {
   catalogue: '#/',
   exercice: (id: string) => `#/exercice/${encodeURIComponent(id)}`,
   seance: '#/seance',
+  guidee: '#/seance/go',
 }

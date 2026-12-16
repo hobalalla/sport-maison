@@ -13,6 +13,11 @@ export function chargerReglages(): Filtres {
   }
 }
 
+/** Met à jour seulement le matériel coché (utilisé par le générateur de séance). */
+export function enregistrerMateriel(monMateriel: string[]): void {
+  enregistrerReglages({ ...chargerReglages(), monMateriel })
+}
+
 export function enregistrerReglages(f: Filtres): void {
   try {
     const { recherche: _recherche, ...aGarder } = f

@@ -13,7 +13,16 @@ function webglDisponible(): boolean {
   }
 }
 
-export default function Animation3D({ anim, principaux }: { anim: Animation; principaux: string[] }) {
+export default function Animation3D({
+  anim,
+  principaux,
+  compact = false,
+}: {
+  anim: Animation
+  principaux: string[]
+  /** séance guidée : seulement le mannequin et la légende */
+  compact?: boolean
+}) {
   const scene = useRef<HTMLDivElement>(null)
   const lecture = useRef<Lecture | null>(null)
   const legende = useRef<HTMLParagraphElement>(null)
@@ -67,6 +76,15 @@ export default function Animation3D({ anim, principaux }: { anim: Animation; pri
     ['face', estAllongeSurLeDos(anim) ? 'Côté pieds' : 'Face'],
     ['dessus', 'Dessus'],
   ]
+
+  if (compact) {
+    return (
+      <div className="anim3d compact">
+        <div className="scene3d" ref={scene} />
+        <p className="legende" ref={legende}>{anim.phases[0].legende}</p>
+      </div>
+    )
+  }
 
   return (
     <div className="anim3d">
