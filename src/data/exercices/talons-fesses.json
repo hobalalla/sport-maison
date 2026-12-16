@@ -35,6 +35,144 @@
     "secondes": 30,
     "repos": 30
   },
+  "animation": {
+    "poses": {
+      "d": {
+        "bassin": [
+          0,
+          0.97,
+          0
+        ],
+        "tronc": {
+          "incl": 5
+        },
+        "piedD": [
+          -0.3,
+          0.68,
+          0.11
+        ],
+        "poleGenou": [
+          1,
+          -0.6,
+          0
+        ],
+        "orteils": [
+          -0.4,
+          1,
+          0
+        ],
+        "piedG": [
+          0.02,
+          0.08,
+          -0.12
+        ],
+        "orteilsG": [
+          1,
+          -0.4,
+          -0.1
+        ],
+        "mainD": {
+          "tronc": [
+            -0.16,
+            -0.38,
+            0.22
+          ]
+        },
+        "mainG": {
+          "tronc": [
+            0.26,
+            -0.27,
+            -0.17
+          ]
+        },
+        "poleCoude": [
+          -1,
+          -0.2,
+          0.2
+        ],
+        "effort": {
+          "ischios": 1,
+          "mollets": 0.6,
+          "fessiers": 0.3
+        }
+      },
+      "g": {
+        "bassin": [
+          0,
+          0.97,
+          0
+        ],
+        "tronc": {
+          "incl": 5
+        },
+        "piedG": [
+          -0.3,
+          0.68,
+          -0.11
+        ],
+        "poleGenouG": [
+          1,
+          -0.6,
+          0
+        ],
+        "orteilsG": [
+          -0.4,
+          1,
+          0
+        ],
+        "piedD": [
+          0.02,
+          0.08,
+          0.12
+        ],
+        "orteils": [
+          1,
+          -0.4,
+          0.1
+        ],
+        "mainG": {
+          "tronc": [
+            -0.16,
+            -0.38,
+            -0.22
+          ]
+        },
+        "mainD": {
+          "tronc": [
+            0.26,
+            -0.27,
+            0.17
+          ]
+        },
+        "poleCoude": [
+          -1,
+          -0.2,
+          0.2
+        ],
+        "effort": {
+          "ischios": 1,
+          "mollets": 0.6,
+          "fessiers": 0.3
+        }
+      }
+    },
+    "phases": [
+      {
+        "de": "d",
+        "a": "g",
+        "duree": 0.38,
+        "nom": "talon gauche",
+        "legende": "On court sur place en ramenant les talons vers les fesses"
+      },
+      {
+        "de": "g",
+        "a": "d",
+        "duree": 0.38,
+        "nom": "talon droit",
+        "legende": "Les genoux restent sous les hanches, on reste léger"
+      }
+    ]
+  },
   "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }

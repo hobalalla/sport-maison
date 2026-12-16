@@ -38,6 +38,147 @@
     "secondes": 30,
     "repos": 30
   },
+  "animation": {
+    "poses": {
+      "n": {
+        "bassin": [
+          0,
+          0.94,
+          0
+        ],
+        "tronc": {
+          "incl": 0
+        },
+        "piedD": [
+          0.02,
+          0.08,
+          0.1
+        ],
+        "mainD": {
+          "tronc": [
+            0.02,
+            -0.55,
+            0.22
+          ]
+        },
+        "poleCoude": [
+          -0.5,
+          0,
+          1
+        ],
+        "effort": {
+          "mollets": 0.4,
+          "fessiers": 0.3
+        }
+      },
+      "air": {
+        "bassin": [
+          0,
+          1.06,
+          0
+        ],
+        "tronc": {
+          "incl": 0
+        },
+        "piedD": [
+          0.02,
+          0.2,
+          0.2
+        ],
+        "mainD": {
+          "tronc": [
+            0.02,
+            0.05,
+            0.68
+          ]
+        },
+        "poleCoude": [
+          0,
+          -1,
+          0.2
+        ],
+        "orteils": [
+          0.4,
+          -1,
+          0.2
+        ],
+        "effort": {
+          "mollets": 1,
+          "fessiers": 0.6,
+          "epaules-avant": 0.4,
+          "epaules-milieu": 0.6
+        }
+      },
+      "o": {
+        "bassin": [
+          0,
+          0.89,
+          0
+        ],
+        "tronc": {
+          "incl": 0
+        },
+        "piedD": [
+          0.02,
+          0.08,
+          0.36
+        ],
+        "mainD": {
+          "tronc": [
+            0.04,
+            0.5,
+            0.28
+          ]
+        },
+        "poleCoude": [
+          0,
+          0,
+          1
+        ],
+        "orteils": [
+          1,
+          -0.15,
+          0.35
+        ],
+        "effort": {
+          "mollets": 0.8,
+          "fessiers": 0.8,
+          "epaules-avant": 0.5,
+          "epaules-milieu": 0.6
+        }
+      }
+    },
+    "phases": [
+      {
+        "de": "n",
+        "a": "air",
+        "duree": 0.22,
+        "nom": "saut",
+        "legende": "On saute en écartant les jambes…"
+      },
+      {
+        "de": "air",
+        "a": "o",
+        "duree": 0.22,
+        "nom": "écart",
+        "legende": "… bras au-dessus de la tête, réception sur l'avant des pieds"
+      },
+      {
+        "de": "o",
+        "a": "air",
+        "duree": 0.22,
+        "nom": "saut",
+        "legende": "On resaute…"
+      },
+      {
+        "de": "air",
+        "a": "n",
+        "duree": 0.22,
+        "nom": "retour",
+        "legende": "… pieds joints, bras le long du corps"
+      }
+    ]
+  },
   "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }
