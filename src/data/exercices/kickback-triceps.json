@@ -40,6 +40,145 @@
     "repos": 45,
     "parCote": true
   },
+  "animation": {
+    "halteres": "droite",
+    "prise": "neutre",
+    "poses": {
+      "bas": {
+        "bassin": [
+          -0.1,
+          0.78,
+          0
+        ],
+        "tronc": {
+          "incl": 60
+        },
+        "tete": -25,
+        "piedD": [
+          -0.2,
+          0.08,
+          0.15
+        ],
+        "piedG": [
+          0.35,
+          0.08,
+          -0.15
+        ],
+        "poleGenou": [
+          1,
+          0,
+          0.1
+        ],
+        "coudeD": [
+          0.056,
+          0.87,
+          0.2
+        ],
+        "mainD": [
+          0.056,
+          0.6,
+          0.2
+        ],
+        "mainG": [
+          0.16,
+          0.64,
+          -0.15
+        ],
+        "poleCoudeG": [
+          -0.3,
+          0,
+          -1
+        ],
+        "effort": {
+          "triceps": 0.3,
+          "epaules-arriere": 0.3,
+          "lombaires": 0.3
+        }
+      },
+      "haut": {
+        "bassin": [
+          -0.1,
+          0.78,
+          0
+        ],
+        "tronc": {
+          "incl": 60
+        },
+        "tete": -25,
+        "piedD": [
+          -0.2,
+          0.08,
+          0.15
+        ],
+        "piedG": [
+          0.35,
+          0.08,
+          -0.15
+        ],
+        "poleGenou": [
+          1,
+          0,
+          0.1
+        ],
+        "coudeD": [
+          0.056,
+          0.87,
+          0.2
+        ],
+        "mainD": [
+          -0.178,
+          0.735,
+          0.2
+        ],
+        "mainG": [
+          0.16,
+          0.64,
+          -0.15
+        ],
+        "poleCoudeG": [
+          -0.3,
+          0,
+          -1
+        ],
+        "effort": {
+          "triceps": 1,
+          "epaules-arriere": 0.4,
+          "lombaires": 0.3
+        }
+      }
+    },
+    "phases": [
+      {
+        "de": "bas",
+        "a": "haut",
+        "duree": 1,
+        "nom": "extension",
+        "legende": "Le coude reste collé au corps, l'avant-bras part vers l'arrière"
+      },
+      {
+        "de": "haut",
+        "a": "haut",
+        "duree": 0.6,
+        "nom": "haut",
+        "legende": "Bras tendu : on serre l'arrière du bras une seconde"
+      },
+      {
+        "de": "haut",
+        "a": "bas",
+        "duree": 1.6,
+        "nom": "retour",
+        "legende": "Retour lent à 90°, le coude ne bouge pas",
+        "intensite": 0.6
+      },
+      {
+        "de": "bas",
+        "a": "bas",
+        "duree": 0.3,
+        "nom": "bas",
+        "legende": "Coude plié à angle droit"
+      }
+    ]
+  },
   "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }

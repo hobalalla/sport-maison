@@ -57,8 +57,11 @@ export interface Animation {
   phases: Phase[]
   /** comment les haltères sont tenus : un dans chaque main, un seul tenu à deux mains, ou un seul dans la main droite */
   halteres?: 'aucun' | 'mains' | 'goblet' | 'droite'
-  /** axe des haltères tenus en main : « lateral » (paumes vers l'avant ou vers les pieds) ou « neutre » (paumes face à face) */
-  prise?: 'lateral' | 'neutre'
+  /**
+   * axe des haltères tenus en main : « lateral » (paumes vers l'avant ou vers les pieds), « neutre » (paumes face à face,
+   * personne debout) ou « tronc » (poignée dans l'axe du buste : paumes face à face allongé ou penché)
+   */
+  prise?: 'lateral' | 'neutre' | 'tronc'
   tapis?: boolean
   /** mur vertical : perpendiculaire à l'axe x (devant ou derrière) ou à l'axe z (sur le côté), à cette position */
   mur?: { axe: 'x' | 'z'; position: number }

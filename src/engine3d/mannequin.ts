@@ -225,7 +225,7 @@ export function creerMannequin(anim: Animation, centreX = 0): Mannequin {
         h.position.copy(b.bout)
         const avantBras = b.bout.clone().sub(b.milieu).normalize()
         // axe de la poignée perpendiculaire à l'avant-bras
-        const ref = anim.prise === 'neutre' ? r.devant.clone() : r.cote.clone()
+        const ref = anim.prise === 'neutre' ? r.devant.clone() : anim.prise === 'tronc' ? r.haut.clone() : r.cote.clone()
         const axe = ref.addScaledVector(avantBras, -ref.dot(avantBras))
         if (axe.lengthSq() < 1e-6) axe.copy(r.cote)
         h.quaternion.copy(new Quaternion().setFromUnitVectors(HAUT, axe.normalize()))

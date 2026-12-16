@@ -40,6 +40,94 @@
     "secondes": 30,
     "repos": 60
   },
+  "animation": {
+    "mur": {
+      "axe": "x",
+      "position": -0.43
+    },
+    "poses": {
+      "a": {
+        "bassin": [
+          -0.28,
+          0.54,
+          0
+        ],
+        "tronc": {
+          "incl": 0
+        },
+        "piedD": [
+          0.15,
+          0.08,
+          0.15
+        ],
+        "poleGenou": [
+          1,
+          0,
+          0.2
+        ],
+        "mainD": {
+          "tronc": [
+            -0.02,
+            -0.52,
+            0.24
+          ]
+        },
+        "effort": {
+          "quadriceps": 0.95,
+          "fessiers": 0.5,
+          "abdos": 0.3
+        }
+      },
+      "b": {
+        "bassin": [
+          -0.28,
+          0.53,
+          0
+        ],
+        "tronc": {
+          "incl": 0
+        },
+        "piedD": [
+          0.15,
+          0.08,
+          0.15
+        ],
+        "poleGenou": [
+          1,
+          0,
+          0.2
+        ],
+        "mainD": {
+          "tronc": [
+            -0.02,
+            -0.52,
+            0.24
+          ]
+        },
+        "effort": {
+          "quadriceps": 1,
+          "fessiers": 0.55,
+          "abdos": 0.3
+        }
+      }
+    },
+    "phases": [
+      {
+        "de": "a",
+        "a": "b",
+        "duree": 2,
+        "nom": "tenue",
+        "legende": "Dos collé au mur, cuisses parallèles au sol, genoux au-dessus des chevilles"
+      },
+      {
+        "de": "b",
+        "a": "a",
+        "duree": 2,
+        "nom": "tenue",
+        "legende": "On respire calmement, les mains ne poussent pas sur les cuisses"
+      }
+    ]
+  },
   "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }
