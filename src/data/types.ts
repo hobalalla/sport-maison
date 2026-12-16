@@ -38,7 +38,32 @@ export interface Exercice {
   /** exercice du catalogue complet adapté au sol en attendant le banc */
   adapte?: boolean
   plusFacile: Variante | null
+  plusDur: Variante | null
   mode: 'repetitions' | 'duree'
   impact: boolean
-  statutAnimation: 'à valider' | 'validée'
+  /** position de départ */
+  depart: string
+  /** exécution pas à pas */
+  execution: string[]
+  respiration: string
+  /** points d'attention et erreurs fréquentes */
+  erreurs: string[]
+  dosageDebutant: Dosage
+  /** textes relus par l'utilisateur et son ami coach ? */
+  statutTextes: Statut
+  statutAnimation: Statut
+}
+
+export type Statut = 'à valider' | 'validée'
+
+export interface Dosage {
+  series: number
+  /** pour le mode répétitions */
+  repetitions?: number
+  /** pour le mode durée */
+  secondes?: number
+  /** repos entre les séries, en secondes */
+  repos: number
+  /** à faire de chaque côté */
+  parCote?: boolean
 }

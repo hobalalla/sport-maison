@@ -15,5 +15,27 @@
   "plusFacile": null,
   "mode": "duree",
   "impact": false,
+  "plusDur": {
+    "id": "jumping-jacks"
+  },
+  "depart": "Debout, pieds joints, bras le long du corps.",
+  "execution": [
+    "Écarte une jambe sur le côté en levant les bras au-dessus de la tête.",
+    "Reviens pieds joints en baissant les bras.",
+    "Recommence avec l'autre jambe, sans sauter.",
+    "Garde un rythme régulier."
+  ],
+  "respiration": "Respire en rythme avec le mouvement.",
+  "erreurs": [
+    "Rythme trop lent pour faire monter le cardio",
+    "Bras à moitié levés",
+    "Dos qui se cambre"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "secondes": 30,
+    "repos": 30
+  },
+  "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }

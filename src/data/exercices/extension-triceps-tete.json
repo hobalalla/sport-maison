@@ -14,5 +14,28 @@
   "plusFacile": null,
   "mode": "repetitions",
   "impact": false,
+  "plusDur": {
+    "texte": "Extension triceps à un bras, ou haltère plus lourd."
+  },
+  "depart": "Debout ou assis sur une chaise, dos droit. Tiens un haltère à deux mains au-dessus de la tête, bras tendus, mains sous le disque du haut.",
+  "execution": [
+    "Garde les coudes pointés vers le plafond et proches de la tête.",
+    "Plie les coudes pour descendre l'haltère derrière la tête.",
+    "Descends jusqu'à sentir l'étirement à l'arrière des bras.",
+    "Tends les bras pour remonter l'haltère."
+  ],
+  "respiration": "Inspire en descendant, souffle en remontant.",
+  "erreurs": [
+    "Coudes qui s'écartent largement",
+    "Dos qui se cambre",
+    "Descente brusque derrière la tête",
+    "Haltère mal tenu"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 12,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }

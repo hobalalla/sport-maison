@@ -21,5 +21,28 @@
   },
   "mode": "repetitions",
   "impact": false,
+  "plusDur": {
+    "texte": "Thruster avec haltères plus lourds, ou enchaîné en temps limité."
+  },
+  "depart": "Debout, pieds un peu plus écartés que les hanches, haltères à hauteur des épaules, paumes face à face, coudes vers l'avant.",
+  "execution": [
+    "Descends en squat, haltères toujours aux épaules, dos droit.",
+    "Remonte vivement en poussant dans les talons.",
+    "Profite de l'élan pour pousser les haltères au-dessus de la tête, bras tendus.",
+    "Ramène les haltères aux épaules et enchaîne avec le squat suivant."
+  ],
+  "respiration": "Inspire en descendant, souffle fort en poussant vers le haut.",
+  "erreurs": [
+    "Dos qui s'arrondit en bas du squat",
+    "Haltères qui tombent vers l'avant pendant la descente",
+    "Bas du dos cambré en haut",
+    "Squat trop court"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 90
+  },
+  "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }

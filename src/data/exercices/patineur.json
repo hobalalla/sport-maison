@@ -17,5 +17,27 @@
   },
   "mode": "duree",
   "impact": true,
+  "plusDur": {
+    "texte": "Patineur avec des sauts plus longs et une pause stable à chaque réception."
+  },
+  "depart": "Debout, pieds largeur de hanches, genoux souples.",
+  "execution": [
+    "Saute latéralement sur la jambe droite.",
+    "La jambe gauche croise derrière sans toucher, ou en touchant à peine le sol.",
+    "Balance les bras comme un patineur.",
+    "Saute de l'autre côté et enchaîne."
+  ],
+  "respiration": "Respire en rythme.",
+  "erreurs": [
+    "Atterrissage jambe raide",
+    "Genou qui rentre à la réception",
+    "Buste qui s'effondre"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "secondes": 30,
+    "repos": 30
+  },
+  "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }

@@ -18,5 +18,28 @@
   },
   "mode": "duree",
   "impact": false,
+  "plusDur": {
+    "texte": "Chaise contre le mur avec un haltère posé sur les cuisses, ou sur une jambe."
+  },
+  "depart": "Dos contre un mur, pieds écartés largeur de hanches et avancés d'environ 50 cm.",
+  "execution": [
+    "Glisse le dos le long du mur jusqu'à ce que les cuisses soient parallèles au sol.",
+    "Les genoux forment un angle droit, au-dessus des chevilles.",
+    "Garde le dos et l'arrière de la tête collés au mur, bras le long du corps.",
+    "Tiens la position le temps indiqué, puis remonte en glissant."
+  ],
+  "respiration": "Respire calmement et régulièrement, sans bloquer.",
+  "erreurs": [
+    "Mains posées sur les cuisses pour s'aider",
+    "Genoux qui dépassent les pointes de pieds",
+    "Bloquer sa respiration",
+    "Fesses plus hautes que les genoux sans le vouloir"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "secondes": 30,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }

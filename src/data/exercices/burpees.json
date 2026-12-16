@@ -22,5 +22,27 @@
   },
   "mode": "repetitions",
   "impact": true,
+  "plusDur": {
+    "texte": "Burpees avec pompe à chaque répétition et saut genoux à la poitrine."
+  },
+  "depart": "Debout, pieds largeur de hanches.",
+  "execution": [
+    "Accroupis-toi, mains au sol.",
+    "Saute les deux pieds en arrière en position de planche.",
+    "Fais une pompe, si tu le souhaites.",
+    "Saute les pieds vers les mains, puis saute vers le haut, bras au-dessus de la tête."
+  ],
+  "respiration": "Souffle fort au saut, respire régulièrement.",
+  "erreurs": [
+    "Bassin qui s'affaisse en planche",
+    "Réception jambes raides",
+    "Technique bâclée par la fatigue"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 8,
+    "repos": 75
+  },
+  "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }

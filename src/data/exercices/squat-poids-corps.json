@@ -18,5 +18,28 @@
   },
   "mode": "repetitions",
   "impact": false,
+  "plusDur": {
+    "id": "squat-goblet"
+  },
+  "depart": "Debout, pieds un peu plus écartés que les hanches, pointes de pieds légèrement ouvertes, bras tendus devant ou mains jointes devant la poitrine.",
+  "execution": [
+    "Pousse les fesses en arrière comme pour t'asseoir sur une chaise.",
+    "Descends en gardant le dos droit et le poids sur les talons, genoux dans l'axe des pieds.",
+    "Descends jusqu'à ce que les cuisses soient parallèles au sol, ou un peu moins si c'est difficile.",
+    "Remonte en poussant dans les talons jusqu'à être debout, jambes tendues sans verrouiller les genoux."
+  ],
+  "respiration": "Inspire en descendant, souffle en remontant.",
+  "erreurs": [
+    "Genoux qui rentrent vers l'intérieur",
+    "Talons qui se décollent du sol",
+    "Dos qui s'arrondit en bas",
+    "Buste qui part trop en avant"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 12,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }

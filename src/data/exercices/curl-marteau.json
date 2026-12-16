@@ -15,5 +15,26 @@
   "plusFacile": null,
   "mode": "repetitions",
   "impact": false,
+  "plusDur": {
+    "texte": "Curl marteau alterné avec haltères plus lourds."
+  },
+  "depart": "Debout, un haltère dans chaque main le long du corps, paumes face à face, comme pour tenir un marteau.",
+  "execution": [
+    "Coudes collés au corps.",
+    "Monte les haltères vers les épaules en gardant les paumes face à face.",
+    "Redescends lentement."
+  ],
+  "respiration": "Souffle en montant, inspire en descendant.",
+  "erreurs": [
+    "Balancer le buste",
+    "Coudes qui s'écartent",
+    "Descente trop rapide"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 12,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }

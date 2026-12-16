@@ -1,9 +1,10 @@
 import { useEffect, useMemo, useState } from 'react'
-import { exercices, materielParId, materiels, muscleParId, muscles } from '../data'
+import { exercices, materiels, muscles } from '../data'
 import { CATEGORIES, NIVEAUX, ZONES, type Zone } from '../data/types'
 import { FILTRES_VIDES, filtrer, type Filtres } from '../logic/filtres'
 import { chargerReglages, enregistrerReglages } from '../storage/reglages'
 import { lien } from './useRoute'
+import { materielTexte, nomMuscle } from './textes'
 
 function Puces<T extends string>(props: {
   libelle: string
@@ -26,13 +27,6 @@ function Puces<T extends string>(props: {
       </div>
     </div>
   )
-}
-
-export function materielTexte(ids: string[], optionnel: string[]): string {
-  const noms = ids.map((m) => materielParId.get(m)?.nom ?? m)
-  const opt = optionnel.map((m) => (materielParId.get(m)?.nom ?? m).toLowerCase())
-  if (noms.length === 0) return opt.length ? `Aucun ou ${opt.join(', ')}` : 'Sans matériel'
-  return noms.join(', ') + (opt.length ? ` (+ ${opt.join(', ')} possible)` : '')
 }
 
 export default function Catalogue() {
@@ -121,7 +115,7 @@ export default function Catalogue() {
                 <span className="etiquette">{ex.niveau}</span>
                 {ex.adapte && <span className="etiquette adapte">Adapté</span>}
               </div>
-              <p className="muscles">{ex.musclesPrincipaux.map((m) => muscleParId.get(m)?.nom ?? m).join(', ')}</p>
+              <p className="muscles">{ex.musclesPrincipaux.map(nomMuscle).join(', ')}</p>
               <p className="materiel">{materielTexte(ex.materiel, ex.materielOptionnel)}</p>
             </a>
           </li>

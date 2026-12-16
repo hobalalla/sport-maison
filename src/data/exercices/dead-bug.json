@@ -16,5 +16,28 @@
   "plusFacile": null,
   "mode": "repetitions",
   "impact": false,
+  "plusDur": {
+    "id": "hollow-hold"
+  },
+  "depart": "Allongé sur le dos sur le tapis, bras tendus vers le plafond, hanches et genoux pliés à 90°, tibias parallèles au sol.",
+  "execution": [
+    "Plaque le bas du dos au sol et garde-le collé tout le long.",
+    "Descends lentement un bras derrière la tête et la jambe opposée vers le sol.",
+    "Arrête avant que le bas du dos décolle.",
+    "Reviens au centre et change de côté."
+  ],
+  "respiration": "Souffle en allongeant bras et jambe, inspire en revenant.",
+  "erreurs": [
+    "Bas du dos qui se cambre",
+    "Mouvement trop rapide",
+    "Bloquer sa respiration"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 45,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }

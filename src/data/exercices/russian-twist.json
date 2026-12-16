@@ -19,5 +19,26 @@
   },
   "mode": "repetitions",
   "impact": false,
+  "plusDur": {
+    "texte": "Russian twist avec les pieds décollés du sol."
+  },
+  "depart": "Assis sur le tapis, genoux pliés, talons au sol. Penche le buste en arrière dos droit. Tiens un haltère à deux mains devant la poitrine.",
+  "execution": [
+    "Tourne le buste d'un côté pour amener l'haltère près de la hanche.",
+    "Reviens au centre et tourne de l'autre côté.",
+    "Garde le dos droit et le bassin immobile."
+  ],
+  "respiration": "Souffle à chaque rotation.",
+  "erreurs": [
+    "Dos qui s'arrondit",
+    "Seuls les bras bougent, pas le buste",
+    "Mouvement trop rapide"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 16,
+    "repos": 45
+  },
+  "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }

@@ -14,5 +14,27 @@
   "plusFacile": null,
   "mode": "duree",
   "impact": true,
+  "plusDur": {
+    "texte": "Talons-fesses plus rapides, ou en avançant sur quelques mètres."
+  },
+  "depart": "Debout, pieds largeur de hanches.",
+  "execution": [
+    "Cours sur place en ramenant les talons vers les fesses.",
+    "Garde les genoux dirigés vers le sol.",
+    "Atterris sur l'avant du pied.",
+    "Balance les bras en rythme."
+  ],
+  "respiration": "Respire régulièrement, en rythme.",
+  "erreurs": [
+    "Genoux qui partent vers l'avant",
+    "Buste penché",
+    "Atterrissage bruyant"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "secondes": 30,
+    "repos": 30
+  },
+  "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }

@@ -19,5 +19,28 @@
   },
   "mode": "duree",
   "impact": false,
+  "plusDur": {
+    "texte": "Planche latérale avec la jambe du haut levée."
+  },
+  "depart": "Allongé sur le côté sur le tapis, appui sur l'avant-bras, coude sous l'épaule, jambes tendues l'une sur l'autre.",
+  "execution": [
+    "Soulève le bassin pour aligner chevilles, hanches et épaules.",
+    "Garde le bassin bien haut, le corps dans un seul plan.",
+    "Main libre sur la hanche ou bras tendu vers le plafond.",
+    "Tiens, puis change de côté."
+  ],
+  "respiration": "Respire calmement, sans bloquer.",
+  "erreurs": [
+    "Bassin qui descend",
+    "Bassin qui part en arrière",
+    "Épaule qui s'écrase vers l'oreille"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "secondes": 20,
+    "repos": 45,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }

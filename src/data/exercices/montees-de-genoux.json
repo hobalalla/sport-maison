@@ -17,5 +17,27 @@
   },
   "mode": "duree",
   "impact": true,
+  "plusDur": {
+    "texte": "Montées de genoux plus rapides, ou en intervalles 20 s vite / 10 s lent."
+  },
+  "depart": "Debout, pieds largeur de hanches, bras le long du corps.",
+  "execution": [
+    "Cours sur place en montant les genoux vers la hauteur des hanches.",
+    "Atterris sur l'avant du pied, doucement.",
+    "Balance les bras comme en courant.",
+    "Garde le buste droit."
+  ],
+  "respiration": "Respire régulièrement, en rythme.",
+  "erreurs": [
+    "Buste qui part en arrière",
+    "Atterrissage bruyant sur les talons",
+    "Genoux qui montent à peine"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "secondes": 30,
+    "repos": 30
+  },
+  "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }

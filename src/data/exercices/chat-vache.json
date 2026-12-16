@@ -15,5 +15,26 @@
   "plusFacile": null,
   "mode": "repetitions",
   "impact": false,
+  "plusDur": {
+    "texte": "Chat-vache avec pause de 3 secondes dans chaque position."
+  },
+  "depart": "À quatre pattes sur le tapis, mains sous les épaules, genoux sous les hanches.",
+  "execution": [
+    "Creuse le dos en levant la tête et le coccyx (la vache).",
+    "Puis arrondis le dos en rentrant le menton et le bassin (le chat).",
+    "Enchaîne lentement, vertèbre par vertèbre."
+  ],
+  "respiration": "Inspire en creusant, souffle en arrondissant.",
+  "erreurs": [
+    "Mouvement trop rapide",
+    "Bras qui se plient",
+    "Forcer en fin d'amplitude"
+  ],
+  "dosageDebutant": {
+    "series": 2,
+    "repetitions": 10,
+    "repos": 15
+  },
+  "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }

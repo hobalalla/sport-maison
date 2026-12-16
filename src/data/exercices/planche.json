@@ -20,5 +20,28 @@
   },
   "mode": "duree",
   "impact": false,
+  "plusDur": {
+    "texte": "Planche en levant un bras ou une jambe en alternance."
+  },
+  "depart": "Sur le tapis, appui sur les avant-bras et les pointes de pieds, coudes sous les épaules.",
+  "execution": [
+    "Aligne talons, fesses, épaules et tête.",
+    "Serre les abdos comme si on allait te pousser le ventre, et serre les fessiers.",
+    "Regarde le sol entre tes mains.",
+    "Tiens la position le temps indiqué."
+  ],
+  "respiration": "Respire calmement, sans bloquer.",
+  "erreurs": [
+    "Bassin qui s'affaisse",
+    "Fesses trop hautes",
+    "Tête qui tombe",
+    "Bloquer sa respiration"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "secondes": 30,
+    "repos": 45
+  },
+  "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }

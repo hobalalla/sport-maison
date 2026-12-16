@@ -14,5 +14,27 @@
   "plusFacile": null,
   "mode": "repetitions",
   "impact": false,
+  "plusDur": {
+    "texte": "Crunch avec un haltère tenu contre la poitrine."
+  },
+  "depart": "Allongé sur le dos sur le tapis, genoux pliés, pieds à plat. Mains derrière la tête sans tirer, ou croisées sur la poitrine.",
+  "execution": [
+    "Enroule le haut du dos pour décoller les épaules du sol.",
+    "Rapproche les côtes du bassin, le bas du dos reste au sol.",
+    "Marque un temps en haut.",
+    "Redescends lentement."
+  ],
+  "respiration": "Souffle en montant, inspire en descendant.",
+  "erreurs": [
+    "Tirer sur la nuque avec les mains",
+    "Menton collé à la poitrine",
+    "Monter trop haut avec l'élan"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 15,
+    "repos": 45
+  },
+  "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }

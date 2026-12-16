@@ -21,5 +21,28 @@
   },
   "mode": "repetitions",
   "impact": false,
+  "plusDur": {
+    "texte": "Soulevé de terre roumain sur une jambe, l'autre jambe tendue en arrière."
+  },
+  "depart": "Debout, pieds largeur de hanches, genoux légèrement fléchis, un haltère dans chaque main devant les cuisses, paumes vers toi.",
+  "execution": [
+    "Pousse les fesses loin en arrière en gardant le dos bien plat.",
+    "Les haltères glissent le long des cuisses puis des tibias, au plus près des jambes.",
+    "Descends jusqu'à sentir un étirement derrière les cuisses, souvent vers le milieu des tibias.",
+    "Remonte en serrant les fessiers et en ramenant le bassin vers l'avant, sans te cambrer en haut."
+  ],
+  "respiration": "Inspire en descendant, souffle en remontant.",
+  "erreurs": [
+    "Dos qui s'arrondit : c'est l'erreur à éviter absolument",
+    "Genoux qui plient trop (ça devient un squat)",
+    "Haltères qui s'éloignent des jambes",
+    "Cambrure exagérée en haut du mouvement"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 90
+  },
+  "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }

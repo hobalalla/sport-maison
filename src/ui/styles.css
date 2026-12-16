@@ -79,3 +79,28 @@ button, input, select { font: inherit; color: inherit; }
 .muscles { margin: 0 0 4px; font-size: 0.95rem; }
 .materiel { margin: 0; font-size: 0.85rem; color: var(--texte-2); }
 .vide { color: var(--texte-2); text-align: center; padding: 30px 0; }
+
+/* Fiche exercice */
+.fiche { max-width: 760px; margin: 0 auto; line-height: 1.5; }
+.retour { display: inline-flex; align-items: center; min-height: 44px; color: var(--texte-2); text-decoration: none; }
+.fiche h1 { font-size: clamp(1.7rem, 5vw, 2.6rem); margin: 4px 0 10px; line-height: 1.15; }
+.fiche h2 { font-size: 1.15rem; margin: 26px 0 8px; color: var(--accent); }
+.fiche p { margin: 0; }
+.anim-absente {
+  margin: 14px 0; height: 180px; border-radius: 16px; border: 1px dashed var(--bord);
+  display: flex; align-items: center; justify-content: center; color: var(--texte-2);
+}
+.infos { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); margin: 16px 0 0; }
+.infos div { background: var(--carte); border-radius: 12px; padding: 10px 14px; }
+.infos dt { font-size: 0.8rem; color: var(--texte-2); text-transform: uppercase; letter-spacing: 0.04em; }
+.infos dd { margin: 4px 0 0; }
+.etapes, .erreurs { margin: 0; padding-left: 1.4em; }
+.etapes li, .erreurs li { margin: 6px 0; }
+.erreurs li::marker { color: var(--orange); }
+.variantes { display: grid; gap: 10px; }
+.variante { display: block; background: var(--carte); border-radius: 12px; padding: 12px 14px; text-decoration: none; }
+.variante.cliquable { border: 1px solid var(--bord); min-height: 44px; }
+.variante.cliquable:hover { background: var(--carte-2); }
+.statuts { display: flex; flex-wrap: wrap; gap: 8px; margin: 28px 0 10px; }
+.statut { font-size: 0.85rem; padding: 4px 12px; border-radius: 999px; border: 1px solid var(--orange); color: var(--orange); }
+.statut.ok { border-color: var(--vert); color: var(--vert); }

@@ -33,10 +33,24 @@ describe('fichiers d\'exercices', () => {
       expect(['repetitions', 'duree']).toContain(ex.mode)
       expect(typeof ex.impact).toBe('boolean')
       expect(['à valider', 'validée']).toContain(ex.statutAnimation)
-      if (ex.plusFacile && 'id' in ex.plusFacile) {
-        expect(exerciceParId.has(ex.plusFacile.id), ex.plusFacile.id).toBe(true)
-        expect(ex.plusFacile.id).not.toBe(ex.id)
+      for (const v of [ex.plusFacile, ex.plusDur]) {
+        if (v && 'id' in v) {
+          expect(exerciceParId.has(v.id), v.id).toBe(true)
+          expect(v.id).not.toBe(ex.id)
+        }
+        if (v && 'texte' in v) expect(v.texte.length).toBeGreaterThan(10)
       }
+      expect(ex.plusDur).not.toBeNull()
+      expect(ex.depart.length).toBeGreaterThan(20)
+      expect(ex.execution.length).toBeGreaterThanOrEqual(3)
+      expect(ex.respiration.length).toBeGreaterThan(10)
+      expect(ex.erreurs.length).toBeGreaterThanOrEqual(3)
+      const d = ex.dosageDebutant
+      expect(d.series).toBeGreaterThan(0)
+      expect(d.repos).toBeGreaterThan(0)
+      if (ex.mode === 'repetitions') expect(d.repetitions, 'répétitions').toBeGreaterThan(0)
+      else expect(d.secondes, 'secondes').toBeGreaterThan(0)
+      expect(['à valider', 'validée']).toContain(ex.statutTextes)
     })
   }
 })

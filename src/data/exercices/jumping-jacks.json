@@ -17,5 +17,27 @@
   },
   "mode": "duree",
   "impact": true,
+  "plusDur": {
+    "texte": "Jumping jacks plus rapides, ou squat jacks (pieds écartés en position squat)."
+  },
+  "depart": "Debout, pieds joints, bras le long du corps.",
+  "execution": [
+    "Saute en écartant les pieds et en levant les bras au-dessus de la tête.",
+    "Saute pour revenir pieds joints, bras le long du corps.",
+    "Atterris en douceur sur l'avant du pied, genoux souples.",
+    "Garde un rythme régulier."
+  ],
+  "respiration": "Respire en rythme, sans bloquer.",
+  "erreurs": [
+    "Atterrissage jambes raides",
+    "Atterrir sur les talons",
+    "Bras à moitié levés"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "secondes": 30,
+    "repos": 30
+  },
+  "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }

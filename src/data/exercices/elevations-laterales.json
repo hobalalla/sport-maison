@@ -16,5 +16,28 @@
   "plusFacile": null,
   "mode": "repetitions",
   "impact": false,
+  "plusDur": {
+    "texte": "Élévations latérales avec 2 secondes de pause en haut."
+  },
+  "depart": "Debout, pieds largeur de hanches, un haltère léger dans chaque main le long du corps, coudes légèrement fléchis.",
+  "execution": [
+    "Lève les bras sur les côtés, coudes légèrement fléchis.",
+    "Monte jusqu'à hauteur des épaules, pas plus haut.",
+    "Les coudes mènent le mouvement, les petits doigts légèrement vers le haut.",
+    "Redescends lentement en 2 secondes."
+  ],
+  "respiration": "Souffle en montant, inspire en descendant.",
+  "erreurs": [
+    "Haltères trop lourds et élan du buste",
+    "Épaules qui montent vers les oreilles",
+    "Bras qui montent au-dessus des épaules",
+    "Descente qui tombe"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 12,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }

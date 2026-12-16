@@ -18,5 +18,27 @@
   "plusFacile": null,
   "mode": "duree",
   "impact": false,
+  "plusDur": {
+    "texte": "Farmer walk avec un seul haltère lourd d'un côté, pour travailler les obliques."
+  },
+  "depart": "Debout, un haltère dans chaque main le long du corps, épaules basses, poitrine ouverte.",
+  "execution": [
+    "Marche à petits pas réguliers, bien droit.",
+    "Garde les épaules basses et les abdos serrés.",
+    "Ne laisse pas les haltères balancer.",
+    "Fais demi-tour calmement quand la pièce est trop petite."
+  ],
+  "respiration": "Respire normalement en marchant.",
+  "erreurs": [
+    "Épaules qui remontent vers les oreilles",
+    "Buste penché d'un côté",
+    "Pas trop grands qui font balancer les haltères"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "secondes": 40,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }

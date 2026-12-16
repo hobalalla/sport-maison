@@ -17,5 +17,27 @@
   },
   "mode": "repetitions",
   "impact": false,
+  "plusDur": {
+    "texte": "Relevés de jambes avec le bassin qui décolle en haut."
+  },
+  "depart": "Allongé sur le dos sur le tapis, jambes tendues, bras le long du corps, paumes au sol.",
+  "execution": [
+    "Plaque le bas du dos au sol.",
+    "Monte les jambes tendues jusqu'à la verticale.",
+    "Redescends lentement jusqu'à quelques centimètres du sol.",
+    "Arrête plus haut si le bas du dos se décolle."
+  ],
+  "respiration": "Souffle en montant, inspire en descendant.",
+  "erreurs": [
+    "Bas du dos qui se cambre en bas",
+    "Descente qui tombe",
+    "Élan avec les jambes"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }

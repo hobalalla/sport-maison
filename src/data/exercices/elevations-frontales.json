@@ -16,5 +16,27 @@
   "plusFacile": null,
   "mode": "repetitions",
   "impact": false,
+  "plusDur": {
+    "texte": "Élévations frontales avec un seul haltère tenu à deux mains, plus lourd."
+  },
+  "depart": "Debout, pieds largeur de hanches, un haltère léger dans chaque main devant les cuisses, paumes vers toi.",
+  "execution": [
+    "Lève un bras ou les deux bras devant toi, coudes légèrement fléchis.",
+    "Monte jusqu'à hauteur des épaules.",
+    "Redescends lentement sans balancer le corps."
+  ],
+  "respiration": "Souffle en montant, inspire en descendant.",
+  "erreurs": [
+    "Balancer le buste en arrière",
+    "Épaules qui remontent vers les oreilles",
+    "Monter au-dessus des épaules",
+    "Haltères trop lourds"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 12,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }

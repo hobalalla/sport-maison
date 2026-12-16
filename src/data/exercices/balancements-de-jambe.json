@@ -13,5 +13,28 @@
   "plusFacile": null,
   "mode": "repetitions",
   "impact": false,
+  "plusDur": {
+    "texte": "Balancements latéraux, face au mur."
+  },
+  "depart": "Debout de profil à côté d'un mur, une main posée dessus.",
+  "execution": [
+    "Balance la jambe extérieure d'avant en arrière, de façon détendue.",
+    "Augmente progressivement l'amplitude.",
+    "Garde le buste droit et le bassin stable.",
+    "Fais les répétitions, puis change de jambe."
+  ],
+  "respiration": "Respire naturellement.",
+  "erreurs": [
+    "Lancer la jambe trop fort dès le début",
+    "Buste qui se penche",
+    "Dos qui se cambre en arrière"
+  ],
+  "dosageDebutant": {
+    "series": 2,
+    "repetitions": 12,
+    "repos": 15,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }

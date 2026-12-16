@@ -20,5 +20,29 @@
   },
   "mode": "repetitions",
   "impact": false,
+  "plusDur": {
+    "id": "fentes-avant"
+  },
+  "depart": "Debout, pieds largeur de hanches, mains sur les hanches ou un haltère dans chaque main, bras le long du corps.",
+  "execution": [
+    "Fais un grand pas en arrière avec une jambe et pose la pointe du pied.",
+    "Descends tout droit : le genou arrière vient près du sol sans le toucher.",
+    "Le genou avant reste au-dessus de la cheville, le buste reste droit.",
+    "Pousse sur le talon de la jambe avant pour revenir pieds joints, puis change de jambe."
+  ],
+  "respiration": "Inspire en descendant, souffle en remontant.",
+  "erreurs": [
+    "Genou avant qui dépasse largement la pointe du pied",
+    "Genou avant qui part vers l'intérieur",
+    "Buste penché en avant",
+    "Pas trop court qui écrase le genou"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 60,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }

@@ -17,5 +17,29 @@
   "plusFacile": null,
   "mode": "repetitions",
   "impact": false,
+  "plusDur": {
+    "texte": "Kickback avec pause de 2 secondes bras tendu."
+  },
+  "depart": "Debout, une jambe en avant légèrement fléchie, main du même côté posée sur le genou. Buste penché vers l'avant dos plat. Haltère dans l'autre main, coude plié à 90° et collé au corps.",
+  "execution": [
+    "Le bras reste immobile, collé le long du corps.",
+    "Tends le coude pour amener l'haltère vers l'arrière.",
+    "Serre l'arrière du bras 1 seconde, bras tendu.",
+    "Reviens lentement à 90°."
+  ],
+  "respiration": "Souffle en tendant, inspire en revenant.",
+  "erreurs": [
+    "Coude qui descend ou remonte pendant le mouvement",
+    "Élan avec l'épaule",
+    "Dos arrondi",
+    "Haltère trop lourd"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 12,
+    "repos": 45,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }

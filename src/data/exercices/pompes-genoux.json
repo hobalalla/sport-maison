@@ -20,5 +20,28 @@
   },
   "mode": "repetitions",
   "impact": false,
+  "plusDur": {
+    "id": "pompes-classiques"
+  },
+  "depart": "À quatre pattes sur le tapis, mains un peu plus larges que les épaules, puis recule les genoux pour former une ligne droite des genoux à la tête.",
+  "execution": [
+    "Contracte les abdos et les fessiers.",
+    "Plie les coudes pour descendre la poitrine vers le sol, coudes à environ 45° du corps.",
+    "Descends jusqu'à ce que la poitrine soit à quelques centimètres du sol.",
+    "Pousse pour revenir bras tendus, le corps monte d'un seul bloc."
+  ],
+  "respiration": "Inspire en descendant, souffle en poussant.",
+  "erreurs": [
+    "Bassin qui s'affaisse ou fesses en l'air",
+    "Coudes écartés à angle droit",
+    "Tête qui tombe vers le sol",
+    "Amplitude trop courte"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }

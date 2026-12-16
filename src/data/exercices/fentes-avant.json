@@ -20,5 +20,29 @@
   },
   "mode": "repetitions",
   "impact": false,
+  "plusDur": {
+    "texte": "Fentes marchées : enchaîner les pas en avant sans revenir au départ, avec haltères."
+  },
+  "depart": "Debout, pieds largeur de hanches, mains sur les hanches ou un haltère dans chaque main.",
+  "execution": [
+    "Fais un grand pas en avant et pose d'abord le talon.",
+    "Descends tout droit jusqu'à ce que le genou arrière frôle le sol.",
+    "Le genou avant reste au-dessus de la cheville, le buste reste droit.",
+    "Pousse fort sur la jambe avant pour revenir à la position de départ, puis change de jambe."
+  ],
+  "respiration": "Inspire en descendant, souffle en revenant.",
+  "erreurs": [
+    "Pas trop court : le genou avant part loin devant",
+    "Perte d'équilibre par pieds alignés comme sur une corde (garder l'écart des hanches)",
+    "Buste qui bascule en avant",
+    "Retour en se jetant en arrière sans contrôle"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 8,
+    "repos": 75,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }

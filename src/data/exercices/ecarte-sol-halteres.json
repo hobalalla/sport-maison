@@ -18,5 +18,28 @@
   "plusFacile": null,
   "mode": "repetitions",
   "impact": false,
+  "plusDur": {
+    "texte": "Écarté avec 3 secondes de descente, ou haltères plus lourds avec la même technique."
+  },
+  "depart": "Allongé sur le dos sur le tapis, genoux pliés. Un haltère dans chaque main, bras tendus au-dessus de la poitrine, paumes face à face, coudes légèrement fléchis.",
+  "execution": [
+    "Ouvre les bras sur les côtés en arc de cercle, coudes toujours légèrement fléchis.",
+    "Descends jusqu'à ce que l'arrière des bras touche doucement le sol.",
+    "Ramène les haltères au-dessus de la poitrine comme pour serrer un gros arbre.",
+    "Ne cogne pas les haltères en haut."
+  ],
+  "respiration": "Inspire en ouvrant, souffle en refermant.",
+  "erreurs": [
+    "Bras qui se plient et transforment le mouvement en développé",
+    "Bras complètement tendus : stress pour les coudes",
+    "Haltères trop lourds",
+    "Descente trop rapide"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 12,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }

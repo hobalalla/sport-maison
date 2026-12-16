@@ -20,5 +20,27 @@
   },
   "mode": "repetitions",
   "impact": false,
+  "plusDur": {
+    "texte": "Superman tenu 20 secondes, ou avec battements de bras et de jambes."
+  },
+  "depart": "Allongé sur le ventre sur le tapis, bras tendus devant toi, jambes tendues, front vers le sol.",
+  "execution": [
+    "Soulève en même temps les bras, la poitrine et les jambes de quelques centimètres.",
+    "Garde le regard vers le sol, nuque dans l'alignement.",
+    "Tiens 2 secondes en haut.",
+    "Redescends lentement."
+  ],
+  "respiration": "Souffle en montant, inspire en redescendant.",
+  "erreurs": [
+    "Tête qui part en arrière",
+    "Monter trop haut en écrasant le bas du dos",
+    "Mouvement saccadé"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 45
+  },
+  "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }

@@ -20,5 +20,28 @@
   },
   "mode": "repetitions",
   "impact": false,
+  "plusDur": {
+    "texte": "Squat goblet avec pause de 2 secondes en bas, ou haltère plus lourd."
+  },
+  "depart": "Debout, pieds un peu plus écartés que les hanches. Tiens un haltère à la verticale contre la poitrine, les deux mains sous le disque du haut, coudes vers le bas.",
+  "execution": [
+    "Pousse les fesses en arrière et descends, haltère toujours collé à la poitrine.",
+    "Garde le buste le plus droit possible et les genoux dans l'axe des pieds.",
+    "Descends jusqu'à ce que les cuisses soient parallèles au sol ; les coudes passent entre les genoux.",
+    "Remonte en poussant dans les talons."
+  ],
+  "respiration": "Inspire en descendant, souffle en remontant.",
+  "erreurs": [
+    "Haltère qui s'éloigne de la poitrine",
+    "Dos qui s'arrondit",
+    "Genoux qui rentrent",
+    "Talons qui se décollent"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 75
+  },
+  "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }

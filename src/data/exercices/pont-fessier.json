@@ -17,5 +17,28 @@
   "plusFacile": null,
   "mode": "repetitions",
   "impact": false,
+  "plusDur": {
+    "texte": "Pont fessier sur une jambe, ou avec un haltère posé sur les hanches."
+  },
+  "depart": "Allongé sur le dos sur le tapis, genoux pliés, pieds à plat largeur de hanches, talons proches des fesses, bras le long du corps.",
+  "execution": [
+    "Pousse dans les talons et soulève le bassin.",
+    "Monte jusqu'à ce que les épaules, les hanches et les genoux soient alignés.",
+    "Serre les fessiers 1 seconde en haut.",
+    "Redescends lentement sans poser complètement les fesses avant la répétition suivante."
+  ],
+  "respiration": "Souffle en montant, inspire en descendant.",
+  "erreurs": [
+    "Cambrer le bas du dos au lieu de serrer les fessiers",
+    "Pousser sur la pointe des pieds",
+    "Genoux qui s'écartent ou se touchent",
+    "Descente trop rapide"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 15,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }

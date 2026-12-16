@@ -19,5 +19,27 @@
   "plusFacile": null,
   "mode": "repetitions",
   "impact": false,
+  "plusDur": {
+    "id": "burpees"
+  },
+  "depart": "Debout, pieds largeur de hanches.",
+  "execution": [
+    "Accroupis-toi et pose les mains au sol devant les pieds.",
+    "Recule un pied puis l'autre pour arriver en position de planche.",
+    "Ramène un pied puis l'autre vers les mains.",
+    "Relève-toi debout, bras au-dessus de la tête."
+  ],
+  "respiration": "Respire régulièrement, souffle en te relevant.",
+  "erreurs": [
+    "Bassin qui s'affaisse en planche",
+    "Dos arrondi en se penchant",
+    "Aller trop vite et perdre la technique"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 8,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }

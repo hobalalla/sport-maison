@@ -16,5 +16,28 @@
   "plusFacile": null,
   "mode": "duree",
   "impact": false,
+  "plusDur": {
+    "texte": "Fente basse en levant le bras du côté de la jambe arrière, au-dessus de la tête."
+  },
+  "depart": "Sur le tapis, un genou au sol, l'autre pied devant, genou avant plié à 90°.",
+  "execution": [
+    "Avance doucement le bassin vers l'avant.",
+    "Garde le buste droit et serre le fessier de la jambe arrière.",
+    "Tu sens l'étirement à l'avant de la hanche arrière.",
+    "Tiens, puis change de côté."
+  ],
+  "respiration": "Respire lentement.",
+  "erreurs": [
+    "Dos qui se cambre",
+    "Genou avant qui part vers l'intérieur",
+    "Forcer trop loin"
+  ],
+  "dosageDebutant": {
+    "series": 2,
+    "secondes": 30,
+    "repos": 15,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }

@@ -1,5 +1,6 @@
 import { lien, useRoute } from './useRoute'
 import Catalogue from './Catalogue'
+import Fiche from './Fiche'
 
 export default function App() {
   const route = useRoute()
@@ -14,7 +15,7 @@ export default function App() {
       </header>
       <main className="page">
         {route.page === 'catalogue' && <Catalogue />}
-        {route.page === 'exercice' && <p>Fiche à venir.</p>}
+        {route.page === 'exercice' && <Fiche key={route.id} id={route.id} />}
         {route.page === 'seance' && <p>Séance à venir.</p>}
       </main>
     </>

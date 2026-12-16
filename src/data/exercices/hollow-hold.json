@@ -18,5 +18,27 @@
   },
   "mode": "duree",
   "impact": false,
+  "plusDur": {
+    "texte": "Hollow hold avec balancements d'avant en arrière."
+  },
+  "depart": "Allongé sur le dos sur le tapis, bras tendus derrière la tête, jambes tendues.",
+  "execution": [
+    "Plaque le bas du dos au sol.",
+    "Décolle les épaules, les bras et les jambes, comme une banane.",
+    "Plus les bras et les jambes sont bas, plus c'est dur : le dos ne doit jamais décoller.",
+    "Tiens la position."
+  ],
+  "respiration": "Respire calmement, courtes respirations.",
+  "erreurs": [
+    "Bas du dos qui décolle",
+    "Nuque crispée",
+    "Bloquer sa respiration"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "secondes": 20,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }

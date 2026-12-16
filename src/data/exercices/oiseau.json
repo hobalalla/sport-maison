@@ -15,5 +15,28 @@
   "plusFacile": null,
   "mode": "repetitions",
   "impact": false,
+  "plusDur": {
+    "texte": "Oiseau avec 2 secondes de pause bras ouverts."
+  },
+  "depart": "Debout, pieds largeur de hanches, genoux fléchis. Penche le buste vers l'avant dos plat, presque parallèle au sol. Haltères sous les épaules, paumes face à face.",
+  "execution": [
+    "Garde le dos plat et le regard vers le sol.",
+    "Ouvre les bras sur les côtés, coudes légèrement fléchis.",
+    "Monte jusqu'à hauteur du dos en serrant les omoplates.",
+    "Redescends lentement."
+  ],
+  "respiration": "Souffle en ouvrant, inspire en redescendant.",
+  "erreurs": [
+    "Dos qui s'arrondit",
+    "Buste qui remonte pendant le mouvement",
+    "Élan pour lancer les haltères",
+    "Haltères trop lourds"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 12,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }

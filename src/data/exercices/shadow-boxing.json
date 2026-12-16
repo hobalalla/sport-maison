@@ -17,5 +17,27 @@
   "plusFacile": null,
   "mode": "duree",
   "impact": false,
+  "plusDur": {
+    "texte": "Shadow boxing avec haltères légers et enchaînements plus rapides."
+  },
+  "depart": "Debout, en garde : un pied en avant, genoux souples, poings à hauteur du menton, coudes près du corps. Haltères très légers possibles.",
+  "execution": [
+    "Enchaîne des coups droits devant toi, en alternant les bras.",
+    "Tourne légèrement le buste et le pied arrière à chaque coup.",
+    "Ramène toujours le poing en garde après le coup.",
+    "Reste léger sur les appuis."
+  ],
+  "respiration": "Souffle à chaque coup.",
+  "erreurs": [
+    "Verrouiller le coude bras tendu",
+    "Baisser la garde",
+    "Bloquer les appuis"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "secondes": 30,
+    "repos": 30
+  },
+  "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }

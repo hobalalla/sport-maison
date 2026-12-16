@@ -17,5 +17,27 @@
   "plusFacile": null,
   "mode": "repetitions",
   "impact": false,
+  "plusDur": {
+    "id": "pompes-genoux"
+  },
+  "depart": "Debout face à un mur, à un grand pas de distance. Mains posées sur le mur à hauteur et largeur d'épaules.",
+  "execution": [
+    "Corps gainé et droit des talons à la tête.",
+    "Plie les coudes pour amener la poitrine vers le mur, coudes vers l'arrière en diagonale.",
+    "Arrête juste avant que le nez touche le mur.",
+    "Pousse pour revenir bras tendus."
+  ],
+  "respiration": "Inspire en approchant du mur, souffle en poussant.",
+  "erreurs": [
+    "Fesses en arrière, corps cassé aux hanches",
+    "Coudes écartés à l'horizontale",
+    "Tête qui avance avant la poitrine"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 12,
+    "repos": 45
+  },
+  "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }

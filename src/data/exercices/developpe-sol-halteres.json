@@ -19,5 +19,28 @@
   "plusFacile": null,
   "mode": "repetitions",
   "impact": false,
+  "plusDur": {
+    "texte": "Développé au sol avec pause de 2 secondes en bas, ou un bras à la fois."
+  },
+  "depart": "Allongé sur le dos sur le tapis, genoux pliés, pieds à plat. Un haltère dans chaque main, bras tendus au-dessus de la poitrine, paumes vers les pieds.",
+  "execution": [
+    "Descends les haltères en pliant les coudes, à environ 45° du corps.",
+    "Descends jusqu'à ce que l'arrière des bras touche doucement le sol, avant-bras verticaux.",
+    "Marque un court arrêt, sans rebond.",
+    "Pousse les haltères vers le haut jusqu'aux bras tendus au-dessus de la poitrine."
+  ],
+  "respiration": "Inspire en descendant, souffle en poussant.",
+  "erreurs": [
+    "Coudes qui tombent lourdement au sol",
+    "Coudes écartés à angle droit du corps",
+    "Poignets cassés vers l'arrière",
+    "Haltères qui partent au-dessus du visage"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 75
+  },
+  "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }

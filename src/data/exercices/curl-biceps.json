@@ -16,5 +16,28 @@
   "plusFacile": null,
   "mode": "repetitions",
   "impact": false,
+  "plusDur": {
+    "texte": "Curl avec 3 secondes de descente, ou haltères plus lourds."
+  },
+  "depart": "Debout, pieds largeur de hanches, un haltère dans chaque main le long du corps, paumes vers l'avant.",
+  "execution": [
+    "Coudes collés au corps, épaules immobiles.",
+    "Plie les coudes pour monter les haltères vers les épaules.",
+    "Serre le biceps en haut.",
+    "Redescends lentement jusqu'aux bras presque tendus."
+  ],
+  "respiration": "Souffle en montant, inspire en descendant.",
+  "erreurs": [
+    "Balancer le buste pour monter",
+    "Coudes qui avancent",
+    "Descente qui tombe",
+    "Poignets qui cassent"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 12,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }

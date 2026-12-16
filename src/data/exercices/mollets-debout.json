@@ -16,5 +16,26 @@
   },
   "mode": "repetitions",
   "impact": false,
+  "plusDur": {
+    "texte": "Mollets sur une jambe, ou talons dans le vide sur une marche."
+  },
+  "depart": "Debout, pieds largeur de hanches, un haltère dans chaque main ou mains libres, près d'un mur pour l'équilibre si besoin.",
+  "execution": [
+    "Monte le plus haut possible sur la pointe des pieds.",
+    "Tiens 1 seconde en haut.",
+    "Redescends lentement jusqu'à poser les talons."
+  ],
+  "respiration": "Souffle en montant, inspire en descendant.",
+  "erreurs": [
+    "Mouvement trop rapide, avec rebond",
+    "Amplitude trop petite",
+    "Poids sur les petits orteils (chevilles qui partent vers l'extérieur)"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 15,
+    "repos": 45
+  },
+  "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }

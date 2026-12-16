@@ -16,5 +16,28 @@
   "plusFacile": null,
   "mode": "repetitions",
   "impact": false,
+  "plusDur": {
+    "texte": "Rotation thoracique à quatre pattes, main derrière la tête."
+  },
+  "depart": "Allongé sur le côté sur le tapis, genoux pliés à 90° devant toi, bras tendus devant, paumes jointes.",
+  "execution": [
+    "Ouvre le bras du dessus en arc de cercle vers l'autre côté.",
+    "Suis la main du regard.",
+    "Les genoux restent collés l'un à l'autre et au sol.",
+    "Reviens et répète, puis change de côté."
+  ],
+  "respiration": "Souffle en ouvrant, inspire en refermant.",
+  "erreurs": [
+    "Genoux qui décollent",
+    "Forcer l'épaule au sol",
+    "Mouvement rapide"
+  ],
+  "dosageDebutant": {
+    "series": 2,
+    "repetitions": 8,
+    "repos": 15,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }

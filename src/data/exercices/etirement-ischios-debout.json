@@ -16,5 +16,28 @@
   },
   "mode": "duree",
   "impact": false,
+  "plusDur": {
+    "texte": "Étirement plus long, ou jambe posée sur une chaise."
+  },
+  "depart": "Debout, pose un talon devant toi, jambe tendue, pointe du pied vers le haut. L'autre genou est légèrement fléchi.",
+  "execution": [
+    "Mains sur la cuisse de la jambe pliée.",
+    "Penche le buste vers l'avant en poussant les fesses en arrière, dos droit.",
+    "Arrête quand tu sens l'étirement derrière la cuisse.",
+    "Tiens sans à-coups, puis change de jambe."
+  ],
+  "respiration": "Respire lentement ; relâche un peu plus à chaque expiration.",
+  "erreurs": [
+    "Dos qui s'arrondit pour aller plus bas",
+    "Rebonds",
+    "Forcer jusqu'à la douleur"
+  ],
+  "dosageDebutant": {
+    "series": 2,
+    "secondes": 30,
+    "repos": 15,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }

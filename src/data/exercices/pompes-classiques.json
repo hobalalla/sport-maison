@@ -20,5 +20,28 @@
   },
   "mode": "repetitions",
   "impact": false,
+  "plusDur": {
+    "texte": "Pompes pieds surélevés sur une chaise, ou pompes avec 3 secondes de descente."
+  },
+  "depart": "En appui sur les mains et les pointes de pieds, mains un peu plus larges que les épaules, corps droit des talons à la tête.",
+  "execution": [
+    "Serre les abdos et les fessiers pour gainer tout le corps.",
+    "Descends la poitrine vers le sol en pliant les coudes, à environ 45° du corps.",
+    "Arrête quand la poitrine frôle le sol.",
+    "Pousse pour remonter d'un seul bloc jusqu'aux bras tendus."
+  ],
+  "respiration": "Inspire en descendant, souffle en poussant.",
+  "erreurs": [
+    "Bassin qui s'affaisse",
+    "Fesses trop hautes",
+    "Coudes écartés à angle droit",
+    "Tête qui pique vers le sol"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 8,
+    "repos": 75
+  },
+  "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }
