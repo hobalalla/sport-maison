@@ -41,6 +41,124 @@
     "repetitions": 10,
     "repos": 75
   },
+  "animation": {
+    "halteres": "mains",
+    "prise": "lateral",
+    "tapis": true,
+    "poses": {
+      "haut": {
+        "bassin": [
+          0,
+          0.125,
+          0
+        ],
+        "tronc": {
+          "incl": -90
+        },
+        "mainD": [
+          -0.42,
+          0.66,
+          0.17
+        ],
+        "piedD": [
+          0.5,
+          0.08,
+          0.15
+        ],
+        "poleGenou": [
+          0,
+          1,
+          0.15
+        ],
+        "poleCoude": [
+          0.5,
+          -0.3,
+          1
+        ],
+        "orteils": [
+          1,
+          -0.1,
+          0.1
+        ],
+        "effort": {
+          "pectoraux": 0.2,
+          "triceps": 0.35,
+          "epaules-avant": 0.25
+        }
+      },
+      "bas": {
+        "bassin": [
+          0,
+          0.125,
+          0
+        ],
+        "tronc": {
+          "incl": -90
+        },
+        "coudeD": [
+          -0.27,
+          0.05,
+          0.4
+        ],
+        "mainD": [
+          -0.27,
+          0.32,
+          0.4
+        ],
+        "piedD": [
+          0.5,
+          0.08,
+          0.15
+        ],
+        "poleGenou": [
+          0,
+          1,
+          0.15
+        ],
+        "orteils": [
+          1,
+          -0.1,
+          0.1
+        ],
+        "effort": {
+          "pectoraux": 1,
+          "triceps": 0.6,
+          "epaules-avant": 0.7
+        }
+      }
+    },
+    "phases": [
+      {
+        "de": "haut",
+        "a": "bas",
+        "duree": 2,
+        "nom": "descente",
+        "intensite": 0.6,
+        "legende": "Descente en 2 s : coudes à 45° du corps, les pectoraux freinent la charge"
+      },
+      {
+        "de": "bas",
+        "a": "bas",
+        "duree": 0.4,
+        "nom": "bas",
+        "legende": "En bas : arrière des bras posé au sol, avant-bras verticaux, sans rebond"
+      },
+      {
+        "de": "bas",
+        "a": "haut",
+        "duree": 1.3,
+        "nom": "poussée",
+        "legende": "Poussée : pectoraux puis triceps prennent le relais en fin de mouvement"
+      },
+      {
+        "de": "haut",
+        "a": "haut",
+        "duree": 0.5,
+        "nom": "haut",
+        "legende": "En haut : bras tendus au-dessus de la poitrine, les muscles se relâchent un peu"
+      }
+    ]
+  },
   "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }

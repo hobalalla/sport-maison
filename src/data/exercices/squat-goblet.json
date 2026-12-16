@@ -42,6 +42,127 @@
     "repetitions": 10,
     "repos": 75
   },
+  "animation": {
+    "halteres": "goblet",
+    "tapis": false,
+    "poses": {
+      "haut": {
+        "bassin": [
+          0,
+          0.95,
+          0
+        ],
+        "tronc": {
+          "incl": 0
+        },
+        "mainD": {
+          "tronc": [
+            0.2,
+            -0.13,
+            0.06
+          ]
+        },
+        "piedD": [
+          0.02,
+          0.08,
+          0.16
+        ],
+        "poleCoude": [
+          0.2,
+          -1,
+          0.4
+        ],
+        "poleGenou": [
+          1,
+          0,
+          0.3
+        ],
+        "effort": {
+          "quadriceps": 0.15,
+          "fessiers": 0.1,
+          "abdos": 0.25,
+          "ischios": 0.05,
+          "avant-bras": 0.3,
+          "biceps": 0.25,
+          "epaules-avant": 0.2
+        }
+      },
+      "bas": {
+        "bassin": [
+          -0.27,
+          0.52,
+          0
+        ],
+        "tronc": {
+          "incl": 35
+        },
+        "tete": -15,
+        "mainD": {
+          "tronc": [
+            0.2,
+            -0.13,
+            0.06
+          ]
+        },
+        "piedD": [
+          0.02,
+          0.08,
+          0.16
+        ],
+        "poleCoude": [
+          0.2,
+          -1,
+          0.4
+        ],
+        "poleGenou": [
+          1,
+          0.2,
+          0.45
+        ],
+        "effort": {
+          "quadriceps": 1,
+          "fessiers": 0.9,
+          "ischios": 0.45,
+          "abdos": 0.45,
+          "lombaires": 0.35,
+          "avant-bras": 0.3,
+          "biceps": 0.25,
+          "epaules-avant": 0.25
+        }
+      }
+    },
+    "phases": [
+      {
+        "de": "haut",
+        "a": "bas",
+        "duree": 2,
+        "nom": "descente",
+        "intensite": 0.7,
+        "legende": "Descente en 2 s : fesses en arrière, dos droit, haltère collé à la poitrine"
+      },
+      {
+        "de": "bas",
+        "a": "bas",
+        "duree": 0.4,
+        "nom": "bas",
+        "legende": "En bas : cuisses parallèles au sol, genoux dans l'axe des pieds"
+      },
+      {
+        "de": "bas",
+        "a": "haut",
+        "duree": 1.4,
+        "nom": "poussée",
+        "legende": "Poussée dans les talons : quadriceps et fessiers au maximum"
+      },
+      {
+        "de": "haut",
+        "a": "haut",
+        "duree": 0.6,
+        "nom": "haut",
+        "legende": "En haut : jambes tendues sans verrouiller les genoux, on souffle"
+      }
+    ]
+  },
   "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }

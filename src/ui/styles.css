@@ -104,3 +104,18 @@ button, input, select { font: inherit; color: inherit; }
 .statuts { display: flex; flex-wrap: wrap; gap: 8px; margin: 28px 0 10px; }
 .statut { font-size: 0.85rem; padding: 4px 12px; border-radius: 999px; border: 1px solid var(--orange); color: var(--orange); }
 .statut.ok { border-color: var(--vert); color: var(--vert); }
+
+/* Animation 3D */
+.anim3d { margin: 14px 0; }
+.scene3d {
+  width: 100%; height: min(60vh, 380px); border-radius: 16px; border: 1px solid var(--bord);
+  background: radial-gradient(circle at 50% 40%, #262626, #181818); overflow: hidden; touch-action: none;
+}
+.legende { min-height: 2.6em; margin: 10px 0 4px !important; color: var(--texte); font-size: 0.98rem; }
+.barres { display: grid; gap: 8px 14px; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); margin: 6px 0 10px; }
+.barre-muscle { font-size: 0.85rem; color: var(--texte-2); }
+.barre { height: 8px; border-radius: 4px; background: var(--carte-2); overflow: hidden; margin-top: 4px; }
+.remplissage { height: 100%; width: 0; border-radius: 4px; }
+.commandes { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 8px; }
+.vitesse { display: inline-flex; align-items: center; gap: 8px; color: var(--texte-2); font-size: 0.9rem; }
+.vitesse input { width: 130px; accent-color: var(--accent); }

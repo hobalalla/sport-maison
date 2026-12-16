@@ -42,6 +42,114 @@
     "secondes": 30,
     "repos": 45
   },
+  "animation": {
+    "halteres": "aucun",
+    "tapis": true,
+    "poses": {
+      "a": {
+        "bassin": [
+          0.885,
+          0.277,
+          0
+        ],
+        "tronc": {
+          "incl": 83.7
+        },
+        "coudeD": [
+          1.35,
+          0.04,
+          0.17
+        ],
+        "mainD": [
+          1.62,
+          0.04,
+          0.08
+        ],
+        "piedD": [
+          0,
+          0.18,
+          0.12
+        ],
+        "poleGenou": [
+          0,
+          -1,
+          0
+        ],
+        "orteils": [
+          0.25,
+          -1,
+          0
+        ],
+        "effort": {
+          "abdos": 0.85,
+          "epaules-avant": 0.55,
+          "obliques": 0.5,
+          "fessiers": 0.5,
+          "quadriceps": 0.35,
+          "pectoraux": 0.3
+        }
+      },
+      "b": {
+        "bassin": [
+          0.885,
+          0.285,
+          0
+        ],
+        "tronc": {
+          "incl": 83.2
+        },
+        "coudeD": [
+          1.35,
+          0.04,
+          0.17
+        ],
+        "mainD": [
+          1.62,
+          0.04,
+          0.08
+        ],
+        "piedD": [
+          0,
+          0.18,
+          0.12
+        ],
+        "poleGenou": [
+          0,
+          -1,
+          0
+        ],
+        "orteils": [
+          0.25,
+          -1,
+          0
+        ],
+        "effort": {
+          "abdos": 0.9,
+          "epaules-avant": 0.55,
+          "obliques": 0.55,
+          "fessiers": 0.55,
+          "quadriceps": 0.35,
+          "pectoraux": 0.3
+        }
+      }
+    },
+    "phases": [
+      {
+        "de": "a",
+        "a": "b",
+        "duree": 2,
+        "nom": "tenue",
+        "legende": "Tenue : abdos et fessiers serrés, corps droit des talons à la tête"
+      },
+      {
+        "de": "b",
+        "a": "a",
+        "duree": 2,
+        "nom": "tenue",
+        "legende": "On respire calmement sans bloquer, le bassin ne s'affaisse pas"
+      }
+    ]
+  },
   "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }

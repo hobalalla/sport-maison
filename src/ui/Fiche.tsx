@@ -1,7 +1,11 @@
+import { lazy, Suspense } from 'react'
 import { exerciceParId } from '../data'
 import type { Statut, Variante } from '../data/types'
 import { lien } from './useRoute'
 import { dosageTexte, materielTexte, nomMuscle } from './textes'
+
+// La 3D (Three.js) n'est chargée que sur les fiches qui en ont besoin
+const Animation3D = lazy(() => import('./Animation3D'))
 
 function BlocVariante({ titre, v }: { titre: string; v: Variante | null }) {
   if (!v) return null
@@ -26,7 +30,7 @@ function Badge({ quoi, statut }: { quoi: string; statut: Statut }) {
   return <span className={statut === 'validée' ? 'statut ok' : 'statut'}>{quoi} : {statut}</span>
 }
 
-export default function Fiche({ id, animation }: { id: string; animation?: React.ReactNode }) {
+export default function Fiche({ id }: { id: string }) {
   const ex = exerciceParId.get(id)
   if (!ex) {
     return (
@@ -47,7 +51,13 @@ export default function Fiche({ id, animation }: { id: string; animation?: React
         {ex.impact && <span className="etiquette">Avec sauts</span>}
       </div>
 
-      {animation ?? <div className="anim-absente">Animation 3D à venir</div>}
+      {ex.animation ? (
+        <Suspense fallback={<div className="anim-absente">Chargement de la 3D…</div>}>
+          <Animation3D anim={ex.animation} principaux={ex.musclesPrincipaux} />
+        </Suspense>
+      ) : (
+        <div className="anim-absente">Animation 3D à venir</div>
+      )}
 
       <dl className="infos">
         <div><dt>Muscles principaux</dt><dd>{ex.musclesPrincipaux.map(nomMuscle).join(', ')}</dd></div>

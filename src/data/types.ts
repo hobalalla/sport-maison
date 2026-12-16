@@ -1,3 +1,5 @@
+import type { Animation } from '../engine3d/types'
+
 export const CATEGORIES = ['Muscu', 'Cardio', 'Gainage', 'Mobilité', 'Corps entier'] as const
 export const NIVEAUX = ['Débutant', 'Intermédiaire', 'Avancé'] as const
 export const ZONES = { haut: 'Haut du corps', bas: 'Bas du corps', tronc: 'Tronc' } as const
@@ -49,6 +51,8 @@ export interface Exercice {
   /** points d'attention et erreurs fréquentes */
   erreurs: string[]
   dosageDebutant: Dosage
+  /** positions clés du mannequin, rythme et effort de chaque muscle (absent tant que l'animation n'est pas faite) */
+  animation?: Animation
   /** textes relus par l'utilisateur et son ami coach ? */
   statutTextes: Statut
   statutAnimation: Statut
