@@ -38,6 +38,166 @@
     "repos": 15,
     "parCote": true
   },
+  "animation": {
+    "tapis": true,
+    "poses": {
+      "ferme": {
+        "bassin": [
+          0,
+          0.24,
+          0
+        ],
+        "tronc": {
+          "incl": -90,
+          "rot": -90
+        },
+        "piedD": [
+          0.42,
+          0.08,
+          0.42
+        ],
+        "piedG": [
+          0.42,
+          0.2,
+          0.42
+        ],
+        "poleGenou": [
+          0,
+          0,
+          1
+        ],
+        "poleGenouG": [
+          0,
+          0,
+          1
+        ],
+        "orteils": [
+          1,
+          0,
+          0
+        ],
+        "orteilsG": [
+          1,
+          0,
+          0
+        ],
+        "mainD": [
+          -0.5,
+          0.06,
+          0.5
+        ],
+        "mainG": [
+          -0.48,
+          0.17,
+          0.47
+        ],
+        "poleCoude": [
+          0,
+          1,
+          0
+        ],
+        "poleCoudeG": [
+          0,
+          1,
+          0
+        ],
+        "effort": {
+          "haut-du-dos": 0.2,
+          "obliques": 0.1
+        }
+      },
+      "ouvert": {
+        "bassin": [
+          0,
+          0.24,
+          0
+        ],
+        "tronc": {
+          "incl": -90,
+          "rot": -90
+        },
+        "piedD": [
+          0.42,
+          0.08,
+          0.42
+        ],
+        "piedG": [
+          0.42,
+          0.2,
+          0.42
+        ],
+        "poleGenou": [
+          0,
+          0,
+          1
+        ],
+        "poleGenouG": [
+          0,
+          0,
+          1
+        ],
+        "orteils": [
+          1,
+          0,
+          0
+        ],
+        "orteilsG": [
+          1,
+          0,
+          0
+        ],
+        "mainD": [
+          -0.5,
+          0.06,
+          0.5
+        ],
+        "mainG": [
+          -0.48,
+          0.3,
+          -0.44
+        ],
+        "poleCoude": [
+          0,
+          1,
+          0
+        ],
+        "poleCoudeG": [
+          0,
+          1,
+          0
+        ],
+        "effort": {
+          "haut-du-dos": 0.85,
+          "obliques": 0.5,
+          "pectoraux": 0.3
+        }
+      }
+    },
+    "phases": [
+      {
+        "de": "ferme",
+        "a": "ouvert",
+        "duree": 2.5,
+        "nom": "ouverture",
+        "legende": "Allongé sur le côté, genoux pliés : le bras du dessus s'ouvre vers l'arrière"
+      },
+      {
+        "de": "ouvert",
+        "a": "ouvert",
+        "duree": 1.5,
+        "nom": "tenue",
+        "legende": "Le regard suit la main, les genoux restent collés"
+      },
+      {
+        "de": "ouvert",
+        "a": "ferme",
+        "duree": 2.5,
+        "nom": "retour",
+        "legende": "On referme doucement en expirant",
+        "intensite": 0.4
+      }
+    ]
+  },
   "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }

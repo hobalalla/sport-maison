@@ -1,4 +1,4 @@
-# Guide de test (étapes 2 à 4, 6 et 7)
+# Guide de test (étapes 2 à 7)
 
 Adresse : https://hobalalla.github.io/sport-maison/
 
@@ -22,6 +22,15 @@ Squat goblet, pompes sur genoux, développé au sol haltères, rowing buste penc
 - [ ] Pause, vitesse de 0,4x à 1,6x.
 - [ ] Les muscles passent du gris au rouge au bon moment, les barres suivent, la légende change avec la phase.
 - [ ] Avis du coach sur chaque mouvement (posture, amplitude, muscles colorés).
+
+## Étape 5 : animations des 44 autres exercices
+Toutes les fiches ont maintenant une animation. Certaines sont simplifiées
+(cardio, burpees, chat-vache, pigeon, rotation au sol) : le mannequin n'a qu'un
+seul bloc pour le dos, donc il ne peut pas « arrondir » la colonne.
+- [ ] Ouvrir chaque fiche : l'animation démarre, rien ne traverse le sol de façon gênante.
+- [ ] Le mouvement est reconnaissable et la légende correspond à ce qu'on voit.
+- [ ] Les bons muscles se colorent (dont « milieu des épaules » sur les élévations latérales).
+- [ ] Noter les fiches à refaire ou à améliorer, pour en parler avec le coach.
 
 ## Étape 6 : générateur et séance guidée
 - [ ] Onglet « Séance » : choisir 20 min, générer. Échauffement, corps de séance, retour au calme (avec étirement des ischios).

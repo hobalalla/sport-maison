@@ -10,6 +10,10 @@ describe('animations', () => {
     for (const id of PILOTES) expect(avecAnim.map((e) => e.id)).toContain(id)
   })
 
+  it('les 49 exercices ont une animation', () => {
+    expect(exercices.filter((e) => !e.animation).map((e) => e.id)).toEqual([])
+  })
+
   for (const ex of avecAnim) {
     const anim = ex.animation!
     describe(ex.id, () => {

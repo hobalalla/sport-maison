@@ -38,6 +38,158 @@
     "repos": 15,
     "parCote": true
   },
+  "animation": {
+    "tapis": true,
+    "poses": {
+      "a": {
+        "bassin": [
+          -0.05,
+          0.48,
+          0
+        ],
+        "tronc": {
+          "incl": -3
+        },
+        "mainD": {
+          "tronc": [
+            0.02,
+            -0.45,
+            0.21
+          ]
+        },
+        "poleCoude": [
+          -0.3,
+          0,
+          1
+        ],
+        "genouD": [
+          -0.25,
+          0.1,
+          0.12
+        ],
+        "piedD": [
+          -0.66,
+          0.07,
+          0.12
+        ],
+        "orteils": [
+          -1,
+          -0.1,
+          0
+        ],
+        "piedG": [
+          0.55,
+          0.08,
+          -0.12
+        ],
+        "poleGenouG": [
+          1,
+          0.3,
+          0
+        ],
+        "orteilsG": [
+          1,
+          -0.15,
+          -0.1
+        ],
+        "effort": {
+          "flechisseurs-hanche": 0.5,
+          "quadriceps": 0.25
+        },
+        "genouG": [
+          0.381,
+          0.464,
+          -0.104
+        ]
+      },
+      "b": {
+        "bassin": [
+          0.01,
+          0.45,
+          0
+        ],
+        "tronc": {
+          "incl": -8
+        },
+        "mainD": {
+          "tronc": [
+            0.02,
+            -0.45,
+            0.21
+          ]
+        },
+        "poleCoude": [
+          -0.3,
+          0,
+          1
+        ],
+        "genouD": [
+          -0.25,
+          0.1,
+          0.12
+        ],
+        "piedD": [
+          -0.66,
+          0.07,
+          0.12
+        ],
+        "orteils": [
+          -1,
+          -0.1,
+          0
+        ],
+        "piedG": [
+          0.55,
+          0.08,
+          -0.12
+        ],
+        "poleGenouG": [
+          1,
+          0.3,
+          0
+        ],
+        "orteilsG": [
+          1,
+          -0.15,
+          -0.1
+        ],
+        "effort": {
+          "flechisseurs-hanche": 0.9,
+          "quadriceps": 0.4,
+          "fessiers": 0.2
+        },
+        "genouG": [
+          0.439,
+          0.485,
+          -0.102
+        ]
+      }
+    },
+    "phases": [
+      {
+        "de": "a",
+        "a": "b",
+        "duree": 3,
+        "nom": "avancée",
+        "legende": "Genou arrière au sol : on avance doucement le bassin"
+      },
+      {
+        "de": "b",
+        "a": "b",
+        "duree": 4,
+        "nom": "tenue",
+        "legende": "Étirement devant la hanche arrière, buste droit, on respire"
+      },
+      {
+        "de": "b",
+        "a": "a",
+        "duree": 2.5,
+        "nom": "relâche",
+        "legende": "On relâche un peu, puis on changera de côté",
+        "intensite": 0.5
+      }
+    ]
+  },
   "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }

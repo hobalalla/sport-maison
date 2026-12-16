@@ -35,6 +35,164 @@
     "repos": 15,
     "parCote": true
   },
+  "animation": {
+    "mur": {
+      "axe": "z",
+      "position": -0.66
+    },
+    "poses": {
+      "avant": {
+        "bassin": [
+          0,
+          0.93,
+          -0.03
+        ],
+        "tronc": {
+          "incl": -3
+        },
+        "piedD": [
+          0.55,
+          0.42,
+          0.12
+        ],
+        "poleGenou": [
+          1,
+          0.3,
+          0
+        ],
+        "orteils": [
+          1,
+          0.4,
+          0.1
+        ],
+        "piedG": [
+          0.02,
+          0.08,
+          -0.12
+        ],
+        "poleGenouG": [
+          1,
+          0,
+          0
+        ],
+        "orteilsG": [
+          1,
+          -0.15,
+          -0.1
+        ],
+        "mainD": {
+          "tronc": [
+            0.02,
+            -0.45,
+            0.21
+          ]
+        },
+        "poleCoude": [
+          -0.3,
+          0,
+          1
+        ],
+        "mainG": [
+          0.1,
+          1.15,
+          -0.62
+        ],
+        "poleCoudeG": [
+          0,
+          -1,
+          -0.3
+        ],
+        "effort": {
+          "ischios": 0.7,
+          "flechisseurs-hanche": 0.4,
+          "abdos": 0.2
+        }
+      },
+      "arriere": {
+        "bassin": [
+          0,
+          0.93,
+          -0.03
+        ],
+        "tronc": {
+          "incl": 5
+        },
+        "piedD": [
+          -0.4,
+          0.32,
+          0.12
+        ],
+        "poleGenou": [
+          1,
+          0,
+          0
+        ],
+        "orteils": [
+          0.3,
+          -1,
+          0.1
+        ],
+        "piedG": [
+          0.02,
+          0.08,
+          -0.12
+        ],
+        "poleGenouG": [
+          1,
+          0,
+          0
+        ],
+        "orteilsG": [
+          1,
+          -0.15,
+          -0.1
+        ],
+        "mainD": {
+          "tronc": [
+            0.02,
+            -0.45,
+            0.21
+          ]
+        },
+        "poleCoude": [
+          -0.3,
+          0,
+          1
+        ],
+        "mainG": [
+          0.1,
+          1.15,
+          -0.62
+        ],
+        "poleCoudeG": [
+          0,
+          -1,
+          -0.3
+        ],
+        "effort": {
+          "flechisseurs-hanche": 0.7,
+          "fessiers": 0.4,
+          "ischios": 0.2
+        }
+      }
+    },
+    "phases": [
+      {
+        "de": "avant",
+        "a": "arriere",
+        "duree": 0.9,
+        "nom": "arrière",
+        "legende": "Une main au mur, la jambe se balance d'avant en arrière"
+      },
+      {
+        "de": "arriere",
+        "a": "avant",
+        "duree": 0.9,
+        "nom": "avant",
+        "legende": "Mouvement souple et contrôlé, le buste reste droit"
+      }
+    ]
+  },
   "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }

@@ -28,6 +28,6 @@ npm run build   # version de production dans dist/
 | 2. Catalogue et filtres | à tester |
 | 3. Fiches exercice | à tester, consignes à relire avec le coach |
 | 4. Moteur 3D et 5 pilotes | à tester, animations à relire avec le coach |
-| 5. Animations des autres exercices | en attente de la validation des pilotes |
+| 5. Animations des autres exercices | à tester : 44 animations (certaines simplifiées), à relire avec le coach |
 | 6. Générateur et séance guidée | à tester |
 | 7. Installation et hors ligne | à tester |
