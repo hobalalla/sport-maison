@@ -8,6 +8,7 @@
     "triceps"
   ],
   "musclesSecondaires": [
+    "epaules-milieu",
     "haut-du-dos",
     "abdos"
   ],
@@ -40,6 +41,110 @@
     "series": 3,
     "repetitions": 10,
     "repos": 75
+  },
+  "animation": {
+    "halteres": "mains",
+    "prise": "lateral",
+    "poses": {
+      "bas": {
+        "bassin": [
+          0,
+          0.95,
+          0
+        ],
+        "tronc": {
+          "incl": 0
+        },
+        "piedD": [
+          0.02,
+          0.08,
+          0.15
+        ],
+        "mainD": {
+          "tronc": [
+            0.06,
+            0.04,
+            0.3
+          ]
+        },
+        "poleCoude": [
+          0.1,
+          -1,
+          0.5
+        ],
+        "effort": {
+          "epaules-avant": 0.4,
+          "epaules-milieu": 0.3,
+          "triceps": 0.2,
+          "abdos": 0.35
+        }
+      },
+      "haut": {
+        "bassin": [
+          0,
+          0.95,
+          0
+        ],
+        "tronc": {
+          "incl": 0
+        },
+        "piedD": [
+          0.02,
+          0.08,
+          0.15
+        ],
+        "mainD": {
+          "tronc": [
+            0.03,
+            0.5,
+            0.19
+          ]
+        },
+        "poleCoude": [
+          0,
+          -0.2,
+          1
+        ],
+        "effort": {
+          "epaules-avant": 0.85,
+          "epaules-milieu": 0.6,
+          "triceps": 0.9,
+          "haut-du-dos": 0.5,
+          "abdos": 0.5
+        }
+      }
+    },
+    "phases": [
+      {
+        "de": "bas",
+        "a": "haut",
+        "duree": 1.3,
+        "nom": "poussée",
+        "legende": "Poussée au-dessus de la tête : épaules puis triceps, abdos serrés"
+      },
+      {
+        "de": "haut",
+        "a": "haut",
+        "duree": 0.4,
+        "nom": "haut",
+        "legende": "En haut : bras tendus, haltères proches sans se toucher"
+      },
+      {
+        "de": "haut",
+        "a": "bas",
+        "duree": 2,
+        "nom": "descente",
+        "legende": "Descente lente jusqu'à hauteur des épaules",
+        "intensite": 0.65
+      },
+      {
+        "de": "bas",
+        "a": "bas",
+        "duree": 0.4,
+        "nom": "bas",
+        "legende": "En bas : coudes sous les poignets, sans se cambrer"
+      }
+    ]
   },
   "statutTextes": "à valider",
   "statutAnimation": "à valider"

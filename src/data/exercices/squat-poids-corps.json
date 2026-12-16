@@ -40,6 +40,116 @@
     "repetitions": 12,
     "repos": 60
   },
+  "animation": {
+    "halteres": "aucun",
+    "poses": {
+      "haut": {
+        "bassin": [
+          0,
+          0.95,
+          0
+        ],
+        "tronc": {
+          "incl": 0
+        },
+        "piedD": [
+          0.02,
+          0.08,
+          0.15
+        ],
+        "mainD": {
+          "tronc": [
+            0.5,
+            -0.06,
+            0.15
+          ]
+        },
+        "poleCoude": [
+          0,
+          -1,
+          0.3
+        ],
+        "effort": {
+          "quadriceps": 0.15,
+          "fessiers": 0.1,
+          "abdos": 0.2,
+          "epaules-avant": 0.25
+        }
+      },
+      "bas": {
+        "bassin": [
+          -0.27,
+          0.52,
+          0
+        ],
+        "tronc": {
+          "incl": 35
+        },
+        "tete": -15,
+        "piedD": [
+          0.02,
+          0.08,
+          0.15
+        ],
+        "poleGenou": [
+          1,
+          0.2,
+          0.45
+        ],
+        "mainD": {
+          "tronc": [
+            0.5,
+            -0.06,
+            0.15
+          ]
+        },
+        "poleCoude": [
+          0,
+          -1,
+          0.3
+        ],
+        "effort": {
+          "quadriceps": 1,
+          "fessiers": 0.9,
+          "ischios": 0.45,
+          "abdos": 0.4,
+          "lombaires": 0.35,
+          "epaules-avant": 0.3
+        }
+      }
+    },
+    "phases": [
+      {
+        "de": "haut",
+        "a": "bas",
+        "duree": 2,
+        "nom": "descente",
+        "legende": "Descente en 2 s : fesses en arrière comme pour s'asseoir, dos droit",
+        "intensite": 0.7
+      },
+      {
+        "de": "bas",
+        "a": "bas",
+        "duree": 0.4,
+        "nom": "bas",
+        "legende": "En bas : cuisses parallèles au sol, talons bien posés"
+      },
+      {
+        "de": "bas",
+        "a": "haut",
+        "duree": 1.4,
+        "nom": "poussée",
+        "legende": "Poussée dans les talons : quadriceps et fessiers travaillent au maximum"
+      },
+      {
+        "de": "haut",
+        "a": "haut",
+        "duree": 0.6,
+        "nom": "haut",
+        "legende": "En haut : jambes tendues sans verrouiller les genoux"
+      }
+    ]
+  },
   "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }

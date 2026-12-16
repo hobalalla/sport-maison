@@ -70,6 +70,18 @@ export function creerMannequin(anim: Animation, centreX = 0): Mannequin {
     groupe.add(tapis)
   }
 
+  if (anim.mur) {
+    const mur = new Mesh(new BoxGeometry(0.04, 2, 1.6), mat(0x5a5f66))
+    mur.material.transparent = true
+    mur.material.opacity = 0.55
+    if (anim.mur.axe === 'x') mur.position.set(anim.mur.position, 1, 0)
+    else {
+      mur.rotation.y = Math.PI / 2
+      mur.position.set(centreX, 1, anim.mur.position)
+    }
+    groupe.add(mur)
+  }
+
   // Matériaux des muscles : un par muscle, coloré selon l'effort
   const matsMuscles = new Map<string, MeshStandardMaterial>()
   const mm = (id: string) => {
@@ -96,6 +108,7 @@ export function creerMannequin(anim: Animation, centreX = 0): Mannequin {
   const M = {
     pectoraux: paire('pectoraux'),
     epaulesAvant: paire('epaules-avant'),
+    epaulesMilieu: paire('epaules-milieu'),
     epaulesArriere: paire('epaules-arriere'),
     dorsaux: paire('dorsaux'),
     hautDuDos: [ajouter(sphere, mm('haut-du-dos'))],
@@ -129,7 +142,8 @@ export function creerMannequin(anim: Animation, centreX = 0): Mannequin {
     groupe.add(g)
     return g
   }
-  const halteres = anim.halteres === 'mains' ? [haltere(), haltere()] : anim.halteres === 'goblet' ? [haltere()] : []
+  const halteres =
+    anim.halteres === 'mains' ? [haltere(), haltere()] : anim.halteres === 'goblet' || anim.halteres === 'droite' ? [haltere()] : []
 
   const tmp = new Vector3()
   function local(s: Squelette, x: number, y: number, z: number) {
@@ -172,6 +186,8 @@ export function creerMannequin(anim: Animation, centreX = 0): Mannequin {
       g.main.position.copy(b.bout); g.main.scale.setScalar(0.038)
       M.epaulesAvant[i].position.copy(b.racine).addScaledVector(r.devant, 0.03)
       M.epaulesAvant[i].scale.setScalar(0.05)
+      M.epaulesMilieu[i].position.copy(b.racine).addScaledVector(r.cote, 0.035 * (i === 0 ? 1 : -1))
+      M.epaulesMilieu[i].scale.setScalar(0.048)
       M.epaulesArriere[i].position.copy(b.racine).addScaledVector(r.devant, -0.03)
       M.epaulesArriere[i].scale.setScalar(0.05)
       const pli = cotePli(b, r.devant)
@@ -203,7 +219,7 @@ export function creerMannequin(anim: Animation, centreX = 0): Mannequin {
       const centre = s.bras[0].bout.clone().add(s.bras[1].bout).multiplyScalar(0.5).addScaledVector(r.devant, 0.03)
       halteres[0].position.copy(centre)
       halteres[0].quaternion.copy(s.quat)
-    } else if (anim.halteres === 'mains') {
+    } else if (anim.halteres === 'mains' || anim.halteres === 'droite') {
       halteres.forEach((h, i) => {
         const b = s.bras[i]
         h.position.copy(b.bout)

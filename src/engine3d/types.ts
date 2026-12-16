@@ -27,11 +27,14 @@ export interface Pose {
   coudeG?: Cible
   genouD?: Cible
   genouG?: Cible
-  /** direction vers laquelle pointe le coude / le genou (côté droit ; miroir pour le gauche) */
+  /** direction vers laquelle pointe le coude / le genou (côté droit ; miroir pour le gauche sauf si précisé) */
   poleCoude?: V3
+  poleCoudeG?: V3
   poleGenou?: V3
-  /** direction des orteils (côté droit) */
+  poleGenouG?: V3
+  /** direction des orteils (côté droit ; miroir pour le gauche sauf si précisé) */
   orteils?: V3
+  orteilsG?: V3
   /** intensité de chaque muscle dans cette position, de 0 à 1 */
   effort: Record<string, number>
 }
@@ -52,9 +55,11 @@ export interface Animation {
   poses: Record<string, Pose>
   /** les phases s'enchaînent en boucle : chaque phase part de la pose où finit la précédente */
   phases: Phase[]
-  /** comment les haltères sont tenus */
-  halteres?: 'aucun' | 'mains' | 'goblet'
+  /** comment les haltères sont tenus : un dans chaque main, un seul tenu à deux mains, ou un seul dans la main droite */
+  halteres?: 'aucun' | 'mains' | 'goblet' | 'droite'
   /** axe des haltères tenus en main : « lateral » (paumes vers l'avant ou vers les pieds) ou « neutre » (paumes face à face) */
   prise?: 'lateral' | 'neutre'
   tapis?: boolean
+  /** mur vertical : perpendiculaire à l'axe x (devant ou derrière) ou à l'axe z (sur le côté), à cette position */
+  mur?: { axe: 'x' | 'z'; position: number }
 }

@@ -100,8 +100,9 @@ export function resoudrePose(pose: Pose): Squelette {
     let coude: Vector3
     if (coudeImpose) coude = resoudreCible(coudeImpose, poitrine, q)
     else {
-      const pole = pose.poleCoude
-        ? v(s === 1 ? pose.poleCoude : (miroir(pose.poleCoude) as V3))
+      const choisi = s === 1 ? pose.poleCoude : (pose.poleCoudeG ?? (pose.poleCoude && (miroir(pose.poleCoude) as V3)))
+      const pole = choisi
+        ? v(choisi)
         : r.devant.clone().negate().addScaledVector(r.cote, 0.5 * s).addScaledVector(r.haut, -0.3)
       coude = ik(epaule, main, OS.bras, OS.avantBras, pole)
     }
@@ -115,8 +116,9 @@ export function resoudrePose(pose: Pose): Squelette {
     let genou: Vector3
     if (genouImpose) genou = resoudreCible(genouImpose, poitrine, q)
     else {
-      const pole = pose.poleGenou
-        ? v(s === 1 ? pose.poleGenou : (miroir(pose.poleGenou) as V3))
+      const choisi = s === 1 ? pose.poleGenou : (pose.poleGenouG ?? (pose.poleGenou && (miroir(pose.poleGenou) as V3)))
+      const pole = choisi
+        ? v(choisi)
         : r.devant.clone().addScaledVector(r.cote, 0.15 * s)
       genou = ik(hanche, cheville, OS.cuisse, OS.jambe, pole)
     }
@@ -124,7 +126,8 @@ export function resoudrePose(pose: Pose): Squelette {
   }) as [Membre, Membre]
 
   const orteils = cotes.map((s) => {
-    const o = pose.orteils ? v(s === 1 ? pose.orteils : (miroir(pose.orteils) as V3)) : new Vector3(1, -0.15, 0.12 * s)
+    const choisi = s === 1 ? pose.orteils : (pose.orteilsG ?? (pose.orteils && (miroir(pose.orteils) as V3)))
+    const o = choisi ? v(choisi) : new Vector3(1, -0.15, 0.12 * s)
     return o.normalize()
   }) as [Vector3, Vector3]
 

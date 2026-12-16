@@ -1,6 +1,7 @@
 [
   { "id": "pectoraux", "nom": "Pectoraux", "zone": "haut" },
   { "id": "epaules-avant", "nom": "Avant des épaules", "zone": "haut" },
+  { "id": "epaules-milieu", "nom": "Milieu des épaules", "zone": "haut" },
   { "id": "epaules-arriere", "nom": "Arrière des épaules", "zone": "haut" },
   { "id": "triceps", "nom": "Triceps", "zone": "haut" },
   { "id": "biceps", "nom": "Biceps", "zone": "haut" },
