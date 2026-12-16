@@ -1,0 +1,21 @@
+{
+  "id": "posture-du-pigeon",
+  "nom": "Posture du pigeon",
+  "categorie": "Mobilité",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "fessiers",
+    "flechisseurs-hanche"
+  ],
+  "musclesSecondaires": [],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Pigeon allongé sur le dos : cheville posée sur le genou opposé, tirer doucement la cuisse vers soi."
+  },
+  "mode": "duree",
+  "impact": false,
+  "statutAnimation": "à valider"
+}

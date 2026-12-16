@@ -1,0 +1,23 @@
+{
+  "id": "developpe-epaules-debout",
+  "nom": "Développé épaules debout",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "epaules-avant",
+    "triceps"
+  ],
+  "musclesSecondaires": [
+    "haut-du-dos",
+    "abdos"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "materielOptionnel": [],
+  "adapte": true,
+  "plusFacile": null,
+  "mode": "repetitions",
+  "impact": false,
+  "statutAnimation": "à valider"
+}

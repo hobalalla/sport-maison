@@ -1,0 +1,23 @@
+{
+  "id": "developpe-sol-halteres",
+  "nom": "Développé au sol haltères",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "pectoraux",
+    "triceps"
+  ],
+  "musclesSecondaires": [
+    "epaules-avant"
+  ],
+  "materiel": [
+    "tapis",
+    "halteres"
+  ],
+  "materielOptionnel": [],
+  "adapte": true,
+  "plusFacile": null,
+  "mode": "repetitions",
+  "impact": false,
+  "statutAnimation": "à valider"
+}

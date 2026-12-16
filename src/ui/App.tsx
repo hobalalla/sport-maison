@@ -1,24 +1,22 @@
-const blocs = [
-  { titre: 'Catalogue', texte: 'Tous les exercices, filtrés selon ton matériel.' },
-  { titre: 'Fiches', texte: 'Consignes, erreurs fréquentes et animation 3D.' },
-  { titre: 'Séance', texte: 'Une séance générée et guidée, avec minuteur et voix.' },
-]
+import { lien, useRoute } from './useRoute'
+import Catalogue from './Catalogue'
 
 export default function App() {
+  const route = useRoute()
   return (
-    <main className="accueil">
-      <h1>Sport maison</h1>
-      <p className="sous-titre">Haltères, tapis ou rien du tout : on bouge à la maison.</p>
-      <ul className="blocs">
-        {blocs.map((b) => (
-          <li key={b.titre}>
-            <h2>{b.titre}</h2>
-            <p>{b.texte}</p>
-            <span className="bientot">Bientôt</span>
-          </li>
-        ))}
-      </ul>
-      <p className="version">Version 0.1 · étape 1 : mise en place</p>
-    </main>
+    <>
+      <header className="entete">
+        <a href={lien.catalogue} className="logo">Sport maison</a>
+        <nav>
+          <a href={lien.catalogue} className={route.page !== 'seance' ? 'actif' : ''}>Exercices</a>
+          <a href={lien.seance} className={route.page === 'seance' ? 'actif' : ''}>Séance</a>
+        </nav>
+      </header>
+      <main className="page">
+        {route.page === 'catalogue' && <Catalogue />}
+        {route.page === 'exercice' && <p>Fiche à venir.</p>}
+        {route.page === 'seance' && <p>Séance à venir.</p>}
+      </main>
+    </>
   )
 }

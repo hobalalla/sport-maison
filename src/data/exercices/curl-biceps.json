@@ -1,0 +1,20 @@
+{
+  "id": "curl-biceps",
+  "nom": "Curl biceps",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "biceps"
+  ],
+  "musclesSecondaires": [
+    "avant-bras"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": null,
+  "mode": "repetitions",
+  "impact": false,
+  "statutAnimation": "à valider"
+}

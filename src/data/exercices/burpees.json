@@ -1,0 +1,26 @@
+{
+  "id": "burpees",
+  "nom": "Burpees",
+  "categorie": "Cardio",
+  "niveau": "Avancé",
+  "musclesPrincipaux": [
+    "quadriceps",
+    "pectoraux"
+  ],
+  "musclesSecondaires": [
+    "abdos",
+    "fessiers",
+    "triceps",
+    "mollets"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "burpees-sans-saut"
+  },
+  "mode": "repetitions",
+  "impact": true,
+  "statutAnimation": "à valider"
+}

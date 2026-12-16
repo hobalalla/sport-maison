@@ -1,0 +1,21 @@
+{
+  "id": "montees-de-genoux",
+  "nom": "Montées de genoux",
+  "categorie": "Cardio",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "flechisseurs-hanche",
+    "quadriceps"
+  ],
+  "musclesSecondaires": [
+    "mollets"
+  ],
+  "materiel": [],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Marche sur place : marcher en montant les genoux, sans sautiller, en balançant les bras."
+  },
+  "mode": "duree",
+  "impact": true,
+  "statutAnimation": "à valider"
+}

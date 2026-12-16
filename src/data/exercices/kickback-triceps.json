@@ -1,0 +1,21 @@
+{
+  "id": "kickback-triceps",
+  "nom": "Kickback triceps (main sur le genou)",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "triceps"
+  ],
+  "musclesSecondaires": [
+    "epaules-arriere"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "materielOptionnel": [],
+  "adapte": true,
+  "plusFacile": null,
+  "mode": "repetitions",
+  "impact": false,
+  "statutAnimation": "à valider"
+}

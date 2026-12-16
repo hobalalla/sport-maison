@@ -1,0 +1,20 @@
+{
+  "id": "mollets-debout",
+  "nom": "Mollets debout",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "mollets"
+  ],
+  "musclesSecondaires": [],
+  "materiel": [],
+  "materielOptionnel": [
+    "halteres"
+  ],
+  "plusFacile": {
+    "texte": "Avec appui au mur : mains au mur pour l'équilibre, monter sur la pointe des pieds sans charge."
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "statutAnimation": "à valider"
+}

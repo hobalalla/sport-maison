@@ -1,0 +1,22 @@
+{
+  "id": "chaise-contre-le-mur",
+  "nom": "Chaise contre le mur",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "quadriceps"
+  ],
+  "musclesSecondaires": [
+    "fessiers"
+  ],
+  "materiel": [
+    "mur"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Moins descendu : cuisses à mi-hauteur au lieu de parallèles au sol, durée plus courte."
+  },
+  "mode": "duree",
+  "impact": false,
+  "statutAnimation": "à valider"
+}

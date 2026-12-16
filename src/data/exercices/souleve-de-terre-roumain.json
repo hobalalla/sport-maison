@@ -1,0 +1,25 @@
+{
+  "id": "souleve-de-terre-roumain",
+  "nom": "Soulevé de terre roumain",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "ischios",
+    "fessiers",
+    "lombaires"
+  ],
+  "musclesSecondaires": [
+    "avant-bras",
+    "haut-du-dos"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Charnière de hanche sans charge : mains sur les hanches, pousser les fesses en arrière dos plat, puis revenir debout."
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "statutAnimation": "à valider"
+}

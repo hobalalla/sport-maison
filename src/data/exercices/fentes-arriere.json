@@ -1,0 +1,24 @@
+{
+  "id": "fentes-arriere",
+  "nom": "Fentes arrière",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "quadriceps",
+    "fessiers"
+  ],
+  "musclesSecondaires": [
+    "ischios",
+    "mollets"
+  ],
+  "materiel": [],
+  "materielOptionnel": [
+    "halteres"
+  ],
+  "plusFacile": {
+    "texte": "Fentes avec appui : une main sur un mur ou un dossier de chaise pour garder l'équilibre, descente moins profonde."
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "statutAnimation": "à valider"
+}

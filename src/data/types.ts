@@ -1,0 +1,44 @@
+export const CATEGORIES = ['Muscu', 'Cardio', 'Gainage', 'Mobilité', 'Corps entier'] as const
+export const NIVEAUX = ['Débutant', 'Intermédiaire', 'Avancé'] as const
+export const ZONES = { haut: 'Haut du corps', bas: 'Bas du corps', tronc: 'Tronc' } as const
+
+export type Categorie = (typeof CATEGORIES)[number]
+export type Niveau = (typeof NIVEAUX)[number]
+export type Zone = keyof typeof ZONES
+
+export interface Materiel {
+  id: string
+  nom: string
+  /** proposé dans « Mon matériel » en V1 */
+  disponibleV1: boolean
+  /** mur, chaise : toujours considérés comme disponibles */
+  toujoursDisponible: boolean
+}
+
+export interface Muscle {
+  id: string
+  nom: string
+  zone: Zone
+}
+
+/** Variante : soit un exercice du catalogue, soit une simple consigne écrite. */
+export type Variante = { id: string } | { texte: string }
+
+export interface Exercice {
+  id: string
+  nom: string
+  categorie: Categorie
+  niveau: Niveau
+  musclesPrincipaux: string[]
+  musclesSecondaires: string[]
+  /** matériel obligatoire (vide si aucun) */
+  materiel: string[]
+  /** matériel possible mais pas obligatoire (ex. fentes « aucun ou haltères ») */
+  materielOptionnel: string[]
+  /** exercice du catalogue complet adapté au sol en attendant le banc */
+  adapte?: boolean
+  plusFacile: Variante | null
+  mode: 'repetitions' | 'duree'
+  impact: boolean
+  statutAnimation: 'à valider' | 'validée'
+}

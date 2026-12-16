@@ -1,0 +1,18 @@
+{
+  "id": "crunch",
+  "nom": "Crunch",
+  "categorie": "Gainage",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "abdos"
+  ],
+  "musclesSecondaires": [],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": null,
+  "mode": "repetitions",
+  "impact": false,
+  "statutAnimation": "à valider"
+}

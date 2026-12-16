@@ -1,0 +1,20 @@
+{
+  "id": "rotation-thoracique-sol",
+  "nom": "Rotation thoracique au sol",
+  "categorie": "Mobilité",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "haut-du-dos"
+  ],
+  "musclesSecondaires": [
+    "obliques"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": null,
+  "mode": "repetitions",
+  "impact": false,
+  "statutAnimation": "à valider"
+}

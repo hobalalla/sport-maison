@@ -1,0 +1,21 @@
+{
+  "id": "squat-profond-tenu",
+  "nom": "Squat profond tenu",
+  "categorie": "Mobilité",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "fessiers",
+    "mollets"
+  ],
+  "musclesSecondaires": [
+    "quadriceps"
+  ],
+  "materiel": [],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Avec appui : se tenir à un montant de porte ou à une chaise pour descendre et rester en bas."
+  },
+  "mode": "duree",
+  "impact": false,
+  "statutAnimation": "à valider"
+}

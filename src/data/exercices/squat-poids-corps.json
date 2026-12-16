@@ -1,0 +1,22 @@
+{
+  "id": "squat-poids-corps",
+  "nom": "Squat au poids du corps",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "quadriceps",
+    "fessiers"
+  ],
+  "musclesSecondaires": [
+    "ischios",
+    "abdos"
+  ],
+  "materiel": [],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Squat sur chaise : s'asseoir sur une chaise puis se relever sans les mains, en poussant dans les talons."
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "statutAnimation": "à valider"
+}

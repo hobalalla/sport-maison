@@ -1,0 +1,24 @@
+{
+  "id": "superman",
+  "nom": "Superman",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "lombaires",
+    "fessiers"
+  ],
+  "musclesSecondaires": [
+    "haut-du-dos",
+    "ischios"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Un bras et une jambe : allongé sur le ventre, lever un bras et la jambe opposée, puis changer de côté."
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "statutAnimation": "à valider"
+}

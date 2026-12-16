@@ -1,0 +1,17 @@
+{
+  "id": "balancements-de-jambe",
+  "nom": "Balancements de jambe",
+  "categorie": "Mobilité",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "ischios",
+    "flechisseurs-hanche"
+  ],
+  "musclesSecondaires": [],
+  "materiel": [],
+  "materielOptionnel": [],
+  "plusFacile": null,
+  "mode": "repetitions",
+  "impact": false,
+  "statutAnimation": "à valider"
+}

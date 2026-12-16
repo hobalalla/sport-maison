@@ -1,0 +1,21 @@
+{
+  "id": "releves-de-jambes",
+  "nom": "Relevés de jambes allongé",
+  "categorie": "Gainage",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "abdos",
+    "flechisseurs-hanche"
+  ],
+  "musclesSecondaires": [],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Genoux fléchis : même mouvement en gardant les genoux pliés à 90°, ce qui allège le levier."
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "statutAnimation": "à valider"
+}

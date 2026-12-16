@@ -1,0 +1,19 @@
+{
+  "id": "oiseau",
+  "nom": "Oiseau (buste penché)",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "epaules-arriere",
+    "haut-du-dos"
+  ],
+  "musclesSecondaires": [],
+  "materiel": [
+    "halteres"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": null,
+  "mode": "repetitions",
+  "impact": false,
+  "statutAnimation": "à valider"
+}

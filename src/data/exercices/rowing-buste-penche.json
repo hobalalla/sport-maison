@@ -1,0 +1,25 @@
+{
+  "id": "rowing-buste-penche",
+  "nom": "Rowing buste penché",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "dorsaux",
+    "biceps"
+  ],
+  "musclesSecondaires": [
+    "haut-du-dos",
+    "epaules-arriere",
+    "lombaires"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Charge plus légère : même mouvement avec des haltères plus légers, en contrôlant bien la descente."
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "statutAnimation": "à valider"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "mountain-climbers",
+  "nom": "Mountain climbers",
+  "categorie": "Cardio",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "abdos",
+    "flechisseurs-hanche"
+  ],
+  "musclesSecondaires": [
+    "epaules-avant",
+    "quadriceps"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Rythme lent : ramener un genou après l'autre vers la poitrine, en posant le pied à chaque fois."
+  },
+  "mode": "duree",
+  "impact": false,
+  "statutAnimation": "à valider"
+}

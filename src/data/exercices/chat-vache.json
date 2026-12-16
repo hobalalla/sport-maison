@@ -1,0 +1,19 @@
+{
+  "id": "chat-vache",
+  "nom": "Chat-vache",
+  "categorie": "Mobilité",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "lombaires",
+    "haut-du-dos"
+  ],
+  "musclesSecondaires": [],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": null,
+  "mode": "repetitions",
+  "impact": false,
+  "statutAnimation": "à valider"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "burpees-sans-saut",
+  "nom": "Burpees sans saut",
+  "categorie": "Cardio",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "quadriceps",
+    "pectoraux"
+  ],
+  "musclesSecondaires": [
+    "abdos",
+    "fessiers",
+    "triceps"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": null,
+  "mode": "repetitions",
+  "impact": false,
+  "statutAnimation": "à valider"
+}

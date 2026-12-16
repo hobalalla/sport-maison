@@ -1,0 +1,21 @@
+{
+  "id": "bird-dog",
+  "nom": "Bird dog",
+  "categorie": "Gainage",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "lombaires",
+    "abdos"
+  ],
+  "musclesSecondaires": [
+    "fessiers"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": null,
+  "mode": "repetitions",
+  "impact": false,
+  "statutAnimation": "à valider"
+}

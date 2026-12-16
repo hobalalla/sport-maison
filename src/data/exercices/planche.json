@@ -1,0 +1,24 @@
+{
+  "id": "planche",
+  "nom": "Planche",
+  "categorie": "Gainage",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "abdos"
+  ],
+  "musclesSecondaires": [
+    "epaules-avant",
+    "obliques",
+    "fessiers"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Planche sur genoux : appui sur les avant-bras et les genoux, corps aligné des épaules aux genoux."
+  },
+  "mode": "duree",
+  "impact": false,
+  "statutAnimation": "à valider"
+}

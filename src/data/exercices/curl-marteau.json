@@ -1,0 +1,19 @@
+{
+  "id": "curl-marteau",
+  "nom": "Curl marteau",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "biceps",
+    "avant-bras"
+  ],
+  "musclesSecondaires": [],
+  "materiel": [
+    "halteres"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": null,
+  "mode": "repetitions",
+  "impact": false,
+  "statutAnimation": "à valider"
+}

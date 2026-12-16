@@ -1,0 +1,18 @@
+{
+  "id": "talons-fesses",
+  "nom": "Talons-fesses",
+  "categorie": "Cardio",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "ischios"
+  ],
+  "musclesSecondaires": [
+    "mollets"
+  ],
+  "materiel": [],
+  "materielOptionnel": [],
+  "plusFacile": null,
+  "mode": "duree",
+  "impact": true,
+  "statutAnimation": "à valider"
+}

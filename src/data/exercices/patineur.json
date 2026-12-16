@@ -1,0 +1,21 @@
+{
+  "id": "patineur",
+  "nom": "Patineur",
+  "categorie": "Cardio",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "fessiers",
+    "quadriceps"
+  ],
+  "musclesSecondaires": [
+    "mollets"
+  ],
+  "materiel": [],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Sans saut : grand pas sur le côté, la jambe arrière croise derrière, puis changer de côté."
+  },
+  "mode": "duree",
+  "impact": true,
+  "statutAnimation": "à valider"
+}

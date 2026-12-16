@@ -1,0 +1,20 @@
+{
+  "id": "etirement-ischios-debout",
+  "nom": "Étirement ischios debout",
+  "categorie": "Mobilité",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "ischios"
+  ],
+  "musclesSecondaires": [
+    "mollets"
+  ],
+  "materiel": [],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Assis au sol : jambes tendues devant soi, pencher le buste vers l'avant dos long, sans forcer."
+  },
+  "mode": "duree",
+  "impact": false,
+  "statutAnimation": "à valider"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "russian-twist",
+  "nom": "Russian twist",
+  "categorie": "Gainage",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "obliques"
+  ],
+  "musclesSecondaires": [
+    "abdos"
+  ],
+  "materiel": [
+    "tapis",
+    "halteres"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Sans charge : mêmes rotations du buste, mains jointes devant la poitrine."
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "statutAnimation": "à valider"
+}

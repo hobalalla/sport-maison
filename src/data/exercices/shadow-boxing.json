@@ -1,0 +1,21 @@
+{
+  "id": "shadow-boxing",
+  "nom": "Shadow boxing",
+  "categorie": "Cardio",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "epaules-avant"
+  ],
+  "musclesSecondaires": [
+    "obliques",
+    "triceps"
+  ],
+  "materiel": [],
+  "materielOptionnel": [
+    "halteres"
+  ],
+  "plusFacile": null,
+  "mode": "duree",
+  "impact": false,
+  "statutAnimation": "à valider"
+}

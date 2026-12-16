@@ -1,0 +1,20 @@
+{
+  "id": "elevations-frontales",
+  "nom": "Élévations frontales",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "epaules-avant"
+  ],
+  "musclesSecondaires": [
+    "haut-du-dos"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": null,
+  "mode": "repetitions",
+  "impact": false,
+  "statutAnimation": "à valider"
+}

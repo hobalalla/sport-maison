@@ -1,0 +1,14 @@
+[
+  { "id": "halteres", "nom": "Haltères", "disponibleV1": true, "toujoursDisponible": false },
+  { "id": "tapis", "nom": "Tapis", "disponibleV1": true, "toujoursDisponible": false },
+  { "id": "mur", "nom": "Mur", "disponibleV1": true, "toujoursDisponible": true },
+  { "id": "chaise", "nom": "Chaise", "disponibleV1": true, "toujoursDisponible": true },
+  { "id": "banc", "nom": "Banc", "disponibleV1": false, "toujoursDisponible": false },
+  { "id": "kettlebell", "nom": "Kettlebell", "disponibleV1": false, "toujoursDisponible": false },
+  { "id": "elastiques", "nom": "Élastiques", "disponibleV1": false, "toujoursDisponible": false },
+  { "id": "step", "nom": "Step", "disponibleV1": false, "toujoursDisponible": false },
+  { "id": "roue-abdominale", "nom": "Roue abdominale", "disponibleV1": false, "toujoursDisponible": false },
+  { "id": "barre-traction", "nom": "Barre de traction", "disponibleV1": false, "toujoursDisponible": false },
+  { "id": "rouleau", "nom": "Rouleau", "disponibleV1": false, "toujoursDisponible": false },
+  { "id": "corde", "nom": "Corde à sauter", "disponibleV1": false, "toujoursDisponible": false }
+]

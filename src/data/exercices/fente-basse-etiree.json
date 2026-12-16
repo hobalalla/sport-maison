@@ -1,0 +1,20 @@
+{
+  "id": "fente-basse-etiree",
+  "nom": "Fente basse étirée",
+  "categorie": "Mobilité",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "flechisseurs-hanche"
+  ],
+  "musclesSecondaires": [
+    "quadriceps"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": null,
+  "mode": "duree",
+  "impact": false,
+  "statutAnimation": "à valider"
+}

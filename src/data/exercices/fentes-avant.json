@@ -1,0 +1,24 @@
+{
+  "id": "fentes-avant",
+  "nom": "Fentes avant",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "quadriceps",
+    "fessiers"
+  ],
+  "musclesSecondaires": [
+    "ischios",
+    "mollets"
+  ],
+  "materiel": [],
+  "materielOptionnel": [
+    "halteres"
+  ],
+  "plusFacile": {
+    "id": "fentes-arriere"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "statutAnimation": "à valider"
+}

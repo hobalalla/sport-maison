@@ -1,0 +1,25 @@
+{
+  "id": "thruster-halteres",
+  "nom": "Thruster haltères",
+  "categorie": "Corps entier",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "quadriceps",
+    "fessiers",
+    "epaules-avant"
+  ],
+  "musclesSecondaires": [
+    "triceps",
+    "abdos"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Squat puis développé séparés : faire un squat haltères aux épaules, se relever, puis pousser les haltères au-dessus de la tête."
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "statutAnimation": "à valider"
+}

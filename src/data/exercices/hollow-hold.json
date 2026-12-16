@@ -1,0 +1,22 @@
+{
+  "id": "hollow-hold",
+  "nom": "Hollow hold",
+  "categorie": "Gainage",
+  "niveau": "Avancé",
+  "musclesPrincipaux": [
+    "abdos"
+  ],
+  "musclesSecondaires": [
+    "flechisseurs-hanche"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "dead-bug"
+  },
+  "mode": "duree",
+  "impact": false,
+  "statutAnimation": "à valider"
+}

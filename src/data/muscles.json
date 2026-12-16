@@ -1,0 +1,18 @@
+[
+  { "id": "pectoraux", "nom": "Pectoraux", "zone": "haut" },
+  { "id": "epaules-avant", "nom": "Avant des épaules", "zone": "haut" },
+  { "id": "epaules-arriere", "nom": "Arrière des épaules", "zone": "haut" },
+  { "id": "triceps", "nom": "Triceps", "zone": "haut" },
+  { "id": "biceps", "nom": "Biceps", "zone": "haut" },
+  { "id": "avant-bras", "nom": "Avant-bras", "zone": "haut" },
+  { "id": "dorsaux", "nom": "Dorsaux", "zone": "haut" },
+  { "id": "haut-du-dos", "nom": "Haut du dos (trapèzes, rhomboïdes)", "zone": "haut" },
+  { "id": "lombaires", "nom": "Lombaires", "zone": "tronc" },
+  { "id": "abdos", "nom": "Abdos", "zone": "tronc" },
+  { "id": "obliques", "nom": "Obliques", "zone": "tronc" },
+  { "id": "fessiers", "nom": "Fessiers", "zone": "bas" },
+  { "id": "quadriceps", "nom": "Quadriceps", "zone": "bas" },
+  { "id": "ischios", "nom": "Ischios", "zone": "bas" },
+  { "id": "mollets", "nom": "Mollets", "zone": "bas" },
+  { "id": "flechisseurs-hanche", "nom": "Fléchisseurs de hanche", "zone": "bas" }
+]

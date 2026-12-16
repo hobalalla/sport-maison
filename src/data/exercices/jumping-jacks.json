@@ -1,0 +1,21 @@
+{
+  "id": "jumping-jacks",
+  "nom": "Jumping jacks",
+  "categorie": "Cardio",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "mollets",
+    "fessiers"
+  ],
+  "musclesSecondaires": [
+    "epaules-avant"
+  ],
+  "materiel": [],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "step-jacks"
+  },
+  "mode": "duree",
+  "impact": true,
+  "statutAnimation": "à valider"
+}

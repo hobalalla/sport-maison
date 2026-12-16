@@ -1,0 +1,22 @@
+{
+  "id": "farmer-walk",
+  "nom": "Farmer walk",
+  "categorie": "Corps entier",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "avant-bras",
+    "abdos"
+  ],
+  "musclesSecondaires": [
+    "haut-du-dos",
+    "obliques"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": null,
+  "mode": "duree",
+  "impact": false,
+  "statutAnimation": "à valider"
+}

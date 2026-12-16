@@ -1,0 +1,23 @@
+{
+  "id": "planche-laterale",
+  "nom": "Planche latérale",
+  "categorie": "Gainage",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "obliques"
+  ],
+  "musclesSecondaires": [
+    "abdos",
+    "fessiers"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Sur le genou : appui sur l'avant-bras et le genou du bas, jambes fléchies, bassin bien haut."
+  },
+  "mode": "duree",
+  "impact": false,
+  "statutAnimation": "à valider"
+}
