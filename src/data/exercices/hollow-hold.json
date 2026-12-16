@@ -39,6 +39,115 @@
     "secondes": 20,
     "repos": 60
   },
+  "animation": {
+    "tapis": true,
+    "poses": {
+      "a": {
+        "bassin": [
+          0,
+          0.125,
+          0
+        ],
+        "tronc": {
+          "incl": -72
+        },
+        "tete": 15,
+        "mainD": {
+          "tronc": [
+            0.08,
+            0.5,
+            0.17
+          ]
+        },
+        "poleCoude": [
+          0,
+          -1,
+          0.3
+        ],
+        "piedD": [
+          0.82,
+          0.3,
+          0.08
+        ],
+        "poleGenou": [
+          0,
+          1,
+          0
+        ],
+        "orteils": [
+          1,
+          0.3,
+          0
+        ],
+        "effort": {
+          "abdos": 1,
+          "flechisseurs-hanche": 0.65,
+          "obliques": 0.5,
+          "quadriceps": 0.3
+        }
+      },
+      "b": {
+        "bassin": [
+          0,
+          0.125,
+          0
+        ],
+        "tronc": {
+          "incl": -73
+        },
+        "tete": 15,
+        "mainD": {
+          "tronc": [
+            0.08,
+            0.5,
+            0.17
+          ]
+        },
+        "poleCoude": [
+          0,
+          -1,
+          0.3
+        ],
+        "piedD": [
+          0.83,
+          0.27,
+          0.08
+        ],
+        "poleGenou": [
+          0,
+          1,
+          0
+        ],
+        "orteils": [
+          1,
+          0.3,
+          0
+        ],
+        "effort": {
+          "abdos": 1,
+          "flechisseurs-hanche": 0.7,
+          "obliques": 0.5,
+          "quadriceps": 0.3
+        }
+      }
+    },
+    "phases": [
+      {
+        "de": "a",
+        "a": "b",
+        "duree": 2,
+        "nom": "tenue",
+        "legende": "Forme de banane : épaules et jambes décollées, bas du dos plaqué au sol"
+      },
+      {
+        "de": "b",
+        "a": "a",
+        "duree": 2,
+        "nom": "tenue",
+        "legende": "Courtes respirations, sans bloquer"
+      }
+    ]
+  },
   "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }

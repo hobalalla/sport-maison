@@ -38,6 +38,212 @@
     "repos": 45,
     "parCote": true
   },
+  "animation": {
+    "tapis": true,
+    "poses": {
+      "n": {
+        "bassin": [
+          0,
+          0.125,
+          0
+        ],
+        "tronc": {
+          "incl": -90
+        },
+        "mainD": [
+          -0.45,
+          0.67,
+          0.17
+        ],
+        "piedD": [
+          0.46,
+          0.555,
+          0.1
+        ],
+        "poleGenou": [
+          -1,
+          1,
+          0
+        ],
+        "poleCoude": [
+          0,
+          0,
+          1
+        ],
+        "orteils": [
+          1,
+          0.2,
+          0.1
+        ],
+        "effort": {
+          "abdos": 0.5,
+          "flechisseurs-hanche": 0.3
+        }
+      },
+      "a": {
+        "bassin": [
+          0,
+          0.125,
+          0
+        ],
+        "tronc": {
+          "incl": -90
+        },
+        "mainD": [
+          -0.98,
+          0.2,
+          0.19
+        ],
+        "mainG": [
+          -0.45,
+          0.67,
+          -0.17
+        ],
+        "piedD": [
+          0.46,
+          0.555,
+          0.1
+        ],
+        "piedG": [
+          0.84,
+          0.2,
+          -0.1
+        ],
+        "poleGenou": [
+          -1,
+          1,
+          0
+        ],
+        "poleGenouG": [
+          0,
+          1,
+          0
+        ],
+        "poleCoude": [
+          0,
+          1,
+          0.3
+        ],
+        "poleCoudeG": [
+          0,
+          0,
+          -1
+        ],
+        "orteils": [
+          1,
+          0.2,
+          0.1
+        ],
+        "orteilsG": [
+          0.3,
+          1,
+          0
+        ],
+        "effort": {
+          "abdos": 1,
+          "flechisseurs-hanche": 0.6,
+          "obliques": 0.4
+        }
+      },
+      "b": {
+        "bassin": [
+          0,
+          0.125,
+          0
+        ],
+        "tronc": {
+          "incl": -90
+        },
+        "mainG": [
+          -0.98,
+          0.2,
+          -0.19
+        ],
+        "mainD": [
+          -0.45,
+          0.67,
+          0.17
+        ],
+        "piedG": [
+          0.46,
+          0.555,
+          -0.1
+        ],
+        "piedD": [
+          0.84,
+          0.2,
+          0.1
+        ],
+        "poleGenouG": [
+          -1,
+          1,
+          0
+        ],
+        "poleGenou": [
+          0,
+          1,
+          0
+        ],
+        "poleCoudeG": [
+          0,
+          1,
+          -0.3
+        ],
+        "poleCoude": [
+          0,
+          0,
+          1
+        ],
+        "orteilsG": [
+          1,
+          0.2,
+          -0.1
+        ],
+        "orteils": [
+          0.3,
+          1,
+          0
+        ],
+        "effort": {
+          "abdos": 1,
+          "flechisseurs-hanche": 0.6,
+          "obliques": 0.4
+        }
+      }
+    },
+    "phases": [
+      {
+        "de": "n",
+        "a": "a",
+        "duree": 1.6,
+        "nom": "extension",
+        "legende": "Un bras derrière la tête, la jambe opposée vers le sol, bas du dos collé"
+      },
+      {
+        "de": "a",
+        "a": "n",
+        "duree": 1.2,
+        "nom": "retour",
+        "legende": "Retour au centre en soufflant",
+        "intensite": 0.7
+      },
+      {
+        "de": "n",
+        "a": "b",
+        "duree": 1.6,
+        "nom": "extension",
+        "legende": "Autre côté : le dos ne décolle jamais du sol"
+      },
+      {
+        "de": "b",
+        "a": "n",
+        "duree": 1.2,
+        "nom": "retour",
+        "legende": "Retour au centre, abdos toujours serrés",
+        "intensite": 0.7
+      }
+    ]
+  },
   "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }

@@ -35,6 +35,124 @@
     "repetitions": 15,
     "repos": 45
   },
+  "animation": {
+    "tapis": true,
+    "poses": {
+      "bas": {
+        "bassin": [
+          0,
+          0.125,
+          0
+        ],
+        "tronc": {
+          "incl": -90
+        },
+        "mainD": {
+          "tronc": [
+            0.13,
+            -0.06,
+            0.08
+          ]
+        },
+        "poleCoude": [
+          0,
+          0.3,
+          1
+        ],
+        "piedD": [
+          0.45,
+          0.08,
+          0.15
+        ],
+        "poleGenou": [
+          0,
+          1,
+          0.1
+        ],
+        "orteils": [
+          1,
+          -0.1,
+          0.1
+        ],
+        "effort": {
+          "abdos": 0.2
+        }
+      },
+      "haut": {
+        "bassin": [
+          0,
+          0.125,
+          0
+        ],
+        "tronc": {
+          "incl": -62
+        },
+        "tete": 20,
+        "mainD": {
+          "tronc": [
+            0.13,
+            -0.06,
+            0.08
+          ]
+        },
+        "poleCoude": [
+          0,
+          0.3,
+          1
+        ],
+        "piedD": [
+          0.45,
+          0.08,
+          0.15
+        ],
+        "poleGenou": [
+          0,
+          1,
+          0.1
+        ],
+        "orteils": [
+          1,
+          -0.1,
+          0.1
+        ],
+        "effort": {
+          "abdos": 1,
+          "obliques": 0.4
+        }
+      }
+    },
+    "phases": [
+      {
+        "de": "bas",
+        "a": "haut",
+        "duree": 1,
+        "nom": "montée",
+        "legende": "On enroule le haut du dos : les côtes se rapprochent du bassin"
+      },
+      {
+        "de": "haut",
+        "a": "haut",
+        "duree": 0.5,
+        "nom": "haut",
+        "legende": "En haut : abdos serrés, la nuque reste détendue"
+      },
+      {
+        "de": "haut",
+        "a": "bas",
+        "duree": 1.6,
+        "nom": "descente",
+        "legende": "Descente lente, le bas du dos reste au sol",
+        "intensite": 0.6
+      },
+      {
+        "de": "bas",
+        "a": "bas",
+        "duree": 0.3,
+        "nom": "bas",
+        "legende": "Les épaules frôlent le sol"
+      }
+    ]
+  },
   "statutTextes": "à valider",
   "statutAnimation": "à valider"
 }
