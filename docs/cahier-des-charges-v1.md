@@ -238,6 +238,7 @@ Les versions suivantes s'appuient sur la même base, sans refonte.
 | --- | --- | --- |
 | V1.1 | Exercices au banc, kettlebell, élastiques, step, roue abdominale, rouleau | 0 € |
 | V2 | Favoris et journal (reps, charges, ressenti, douleur), stockés sur l'appareil | 0 € |
+| V2 | Tableau de bord des performances, rempli au fil des séances, avec le poids utilisé pour chaque exercice et les disques à mettre | 0 € |
 | V2 | Progression automatique : variante plus dure proposée après 3 séances réussies sans douleur | 0 € |
 | V2 | Parcours sur plusieurs semaines : 10 pompes, reprise douce après un arrêt | 0 € |
 | V3 | Mouvements issus de vraie capture (Mixamo, extraction depuis vidéo) | 0 €, compte Adobe gratuit |

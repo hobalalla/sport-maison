@@ -14,6 +14,7 @@
     "banc",
     "halteres"
   ],
+  "charge": "lourd",
   "materielOptionnel": [],
   "plusFacile": {
     "id": "developpe-sol-halteres"

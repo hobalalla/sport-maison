@@ -2,7 +2,7 @@ import { exerciceParId } from '../data'
 import type { Statut, Variante } from '../data/types'
 import { lien } from './useRoute'
 import Mouvement from './Mouvement'
-import { dosageTexte, materielTexte, nomMuscle } from './textes'
+import { dosageTexte, materielTexte, NOM_CHARGE, nomMuscle } from './textes'
 
 function BlocVariante({ titre, v }: { titre: string; v: Variante | null }) {
   if (!v) return null
@@ -56,6 +56,7 @@ export default function Fiche({ id }: { id: string }) {
           <div><dt>Muscles secondaires</dt><dd>{ex.musclesSecondaires.map(nomMuscle).join(', ')}</dd></div>
         )}
         <div><dt>Matériel</dt><dd>{materielTexte(ex.materiel, ex.materielOptionnel)}</dd></div>
+        {ex.charge && <div><dt>Poids conseillé</dt><dd>Haltères {NOM_CHARGE[ex.charge]}</dd></div>}
         <div><dt>Conseillé pour débuter</dt><dd>{dosageTexte(ex.dosageDebutant)}</dd></div>
       </dl>
 

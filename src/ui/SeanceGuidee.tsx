@@ -1,11 +1,12 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { exerciceParId } from '../data'
 import { etapes, nombreExercices, type Etape, type Position } from '../logic/deroule'
-import { dureeSeance, type Seance } from '../logic/generateur'
+import { chargeDepart, dureeSeance, type Seance } from '../logic/generateur'
 import { chargerPreferences, enregistrerPreferences } from '../storage/preferencesSeance'
 import { bip, debloquerSon, parler, taire } from './voix'
 import { lien } from './useRoute'
 import Mouvement from './Mouvement'
+import { NOM_CHARGE, NOM_REGLAGE, poidsBloc } from './textes'
 
 const SECTIONS = { echauffement: 'Échauffement', corps: 'Séance', retourAuCalme: 'Retour au calme' }
 
@@ -85,14 +86,17 @@ export default function SeanceGuidee({ seance }: { seance: Seance | null }) {
       if (i >= liste.length) return terminer()
       const e = liste[Math.max(0, i)]
       setIndex(Math.max(0, i))
-      setReste(e.type === 'effort' ? (e.secondes ?? 0) : e.secondes)
+      setReste(e.secondes ?? 0)
       // annonces vocales
       if (e.type === 'preparation') {
         const ex = exerciceParId.get(e.prochain.bloc.exerciceId)!
         dire(`Préparez-vous. On commence par ${ex.nom}.`)
       } else if (e.type === 'effort') {
         const ex = exerciceParId.get(e.bloc.exerciceId)!
-        dire(`${ex.nom}. ${dosageParle(e)}`)
+        dire(`${ex.nom}. ${dosageParle(e)}${e.serie === 1 && e.bloc.adapte && e.bloc.repetitions ? ' Descendre lentement.' : ''}`)
+      } else if (e.type === 'reglage') {
+        const ex = exerciceParId.get(e.prochain.bloc.exerciceId)!
+        dire(`Changement de poids : haltères ${NOM_CHARGE[e.charge]}. Ensuite : ${ex.nom}.`)
       } else {
         const ex = exerciceParId.get(e.prochain.bloc.exerciceId)!
         dire(e.nouvelExercice ? `Repos, ${e.secondes} secondes. Ensuite : ${ex.nom}.` : `Repos, ${e.secondes} secondes.`)
@@ -115,14 +119,13 @@ export default function SeanceGuidee({ seance }: { seance: Seance | null }) {
       const dt = (maintenant - dernier) / 1000
       dernier = maintenant
       setActif((a) => a + dt)
-      const chronometre = etape.type !== 'effort' || etape.secondes !== undefined
-      if (!chronometre) return
+      const total = etape.secondes
+      if (total === undefined) return // répétitions ou réglage des haltères : on attend l'appui
       setReste((r) => {
         const n = r - dt
         const avant = Math.ceil(r)
         const apres = Math.ceil(n)
         if (apres !== avant) {
-          const total = etape.type === 'effort' ? etape.secondes! : etape.secondes
           if (apres === 10 && total > 15) dire('10 secondes')
           if (apres <= 3 && apres >= 1) bip()
           if (etape.type === 'effort' && etape.bloc.parCote && apres === Math.round(total / 2)) dire('Changez de côté')
@@ -144,7 +147,7 @@ export default function SeanceGuidee({ seance }: { seance: Seance | null }) {
       if (index < 0 || fini) return
       if (ev.key === ' ' || ev.key === 'Enter') {
         ev.preventDefault()
-        if (etape?.type === 'effort' && etape.secondes === undefined) terminerEtape()
+        if (etape && etape.secondes === undefined) terminerEtape()
         else setPause((p) => !p)
       } else if (ev.key === 'ArrowRight') passer()
       else if (ev.key === 'ArrowLeft') retour()
@@ -166,9 +169,10 @@ export default function SeanceGuidee({ seance }: { seance: Seance | null }) {
     // passer l'exercice : on va à la transition vers l'exercice suivant (ou à l'exercice si on y est déjà)
     if (!etape) return
     if (etape.type === 'repos' && etape.nouvelExercice) return allerA(index + 1)
-    if (etape.type === 'preparation') return allerA(index + 1)
+    if (etape.type === 'preparation' || etape.type === 'reglage') return allerA(index + 1)
+    const versUnAutre = (e: Etape) => e.type === 'reglage' || (e.type === 'repos' && e.nouvelExercice)
     let i = index + 1
-    while (i < liste.length && !(liste[i].type === 'repos' && (liste[i] as { nouvelExercice: boolean }).nouvelExercice)) i++
+    while (i < liste.length && !versUnAutre(liste[i])) i++
     if (i >= liste.length) return terminer()
     allerA(i)
   }
@@ -211,6 +215,7 @@ export default function SeanceGuidee({ seance }: { seance: Seance | null }) {
   }
 
   if (index < 0) {
+    const depart = chargeDepart(seance)
     const premier = liste[0].type === 'preparation' ? liste[0].prochain : null
     return (
       <section className="pret">
@@ -219,6 +224,7 @@ export default function SeanceGuidee({ seance }: { seance: Seance | null }) {
           {nombreExercices(seance)} exercices · environ {Math.round(dureeSeance(seance) / 60)} min
         </p>
         {premier && <p>On commence par : <strong>{exerciceParId.get(premier.bloc.exerciceId)!.nom}</strong></p>}
+        {depart && <p className="depart-halteres">Mets d'abord tes haltères en <strong>{NOM_REGLAGE[depart]}</strong>.</p>}
         <label className="case-voix">
           <input type="checkbox" checked={voix} onChange={(e) => setVoix(e.target.checked)} /> Annonces vocales
         </label>
@@ -241,7 +247,7 @@ export default function SeanceGuidee({ seance }: { seance: Seance | null }) {
   const ex = exerciceParId.get(position.bloc.exerciceId)!
   const enRepetitions = etape.type === 'effort' && etape.secondes === undefined
   const titre =
-    etape.type === 'effort' ? ex.nom : etape.type === 'preparation' ? 'Préparez-vous' : 'Repos'
+    etape.type === 'effort' ? ex.nom : etape.type === 'preparation' ? 'Préparez-vous' : etape.type === 'reglage' ? 'Change tes haltères' : 'Repos'
 
   return (
     <section className={`guidee ${etape.type}`}>
@@ -264,7 +270,13 @@ export default function SeanceGuidee({ seance }: { seance: Seance | null }) {
           {etape.type === 'effort' && position.bloc.series > 1 && (
             <p className="serie">Série {position.serie} / {position.bloc.series}</p>
           )}
-          {enRepetitions ? (
+          {etape.type === 'effort' && poidsBloc(position.bloc) && <p className="poids-guidee">{poidsBloc(position.bloc)}</p>}
+          {etape.type === 'reglage' ? (
+            <>
+              <p className="grand-poids">{NOM_REGLAGE[etape.charge]}</p>
+              <button className="bouton-principal enorme" onClick={terminerEtape}>✓ C'est réglé</button>
+            </>
+          ) : enRepetitions ? (
             <>
               <p className="minuteur">
                 {position.bloc.repetitions}

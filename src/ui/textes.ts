@@ -1,7 +1,10 @@
 import { materielParId, muscleParId } from '../data'
 import type { Dosage } from '../data/types'
+import type { Bloc } from '../logic/generateur'
 
 export const nomMuscle = (id: string) => muscleParId.get(id)?.nom ?? id
+/** sans la précision entre parenthèses */
+export const nomCourt = (id: string) => nomMuscle(id).replace(/ \(.*\)$/, '')
 
 export function materielTexte(ids: string[], optionnel: string[]): string {
   const noms = ids.map((m) => materielParId.get(m)?.nom ?? m)
@@ -20,4 +23,13 @@ export function dosageBloc(b: { series: number; repetitions?: number; secondes?:
   const series = b.series > 1 ? `${b.series} × ` : ''
   const repos = b.series > 1 ? ` · repos ${b.repos} s` : ''
   return `${series}${effort}${b.parCote ? ' par côté' : ''}${repos}`
+}
+
+export const NOM_REGLAGE = { lourd: 'lourd', moyen: 'moyen', leger: 'léger' } as const
+export const NOM_CHARGE = { lourd: 'lourds', moyen: 'moyens', leger: 'légers' } as const
+
+/** « haltères lourds », avec le conseil quand ils sont plus légers que l'idéal. */
+export function poidsBloc(b: Bloc): string | null {
+  if (!b.charge) return null
+  return `Haltères ${NOM_CHARGE[b.charge]}${b.adapte && b.repetitions ? ' · descends lentement' : ''}`
 }

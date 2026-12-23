@@ -16,4 +16,8 @@
 - Après un changement d'animation : `npm run vignettes -- <id>` (images de `public/vignettes/`). Mannequin : `outils/mannequin/README.md`.
 - Un seul moteur 3D pour toute l'appli (`moteur.ts`), préparé en arrière-plan : ne pas en créer un par page.
 - Courbatures (`src/logic/courbatures.ts`) : tout choix d'exercice du générateur passe par `possible()`.
+- Haltères (`src/logic/charges.ts`) : chaque exercice qui exige des haltères a une `charge` (lourd, moyen, leger). Une séance va du
+  plus lourd au plus léger, avec un maximum de changements ; un exercice se fait à son poids ou un cran plus léger, jamais plus lourd.
+- `generer()` tire plusieurs séances et garde la mieux notée (`noter()` : muscles couverts, changements, durée, voisins).
+- Muscles travaillés (`src/logic/travail.ts`) : 1 par série pour un muscle principal, une demie s'il aide.
 - Une animation ou des consignes ne passent à « validée » qu'après relecture par l'utilisateur et son ami coach.

@@ -35,7 +35,7 @@ describe('déroulé de la séance guidée', () => {
   })
 
   it('la durée chronométrée correspond à l\'estimation du générateur', () => {
-    const chrono = e.reduce((t, x) => t + (x.type === 'effort' ? (x.secondes ?? x.bloc.repetitions! * 3 * (x.bloc.parCote ? 2 : 1)) : x.secondes), 0)
+    const chrono = e.reduce((t, x) => t + (x.type === 'effort' ? (x.secondes ?? x.bloc.repetitions! * 3 * (x.bloc.parCote ? 2 : 1)) : (x.secondes ?? 0)), 0)
     // l'estimation compte une transition après le dernier exercice ; le déroulé, une préparation au début
     expect(Math.abs(chrono - dureeSeance(s))).toBeLessThanOrEqual(PREPARATION + 30)
   })

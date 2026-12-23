@@ -3,6 +3,18 @@
 Adresse : https://hobalalla.github.io/sport-maison/
 
 ## Nouveautés à tester en premier
+**Poids des haltères**
+- [ ] Onglet « Séance », « Changer le poids des haltères » : choisir « Jamais ». La séance générée annonce un seul poids à préparer, et aucun changement ensuite.
+- [ ] Choisir « 1 fois max », 45 min, Muscu, Haut du corps, puis régénérer plusieurs fois : au plus un encadré bleu « Change tes haltères », toujours vers plus léger.
+- [ ] Lancer une séance avec un changement : l'écran « Change tes haltères » attend l'appui sur « C'est réglé », sans chronomètre.
+- [ ] Remplacer un exercice (⇄) n'ajoute jamais de changement de poids.
+- [ ] Avec le coach : le poids conseillé (lourd, moyen, léger) sur les fiches des exercices avec haltères.
+
+**Carte des muscles travaillés**
+- [ ] Après « Générer », le corps de face et de dos montre en rouge les muscles bien travaillés, en orange ceux qui le sont un peu.
+- [ ] Toucher un muscle : les exercices qui le travaillent s'affichent ; toucher un exercice ouvre son mouvement.
+- [ ] « Compléter » échange un exercice et colore un muscle de plus.
+
 **Mannequin et mouvements**
 - [ ] Ouvrir les fiches qui avaient un défaut : relevés de jambes, écarté au sol, rotation thoracique au sol, jumping jacks, step jacks, burpees, patineur, mountain climbers. Aucun bras ni jambe ne saute.
 - [ ] Le dos s'arrondit et se creuse sur chat-vache, crunch et superman.
@@ -14,7 +26,7 @@ Adresse : https://hobalalla.github.io/sport-maison/
 
 **Courbatures**
 - [ ] Onglet « Séance », toucher « Des courbatures aujourd'hui ? ». Toucher une cuisse : orange (légère), encore : rouge (forte), encore : plus rien.
-- [ ] Bouton « Dos » pour l'arrière du corps. Le nombre d'exercices possibles change à chaque appui.
+- [ ] Le corps de face et de dos sont côte à côte. Le nombre d'exercices possibles change à chaque appui.
 - [ ] Générer : aucun exercice ne travaille ces muscles, même après « ⇄ » (remplacer).
 
 **Aperçus et rapidité**

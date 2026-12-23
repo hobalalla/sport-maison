@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import fs from 'node:fs'
 import path from 'node:path'
 import { exercices, materielParId, muscleParId, exerciceParId } from '../src/data'
-import { CATEGORIES, NIVEAUX } from '../src/data/types'
+import { CATEGORIES, CHARGES, NIVEAUX } from '../src/data/types'
 
 const dossier = path.resolve(__dirname, '../src/data/exercices')
 
@@ -30,6 +30,9 @@ describe('fichiers d\'exercices', () => {
       for (const m of [...ex.musclesPrincipaux, ...ex.musclesSecondaires]) expect(muscleParId.has(m), m).toBe(true)
       for (const m of ex.musclesSecondaires) expect(ex.musclesPrincipaux).not.toContain(m)
       for (const m of [...ex.materiel, ...ex.materielOptionnel]) expect(materielParId.has(m), m).toBe(true)
+      // un poids conseillé si, et seulement si, l'exercice exige des haltères
+      expect(ex.charge !== undefined).toBe(ex.materiel.includes('halteres'))
+      if (ex.charge) expect(CHARGES).toContain(ex.charge)
       expect(['repetitions', 'duree']).toContain(ex.mode)
       expect(typeof ex.impact).toBe('boolean')
       expect(['à valider', 'validée']).toContain(ex.statutAnimation)

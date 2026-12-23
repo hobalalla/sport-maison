@@ -2,6 +2,10 @@ export const CATEGORIES = ['Muscu', 'Cardio', 'Gainage', 'Mobilité', 'Corps ent
 export const NIVEAUX = ['Débutant', 'Intermédiaire', 'Avancé'] as const
 export const ZONES = { haut: 'Haut du corps', bas: 'Bas du corps', tronc: 'Tronc' } as const
 
+/** Poids des haltères, du plus lourd au plus léger : l'ordre dans lequel une séance les utilise. */
+export const CHARGES = ['lourd', 'moyen', 'leger'] as const
+export type Charge = (typeof CHARGES)[number]
+
 export type Categorie = (typeof CATEGORIES)[number]
 export type Niveau = (typeof NIVEAUX)[number]
 export type Zone = keyof typeof ZONES
@@ -37,6 +41,8 @@ export interface Exercice {
   materiel: string[]
   /** matériel possible mais pas obligatoire (ex. fentes « aucun ou haltères ») */
   materielOptionnel: string[]
+  /** poids conseillé, pour les exercices qui exigent des haltères */
+  charge?: Charge
   /** version au sol ou debout d'un exercice qui se fait aussi sur banc */
   adapte?: boolean
   plusFacile: Variante | null

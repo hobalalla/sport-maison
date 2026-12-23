@@ -13,6 +13,7 @@
     "banc-inclinable",
     "halteres"
   ],
+  "charge": "moyen",
   "materielOptionnel": [],
   "plusFacile": {
     "id": "curl-biceps"

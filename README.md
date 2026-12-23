@@ -36,5 +36,7 @@ npm run zones      # corps cliquable des courbatures (Playwright nécessaire)
 | Ajout : 20 exercices sur banc | à tester, à relire avec le coach |
 | Ajout : courbatures du jour | à tester |
 | Ajout : aperçus dans la séance | à tester |
+| Ajout : nombre de changements de poids des haltères | à tester, poids conseillés à relire avec le coach |
+| Ajout : carte des muscles travaillés | à tester |
 
 Le corps du mannequin vient de MakeHuman (CC0, domaine public) : voir [outils/mannequin](outils/mannequin/README.md).

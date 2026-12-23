@@ -9,7 +9,7 @@ export interface PreferencesSeance {
 }
 
 export const PREFERENCES_DEFAUT: PreferencesSeance = {
-  parametres: { duree: 20, envie: 'Mixte', zone: 'Corps entier', niveau: 'Débutant' },
+  parametres: { duree: 20, envie: 'Mixte', zone: 'Corps entier', niveau: 'Débutant', changements: 1 },
   voix: true,
 }
 

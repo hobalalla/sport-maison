@@ -1,19 +1,21 @@
-import { useEffect, useMemo, useState } from 'react'
+import { Fragment, useEffect, useMemo, useState } from 'react'
 import { exerciceParId, exercices, materiels, muscles } from '../data'
 import { NIVEAUX } from '../data/types'
 import {
-  DUREES, ENVIES, ZONES_SEANCE, dureeBloc, dureeSeance, generer, possible, remplacer,
+  DUREES, ENVIES, ZONES_SEANCE, changementsDePoids, chargeDepart, dureeBloc, dureeCorps, dureeSeance, generer, possible, remplacer,
   type Parametres, type Seance, type Section,
 } from '../logic/generateur'
 import { chargerReglages, enregistrerMateriel } from '../storage/reglages'
 import { chargerPreferences, enregistrerPreferences } from '../storage/preferencesSeance'
+import { CHANGEMENTS, changementsPossibles, DUREE_REGLAGE } from '../logic/charges'
 import { memes } from '../logic/courbatures'
 import { chargerCourbatures, enregistrerCourbatures } from '../storage/courbaturesDuJour'
 import Apercu from './Apercu'
+import CarteTravail from './CarteTravail'
 import CorpsCourbatures from './CorpsCourbatures'
 import { lien } from './useRoute'
 import Vignette from './Vignette'
-import { dosageBloc } from './textes'
+import { dosageBloc, NOM_REGLAGE, poidsBloc } from './textes'
 
 const catalogue = { exercices, materiels, muscles }
 
@@ -66,6 +68,10 @@ export default function Generateur({ seance, setSeance }: { seance: Seance | nul
   const aRegenerer = seance && !memes(seance.parametres.courbatures, courbatures)
   const vide = seance && seance.echauffement.length + seance.corps.length + seance.retourAuCalme.length === 0
   const courte = seance && !vide && dureeSeance(seance) < seance.parametres.duree * 60 * 0.8
+  const { duree, changements = 1 } = prefs.parametres
+  const maxPossible = changementsPossibles(changements, duree)
+  const reglages = seance ? changementsDePoids(seance) : []
+  const depart = seance && chargeDepart(seance)
   const aCocher = materiels.filter((m) => m.disponibleV1 && !m.toujoursDisponible)
 
   return (
@@ -94,6 +100,32 @@ export default function Generateur({ seance, setSeance }: { seance: Seance | nul
         </div>
       </div>
 
+      {monMateriel.includes('halteres') && (
+        <div className="bloc-halteres">
+          <Choix
+            libelle="Changer le poids des haltères"
+            valeurs={CHANGEMENTS}
+            choix={changements}
+            onChoix={(v) => maj({ changements: v })}
+            format={(v) => (v === 0 ? 'Jamais' : v === 'libre' ? 'Peu importe' : `${v} fois max`)}
+          />
+          <p className="aide">
+            {maxPossible !== changements
+              ? `En ${duree} min, il n'y a le temps que pour ${maxPossible === 0 ? 'un seul réglage, fait avant de commencer' : `${maxPossible} changement au maximum`}.`
+              : changements === 'libre'
+                ? "Pour des haltères rapides à régler, ou si tu en as plusieurs paires."
+                : 'Les exercices sont rangés du plus lourd au plus léger. Le premier réglage se fait avant de commencer.'}
+          </p>
+          <details className="explication-poids">
+            <summary>Lourd, moyen, léger : quel poids mettre ?</summary>
+            <p className="aide">Choisis un poids où les deux dernières répétitions sont difficiles, mais toujours propres.</p>
+            <p className="aide"><strong>Lourd</strong> : squat, rowing, développé couché, marche avec haltères.</p>
+            <p className="aide"><strong>Moyen</strong> : biceps, triceps, développé des épaules.</p>
+            <p className="aide"><strong>Léger</strong> : élévations, oiseau, écarté.</p>
+          </details>
+        </div>
+      )}
+
       <CorpsCourbatures courbatures={courbatures} setCourbatures={setCourbatures} restants={restants} total={total} />
 
       <button className="bouton-principal" onClick={lancerGeneration}>
@@ -108,22 +140,36 @@ export default function Generateur({ seance, setSeance }: { seance: Seance | nul
           <p className="resume-seance">
             Environ <strong>{minutes(dureeSeance(seance))}</strong> · {seance.parametres.envie} · {seance.parametres.zone} · {seance.parametres.niveau}
           </p>
+          {seance.corps.length > 0 && <CarteTravail seance={seance} setSeance={setSeance} ouvrir={setApercu} />}
+          {depart && (
+            <p className="depart-halteres">
+              Avant de commencer : mets tes haltères en <strong>{NOM_REGLAGE[depart]}</strong>.{' '}
+              {reglages.length === 0 ? 'Aucun changement ensuite.' : `Ensuite, ${reglages.length} changement${reglages.length > 1 ? 's' : ''}.`}
+            </p>
+          )}
           {(['echauffement', 'corps', 'retourAuCalme'] as Section[]).map((section) => (
             <div key={section}>
               <h2>
                 {TITRES[section]}{' '}
-                <span className="duree-section">{minutes(seance[section].reduce((t, b) => t + dureeBloc(b, section), 0))}</span>
+                <span className="duree-section">{minutes(section === 'corps' ? dureeCorps(seance) : seance[section].reduce((t, b) => t + dureeBloc(b, section), 0))}</span>
               </h2>
               <ol className="liste-plan">
                 {seance[section].length === 0 && !vide && <li className="section-vide">Rien ici aujourd'hui, à cause des courbatures.</li>}
                 {seance[section].map((b, i) => {
                   const ex = exerciceParId.get(b.exerciceId)!
+                  const reglage = section === 'corps' && reglages.find((r) => r.index === i)
                   return (
-                    <li key={`${b.exerciceId}-${i}`}>
+                    <Fragment key={`${b.exerciceId}-${i}`}>
+                    {reglage && (
+                      <li className="reglage">
+                        Change tes haltères : passe en <strong>{NOM_REGLAGE[reglage.charge]}</strong> (environ {minutes(DUREE_REGLAGE)})
+                      </li>
+                    )}
+                    <li>
                       <button className="ouvrir-apercu" onClick={() => setApercu(ex.id)} aria-label={`Voir le mouvement : ${ex.nom}`}>
                         <Vignette id={ex.id} />
                         <span className="nom-plan">{ex.nom}</span>
-                        <span className="dosage-plan">{dosageBloc(b)}</span>
+                        <span className="dosage-plan">{dosageBloc(b)}{poidsBloc(b) && <span className="poids-plan">{poidsBloc(b)}</span>}</span>
                       </button>
                       <button
                         className="puce petite"
@@ -133,6 +179,7 @@ export default function Generateur({ seance, setSeance }: { seance: Seance | nul
                         ⇄<span className="mot"> Remplacer</span>
                       </button>
                     </li>
+                    </Fragment>
                   )
                 })}
               </ol>

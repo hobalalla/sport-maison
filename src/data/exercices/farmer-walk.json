@@ -14,6 +14,7 @@
   "materiel": [
     "halteres"
   ],
+  "charge": "lourd",
   "materielOptionnel": [],
   "plusFacile": null,
   "mode": "duree",

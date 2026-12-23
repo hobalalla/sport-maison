@@ -15,6 +15,7 @@
     "banc",
     "halteres"
   ],
+  "charge": "lourd",
   "materielOptionnel": [],
   "plusFacile": {
     "texte": "Haltère plus léger, avec une pause de 1 seconde en haut."
