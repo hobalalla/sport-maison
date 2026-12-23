@@ -33,27 +33,32 @@ const possible = (palier: number, monMateriel: string[], cat: Catalogue) => {
   return !!PALIERS[palier] && (!m || estFaisable({ materiel: [m] } as Exercice, monMateriel, cat.materiels))
 }
 export const paliersPossibles = (monMateriel: string[], cat: Catalogue) =>
-  PALIERS.map((p, index) => ({ ...p, index })).filter((p) => possible(p.index, monMateriel, cat))
+  PALIERS.map((p, index) => ({ ...p, index, repere: index > 0 && !possible(index - 1, monMateriel, cat) ? (p.repereSans ?? p.repere) : p.repere }))
+    .filter((p) => possible(p.index, monMateriel, cat))
+    .map((p, i) => ({ ...p, numero: i + 1 }))
 
 function monter({ palier, marche }: Marche, monMateriel: string[], cat: Catalogue): Marche {
   if (marche < PALIERS[palier].marches.length - 1) return { palier, marche: marche + 1 }
-  if (possible(palier + 1, monMateriel, cat)) return { palier: palier + 1, marche: 0 }
+  for (let p = palier + 1; p < PALIERS.length; p++) if (possible(p, monMateriel, cat)) return { palier: p, marche: 0 }
   return { palier, marche } // tout en haut : on entretient
 }
-function descendre({ palier, marche }: Marche): Marche {
+function descendre({ palier, marche }: Marche, monMateriel: string[], cat: Catalogue): Marche {
   if (marche > 0) return { palier, marche: marche - 1 }
   // palier d'avant : pas tout en haut, pour repartir en confiance
-  return palier > 0 ? { palier: palier - 1, marche: PALIERS[palier - 1].marches.length - 2 } : { palier, marche }
+  for (let p = palier - 1; p >= 0; p--) if (possible(p, monMateriel, cat)) return { palier: p, marche: PALIERS[p].marches.length - 2 }
+  return { palier, marche }
 }
 
 const derniere = (e: EtatPompes) => (e.journal.length ? Date.parse(e.journal[e.journal.length - 1].date) : undefined)
 
 /** La marche à faire aujourd'hui : un peu plus facile après une longue pause. */
-export function marcheDuJour(e: EtatPompes, maintenant: number): Marche & { pause: number } {
+export function marcheDuJour(e: EtatPompes, maintenant: number, monMateriel: string[], cat: Catalogue): Marche & { pause: number } {
   const d = derniere(e)
   const jours = d === undefined ? 0 : Math.max(0, Math.floor((maintenant - d) / JOUR))
   let m: Marche = { palier: e.palier, marche: e.marche }
-  for (let i = 0; i < Math.min(4, Math.floor(jours / PAUSE_JOURS)); i++) m = descendre(m)
+  // le banc n'est plus coché : on prend le palier possible juste en dessous
+  while (m.palier > 0 && !possible(m.palier, monMateriel, cat)) m = { palier: m.palier - 1, marche: m.marche }
+  for (let i = 0; i < Math.min(4, Math.floor(jours / PAUSE_JOURS)); i++) m = descendre(m, monMateriel, cat)
   return { ...m, pause: jours >= PAUSE_JOURS ? jours : 0 }
 }
 
@@ -75,7 +80,7 @@ export function apresSeance(e: EtatPompes, ressenti: Ressenti, faite: Marche, ma
   const journal = [...e.journal, { palier: faite.palier, marche: faite.marche, date: new Date(maintenant).toISOString(), ressenti }].slice(-200)
   let suite: Marche = { palier: faite.palier, marche: faite.marche }
   if (ressenti === 'facile' || durs >= 2) suite = monter(suite, monMateriel, cat)
-  else if (rates >= 2) suite = descendre(suite)
+  else if (rates >= 2) suite = descendre(suite, monMateriel, cat)
   const change = suite.palier !== faite.palier || suite.marche !== faite.marche
   return { palier: suite.palier, marche: suite.marche, durs: change ? 0 : durs, rates: change ? 0 : rates, journal }
 }
@@ -91,7 +96,7 @@ function exerciceDeDos(palier: number, monMateriel: string[]): [string, number, 
   const a = (m: string) => monMateriel.includes(m)
   if (a('halteres') && a('banc-inclinable')) return ['rowing-poitrine-appuyee', 3, 10]
   if (a('halteres') && a('banc')) return ['rowing-un-bras-banc', 2, 10]
-  if (a('halteres')) return palier < 3 ? ['oiseau', 3, 10] : ['rowing-buste-penche', 3, 10]
+  if (a('halteres')) return palier < 4 ? ['oiseau', 3, 10] : ['rowing-buste-penche', 3, 10]
   return ['superman', 3, 10]
 }
 

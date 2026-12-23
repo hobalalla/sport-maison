@@ -84,7 +84,7 @@ export default function Generateur({ seance, setSeance }: { seance: Seance | nul
         <Vignette id="pompes-classiques" />
         <span>
           <strong>Objectif pompes</strong>
-          <span className="aide">{pompes ? `Palier ${pompes.palier + 1} : ${PALIERS[pompes.palier].titre}` : 'Un programme pour arriver à 10 pompes d\'affilée'}</span>
+          <span className="aide">{pompes ? `Mon palier : ${PALIERS[pompes.palier].titre}` : 'Un programme pour arriver à 10 pompes d\'affilée'}</span>
         </span>
         <span aria-hidden="true">›</span>
       </a>

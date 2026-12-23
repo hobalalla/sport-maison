@@ -3,6 +3,10 @@
 Adresse : https://hobalalla.github.io/sport-maison/
 
 ## Nouveautés à tester en premier
+**Palier banc dans « Objectif pompes »**
+- [ ] Avec « Banc inclinable » coché dans l'onglet « Séance », le palier « Mains sur le banc » apparaît entre la table et les genoux. L'avancement déjà fait est gardé.
+- [ ] Pour aller à ce palier : en bas de la page, « Changer de palier ».
+
 **Réglage du banc**
 - [ ] Le cran du banc (1 = dossier le plus droit, 9 = à plat) s'affiche en jaune sur les fiches, dans la liste de la séance et pendant la séance. Il s'affiche dès le repos d'avant, et la voix l'annonce.
 - [ ] Mettre le banc au cran 2, puis 3, puis 5 : l'angle ressemble à celui du mannequin (développé épaules assis, curl incliné, développé incliné).

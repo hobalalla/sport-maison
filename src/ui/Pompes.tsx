@@ -33,7 +33,7 @@ function ChoixPalier({ actuel, choisir }: { actuel?: number; choisir: (palier: n
         <li key={p.index}>
           <button onClick={() => choisir(p.index)} aria-pressed={p.index === actuel}>
             <Vignette id={p.exercice} />
-            <span><strong>{p.repere}</strong><span className="aide">Palier {p.index + 1} : {p.titre}</span></span>
+            <span><strong>{p.repere}</strong><span className="aide">Palier {p.numero} : {p.titre}</span></span>
           </button>
         </li>
       ))}
@@ -48,7 +48,7 @@ function Escalier({ e, monMateriel }: { e: EtatPompes; monMateriel: string[] }) 
         const etat = p.index < e.palier ? 'fait' : p.index === e.palier ? 'ici' : ''
         return (
           <li key={p.index} className={etat} aria-current={etat === 'ici' ? 'step' : undefined}>
-            <span className="numero">{etat === 'fait' ? '✓' : p.index + 1}</span>
+            <span className="numero">{etat === 'fait' ? '✓' : p.numero}</span>
             <span className="titre-palier">{p.titre}{p.index === PALIER_OBJECTIF && ' 🎯'}</span>
             {etat === 'ici' && (
               <span className="marches">
@@ -74,7 +74,7 @@ export default function Pompes() {
     setEtat(e)
     window.scrollTo(0, 0)
   }
-  const duJour = etat && marcheDuJour(etat, maintenant)
+  const duJour = etat && marcheDuJour(etat, maintenant, monMateriel, catalogue)
   const [palier, marche] = [duJour?.palier, duJour?.marche]
   const seance = useMemo(
     () => (palier === undefined || marche === undefined ? null : seancePompes({ palier, marche }, monMateriel, catalogue)),
@@ -94,6 +94,7 @@ export default function Pompes() {
     )
   }
 
+  const numeroPalier = paliersPossibles(monMateriel, catalogue).find((p) => p.index === duJour.palier)!.numero
   const attendre = prochaineSeance(etat, maintenant)
   const genants = courbaturesGenantes(duJour.palier, chargerCourbatures(), catalogue)
   const charge = chargeDepart(seance)
@@ -134,7 +135,7 @@ export default function Pompes() {
       {genants.length > 0 && <p className="alerte">Tu as indiqué des courbatures ({genants.map(nomCourt).join(', ')}). Attends qu'elles passent avant cette séance.</p>}
 
       <div className="objectif-jour">
-        <span className="libelle">Aujourd'hui · palier {duJour.palier + 1}, marche {duJour.marche + 1} sur {PALIERS[duJour.palier].marches.length}</span>
+        <span className="libelle">Aujourd'hui · palier {numeroPalier}, marche {duJour.marche + 1} sur {PALIERS[duJour.palier].marches.length}</span>
         <p className="gros"><strong>{objectif(duJour)}</strong> {nomExercice(duJour.palier).toLowerCase()}</p>
         <p className="aide">Environ {Math.round(dureeSeance(seance) / 60)} min, échauffement et étirements compris.</p>
         <a className="bouton-principal lancer" href={lien.pompesGo}>▶ Lancer la séance</a>
@@ -222,7 +223,8 @@ function Bilan({ faite }: { faite: Marche }) {
 export function PompesGuidees() {
   const [seance] = useState(() => {
     const e = chargerPompes()
-    return e && seancePompes(marcheDuJour(e, Date.now()), chargerReglages().monMateriel, catalogue)
+    const { monMateriel } = chargerReglages()
+    return e && seancePompes(marcheDuJour(e, Date.now(), monMateriel, catalogue), monMateriel, catalogue)
   })
   const fin = (faits: Set<number>): ReactNode =>
     seance && (faits.has(seance.numeroPrincipal)

@@ -1,5 +1,5 @@
 // Le programme « Objectif pompes » : des paliers de plus en plus durs, chacun découpé en marches.
-// Ordre établi d'après la part du poids du corps poussée : genoux 49 %, pompe classique 64 %, pieds surélevés 70 à 74 %
+// Ordre établi d'après la part du poids du corps poussée : banc environ 48 %, genoux 49 %, pompe classique 64 %, pieds surélevés 70 à 74 %
 // (Wurm et al., « Kinetic analysis of several variations of push-ups », ISBS). À relire avec le coach.
 
 export interface Palier {
@@ -7,6 +7,8 @@ export interface Palier {
   titre: string
   /** pour se situer au départ */
   repere: string
+  /** le même, quand le palier d'avant n'est pas proposé faute de matériel */
+  repereSans?: string
   /** [séries, répétitions] : une marche par ligne */
   marches: [number, number][]
   /** repos entre les séries, en secondes */
@@ -32,7 +34,13 @@ export const PALIERS: Palier[] = [
     gainage: ['planche-bras-tendus', 3, 20],
   },
   {
-    exercice: 'pompes-genoux', titre: 'Pompes sur genoux', repere: 'Je fais 12 pompes mains sur une table',
+    exercice: 'pompes-inclinees-banc', titre: 'Mains sur le banc', repere: 'Je fais 12 pompes mains sur une table',
+    marches: [[3, 6], [3, 8], [3, 10], [3, 12]], repos: 75, eveil: 'pompes-mur', volume: ['pompes-table', 2, 8],
+    gainage: ['planche-bras-tendus', 3, 25], materiel: 'banc',
+  },
+  {
+    exercice: 'pompes-genoux', titre: 'Pompes sur genoux', repere: 'Je fais 12 pompes mains sur un banc',
+    repereSans: 'Je fais 12 pompes mains sur une table',
     marches: [[3, 5], [3, 7], [3, 9], [3, 12]], repos: 75, eveil: 'pompes-mur', volume: ['pompes-table', 2, 8],
     gainage: ['planche-bras-tendus', 3, 25],
   },
@@ -64,4 +72,4 @@ export const PALIERS: Palier[] = [
 ]
 
 /** Palier où l'on sait faire 10 pompes d'affilée une fois terminé. */
-export const PALIER_OBJECTIF = 5
+export const PALIER_OBJECTIF = 6
