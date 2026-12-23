@@ -1,12 +1,14 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { exerciceParId } from '../data'
+import type { Exercice } from '../data/types'
+import { cranBanc } from '../logic/banc'
 import { etapes, nombreExercices, type Etape, type Position } from '../logic/deroule'
 import { chargeDepart, dureeSeance, type Seance } from '../logic/generateur'
 import { chargerPreferences, enregistrerPreferences } from '../storage/preferencesSeance'
 import { bip, debloquerSon, parler, taire } from './voix'
 import { lien } from './useRoute'
 import Mouvement from './Mouvement'
-import { NOM_CHARGE, NOM_REGLAGE, poidsBloc } from './textes'
+import { bancTexte, NOM_CHARGE, NOM_REGLAGE, poidsBloc } from './textes'
 
 const SECTIONS = { echauffement: 'Échauffement', corps: 'Séance', retourAuCalme: 'Retour au calme' }
 
@@ -52,6 +54,8 @@ function Visuel({ position }: { position: Position }) {
     <Mouvement key={ex.id} id={ex.id} mode="compact" />
   )
 }
+
+const bancParle = (ex: Exercice) => (cranBanc(ex) === null ? '' : ` Banc au cran ${cranBanc(ex)}.`)
 
 export default function SeanceGuidee({ seance, retour: adresseRetour = lien.seance, fin }: {
   seance: Seance | null
@@ -102,10 +106,10 @@ export default function SeanceGuidee({ seance, retour: adresseRetour = lien.sean
         dire(`${ex.nom}. ${dosageParle(e)}${e.serie === 1 && e.bloc.adapte && e.bloc.repetitions ? ' Descendre lentement.' : ''}`)
       } else if (e.type === 'reglage') {
         const ex = exerciceParId.get(e.prochain.bloc.exerciceId)!
-        dire(`Changement de poids : haltères ${NOM_CHARGE[e.charge]}. Ensuite : ${ex.nom}.`)
+        dire(`Changement de poids : haltères ${NOM_CHARGE[e.charge]}. Ensuite : ${ex.nom}.${bancParle(ex)}`)
       } else {
         const ex = exerciceParId.get(e.prochain.bloc.exerciceId)!
-        dire(e.nouvelExercice ? `Repos, ${e.secondes} secondes. Ensuite : ${ex.nom}.` : `Repos, ${e.secondes} secondes.`)
+        dire(e.nouvelExercice ? `Repos, ${e.secondes} secondes. Ensuite : ${ex.nom}.${bancParle(ex)}` : `Repos, ${e.secondes} secondes.`)
       }
     },
     [liste, dire, terminer],
@@ -223,6 +227,7 @@ export default function SeanceGuidee({ seance, retour: adresseRetour = lien.sean
 
   if (index < 0) {
     const depart = chargeDepart(seance)
+    const premierBanc = [...seance.echauffement, ...seance.corps].map((b) => exerciceParId.get(b.exerciceId)!).find((e) => cranBanc(e) !== null)
     const premier = liste[0].type === 'preparation' ? liste[0].prochain : null
     return (
       <section className="pret">
@@ -232,6 +237,7 @@ export default function SeanceGuidee({ seance, retour: adresseRetour = lien.sean
         </p>
         {premier && <p>On commence par : <strong>{exerciceParId.get(premier.bloc.exerciceId)!.nom}</strong></p>}
         {depart && <p className="depart-halteres">Mets d'abord tes haltères en <strong>{NOM_REGLAGE[depart]}</strong>.</p>}
+        {premierBanc && <p className="depart-halteres">Installe ton banc au <strong>cran {cranBanc(premierBanc)}</strong> pour : {premierBanc.nom.toLowerCase()}.</p>}
         <label className="case-voix">
           <input type="checkbox" checked={voix} onChange={(e) => setVoix(e.target.checked)} /> Annonces vocales
         </label>
@@ -278,6 +284,7 @@ export default function SeanceGuidee({ seance, retour: adresseRetour = lien.sean
             <p className="serie">Série {position.serie} / {position.bloc.series}</p>
           )}
           {etape.type === 'effort' && poidsBloc(position.bloc) && <p className="poids-guidee">{poidsBloc(position.bloc)}</p>}
+          {etape.type === 'effort' && bancTexte(ex) && <p className="banc-guidee">{bancTexte(ex)}</p>}
           {etape.type === 'reglage' ? (
             <>
               <p className="grand-poids">{NOM_REGLAGE[etape.charge]}</p>
@@ -302,6 +309,7 @@ export default function SeanceGuidee({ seance, retour: adresseRetour = lien.sean
                 {position.bloc.secondes ? `${position.bloc.secondes} s` : `${position.bloc.repetitions} rép.`}
                 {position.bloc.parCote ? ' par côté' : ''}
               </span>
+              {bancTexte(ex) && <span className="banc-guidee">{bancTexte(ex)}</span>}
             </p>
           )}
         </div>

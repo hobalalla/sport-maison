@@ -1,5 +1,6 @@
 import { materielParId, muscleParId } from '../data'
-import type { Dosage } from '../data/types'
+import type { Dosage, Exercice } from '../data/types'
+import { cranBanc } from '../logic/banc'
 import type { Bloc } from '../logic/generateur'
 
 export const nomMuscle = (id: string) => muscleParId.get(id)?.nom ?? id
@@ -32,4 +33,10 @@ export const NOM_CHARGE = { lourd: 'lourds', moyen: 'moyens', leger: 'légers' }
 export function poidsBloc(b: Bloc): string | null {
   if (!b.charge) return null
   return `Haltères ${NOM_CHARGE[b.charge]}${b.adapte && b.repetitions ? ' · descends lentement' : ''}`
+}
+
+/** « Banc : cran 5 » ou « Banc : cran 9 (à plat) » ; null si l'exercice se fait sans banc. */
+export function bancTexte(ex: Exercice): string | null {
+  const cran = cranBanc(ex)
+  return cran === null ? null : `Banc : cran ${cran}${ex.dossier === undefined ? ' (à plat)' : ''}`
 }

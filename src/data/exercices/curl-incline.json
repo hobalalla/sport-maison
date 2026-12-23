@@ -15,6 +15,7 @@
   ],
   "charge": "moyen",
   "materielOptionnel": [],
+  "dossier": 55,
   "plusFacile": {
     "id": "curl-biceps"
   },

@@ -11,7 +11,7 @@ import { chargerPompes, enregistrerPompes } from '../storage/pompes'
 import { chargerReglages } from '../storage/reglages'
 import Apercu from './Apercu'
 import SeanceGuidee from './SeanceGuidee'
-import { dosageBloc, NOM_REGLAGE, nomCourt, poidsBloc } from './textes'
+import { bancTexte, dosageBloc, NOM_REGLAGE, nomCourt, poidsBloc } from './textes'
 import { lien } from './useRoute'
 import Vignette from './Vignette'
 
@@ -114,6 +114,7 @@ export default function Pompes() {
                 <span className="dosage-plan">
                   {dosageBloc(b)}
                   {poidsBloc(b) && <span className="poids-plan">{poidsBloc(b)}</span>}
+                  {bancTexte(ex) && <span className="banc-plan">{bancTexte(ex)}</span>}
                   {roles[n] && <span className="role-plan">{roles[n]}</span>}
                 </span>
               </button>

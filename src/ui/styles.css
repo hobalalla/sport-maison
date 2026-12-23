@@ -216,6 +216,7 @@ button, input, select { font: inherit; color: inherit; }
 }
 .depart-halteres { margin: 12px 0; }
 .poids-plan { display: block; color: #9cc6ef; }
+.banc-plan { display: block; color: #ffc46e; }
 .bloc-halteres { margin: 0 0 14px; }
 .bloc-halteres .groupe-filtre { margin-bottom: 0; }
 .explication-poids summary { cursor: pointer; padding: 10px 0; color: var(--texte-2); }
@@ -260,6 +261,7 @@ button, input, select { font: inherit; color: inherit; }
 .repos .titre-guidee, .preparation .titre-guidee { color: #8fdcb1; }
 .reglage .titre-guidee { color: #9cc6ef; }
 .poids-guidee { font-size: clamp(1.1rem, 3.6vmin, 2.2rem); margin: 0; color: #9cc6ef; font-weight: 700; }
+.banc-guidee, .ensuite span.banc-guidee { font-size: clamp(1.1rem, 3.6vmin, 2.2rem); margin: 0; color: #ffc46e; font-weight: 700; }
 .grand-poids { font-size: clamp(3rem, 14vmin, 9rem); font-weight: 800; margin: 0; line-height: 1.1; }
 .serie { font-size: clamp(1.2rem, 4vmin, 2.6rem); margin: 0; color: #ffc46e; font-weight: 700; }
 .minuteur {

@@ -17,6 +17,7 @@
   ],
   "charge": "lourd",
   "materielOptionnel": [],
+  "dossier": 40,
   "plusFacile": {
     "texte": "Haltères plus légers, en gardant une pause en haut."
   },

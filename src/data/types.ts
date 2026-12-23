@@ -43,6 +43,8 @@ export interface Exercice {
   materielOptionnel: string[]
   /** poids conseillé, pour les exercices qui exigent des haltères */
   charge?: Charge
+  /** angle du dossier en degrés, pour les exercices sur banc incliné */
+  dossier?: number
   /** version au sol ou debout d'un exercice qui se fait aussi sur banc */
   adapte?: boolean
   plusFacile: Variante | null

@@ -17,7 +17,7 @@ import CarteTravail from './CarteTravail'
 import CorpsCourbatures from './CorpsCourbatures'
 import { lien } from './useRoute'
 import Vignette from './Vignette'
-import { dosageBloc, NOM_REGLAGE, poidsBloc } from './textes'
+import { bancTexte, dosageBloc, NOM_REGLAGE, poidsBloc } from './textes'
 
 const catalogue = { exercices, materiels, muscles }
 
@@ -180,7 +180,7 @@ export default function Generateur({ seance, setSeance }: { seance: Seance | nul
                       <button className="ouvrir-apercu" onClick={() => setApercu(ex.id)} aria-label={`Voir le mouvement : ${ex.nom}`}>
                         <Vignette id={ex.id} />
                         <span className="nom-plan">{ex.nom}</span>
-                        <span className="dosage-plan">{dosageBloc(b)}{poidsBloc(b) && <span className="poids-plan">{poidsBloc(b)}</span>}</span>
+                        <span className="dosage-plan">{dosageBloc(b)}{poidsBloc(b) && <span className="poids-plan">{poidsBloc(b)}</span>}{bancTexte(ex) && <span className="banc-plan">{bancTexte(ex)}</span>}</span>
                       </button>
                       <button
                         className="puce petite"

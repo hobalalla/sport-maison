@@ -3,6 +3,11 @@
 Adresse : https://hobalalla.github.io/sport-maison/
 
 ## Nouveautés à tester en premier
+**Réglage du banc**
+- [ ] Le cran du banc (1 = dossier le plus droit, 9 = à plat) s'affiche en jaune sur les fiches, dans la liste de la séance et pendant la séance. Il s'affiche dès le repos d'avant, et la voix l'annonce.
+- [ ] Mettre le banc au cran 1, puis 3, puis 5 : l'angle ressemble à celui du mannequin (développé épaules assis, curl incliné, développé incliné).
+- [ ] Au cran 9, le banc est bien à plat.
+
 **Objectif pompes**
 - [ ] Onglet « Séance », carte « Objectif pompes » : choisir la phrase qui te ressemble. La séance du jour s'affiche, avec les paliers.
 - [ ] Lancer la séance. À la fin, répondre à la question sur les pompes : la prochaine séance s'adapte (plus dure, pareille ou plus facile).

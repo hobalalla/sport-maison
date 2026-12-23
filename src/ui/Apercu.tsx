@@ -1,7 +1,7 @@
 import { useEffect, useRef } from 'react'
 import { exerciceParId } from '../data'
 import Mouvement from './Mouvement'
-import { nomMuscle } from './textes'
+import { bancTexte, nomMuscle } from './textes'
 import { lien } from './useRoute'
 
 /** Fenêtre qui montre le mouvement animé sans quitter la séance en préparation. */
@@ -25,6 +25,7 @@ export default function Apercu({ id, fermer }: { id: string; fermer: () => void 
           <strong>{ex.musclesPrincipaux.map(nomMuscle).join(', ')}</strong>
           {ex.musclesSecondaires.length > 0 && <> · aussi {ex.musclesSecondaires.map(nomMuscle).join(', ').toLowerCase()}</>}
         </p>
+        {bancTexte(ex) && <p className="banc-plan">{bancTexte(ex)}</p>}
         <a className="puce lien-fiche" href={lien.exercice(id)}>Voir la fiche complète</a>
       </div>
     </dialog>
