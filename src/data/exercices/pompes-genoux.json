@@ -16,12 +16,12 @@
   ],
   "materielOptionnel": [],
   "plusFacile": {
-    "id": "pompes-mur"
+    "id": "pompes-table"
   },
   "mode": "repetitions",
   "impact": false,
   "plusDur": {
-    "id": "pompes-classiques"
+    "id": "pompes-descente-lente"
   },
   "depart": "À quatre pattes sur le tapis, mains un peu plus larges que les épaules, puis recule les genoux pour former une ligne droite des genoux à la tête.",
   "execution": [

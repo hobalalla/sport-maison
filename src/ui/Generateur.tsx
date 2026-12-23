@@ -5,6 +5,8 @@ import {
   DUREES, ENVIES, ZONES_SEANCE, changementsDePoids, chargeDepart, dureeBloc, dureeCorps, dureeSeance, generer, possible, remplacer,
   type Parametres, type Seance, type Section,
 } from '../logic/generateur'
+import { PALIERS } from '../data/programmePompes'
+import { chargerPompes } from '../storage/pompes'
 import { chargerReglages, enregistrerMateriel } from '../storage/reglages'
 import { chargerPreferences, enregistrerPreferences } from '../storage/preferencesSeance'
 import { CHANGEMENTS, changementsPossibles, DUREE_REGLAGE } from '../logic/charges'
@@ -52,6 +54,7 @@ export default function Generateur({ seance, setSeance }: { seance: Seance | nul
   const [prefs, setPrefs] = useState(chargerPreferences)
   const [monMateriel, setMonMateriel] = useState(() => chargerReglages().monMateriel)
   const [courbatures, setCourbatures] = useState(chargerCourbatures)
+  const [pompes] = useState(chargerPompes)
   const [apercu, setApercu] = useState<string | null>(null)
   useEffect(() => enregistrerCourbatures(courbatures), [courbatures])
   useEffect(() => enregistrerPreferences(prefs), [prefs])
@@ -77,6 +80,14 @@ export default function Generateur({ seance, setSeance }: { seance: Seance | nul
   return (
     <section className="generateur">
       <h1>Ma séance</h1>
+      <a className="carte-pompes" href={lien.pompes}>
+        <Vignette id="pompes-classiques" />
+        <span>
+          <strong>Objectif pompes</strong>
+          <span className="aide">{pompes ? `Palier ${pompes.palier + 1} : ${PALIERS[pompes.palier].titre}` : 'Un programme pour arriver à 10 pompes d\'affilée'}</span>
+        </span>
+        <span aria-hidden="true">›</span>
+      </a>
       <Choix libelle="Durée" valeurs={DUREES} choix={prefs.parametres.duree} onChoix={(v) => maj({ duree: v })} format={(v) => `${v} min`} />
       <Choix libelle="Envie" valeurs={ENVIES} choix={prefs.parametres.envie} onChoix={(v) => maj({ envie: v })} />
       <Choix libelle="Zone" valeurs={ZONES_SEANCE} choix={prefs.parametres.zone} onChoix={(v) => maj({ zone: v })} />

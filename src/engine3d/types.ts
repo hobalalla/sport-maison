@@ -84,6 +84,8 @@ export interface Animation {
   tapis?: boolean
   /** mur vertical : perpendiculaire à l'axe x (devant ou derrière) ou à l'axe z (sur le côté), à cette position */
   mur?: { axe: 'x' | 'z'; position: number }
+  /** table : bord du plateau du côté de la personne (x) et hauteur du dessus */
+  appui?: { x: number; hauteur: number }
   /**
    * banc de musculation : centre de l'assise (x, z), orientation (degrés, 0 = dans l'axe x) et inclinaison du dossier
    * (0 = plat). Le dossier est du côté des x négatifs du banc.

@@ -1,0 +1,45 @@
+{
+  "id": "planche-bras-tendus",
+  "nom": "Planche bras tendus",
+  "categorie": "Gainage",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "abdos"
+  ],
+  "musclesSecondaires": [
+    "epaules-avant",
+    "triceps",
+    "obliques"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Même position avec les genoux au sol, corps droit des genoux à la tête."
+  },
+  "mode": "duree",
+  "impact": false,
+  "plusDur": {
+    "id": "touches-epaules"
+  },
+  "depart": "Mains à plat sous les épaules, bras tendus, jambes tendues en arrière sur la pointe des pieds.",
+  "execution": [
+    "Repousse le sol : le haut du dos reste large, les épaules loin des oreilles.",
+    "Serre le ventre et les fessiers pour garder le corps droit.",
+    "Tiens sans bloquer la respiration."
+  ],
+  "respiration": "Respire calmement, sans bloquer.",
+  "erreurs": [
+    "Ventre qui tombe et bas du dos qui se creuse",
+    "Fesses trop hautes",
+    "Épaules qui remontent vers les oreilles"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "secondes": 20,
+    "repos": 45
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

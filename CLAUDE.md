@@ -20,4 +20,6 @@
   plus lourd au plus léger, avec un maximum de changements ; un exercice se fait à son poids ou un cran plus léger, jamais plus lourd.
 - `generer()` tire plusieurs séances et garde la mieux notée (`noter()` : muscles couverts, changements, durée, voisins).
 - Muscles travaillés (`src/logic/travail.ts`) : 1 par série pour un muscle principal, une demie s'il aide.
+- Objectif pompes : paliers et doses dans `src/data/programmePompes.ts`, règles de progression dans `src/logic/programmePompes.ts`,
+  avancement gardé sur l'appareil (`src/storage/pompes.ts`). Ne pas changer l'ordre des paliers sans convertir l'avancement enregistré.
 - Une animation ou des consignes ne passent à « validée » qu'après relecture par l'utilisateur et son ami coach.

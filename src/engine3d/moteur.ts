@@ -4,7 +4,7 @@ import {
 } from 'three'
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js'
 import { chargerCorps } from './corps'
-import { Decor, HAUTEUR_BANC, Mannequin } from './mannequin'
+import { Decor, HAUTEUR_BANC, PROFONDEUR_TABLE, Mannequin } from './mannequin'
 import { creerClip, type Clip } from './squelette'
 import type { Animation } from './types'
 
@@ -152,6 +152,7 @@ export class Moteur {
         this.max.max(p)
       }
     }
+    if (anim.appui) this.max.x = Math.max(this.max.x, anim.appui.x + PROFONDEUR_TABLE)
     this.centre.copy(this.min).add(this.max).multiplyScalar(0.5)
     this.decor = new Decor(anim, this.centre.x)
     this.scene.add(this.decor.groupe)

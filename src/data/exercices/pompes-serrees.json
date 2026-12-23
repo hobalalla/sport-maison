@@ -1,0 +1,45 @@
+{
+  "id": "pompes-serrees",
+  "nom": "Pompes serrées",
+  "categorie": "Muscu",
+  "niveau": "Avancé",
+  "musclesPrincipaux": [
+    "triceps",
+    "pectoraux"
+  ],
+  "musclesSecondaires": [
+    "epaules-avant",
+    "abdos"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "pompes-classiques"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Pompes serrées avec 3 secondes de descente et une pause en bas."
+  },
+  "depart": "En position de pompe, mains sous la poitrine, écartées de la largeur d'une main environ, doigts vers l'avant.",
+  "execution": [
+    "Descends en gardant les coudes près du corps.",
+    "Arrête la poitrine juste au-dessus des mains.",
+    "Pousse jusqu'à tendre les bras, ventre serré."
+  ],
+  "respiration": "Inspire en descendant, souffle en poussant.",
+  "erreurs": [
+    "Coudes qui s'écartent",
+    "Mains collées si les poignets font mal : écarte-les un peu",
+    "Bassin qui s'affaisse"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 6,
+    "repos": 90
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

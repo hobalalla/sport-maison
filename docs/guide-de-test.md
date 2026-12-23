@@ -3,6 +3,13 @@
 Adresse : https://hobalalla.github.io/sport-maison/
 
 ## Nouveautés à tester en premier
+**Objectif pompes**
+- [ ] Onglet « Séance », carte « Objectif pompes » : choisir la phrase qui te ressemble. La séance du jour s'affiche, avec les paliers.
+- [ ] Lancer la séance. À la fin, répondre à la question sur les pompes : la prochaine séance s'adapte (plus dure, pareille ou plus facile).
+- [ ] Revenir sur la page le lendemain : elle conseille d'attendre un jour. Fermer et rouvrir l'appli : l'avancement est gardé.
+- [ ] Regarder les 7 nouveaux mouvements : pompes mains sur une table, descente lente, serrées, planche bras tendus, touches d'épaules, poignets, étirement des pectoraux.
+- [ ] Avec le coach : l'ordre des paliers, le nombre de répétitions et les textes.
+
 **Poids des haltères**
 - [ ] Onglet « Séance », « Changer le poids des haltères » : choisir « Jamais ». La séance générée annonce un seul poids à préparer, et aucun changement ensuite.
 - [ ] Choisir « 1 fois max », 45 min, Muscu, Haut du corps, puis régénérer plusieurs fois : au plus un encadré bleu « Change tes haltères », toujours vers plus léger.
@@ -35,7 +42,7 @@ Adresse : https://hobalalla.github.io/sport-maison/
 - [ ] Revenir d'une fiche à la liste : on retrouve le même endroit.
 
 ## Étape 2 : catalogue et filtres
-- [ ] Le catalogue affiche 49 exercices (haltères et tapis cochés).
+- [ ] Le catalogue affiche 56 exercices (haltères et tapis cochés).
 - [ ] Décocher « Haltères » : plus aucun exercice qui *exige* des haltères. Ceux qui se font « aucun ou haltères » (fentes, mollets, shadow boxing) restent, car ils se font sans charge.
 - [ ] Tout décocher : il reste les exercices sans matériel, au mur ou à la chaise.
 - [ ] Ouvrir « Filtres » et combiner catégorie + niveau + muscle : le nombre d'exercices change, chaque carte correspond.

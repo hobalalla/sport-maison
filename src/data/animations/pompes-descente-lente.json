@@ -1,0 +1,207 @@
+{
+ "tapis": true,
+ "poses": {
+  "haut": {
+   "bassin": [
+    0.846,
+    0.435,
+    0
+   ],
+   "tronc": {
+    "incl": 72
+   },
+   "piedD": [
+    0,
+    0.16,
+    0.1
+   ],
+   "poleGenou": [
+    0,
+    -1,
+    0
+   ],
+   "orteils": [
+    0.3,
+    -1,
+    0
+   ],
+   "mainD": [
+    1.32,
+    0.03,
+    0.24
+   ],
+   "poleCoude": [
+    -0.5,
+    1,
+    0.8
+   ],
+   "effort": {
+    "pectoraux": 0.25,
+    "triceps": 0.3,
+    "epaules-avant": 0.25,
+    "abdos": 0.6
+   }
+  },
+  "bas": {
+   "bassin": [
+    0.89,
+    0.187,
+    0
+   ],
+   "tronc": {
+    "incl": 88.3
+   },
+   "piedD": [
+    0,
+    0.16,
+    0.1
+   ],
+   "poleGenou": [
+    0,
+    -1,
+    0
+   ],
+   "orteils": [
+    0.3,
+    -1,
+    0
+   ],
+   "mainD": [
+    1.32,
+    0.03,
+    0.24
+   ],
+   "poleCoude": [
+    -0.5,
+    1,
+    0.8
+   ],
+   "effort": {
+    "pectoraux": 1,
+    "triceps": 0.6,
+    "epaules-avant": 0.8,
+    "abdos": 0.75
+   }
+  },
+  "basG": {
+   "bassin": [
+    0.873,
+    0.129,
+    0
+   ],
+   "tronc": {
+    "incl": 81.5
+   },
+   "piedD": [
+    0,
+    0.16,
+    0.1
+   ],
+   "poleGenou": [
+    0,
+    -1,
+    0
+   ],
+   "orteils": [
+    0.3,
+    -1,
+    0
+   ],
+   "mainD": [
+    1.32,
+    0.03,
+    0.24
+   ],
+   "poleCoude": [
+    -0.5,
+    1,
+    0.8
+   ],
+   "effort": {
+    "pectoraux": 0.6,
+    "triceps": 0.4,
+    "epaules-avant": 0.4,
+    "abdos": 0.4
+   }
+  },
+  "hautG": {
+   "bassin": [
+    0.809,
+    0.306,
+    0
+   ],
+   "tronc": {
+    "incl": 58.5
+   },
+   "piedD": [
+    0,
+    0.16,
+    0.1
+   ],
+   "poleGenou": [
+    0,
+    -1,
+    0
+   ],
+   "orteils": [
+    0.3,
+    -1,
+    0
+   ],
+   "mainD": [
+    1.32,
+    0.03,
+    0.24
+   ],
+   "poleCoude": [
+    -0.5,
+    1,
+    0.8
+   ],
+   "effort": {
+    "pectoraux": 0.3,
+    "triceps": 0.35,
+    "epaules-avant": 0.25,
+    "abdos": 0.4
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "haut",
+   "a": "bas",
+   "duree": 5,
+   "nom": "descente",
+   "legende": "Descente en 5 secondes, corps droit : c'est ici que tu deviens fort"
+  },
+  {
+   "de": "bas",
+   "a": "basG",
+   "duree": 0.8,
+   "nom": "genoux",
+   "legende": "En bas, on pose les genoux au sol",
+   "intensite": 0.6
+  },
+  {
+   "de": "basG",
+   "a": "hautG",
+   "duree": 1.4,
+   "nom": "poussée",
+   "legende": "On remonte sur les genoux, sans forcer"
+  },
+  {
+   "de": "hautG",
+   "a": "haut",
+   "duree": 1.1,
+   "nom": "retour",
+   "legende": "On décolle les genoux et on tend les jambes pour repartir"
+  },
+  {
+   "de": "haut",
+   "a": "haut",
+   "duree": 0.4,
+   "nom": "haut",
+   "legende": "Bras tendus, ventre et fessiers serrés"
+  }
+ ]
+}

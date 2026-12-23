@@ -21,7 +21,7 @@
   "mode": "duree",
   "impact": false,
   "plusDur": {
-    "texte": "Planche en levant un bras ou une jambe en alternance."
+    "id": "touches-epaules"
   },
   "depart": "Sur le tapis, appui sur les avant-bras et les pointes de pieds, coudes sous les épaules.",
   "execution": [

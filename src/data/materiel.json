@@ -3,6 +3,7 @@
   { "id": "tapis", "nom": "Tapis", "disponibleV1": true, "toujoursDisponible": false },
   { "id": "mur", "nom": "Mur", "disponibleV1": true, "toujoursDisponible": true },
   { "id": "chaise", "nom": "Chaise", "disponibleV1": true, "toujoursDisponible": true },
+  { "id": "table", "nom": "Table ou plan de travail", "disponibleV1": true, "toujoursDisponible": true },
   { "id": "banc", "nom": "Banc plat", "disponibleV1": true, "toujoursDisponible": false },
   { "id": "banc-inclinable", "nom": "Banc inclinable", "disponibleV1": true, "toujoursDisponible": false, "remplace": ["banc"] },
   { "id": "kettlebell", "nom": "Kettlebell", "disponibleV1": false, "toujoursDisponible": false },

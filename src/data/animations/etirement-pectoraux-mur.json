@@ -1,0 +1,146 @@
+{
+ "mur": {
+  "axe": "z",
+  "position": 0.73
+ },
+ "poses": {
+  "a": {
+   "bassin": [
+    0,
+    0.93,
+    0.05
+   ],
+   "tronc": {
+    "incl": 2,
+    "rot": 4
+   },
+   "regard": 2.4,
+   "piedD": [
+    -0.18,
+    0.08,
+    0.13
+   ],
+   "piedG": [
+    0.24,
+    0.08,
+    -0.1
+   ],
+   "orteils": [
+    1,
+    -0.12,
+    0.1
+   ],
+   "orteilsG": [
+    1,
+    -0.12,
+    -0.1
+   ],
+   "mainD": [
+    -0.2,
+    1.36,
+    0.68
+   ],
+   "mainG": [
+    0.1,
+    0.86,
+    -0.3
+   ],
+   "poleCoude": [
+    -0.3,
+    -1,
+    0
+   ],
+   "poleCoudeG": [
+    -1,
+    -0.2,
+    -0.4
+   ],
+   "effort": {
+    "pectoraux": 0.35,
+    "epaules-avant": 0.25,
+    "biceps": 0.2
+   }
+  },
+  "b": {
+   "bassin": [
+    0.03,
+    0.93,
+    0.05
+   ],
+   "tronc": {
+    "incl": 2,
+    "rot": 24
+   },
+   "regard": 14.399999999999999,
+   "piedD": [
+    -0.18,
+    0.08,
+    0.13
+   ],
+   "piedG": [
+    0.24,
+    0.08,
+    -0.1
+   ],
+   "orteils": [
+    1,
+    -0.12,
+    0.1
+   ],
+   "orteilsG": [
+    1,
+    -0.12,
+    -0.1
+   ],
+   "mainD": [
+    -0.2,
+    1.36,
+    0.68
+   ],
+   "mainG": [
+    0.1,
+    0.86,
+    -0.3
+   ],
+   "poleCoude": [
+    -0.3,
+    -1,
+    0
+   ],
+   "poleCoudeG": [
+    -1,
+    -0.2,
+    -0.4
+   ],
+   "effort": {
+    "pectoraux": 0.85,
+    "epaules-avant": 0.55,
+    "biceps": 0.4
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 2.5,
+   "nom": "ouverture",
+   "legende": "Main à plat sur le mur, derrière soi : on tourne la poitrine de l'autre côté"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 4,
+   "nom": "tenue",
+   "legende": "On tient en respirant calmement, l'épaule reste basse"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 2,
+   "nom": "relâche",
+   "legende": "On revient doucement, puis on change de côté",
+   "intensite": 0.6
+  }
+ ]
+}

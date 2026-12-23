@@ -1,0 +1,48 @@
+{
+  "id": "pompes-descente-lente",
+  "nom": "Pompes en descente lente",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "pectoraux",
+    "triceps"
+  ],
+  "musclesSecondaires": [
+    "epaules-avant",
+    "abdos"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "pompes-genoux"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "pompes-classiques"
+  },
+  "depart": "En position de pompe : bras tendus, mains un peu plus écartées que les épaules, corps droit, sur la pointe des pieds.",
+  "execution": [
+    "Descends le plus lentement possible, en comptant jusqu'à 5, corps bien droit.",
+    "Arrivé près du sol, pose les genoux.",
+    "Remonte en poussant sur les genoux.",
+    "Tends à nouveau les jambes et recommence."
+  ],
+  "respiration": "Inspire pendant la descente, souffle en remontant.",
+  "erreurs": [
+    "Se laisser tomber à mi-chemin",
+    "Bassin qui descend avant la poitrine",
+    "Coudes ouverts à 90°",
+    "Continuer quand la descente n'est plus contrôlée"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 4,
+    "repos": 90,
+    "tempo": 9
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

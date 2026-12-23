@@ -1,0 +1,46 @@
+{
+  "id": "pompes-table",
+  "nom": "Pompes mains sur une table",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "pectoraux",
+    "triceps"
+  ],
+  "musclesSecondaires": [
+    "epaules-avant",
+    "abdos"
+  ],
+  "materiel": [
+    "table"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "pompes-mur"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "pompes-genoux"
+  },
+  "depart": "Mains sur le bord d'une table lourde ou d'un plan de travail, un peu plus écartées que les épaules. Recule les pieds jusqu'à avoir le corps droit, sur la pointe des pieds. Vérifie d'abord que l'appui ne glisse pas et ne bascule pas.",
+  "execution": [
+    "Serre le ventre et les fessiers.",
+    "Plie les coudes, dirigés vers l'arrière à environ 45°, pour approcher la poitrine du bord.",
+    "Pousse dans les paumes pour revenir bras tendus, sans casser la ligne du corps."
+  ],
+  "respiration": "Inspire en descendant, souffle en poussant.",
+  "erreurs": [
+    "Fesses qui montent ou ventre qui tombe",
+    "Coudes ouverts à 90°",
+    "Table légère qui peut glisser ou basculer",
+    "Tête qui plonge avant la poitrine"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 8,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

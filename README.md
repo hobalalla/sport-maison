@@ -38,5 +38,6 @@ npm run zones      # corps cliquable des courbatures (Playwright nécessaire)
 | Ajout : aperçus dans la séance | à tester |
 | Ajout : nombre de changements de poids des haltères | à tester, poids conseillés à relire avec le coach |
 | Ajout : carte des muscles travaillés | à tester |
+| Ajout : programme « Objectif pompes » et 7 exercices | à tester, paliers et textes à relire avec le coach |
 
 Le corps du mannequin vient de MakeHuman (CC0, domaine public) : voir [outils/mannequin](outils/mannequin/README.md).

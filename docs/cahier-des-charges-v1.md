@@ -240,7 +240,7 @@ Les versions suivantes s'appuient sur la même base, sans refonte.
 | V2 | Favoris et journal (reps, charges, ressenti, douleur), stockés sur l'appareil | 0 € |
 | V2 | Tableau de bord des performances, rempli au fil des séances, avec le poids utilisé pour chaque exercice et les disques à mettre | 0 € |
 | V2 | Progression automatique : variante plus dure proposée après 3 séances réussies sans douleur | 0 € |
-| V2 | Parcours sur plusieurs semaines : 10 pompes, reprise douce après un arrêt | 0 € |
+| V2 | Parcours sur plusieurs semaines : 10 pompes (fait : « Objectif pompes »), reprise douce après un arrêt | 0 € |
 | V3 | Mouvements issus de vraie capture (Mixamo, extraction depuis vidéo) | 0 €, compte Adobe gratuit |
 | V3 | Correction des mouvements par caméra, analysée sur l'appareil | 0 € |
 | V3 | Séances en salle de sport | 0 € |

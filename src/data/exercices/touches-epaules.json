@@ -1,0 +1,46 @@
+{
+  "id": "touches-epaules",
+  "nom": "Planche, touches d'épaules",
+  "categorie": "Gainage",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "abdos",
+    "obliques"
+  ],
+  "musclesSecondaires": [
+    "epaules-avant",
+    "triceps"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "planche-bras-tendus"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Pieds serrés, ou une pause de 2 secondes à chaque touche."
+  },
+  "depart": "En planche bras tendus, pieds un peu plus écartés que les hanches.",
+  "execution": [
+    "Lève une main et touche l'épaule opposée.",
+    "Repose-la doucement, puis change de main.",
+    "Garde le bassin immobile, comme avec un verre d'eau posé dessus.",
+    "Une touche compte pour une répétition."
+  ],
+  "respiration": "Souffle à chaque touche.",
+  "erreurs": [
+    "Bassin qui balance d'un côté à l'autre",
+    "Aller trop vite",
+    "Fesses qui montent"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 12,
+    "repos": 45
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

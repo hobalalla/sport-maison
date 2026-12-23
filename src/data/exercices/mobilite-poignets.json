@@ -1,0 +1,43 @@
+{
+  "id": "mobilite-poignets",
+  "nom": "Poignets à quatre pattes",
+  "categorie": "Mobilité",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "avant-bras"
+  ],
+  "musclesSecondaires": [
+    "epaules-avant"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Même mouvement debout, mains à plat sur une table."
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Tourne les doigts vers les genoux et fais le même mouvement, très doucement."
+  },
+  "depart": "À quatre pattes, mains à plat sous les épaules, doigts vers l'avant, bras tendus.",
+  "execution": [
+    "Avance doucement les épaules devant les mains.",
+    "Arrête dès que tu sens l'étirement sous les avant-bras.",
+    "Recule les fesses vers les talons pour relâcher."
+  ],
+  "respiration": "Respire librement, sans bloquer.",
+  "erreurs": [
+    "Aller trop loin d'un coup",
+    "Décoller les paumes",
+    "Forcer sur un poignet douloureux"
+  ],
+  "dosageDebutant": {
+    "series": 2,
+    "repetitions": 10,
+    "repos": 15
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

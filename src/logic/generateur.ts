@@ -31,6 +31,8 @@ export interface Bloc {
   /** repos entre deux séries */
   repos: number
   parCote: boolean
+  /** secondes par répétition, si le mouvement est plus lent que d'habitude */
+  tempo?: number
   /** poids réglé sur les haltères pour cet exercice */
   charge?: Charge
   /** haltères plus légers que l'idéal : plus de répétitions, descente lente */
@@ -62,7 +64,7 @@ export const TRANSITION = 20
 export const TRANSITION_DOUCE = 10
 
 export function dureeEffort(b: Bloc): number {
-  const une = b.secondes ?? (b.repetitions ?? 0) * (b.adapte ? TEMPO_LENT : TEMPO_REP)
+  const une = b.secondes ?? (b.repetitions ?? 0) * (b.tempo ?? (b.adapte ? TEMPO_LENT : TEMPO_REP))
   return une * (b.parCote ? 2 : 1)
 }
 
@@ -176,6 +178,7 @@ function ajusterDosage(ex: Exercice, niveau: Niveau, section: Section, reglage?:
     repos: d.repos,
     parCote: !!d.parCote,
   }
+  if (d.tempo) b.tempo = d.tempo
   if (section !== 'corps') {
     b.series = 1
     b.repos = 0
@@ -185,7 +188,7 @@ function ajusterDosage(ex: Exercice, niveau: Niveau, section: Section, reglage?:
   }
   const r = rangNiveau(niveau)
   if (r > 0 && ex.categorie !== 'Mobilité') {
-    if (b.repetitions) b.repetitions += r === 1 ? 3 : 5
+    if (b.repetitions) b.repetitions += b.tempo ? r : r === 1 ? 3 : 5
     if (b.secondes) b.secondes += r === 1 ? 10 : 20
     b.repos = Math.max(30, b.repos - (r === 1 ? 10 : 15))
   }

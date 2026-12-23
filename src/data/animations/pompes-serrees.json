@@ -1,0 +1,118 @@
+{
+ "tapis": true,
+ "poses": {
+  "haut": {
+   "bassin": [
+    0.846,
+    0.435,
+    0
+   ],
+   "tronc": {
+    "incl": 72
+   },
+   "piedD": [
+    0,
+    0.16,
+    0.1
+   ],
+   "poleGenou": [
+    0,
+    -1,
+    0
+   ],
+   "orteils": [
+    0.3,
+    -1,
+    0
+   ],
+   "mainD": [
+    1.3,
+    0.03,
+    0.11
+   ],
+   "poleCoude": [
+    -1,
+    0.7,
+    0.12
+   ],
+   "effort": {
+    "triceps": 0.45,
+    "pectoraux": 0.25,
+    "epaules-avant": 0.3,
+    "abdos": 0.6
+   }
+  },
+  "bas": {
+   "bassin": [
+    0.89,
+    0.187,
+    0
+   ],
+   "tronc": {
+    "incl": 88.3
+   },
+   "piedD": [
+    0,
+    0.16,
+    0.1
+   ],
+   "poleGenou": [
+    0,
+    -1,
+    0
+   ],
+   "orteils": [
+    0.3,
+    -1,
+    0
+   ],
+   "mainD": [
+    1.3,
+    0.03,
+    0.11
+   ],
+   "poleCoude": [
+    -1,
+    0.7,
+    0.12
+   ],
+   "effort": {
+    "triceps": 1,
+    "pectoraux": 0.75,
+    "epaules-avant": 0.8,
+    "abdos": 0.75
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "haut",
+   "a": "bas",
+   "duree": 2,
+   "nom": "descente",
+   "legende": "Descente : les coudes glissent le long du corps",
+   "intensite": 0.65
+  },
+  {
+   "de": "bas",
+   "a": "bas",
+   "duree": 0.3,
+   "nom": "bas",
+   "legende": "Mains sous la poitrine, coudes serrés"
+  },
+  {
+   "de": "bas",
+   "a": "haut",
+   "duree": 1.3,
+   "nom": "poussée",
+   "legende": "Poussée : les triceps font le plus gros du travail"
+  },
+  {
+   "de": "haut",
+   "a": "haut",
+   "duree": 0.4,
+   "nom": "haut",
+   "legende": "Bras tendus, ventre et fessiers serrés"
+  }
+ ]
+}

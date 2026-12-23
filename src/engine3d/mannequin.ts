@@ -196,6 +196,22 @@ function banc(b: NonNullable<Animation['banc']>): Mesh {
   return m
 }
 
+/** Profondeur de la table. */
+export const PROFONDEUR_TABLE = 0.55
+
+function table({ x, hauteur }: NonNullable<Animation['appui']>): Mesh {
+  const bois = 0x9a7450
+  const pied = 0x6f5238
+  const [P, L] = [PROFONDEUR_TABLE, 1.1]
+  const pieces = [{ g: boite(P, 0.04, L, P / 2, hauteur - 0.02, 0) as BufferGeometry, c: bois }]
+  for (const px of [0.05, P - 0.05])
+    for (const pz of [-L / 2 + 0.05, L / 2 - 0.05]) pieces.push({ g: boite(0.05, hauteur - 0.04, 0.05, px, (hauteur - 0.04) / 2, pz), c: pied })
+  const m = new Mesh(assembler(pieces), matiere)
+  m.position.x = x
+  m.castShadow = m.receiveShadow = true
+  return m
+}
+
 const main = (c: 'D' | 'G') => {
   const i = NOMS_OS.indexOf('main' + c)
   const m = corps.mains[c]
@@ -243,6 +259,7 @@ export class Decor {
       this.groupe.add(mur)
     }
     if (anim.banc) this.groupe.add(banc(anim.banc))
+    if (anim.appui) this.groupe.add(table(anim.appui))
     const nombre = this.mode === 'mains' ? 2 : this.mode === 'aucun' ? 0 : 1
     for (let i = 0; i < nombre; i++) {
       const h = haltere()

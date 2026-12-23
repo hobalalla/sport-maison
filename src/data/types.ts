@@ -74,4 +74,6 @@ export interface Dosage {
   repos: number
   /** à faire de chaque côté */
   parCote?: boolean
+  /** secondes par répétition, si le mouvement est plus lent que d'habitude */
+  tempo?: number
 }

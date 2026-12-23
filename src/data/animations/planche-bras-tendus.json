@@ -1,0 +1,109 @@
+{
+ "tapis": true,
+ "poses": {
+  "a": {
+   "bassin": [
+    0.846,
+    0.435,
+    0
+   ],
+   "tronc": {
+    "incl": 72
+   },
+   "piedD": [
+    0,
+    0.16,
+    0.1
+   ],
+   "poleGenou": [
+    0,
+    -1,
+    0
+   ],
+   "orteils": [
+    0.3,
+    -1,
+    0
+   ],
+   "mainD": [
+    1.32,
+    0.03,
+    0.24
+   ],
+   "poleCoude": [
+    -0.5,
+    1,
+    0.8
+   ],
+   "effort": {
+    "abdos": 0.85,
+    "epaules-avant": 0.55,
+    "triceps": 0.45,
+    "obliques": 0.5,
+    "fessiers": 0.45,
+    "quadriceps": 0.3,
+    "pectoraux": 0.3
+   }
+  },
+  "b": {
+   "bassin": [
+    0.846,
+    0.443,
+    0
+   ],
+   "tronc": {
+    "incl": 72.6
+   },
+   "piedD": [
+    0,
+    0.16,
+    0.1
+   ],
+   "poleGenou": [
+    0,
+    -1,
+    0
+   ],
+   "orteils": [
+    0.3,
+    -1,
+    0
+   ],
+   "mainD": [
+    1.32,
+    0.03,
+    0.24
+   ],
+   "poleCoude": [
+    -0.5,
+    1,
+    0.8
+   ],
+   "effort": {
+    "abdos": 0.9,
+    "epaules-avant": 0.55,
+    "triceps": 0.45,
+    "obliques": 0.5,
+    "fessiers": 0.45,
+    "quadriceps": 0.3,
+    "pectoraux": 0.3
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 2,
+   "nom": "tenue",
+   "legende": "Mains sous les épaules, bras tendus, corps droit des talons à la tête"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 2,
+   "nom": "tenue",
+   "legende": "On repousse le sol et on respire, le bassin ne s'affaisse pas"
+  }
+ ]
+}

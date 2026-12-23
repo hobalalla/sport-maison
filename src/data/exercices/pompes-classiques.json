@@ -16,12 +16,12 @@
   ],
   "materielOptionnel": [],
   "plusFacile": {
-    "id": "pompes-genoux"
+    "id": "pompes-descente-lente"
   },
   "mode": "repetitions",
   "impact": false,
   "plusDur": {
-    "texte": "Pompes pieds surélevés sur une chaise, ou pompes avec 3 secondes de descente."
+    "id": "pompes-serrees"
   },
   "depart": "En appui sur les mains et les pointes de pieds, mains un peu plus larges que les épaules, corps droit des talons à la tête.",
   "execution": [

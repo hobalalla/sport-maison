@@ -1,0 +1,117 @@
+{
+ "tapis": true,
+ "poses": {
+  "av": {
+   "piedD": [
+    -0.42,
+    0.07,
+    0.1
+   ],
+   "poleGenou": [
+    1,
+    -1,
+    0
+   ],
+   "orteils": [
+    -1,
+    -0.1,
+    0
+   ],
+   "mainD": [
+    0.47,
+    0.03,
+    0.19
+   ],
+   "poleCoude": [
+    -1,
+    0,
+    0.3
+   ],
+   "bassin": [
+    0.12,
+    0.503,
+    0
+   ],
+   "tronc": {
+    "incl": 80
+   },
+   "tete": -8,
+   "effort": {
+    "avant-bras": 0.8,
+    "epaules-avant": 0.3
+   },
+   "dos": 0
+  },
+  "ar": {
+   "piedD": [
+    -0.42,
+    0.07,
+    0.1
+   ],
+   "poleGenou": [
+    1,
+    -1,
+    0
+   ],
+   "orteils": [
+    -1,
+    -0.1,
+    0
+   ],
+   "mainD": [
+    0.47,
+    0.03,
+    0.19
+   ],
+   "poleCoude": [
+    -1,
+    0,
+    0.3
+   ],
+   "bassin": [
+    -0.14,
+    0.497,
+    0
+   ],
+   "tronc": {
+    "incl": 80
+   },
+   "tete": -8,
+   "effort": {
+    "avant-bras": 0.4,
+    "epaules-avant": 0.15
+   },
+   "dos": 0
+  }
+ },
+ "phases": [
+  {
+   "de": "ar",
+   "a": "av",
+   "duree": 2,
+   "nom": "avant",
+   "legende": "On avance doucement les épaules devant les mains, paumes à plat"
+  },
+  {
+   "de": "av",
+   "a": "av",
+   "duree": 0.6,
+   "nom": "avant",
+   "legende": "On sent l'étirement sous les avant-bras, sans douleur"
+  },
+  {
+   "de": "av",
+   "a": "ar",
+   "duree": 2,
+   "nom": "arrière",
+   "legende": "On recule, les fesses vont vers les talons"
+  },
+  {
+   "de": "ar",
+   "a": "ar",
+   "duree": 0.3,
+   "nom": "arrière",
+   "legende": "On relâche les poignets"
+  }
+ ]
+}

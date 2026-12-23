@@ -1,0 +1,123 @@
+{
+ "appui": {
+  "x": 1.24,
+  "hauteur": 0.75
+ },
+ "poses": {
+  "haut": {
+   "bassin": [
+    0.592,
+    0.818,
+    0
+   ],
+   "tronc": {
+    "incl": 41.956
+   },
+   "mainD": [
+    1.29,
+    0.78,
+    0.25
+   ],
+   "priseD": "sol",
+   "poleCoude": [
+    -1,
+    0.3,
+    0.8
+   ],
+   "piedD": [
+    0,
+    0.16,
+    0.1
+   ],
+   "poleGenou": [
+    0,
+    -1,
+    0
+   ],
+   "orteils": [
+    0.3,
+    -1,
+    0
+   ],
+   "effort": {
+    "pectoraux": 0.3,
+    "triceps": 0.35,
+    "epaules-avant": 0.25,
+    "abdos": 0.35
+   }
+  },
+  "bas": {
+   "bassin": [
+    0.742,
+    0.642,
+    0
+   ],
+   "tronc": {
+    "incl": 57.002
+   },
+   "mainD": [
+    1.29,
+    0.78,
+    0.25
+   ],
+   "priseD": "sol",
+   "poleCoude": [
+    -1,
+    0.3,
+    0.8
+   ],
+   "piedD": [
+    0,
+    0.16,
+    0.1
+   ],
+   "poleGenou": [
+    0,
+    -1,
+    0
+   ],
+   "orteils": [
+    0.3,
+    -1,
+    0
+   ],
+   "effort": {
+    "pectoraux": 0.9,
+    "triceps": 0.7,
+    "epaules-avant": 0.55,
+    "abdos": 0.45
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "haut",
+   "a": "bas",
+   "duree": 2,
+   "nom": "descente",
+   "legende": "On descend vers le bord de la table, corps droit des talons à la tête",
+   "intensite": 0.65
+  },
+  {
+   "de": "bas",
+   "a": "bas",
+   "duree": 0.3,
+   "nom": "bas",
+   "legende": "La poitrine arrive tout près du bord"
+  },
+  {
+   "de": "bas",
+   "a": "haut",
+   "duree": 1.3,
+   "nom": "poussée",
+   "legende": "On pousse en soufflant, le corps remonte d'un seul bloc"
+  },
+  {
+   "de": "haut",
+   "a": "haut",
+   "duree": 0.5,
+   "nom": "haut",
+   "legende": "Bras tendus, ventre et fessiers serrés"
+  }
+ ]
+}

@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { exerciceParId } from '../data'
 import { etapes, nombreExercices, type Etape, type Position } from '../logic/deroule'
 import { chargeDepart, dureeSeance, type Seance } from '../logic/generateur'
@@ -53,7 +53,13 @@ function Visuel({ position }: { position: Position }) {
   )
 }
 
-export default function SeanceGuidee({ seance }: { seance: Seance | null }) {
+export default function SeanceGuidee({ seance, retour: adresseRetour = lien.seance, fin }: {
+  seance: Seance | null
+  /** page où l'on revient en quittant */
+  retour?: string
+  /** ce qui s'affiche à la fin, selon les numéros des exercices faits */
+  fin?: (faits: Set<number>) => ReactNode
+}) {
   const liste = useMemo(() => (seance ? etapes(seance) : []), [seance])
   const [index, setIndex] = useState(-1) // -1 : écran « Prêt ? »
   const [reste, setReste] = useState(0)
@@ -160,7 +166,7 @@ export default function SeanceGuidee({ seance }: { seance: Seance | null }) {
     return (
       <section className="page-vide">
         <p>Aucune séance en cours.</p>
-        <a className="bouton-principal" href={lien.seance}>Générer une séance</a>
+        <a className="bouton-principal" href={adresseRetour}>Choisir une séance</a>
       </section>
     )
   }
@@ -198,6 +204,7 @@ export default function SeanceGuidee({ seance }: { seance: Seance | null }) {
       <section className="recap">
         <h1>Séance terminée 🎉</h1>
         <p className="gros">{duree(actif)} · {exs.length} exercice{exs.length > 1 ? 's' : ''} sur {nombreExercices(seance)}</p>
+        {fin?.(faits)}
         <ul>
           {tous.map((b, i) => (
             <li key={i} className={faits.has(i + 1) ? 'fait' : 'saute'}>
@@ -205,9 +212,9 @@ export default function SeanceGuidee({ seance }: { seance: Seance | null }) {
             </li>
           ))}
         </ul>
-        <p className="aide">Rien n'est enregistré : ce récapitulatif disparaît en quittant la page.</p>
+        {!fin && <p className="aide">Rien n'est enregistré : ce récapitulatif disparaît en quittant la page.</p>}
         <div className="commandes">
-          <a className="bouton-principal" href={lien.seance}>Retour à ma séance</a>
+          <a className="bouton-principal" href={adresseRetour}>Retour à ma séance</a>
           <a className="puce" href={lien.catalogue}>Exercices</a>
         </div>
       </section>
@@ -238,7 +245,7 @@ export default function SeanceGuidee({ seance }: { seance: Seance | null }) {
           ▶ C'est parti
         </button>
         <p className="aide">Astuce télé : le bouton ⛶ passe en plein écran. Écran du téléphone maintenu allumé pendant la séance.</p>
-        <a href={lien.seance} className="retour">← Modifier la séance</a>
+        <a href={adresseRetour} className="retour">← Revenir à la séance</a>
       </section>
     )
   }
@@ -260,7 +267,7 @@ export default function SeanceGuidee({ seance }: { seance: Seance | null }) {
             {voix ? '🔊' : '🔇'}
           </button>
           <button className="rond" onClick={plein} aria-label="Plein écran">⛶</button>
-          <a className="rond" href={lien.seance} aria-label="Quitter la séance" onClick={() => taire()}>✕</a>
+          <a className="rond" href={adresseRetour} aria-label="Quitter la séance" onClick={() => taire()}>✕</a>
         </div>
       </header>
 

@@ -1,0 +1,207 @@
+{
+ "tapis": true,
+ "poses": {
+  "n": {
+   "bassin": [
+    0.846,
+    0.435,
+    0
+   ],
+   "tronc": {
+    "incl": 72
+   },
+   "piedD": [
+    0,
+    0.16,
+    0.2
+   ],
+   "poleGenou": [
+    0,
+    -1,
+    0
+   ],
+   "orteils": [
+    0.3,
+    -1,
+    0
+   ],
+   "mainD": [
+    1.32,
+    0.03,
+    0.2
+   ],
+   "poleCoude": [
+    -0.5,
+    1,
+    0.8
+   ],
+   "mainG": [
+    1.32,
+    0.03,
+    -0.2
+   ],
+   "effort": {
+    "abdos": 0.6,
+    "obliques": 0.45,
+    "epaules-avant": 0.4,
+    "triceps": 0.35
+   }
+  },
+  "d": {
+   "bassin": [
+    0.846,
+    0.435,
+    -0.03
+   ],
+   "tronc": {
+    "incl": 72
+   },
+   "piedD": [
+    0,
+    0.16,
+    0.2
+   ],
+   "poleGenou": [
+    0,
+    -1,
+    0
+   ],
+   "orteils": [
+    0.3,
+    -1,
+    0
+   ],
+   "mainD": {
+    "tronc": [
+     0.11,
+     -0.03,
+     -0.1
+    ]
+   },
+   "poleCoude": [
+    0.1,
+    -1,
+    0.5
+   ],
+   "mainG": [
+    1.32,
+    0.03,
+    -0.2
+   ],
+   "poleCoudeG": [
+    -0.5,
+    1,
+    -0.8
+   ],
+   "priseD": "libre",
+   "priseG": "sol",
+   "effort": {
+    "abdos": 0.85,
+    "obliques": 0.85,
+    "epaules-avant": 0.6,
+    "triceps": 0.45
+   }
+  },
+  "g": {
+   "bassin": [
+    0.846,
+    0.435,
+    0.03
+   ],
+   "tronc": {
+    "incl": 72
+   },
+   "piedD": [
+    0,
+    0.16,
+    0.2
+   ],
+   "poleGenou": [
+    0,
+    -1,
+    0
+   ],
+   "orteils": [
+    0.3,
+    -1,
+    0
+   ],
+   "mainD": [
+    1.32,
+    0.03,
+    0.2
+   ],
+   "poleCoude": [
+    -0.5,
+    1,
+    0.8
+   ],
+   "mainG": {
+    "tronc": [
+     0.11,
+     -0.03,
+     0.1
+    ]
+   },
+   "poleCoudeG": [
+    0.1,
+    -1,
+    -0.5
+   ],
+   "priseG": "libre",
+   "priseD": "sol",
+   "effort": {
+    "abdos": 0.85,
+    "obliques": 0.85,
+    "epaules-avant": 0.6,
+    "triceps": 0.45
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "n",
+   "a": "d",
+   "duree": 0.8,
+   "nom": "touche",
+   "legende": "La main droite touche l'épaule gauche, le bassin reste immobile"
+  },
+  {
+   "de": "d",
+   "a": "d",
+   "duree": 0.25,
+   "nom": "touche",
+   "legende": "Une seconde sur un seul bras, ventre serré"
+  },
+  {
+   "de": "d",
+   "a": "n",
+   "duree": 0.8,
+   "nom": "retour",
+   "legende": "On repose la main doucement, sous l'épaule",
+   "intensite": 0.8
+  },
+  {
+   "de": "n",
+   "a": "g",
+   "duree": 0.8,
+   "nom": "touche",
+   "legende": "La main gauche touche l'épaule droite, sans tourner les hanches"
+  },
+  {
+   "de": "g",
+   "a": "g",
+   "duree": 0.25,
+   "nom": "touche",
+   "legende": "Une seconde sur un seul bras, ventre serré"
+  },
+  {
+   "de": "g",
+   "a": "n",
+   "duree": 0.8,
+   "nom": "retour",
+   "legende": "On repose la main doucement, sous l'épaule",
+   "intensite": 0.8
+  }
+ ]
+}
