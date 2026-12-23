@@ -1,0 +1,47 @@
+{
+  "id": "rowing-poitrine-appuyee",
+  "nom": "Rowing poitrine appuyée",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "dorsaux",
+    "haut-du-dos"
+  ],
+  "musclesSecondaires": [
+    "biceps",
+    "epaules-arriere"
+  ],
+  "materiel": [
+    "banc-inclinable",
+    "halteres"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Haltères plus légers, en gardant une pause en haut."
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "rowing-buste-penche"
+  },
+  "depart": "Dossier relevé à environ 40°. À plat ventre sur le dossier, jambes de chaque côté, orteils au sol. Haltères pendus sous les épaules.",
+  "execution": [
+    "Garde la poitrine collée au dossier : le bas du dos se repose.",
+    "Tire les coudes vers le haut et l'arrière, près du corps.",
+    "Serre les omoplates en haut.",
+    "Redescends lentement jusqu'aux bras tendus."
+  ],
+  "respiration": "Souffle en tirant, inspire en descendant.",
+  "erreurs": [
+    "Poitrine qui décolle",
+    "Coudes très écartés",
+    "Épaules qui montent vers les oreilles"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

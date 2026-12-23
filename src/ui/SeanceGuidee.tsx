@@ -1,12 +1,11 @@
-import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { exerciceParId } from '../data'
 import { etapes, nombreExercices, type Etape, type Position } from '../logic/deroule'
-import type { Seance } from '../logic/generateur'
+import { dureeSeance, type Seance } from '../logic/generateur'
 import { chargerPreferences, enregistrerPreferences } from '../storage/preferencesSeance'
 import { bip, debloquerSon, parler, taire } from './voix'
 import { lien } from './useRoute'
-
-const Animation3D = lazy(() => import('./Animation3D'))
+import Mouvement from './Mouvement'
 
 const SECTIONS = { echauffement: 'Échauffement', corps: 'Séance', retourAuCalme: 'Retour au calme' }
 
@@ -48,17 +47,8 @@ function useEcranAllume(actif: boolean) {
 
 function Visuel({ position }: { position: Position }) {
   const ex = exerciceParId.get(position.bloc.exerciceId)!
-  if (!ex.animation) {
-    return (
-      <div className="consignes-guidee">
-        <ol>{ex.execution.map((t, i) => <li key={i}>{t}</li>)}</ol>
-      </div>
-    )
-  }
   return (
-    <Suspense fallback={<div className="anim-absente">Chargement…</div>}>
-      <Animation3D key={ex.id} anim={ex.animation} principaux={ex.musclesPrincipaux} compact />
-    </Suspense>
+    <Mouvement key={ex.id} id={ex.id} mode="compact" />
   )
 }
 
@@ -226,7 +216,7 @@ export default function SeanceGuidee({ seance }: { seance: Seance | null }) {
       <section className="pret">
         <h1>Prêt ?</h1>
         <p className="gros">
-          {nombreExercices(seance)} exercices · environ {seance.parametres.duree} min
+          {nombreExercices(seance)} exercices · environ {Math.round(dureeSeance(seance) / 60)} min
         </p>
         {premier && <p>On commence par : <strong>{exerciceParId.get(premier.bloc.exerciceId)!.nom}</strong></p>}
         <label className="case-voix">

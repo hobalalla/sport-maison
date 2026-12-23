@@ -2,6 +2,26 @@
 
 Adresse : https://hobalalla.github.io/sport-maison/
 
+## Nouveautés à tester en premier
+**Mannequin et mouvements**
+- [ ] Ouvrir les fiches qui avaient un défaut : relevés de jambes, écarté au sol, rotation thoracique au sol, jumping jacks, step jacks, burpees, patineur, mountain climbers. Aucun bras ni jambe ne saute.
+- [ ] Le dos s'arrondit et se creuse sur chat-vache, crunch et superman.
+- [ ] Les haltères restent bien dans les mains.
+
+**Banc**
+- [ ] Cocher « Banc plat » : 15 exercices de plus. Cocher « Banc inclinable » : 20 de plus (il sert aussi de banc plat).
+- [ ] Relire les 20 fiches avec le coach (textes et mouvements « à valider »).
+
+**Courbatures**
+- [ ] Onglet « Séance », toucher « Des courbatures aujourd'hui ? ». Toucher une cuisse : orange (légère), encore : rouge (forte), encore : plus rien.
+- [ ] Bouton « Dos » pour l'arrière du corps. Le nombre d'exercices possibles change à chaque appui.
+- [ ] Générer : aucun exercice ne travaille ces muscles, même après « ⇄ » (remplacer).
+
+**Aperçus et rapidité**
+- [ ] Dans la séance générée, chaque exercice a son image. La toucher ouvre le mouvement animé, sans quitter la séance.
+- [ ] Attendre 3 secondes au démarrage, puis ouvrir plusieurs fiches : la 3D arrive presque tout de suite.
+- [ ] Revenir d'une fiche à la liste : on retrouve le même endroit.
+
 ## Étape 2 : catalogue et filtres
 - [ ] Le catalogue affiche 49 exercices (haltères et tapis cochés).
 - [ ] Décocher « Haltères » : plus aucun exercice qui *exige* des haltères. Ceux qui se font « aucun ou haltères » (fentes, mollets, shadow boxing) restent, car ils se font sans charge.
@@ -23,10 +43,7 @@ Squat goblet, pompes sur genoux, développé au sol haltères, rowing buste penc
 - [ ] Les muscles passent du gris au rouge au bon moment, les barres suivent, la légende change avec la phase.
 - [ ] Avis du coach sur chaque mouvement (posture, amplitude, muscles colorés).
 
-## Étape 5 : animations des 44 autres exercices
-Toutes les fiches ont maintenant une animation. Certaines sont simplifiées
-(cardio, burpees, chat-vache, pigeon, rotation au sol) : le mannequin n'a qu'un
-seul bloc pour le dos, donc il ne peut pas « arrondir » la colonne.
+## Étape 5 : animations des autres exercices
 - [ ] Ouvrir chaque fiche : l'animation démarre, rien ne traverse le sol de façon gênante.
 - [ ] Le mouvement est reconnaissable et la légende correspond à ce qu'on voit.
 - [ ] Les bons muscles se colorent (dont « milieu des épaules » sur les élévations latérales).

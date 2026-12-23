@@ -1,0 +1,230 @@
+{
+ "banc": {
+  "x": 0.5,
+  "z": -0.225,
+  "angle": 90
+ },
+ "poses": {
+  "bas": {
+   "mainD": {
+    "tronc": [
+     0.02,
+     -0.55,
+     0.24
+    ]
+   },
+   "poleCoude": [
+    -0.5,
+    0,
+    1
+   ],
+   "bassin": [
+    0.08,
+    0.9,
+    0
+   ],
+   "tronc": {
+    "incl": 12
+   },
+   "piedD": [
+    0.47,
+    0.52,
+    0.1
+   ],
+   "poleGenou": [
+    1,
+    0.3,
+    0.1
+   ],
+   "piedG": [
+    0,
+    0.08,
+    -0.1
+   ],
+   "poleGenouG": [
+    1,
+    0,
+    -0.1
+   ],
+   "orteils": [
+    1,
+    -0.1,
+    0.1
+   ],
+   "orteilsG": [
+    1,
+    -0.1,
+    -0.1
+   ],
+   "effort": {
+    "quadriceps": 0.7,
+    "fessiers": 0.6,
+    "ischios": 0.4,
+    "mollets": 0.3
+   }
+  },
+  "milieu": {
+   "mainD": {
+    "tronc": [
+     0.02,
+     -0.55,
+     0.24
+    ]
+   },
+   "poleCoude": [
+    -0.5,
+    0,
+    1
+   ],
+   "bassin": [
+    0.33,
+    1.16,
+    0.03
+   ],
+   "tronc": {
+    "incl": 16
+   },
+   "piedD": [
+    0.47,
+    0.52,
+    0.1
+   ],
+   "poleGenou": [
+    1,
+    0.3,
+    0.1
+   ],
+   "piedG": [
+    0.02,
+    0.56,
+    -0.12
+   ],
+   "poleGenouG": [
+    1,
+    0.2,
+    -0.1
+   ],
+   "orteils": [
+    1,
+    -0.1,
+    0.1
+   ],
+   "orteilsG": [
+    1,
+    -0.5,
+    -0.1
+   ],
+   "effort": {
+    "quadriceps": 1,
+    "fessiers": 0.95,
+    "ischios": 0.6,
+    "mollets": 0.5
+   }
+  },
+  "haut": {
+   "mainD": {
+    "tronc": [
+     0.02,
+     -0.55,
+     0.24
+    ]
+   },
+   "poleCoude": [
+    -0.5,
+    0,
+    1
+   ],
+   "bassin": [
+    0.46,
+    1.39,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "piedD": [
+    0.47,
+    0.52,
+    0.1
+   ],
+   "poleGenou": [
+    1,
+    0.3,
+    0.1
+   ],
+   "piedG": [
+    0.47,
+    0.52,
+    -0.1
+   ],
+   "poleGenouG": [
+    1,
+    0,
+    -0.1
+   ],
+   "orteils": [
+    1,
+    -0.1,
+    0.1
+   ],
+   "orteilsG": [
+    1,
+    -0.1,
+    -0.1
+   ],
+   "effort": {
+    "quadriceps": 0.3,
+    "fessiers": 0.4,
+    "ischios": 0.2,
+    "mollets": 0.2
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "bas",
+   "a": "milieu",
+   "duree": 0.7,
+   "nom": "montée",
+   "legende": "On pousse dans le talon du pied posé sur le banc"
+  },
+  {
+   "de": "milieu",
+   "a": "haut",
+   "duree": 0.6,
+   "nom": "montée",
+   "legende": "On tend la jambe pour monter"
+  },
+  {
+   "de": "haut",
+   "a": "haut",
+   "duree": 0.4,
+   "nom": "haut",
+   "legende": "Debout sur le banc, bien stable"
+  },
+  {
+   "de": "haut",
+   "a": "milieu",
+   "duree": 0.8,
+   "nom": "descente",
+   "legende": "On redescend lentement",
+   "intensite": 0.7
+  },
+  {
+   "de": "milieu",
+   "a": "bas",
+   "duree": 0.9,
+   "nom": "descente",
+   "legende": "Le même pied reste sur le banc",
+   "intensite": 0.7
+  },
+  {
+   "de": "bas",
+   "a": "bas",
+   "duree": 0.3,
+   "nom": "bas",
+   "legende": "On reprend appui au sol",
+   "intensite": 0.6
+  }
+ ]
+}

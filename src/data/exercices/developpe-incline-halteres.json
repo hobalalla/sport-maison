@@ -1,0 +1,46 @@
+{
+  "id": "developpe-incline-halteres",
+  "nom": "Développé incliné haltères",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "pectoraux",
+    "epaules-avant"
+  ],
+  "musclesSecondaires": [
+    "triceps"
+  ],
+  "materiel": [
+    "banc-inclinable",
+    "halteres"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Haltères plus légers, ou dossier un peu moins relevé."
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Descente en 4 secondes, avec une pause de 1 seconde en bas."
+  },
+  "depart": "Dossier relevé à environ 40°. Dos et tête contre le dossier, pieds à plat. Haltères bras tendus au-dessus du haut de la poitrine.",
+  "execution": [
+    "Serre les omoplates contre le dossier.",
+    "Descends les haltères de chaque côté du haut de la poitrine.",
+    "Garde les avant-bras verticaux.",
+    "Pousse vers le haut jusqu'aux bras tendus."
+  ],
+  "respiration": "Inspire en descendant, souffle en poussant.",
+  "erreurs": [
+    "Dossier trop relevé : le travail passe dans les épaules",
+    "Bas du dos très creusé",
+    "Haltères qui partent vers l'avant"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 75
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

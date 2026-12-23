@@ -4,6 +4,7 @@ import { CATEGORIES, NIVEAUX, ZONES, type Zone } from '../data/types'
 import { FILTRES_VIDES, filtrer, type Filtres } from '../logic/filtres'
 import { chargerReglages, enregistrerReglages } from '../storage/reglages'
 import { lien } from './useRoute'
+import Vignette from './Vignette'
 import { materielTexte, nomMuscle } from './textes'
 
 function Puces<T extends string>(props: {
@@ -62,7 +63,7 @@ export default function Catalogue() {
             )
           })}
         </div>
-        <p className="aide">Mur et chaise sont toujours comptés comme disponibles. Banc, kettlebell et élastiques arrivent bientôt.</p>
+        <p className="aide">Mur et chaise sont toujours comptés comme disponibles. Un banc inclinable sert aussi de banc plat.</p>
       </div>
 
       <input
@@ -109,11 +110,12 @@ export default function Catalogue() {
         {liste.map((ex) => (
           <li key={ex.id}>
             <a className="carte" href={lien.exercice(ex.id)}>
+              <Vignette id={ex.id} />
               <h2>{ex.nom}</h2>
               <div className="etiquettes">
                 <span className={`etiquette cat-${ex.categorie.replace(/\s/g, '').toLowerCase()}`}>{ex.categorie}</span>
                 <span className="etiquette">{ex.niveau}</span>
-                {ex.adapte && <span className="etiquette adapte">Adapté</span>}
+                {ex.adapte && <span className="etiquette adapte">Sans banc</span>}
               </div>
               <p className="muscles">{ex.musclesPrincipaux.map(nomMuscle).join(', ')}</p>
               <p className="materiel">{materielTexte(ex.materiel, ex.materielOptionnel)}</p>

@@ -1,0 +1,225 @@
+{
+ "tapis": true,
+ "poses": {
+  "n": {
+   "bassin": [
+    0,
+    0.5,
+    0
+   ],
+   "tronc": {
+    "incl": 80
+   },
+   "poleGenou": [
+    1,
+    -1,
+    0
+   ],
+   "orteils": [
+    -1,
+    -0.1,
+    0
+   ],
+   "mainD": [
+    0.47,
+    0.03,
+    0.19
+   ],
+   "piedD": [
+    -0.42,
+    0.07,
+    0.1
+   ],
+   "poleCoude": [
+    -1,
+    0,
+    0.3
+   ],
+   "effort": {
+    "lombaires": 0.3,
+    "abdos": 0.4,
+    "fessiers": 0.2
+   }
+  },
+  "a": {
+   "bassin": [
+    0,
+    0.5,
+    0
+   ],
+   "tronc": {
+    "incl": 80
+   },
+   "poleGenou": [
+    1,
+    -1,
+    0
+   ],
+   "orteils": [
+    -1,
+    -0.1,
+    0
+   ],
+   "mainD": [
+    1,
+    0.62,
+    0.19
+   ],
+   "mainG": [
+    0.47,
+    0.03,
+    -0.19
+   ],
+   "piedD": [
+    -0.42,
+    0.07,
+    0.1
+   ],
+   "piedG": [
+    -0.85,
+    0.52,
+    -0.1
+   ],
+   "poleGenouG": [
+    0,
+    -1,
+    0
+   ],
+   "orteilsG": [
+    -1,
+    -0.3,
+    0
+   ],
+   "poleCoude": [
+    0,
+    -1,
+    0
+   ],
+   "poleCoudeG": [
+    -1,
+    0,
+    -0.3
+   ],
+   "effort": {
+    "lombaires": 0.85,
+    "abdos": 0.75,
+    "fessiers": 0.8,
+    "epaules-avant": 0.4,
+    "haut-du-dos": 0.4
+   }
+  },
+  "b": {
+   "bassin": [
+    0,
+    0.5,
+    0
+   ],
+   "tronc": {
+    "incl": 80
+   },
+   "poleGenou": [
+    0,
+    -1,
+    0
+   ],
+   "orteils": [
+    -1,
+    -0.3,
+    0
+   ],
+   "mainG": [
+    1,
+    0.62,
+    -0.19
+   ],
+   "mainD": [
+    0.47,
+    0.03,
+    0.19
+   ],
+   "piedG": [
+    -0.42,
+    0.07,
+    -0.1
+   ],
+   "piedD": [
+    -0.85,
+    0.52,
+    0.1
+   ],
+   "poleGenouG": [
+    1,
+    -1,
+    0
+   ],
+   "orteilsG": [
+    -1,
+    -0.1,
+    0
+   ],
+   "poleCoudeG": [
+    0,
+    -1,
+    0
+   ],
+   "poleCoude": [
+    -1,
+    0,
+    0.3
+   ],
+   "effort": {
+    "lombaires": 0.85,
+    "abdos": 0.75,
+    "fessiers": 0.8,
+    "epaules-avant": 0.4,
+    "haut-du-dos": 0.4
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "n",
+   "a": "a",
+   "duree": 1.4,
+   "nom": "extension",
+   "legende": "Un bras devant, la jambe opposée derrière, bassin bien horizontal"
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 1,
+   "nom": "tenue",
+   "legende": "On tient 2 secondes, comme avec un verre d'eau posé sur le dos"
+  },
+  {
+   "de": "a",
+   "a": "n",
+   "duree": 1,
+   "nom": "retour",
+   "legende": "Retour à quatre pattes",
+   "intensite": 0.6
+  },
+  {
+   "de": "n",
+   "a": "b",
+   "duree": 1.4,
+   "nom": "extension",
+   "legende": "Autre côté, sans tourner le bassin"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 1,
+   "nom": "tenue",
+   "legende": "On tient, le dos ne se cambre pas"
+  },
+  {
+   "de": "b",
+   "a": "n",
+   "duree": 1,
+   "nom": "retour",
+   "legende": "Retour à quatre pattes",
+   "intensite": 0.6
+  }
+ ]
+}

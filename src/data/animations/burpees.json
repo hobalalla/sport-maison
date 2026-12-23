@@ -1,0 +1,273 @@
+{
+ "tapis": true,
+ "poses": {
+  "debout": {
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "mainD": {
+    "tronc": [
+     0.02,
+     -0.55,
+     0.22
+    ]
+   },
+   "poleCoude": [
+    -0.5,
+    0,
+    1
+   ],
+   "effort": {
+    "quadriceps": 0.1,
+    "abdos": 0.1
+   }
+  },
+  "accroupi": {
+   "bassin": [
+    -0.15,
+    0.33,
+    0
+   ],
+   "tronc": {
+    "incl": 62
+   },
+   "tete": -10,
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "poleGenou": [
+    1,
+    0.2,
+    0.45
+   ],
+   "orteils": [
+    1,
+    -0.1,
+    0.1
+   ],
+   "mainD": [
+    0.45,
+    0.03,
+    0.22
+   ],
+   "poleCoude": [
+    -0.5,
+    1,
+    0.8
+   ],
+   "effort": {
+    "quadriceps": 0.8,
+    "fessiers": 0.6,
+    "epaules-avant": 0.3
+   }
+  },
+  "planche": {
+   "bassin": [
+    -0.02400000000000002,
+    0.435,
+    0
+   ],
+   "tronc": {
+    "incl": 72
+   },
+   "piedD": [
+    -0.87,
+    0.16,
+    0.1
+   ],
+   "poleGenou": [
+    0,
+    -1,
+    0
+   ],
+   "orteils": [
+    0.3,
+    -1,
+    0
+   ],
+   "mainD": [
+    0.45000000000000007,
+    0.03,
+    0.22
+   ],
+   "poleCoude": [
+    -0.5,
+    1,
+    0.8
+   ],
+   "effort": {
+    "pectoraux": 0.7,
+    "triceps": 0.6,
+    "abdos": 0.8,
+    "epaules-avant": 0.6,
+    "quadriceps": 0.3
+   }
+  },
+  "saut": {
+   "bassin": [
+    0,
+    1.12,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "piedD": [
+    0.02,
+    0.24,
+    0.15
+   ],
+   "mainD": {
+    "tronc": [
+     0.05,
+     0.57,
+     0.24
+    ]
+   },
+   "poleCoude": [
+    0,
+    0,
+    1
+   ],
+   "orteils": [
+    0.4,
+    -1,
+    0.1
+   ],
+   "effort": {
+    "mollets": 0.9,
+    "quadriceps": 0.7,
+    "fessiers": 0.6,
+    "epaules-avant": 0.3
+   }
+  },
+  "lance": {
+   "bassin": [
+    -0.1,
+    0.62,
+    0
+   ],
+   "tronc": {
+    "incl": 100
+   },
+   "tete": -30,
+   "mainD": [
+    0.45,
+    0.03,
+    0.22
+   ],
+   "poleCoude": [
+    -0.5,
+    1,
+    0.8
+   ],
+   "piedD": [
+    -0.4,
+    0.2,
+    0.12
+   ],
+   "poleGenou": [
+    1,
+    -0.4,
+    0.1
+   ],
+   "orteils": [
+    0.6,
+    -1,
+    0
+   ],
+   "effort": {
+    "quadriceps": 0.6,
+    "abdos": 0.7,
+    "epaules-avant": 0.5,
+    "pectoraux": 0.4,
+    "triceps": 0.4,
+    "fessiers": 0.4
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "debout",
+   "a": "accroupi",
+   "duree": 0.7,
+   "nom": "accroupi",
+   "legende": "Accroupi, mains à plat devant les pieds"
+  },
+  {
+   "de": "accroupi",
+   "a": "lance",
+   "duree": 0.25,
+   "nom": "planche",
+   "legende": "On lance les pieds en arrière : planche"
+  },
+  {
+   "de": "lance",
+   "a": "planche",
+   "duree": 0.25,
+   "nom": "planche",
+   "legende": "On lance les pieds en arrière : planche"
+  },
+  {
+   "de": "planche",
+   "a": "planche",
+   "duree": 0.3,
+   "nom": "planche",
+   "legende": "Corps gainé, le bassin ne tombe pas"
+  },
+  {
+   "de": "planche",
+   "a": "lance",
+   "duree": 0.25,
+   "nom": "retour",
+   "legende": "On ramène les pieds près des mains"
+  },
+  {
+   "de": "lance",
+   "a": "accroupi",
+   "duree": 0.25,
+   "nom": "retour",
+   "legende": "On ramène les pieds près des mains"
+  },
+  {
+   "de": "accroupi",
+   "a": "debout",
+   "duree": 0.6,
+   "nom": "relevé",
+   "legende": "On se relève…"
+  },
+  {
+   "de": "debout",
+   "a": "saut",
+   "duree": 0.465,
+   "nom": "saut",
+   "legende": "… et on saute, bras en l'air"
+  },
+  {
+   "de": "saut",
+   "a": "debout",
+   "duree": 0.465,
+   "nom": "réception",
+   "legende": "Réception souple, genoux légèrement fléchis"
+  },
+  {
+   "de": "debout",
+   "a": "debout",
+   "duree": 0.3,
+   "nom": "debout",
+   "legende": "On enchaîne"
+  }
+ ]
+}

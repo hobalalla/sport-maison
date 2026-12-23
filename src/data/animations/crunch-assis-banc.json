@@ -1,0 +1,125 @@
+{
+ "banc": {
+  "x": -0.25
+ },
+ "poses": {
+  "long": {
+   "mainD": [
+    -0.17,
+    0.47,
+    0.17
+   ],
+   "poleCoude": [
+    -1,
+    0.1,
+    0.4
+   ],
+   "priseD": "sol",
+   "bassin": [
+    0,
+    0.565,
+    0
+   ],
+   "tronc": {
+    "incl": -38
+   },
+   "dos": 8,
+   "tete": 18,
+   "piedD": [
+    0.8,
+    0.42,
+    0.07
+   ],
+   "poleGenou": [
+    0,
+    1,
+    0.05
+   ],
+   "orteils": [
+    1,
+    0.5,
+    0
+   ],
+   "effort": {
+    "abdos": 0.85,
+    "flechisseurs-hanche": 0.7,
+    "quadriceps": 0.5
+   }
+  },
+  "court": {
+   "mainD": [
+    -0.17,
+    0.47,
+    0.17
+   ],
+   "poleCoude": [
+    -1,
+    0.1,
+    0.4
+   ],
+   "priseD": "sol",
+   "bassin": [
+    0,
+    0.565,
+    0
+   ],
+   "tronc": {
+    "incl": -22
+   },
+   "dos": 34,
+   "tete": 14,
+   "piedD": [
+    0.43,
+    0.62,
+    0.07
+   ],
+   "poleGenou": [
+    0,
+    1,
+    0.05
+   ],
+   "orteils": [
+    1,
+    -0.2,
+    0
+   ],
+   "effort": {
+    "abdos": 1,
+    "flechisseurs-hanche": 0.9,
+    "quadriceps": 0.4
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "long",
+   "a": "court",
+   "duree": 1.0,
+   "nom": "montée",
+   "legende": "On ramène les genoux vers la poitrine"
+  },
+  {
+   "de": "court",
+   "a": "court",
+   "duree": 0.4,
+   "nom": "haut",
+   "legende": "On enroule le bas du dos, ventre serré"
+  },
+  {
+   "de": "court",
+   "a": "long",
+   "duree": 1.7,
+   "nom": "descente",
+   "legende": "On allonge les jambes lentement",
+   "intensite": 0.7
+  },
+  {
+   "de": "long",
+   "a": "long",
+   "duree": 0.3,
+   "nom": "bas",
+   "legende": "Jambes allongées, pieds décollés",
+   "intensite": 0.6
+  }
+ ]
+}

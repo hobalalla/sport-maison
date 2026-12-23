@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useLayoutEffect, useState } from 'react'
 
 // Navigation par l'adresse (#/exercice/squat-goblet) : marche sur GitHub Pages et avec le bouton retour.
 export type Route =
@@ -16,16 +16,24 @@ function lire(): Route {
   return { page: 'catalogue' }
 }
 
+// en revenant sur une liste, on la retrouve au même endroit
+const positions = new Map<string, number>()
+
 export function useRoute(): Route {
   const [route, setRoute] = useState(lire)
   useEffect(() => {
-    const maj = () => {
-      setRoute(lire())
-      window.scrollTo(0, 0)
-    }
+    if ('scrollRestoration' in history) history.scrollRestoration = 'manual'
+    const maj = () => setRoute(lire())
     window.addEventListener('hashchange', maj)
     return () => window.removeEventListener('hashchange', maj)
   }, [])
+  useLayoutEffect(() => {
+    const { page } = route
+    window.scrollTo(0, (page === 'catalogue' || page === 'seance') ? (positions.get(page) ?? 0) : 0)
+    const noter = () => positions.set(page, window.scrollY)
+    window.addEventListener('scroll', noter, { passive: true })
+    return () => window.removeEventListener('scroll', noter)
+  }, [route])
   return route
 }
 

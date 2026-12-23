@@ -1,0 +1,123 @@
+{
+ "halteres": "mains",
+ "prise": "haut",
+ "banc": {
+  "x": 0,
+  "angle": 180,
+  "dossier": 40
+ },
+ "poses": {
+  "bas": {
+   "bassin": [
+    0.02,
+    0.594,
+    0
+   ],
+   "tronc": {
+    "incl": 50
+   },
+   "tete": -15,
+   "piedD": [
+    -0.55,
+    0.13,
+    0.33
+   ],
+   "poleGenou": [
+    0.6,
+    -0.3,
+    1
+   ],
+   "orteils": [
+    0.55,
+    -0.8,
+    0.15
+   ],
+   "mainD": [
+    0.43,
+    0.36,
+    0.23
+   ],
+   "poleCoude": [
+    -0.3,
+    0.2,
+    1
+   ],
+   "effort": {
+    "epaules-arriere": 0.45,
+    "haut-du-dos": 0.4
+   }
+  },
+  "haut": {
+   "bassin": [
+    0.02,
+    0.594,
+    0
+   ],
+   "tronc": {
+    "incl": 50
+   },
+   "tete": -15,
+   "piedD": [
+    -0.55,
+    0.13,
+    0.33
+   ],
+   "poleGenou": [
+    0.6,
+    -0.3,
+    1
+   ],
+   "orteils": [
+    0.55,
+    -0.8,
+    0.15
+   ],
+   "mainD": [
+    0.37,
+    0.93,
+    0.74
+   ],
+   "poleCoude": [
+    -0.4,
+    1,
+    0
+   ],
+   "effort": {
+    "epaules-arriere": 1,
+    "haut-du-dos": 0.9
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "bas",
+   "a": "haut",
+   "duree": 1.2,
+   "nom": "montée",
+   "legende": "On ouvre les bras sur les côtés"
+  },
+  {
+   "de": "haut",
+   "a": "haut",
+   "duree": 0.4,
+   "nom": "haut",
+   "legende": "On serre les omoplates"
+  },
+  {
+   "de": "haut",
+   "a": "bas",
+   "duree": 2.0,
+   "nom": "descente",
+   "legende": "On redescend lentement",
+   "intensite": 0.7
+  },
+  {
+   "de": "bas",
+   "a": "bas",
+   "duree": 0.4,
+   "nom": "bas",
+   "legende": "Bras pendus, poitrine contre le dossier",
+   "intensite": 0.6
+  }
+ ]
+}

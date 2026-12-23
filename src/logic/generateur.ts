@@ -1,5 +1,6 @@
 import type { Exercice, Materiel, Muscle, Niveau } from '../data/types'
 import { NIVEAUX } from '../data/types'
+import { epargne, type Courbatures } from './courbatures'
 import { estFaisable } from './filtres'
 
 export const DUREES = [10, 20, 30, 45] as const
@@ -12,6 +13,8 @@ export interface Parametres {
   zone: (typeof ZONES_SEANCE)[number]
   niveau: Niveau
   monMateriel: string[]
+  /** muscles à laisser tranquilles aujourd'hui */
+  courbatures?: Courbatures
 }
 
 export type Section = 'echauffement' | 'corps' | 'retourAuCalme'
@@ -41,6 +44,8 @@ export interface Catalogue {
 
 /** Tempo moyen d'une répétition, en secondes. */
 export const TEMPO_REP = 3
+/** On n'ajoute pas de série au-delà. */
+const SERIES_MAX = 5
 /** Pause entre deux exercices différents (au moins), en secondes. */
 export const TRANSITION = 20
 /** Pause entre deux exercices d'échauffement ou de retour au calme. */
@@ -180,12 +185,16 @@ function admissible(ex: Exercice, c: Contexte): boolean {
   return true
 }
 
+/** Matériel disponible, niveau suffisant, muscles courbaturés épargnés : vrai pour toutes les parties de la séance. */
+export function possible(e: Exercice, p: Pick<Parametres, 'monMateriel' | 'niveau' | 'courbatures'>, cat: Catalogue): boolean {
+  return estFaisable(e, p.monMateriel, cat.materiels) && rangNiveau(e.niveau) <= rangNiveau(p.niveau) && epargne(e, p.courbatures)
+}
+
 export function candidatsCorps(p: Parametres, cat: Catalogue): Exercice[] {
   const categories = new Set(MOTIFS[p.envie])
   return cat.exercices.filter(
     (e) =>
-      estFaisable(e, p.monMateriel, cat.materiels) &&
-      rangNiveau(e.niveau) <= rangNiveau(p.niveau) &&
+      possible(e, p, cat) &&
       categories.has(categorieSlot(e.categorie)) &&
       correspondZone(e, p.zone, cat.muscles),
   )
@@ -273,7 +282,7 @@ function remplirDoux(
 
 export function generer(p: Parametres, cat: Catalogue, graine = Date.now()): Seance {
   const rnd = aleatoire(graine)
-  const faisable = (e: Exercice) => estFaisable(e, p.monMateriel, cat.materiels) && rangNiveau(e.niveau) <= rangNiveau(p.niveau)
+  const faisable = (e: Exercice) => possible(e, p, cat)
   const parId = new Map(cat.exercices.map((e) => [e.id, e]))
 
   const echauffement = remplirDoux(
@@ -283,7 +292,7 @@ export function generer(p: Parametres, cat: Catalogue, graine = Date.now()): Sea
     p,
     rnd,
   )
-  // l'étirement des ischios est toujours dans le retour au calme
+  // l'étirement des ischios est toujours dans le retour au calme (sauf courbatures aux ischios)
   const ischios = parId.get('etirement-ischios-debout')
   const retourAuCalme = remplirDoux(
     cat.exercices.filter((e) => faisable(e) && pourRetour(e) && e.id !== 'etirement-ischios-debout'),
@@ -291,7 +300,7 @@ export function generer(p: Parametres, cat: Catalogue, graine = Date.now()): Sea
     'retourAuCalme',
     p,
     rnd,
-    ischios ? [ischios] : [],
+    ischios && faisable(ischios) ? [ischios] : [],
   )
 
   const budget =
@@ -325,7 +334,9 @@ export function generer(p: Parametres, cat: Catalogue, graine = Date.now()): Sea
       choisir([secours.filter((x) => !tropLongs.has(x.id))], ctx, p, rnd, pris)
     if (!trouve) break
     // en muscu, mieux vaut une série de plus que deux exercices qui sollicitent les mêmes muscles
-    if (!trouve.stricte && corps.length >= 1 && (p.envie === 'Muscu' || p.envie === 'Mixte')) break
+    // (tant que des séries en plus suffisent à remplir le temps)
+    const enPlus = corps.reduce((t, b) => t + Math.max(0, SERIES_MAX - b.series) * (dureeEffort(b) + b.repos), 0)
+    if (!trouve.stricte && enPlus >= budget - total - 60 && (p.envie === 'Muscu' || p.envie === 'Mixte')) break
     const e = trouve.e
     const b = ajusterDosage(e, p.niveau, 'corps')
     const reste = budget - total
@@ -345,7 +356,7 @@ export function generer(p: Parametres, cat: Catalogue, graine = Date.now()): Sea
   for (let tour = 0; manque > 60 && tour < 30; tour++) {
     if (corps.length > 0) {
       const b = corps[tour % corps.length]
-      if (b.series >= 5) continue
+      if (b.series >= SERIES_MAX) continue
       b.series++
       manque -= dureeEffort(b) + b.repos
     } else {
@@ -379,7 +390,7 @@ export function remplacer(s: Seance, section: Section, index: number, cat: Catal
   const position = (section === 'echauffement' ? 0 : section === 'corps' ? s.echauffement.length : s.echauffement.length + s.corps.length) + index
   const precedent = sequence[position - 1]
   const suivant = sequence[position + 1]
-  const faisable = (e: Exercice) => estFaisable(e, p.monMateriel, cat.materiels) && rangNiveau(e.niveau) <= rangNiveau(p.niveau)
+  const faisable = (e: Exercice) => possible(e, p, cat)
   const pool =
     section === 'echauffement'
       ? cat.exercices.filter((e) => faisable(e) && pourEchauffement(e))

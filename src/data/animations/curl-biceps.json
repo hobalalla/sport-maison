@@ -1,0 +1,103 @@
+{
+ "halteres": "mains",
+ "prise": "supination",
+ "poses": {
+  "bas": {
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "coudeD": {
+    "tronc": [
+     0,
+     -0.32,
+     0.21
+    ]
+   },
+   "mainD": {
+    "tronc": [
+     0.03,
+     -0.59,
+     0.22
+    ]
+   },
+   "effort": {
+    "biceps": 0.15,
+    "avant-bras": 0.3
+   }
+  },
+  "haut": {
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "coudeD": {
+    "tronc": [
+     0,
+     -0.32,
+     0.21
+    ]
+   },
+   "mainD": {
+    "tronc": [
+     0.17,
+     -0.11,
+     0.21
+    ]
+   },
+   "effort": {
+    "biceps": 1,
+    "avant-bras": 0.6
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "bas",
+   "a": "haut",
+   "duree": 1.2,
+   "nom": "montée",
+   "legende": "Les coudes restent collés au corps, les haltères montent vers les épaules"
+  },
+  {
+   "de": "haut",
+   "a": "haut",
+   "duree": 0.4,
+   "nom": "haut",
+   "legende": "En haut : biceps serrés"
+  },
+  {
+   "de": "haut",
+   "a": "bas",
+   "duree": 2,
+   "nom": "descente",
+   "legende": "Descente lente jusqu'aux bras presque tendus",
+   "intensite": 0.6
+  },
+  {
+   "de": "bas",
+   "a": "bas",
+   "duree": 0.3,
+   "nom": "bas",
+   "legende": "En bas : on repart sans balancer le buste"
+  }
+ ]
+}

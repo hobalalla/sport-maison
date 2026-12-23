@@ -1,0 +1,46 @@
+{
+  "id": "pull-over-haltere",
+  "nom": "Pull-over haltère",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "dorsaux",
+    "pectoraux"
+  ],
+  "musclesSecondaires": [
+    "triceps"
+  ],
+  "materiel": [
+    "banc",
+    "halteres"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Haltère léger et amplitude réduite : arrête dès que les bras arrivent à hauteur de la tête."
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Descente en 4 secondes et pause de 2 secondes bras en arrière."
+  },
+  "depart": "Allongé sur le banc, pieds au sol. Tiens un seul haltère à deux mains au-dessus de la poitrine, paumes sous le disque du haut, bras presque tendus.",
+  "execution": [
+    "Garde les coudes presque tendus, toujours avec le même angle.",
+    "Descends l'haltère derrière la tête en arc de cercle.",
+    "Arrête quand les bras sont dans l'alignement du corps, ou avant si le dos se creuse.",
+    "Ramène l'haltère au-dessus de la poitrine."
+  ],
+  "respiration": "Inspire en descendant, souffle en remontant.",
+  "erreurs": [
+    "Bas du dos qui se creuse",
+    "Coudes qui se plient beaucoup",
+    "Haltère mal tenu : vérifie que le disque est bien serré"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "oiseau-incline-banc",
+  "nom": "Oiseau sur banc incliné",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "epaules-arriere",
+    "haut-du-dos"
+  ],
+  "musclesSecondaires": [],
+  "materiel": [
+    "banc-inclinable",
+    "halteres"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Même geste sans haltère, avec une pause de 2 secondes en haut."
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "oiseau"
+  },
+  "depart": "Dossier relevé à environ 40°. À plat ventre sur le dossier, jambes de chaque côté, orteils au sol. Haltères pendus sous les épaules, paumes face à face.",
+  "execution": [
+    "Garde la poitrine collée au dossier.",
+    "Ouvre les bras sur les côtés, coudes à peine pliés.",
+    "Serre les omoplates quand les bras arrivent à hauteur du dos.",
+    "Redescends lentement."
+  ],
+  "respiration": "Souffle en ouvrant, inspire en descendant.",
+  "erreurs": [
+    "Poitrine qui décolle",
+    "Élan pour lancer les haltères",
+    "Épaules qui montent vers les oreilles"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 12,
+    "repos": 45
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

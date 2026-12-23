@@ -1,0 +1,48 @@
+{
+  "id": "rowing-un-bras-banc",
+  "nom": "Rowing un bras sur banc",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "dorsaux",
+    "biceps"
+  ],
+  "musclesSecondaires": [
+    "haut-du-dos",
+    "epaules-arriere"
+  ],
+  "materiel": [
+    "banc",
+    "halteres"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Haltère plus léger, avec une pause de 1 seconde en haut."
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Descente en 4 secondes avec un haltère plus lourd."
+  },
+  "depart": "Un genou et une main sur le banc, l'autre pied au sol. Dos plat, haltère bras tendu sous l'épaule.",
+  "execution": [
+    "Garde le dos plat et les épaules parallèles au sol.",
+    "Tire le coude vers le haut, près du corps.",
+    "Amène l'haltère vers la hanche et serre l'omoplate.",
+    "Redescends lentement jusqu'au bras tendu."
+  ],
+  "respiration": "Souffle en tirant, inspire en descendant.",
+  "erreurs": [
+    "Buste qui tourne pour s'aider",
+    "Dos qui s'arrondit",
+    "Tirer vers l'épaule au lieu de la hanche"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 60,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

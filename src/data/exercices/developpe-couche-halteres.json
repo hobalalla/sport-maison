@@ -1,0 +1,47 @@
+{
+  "id": "developpe-couche-halteres",
+  "nom": "Développé couché haltères",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "pectoraux",
+    "triceps"
+  ],
+  "musclesSecondaires": [
+    "epaules-avant"
+  ],
+  "materiel": [
+    "banc",
+    "halteres"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "developpe-sol-halteres"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Descente en 4 secondes, ou un bras à la fois."
+  },
+  "depart": "Allongé sur le banc, pieds à plat au sol. Un haltère dans chaque main, bras tendus au-dessus de la poitrine, paumes vers les pieds.",
+  "execution": [
+    "Serre les omoplates et garde-les collées au banc.",
+    "Descends les haltères sur les côtés de la poitrine, coudes à environ 45° du corps.",
+    "Arrête quand les coudes passent juste sous le niveau du banc.",
+    "Pousse vers le haut jusqu'aux bras tendus, sans cogner les haltères."
+  ],
+  "respiration": "Inspire en descendant, souffle en poussant.",
+  "erreurs": [
+    "Coudes écartés à angle droit du corps",
+    "Fesses qui décollent du banc",
+    "Descente trop rapide",
+    "Poignets cassés vers l'arrière"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 75
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

@@ -1,34 +1,30 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { demarrerScene, estAllongeSurLeDos, type Lecture, type Vue } from '../engine3d/scene'
-import { couleurEffort } from '../engine3d/mannequin'
-import type { Animation } from '../engine3d/types'
+import { animations } from '../data/animations'
+import { exerciceParId } from '../data'
+import { couleurEffort } from '../engine3d/couleurs'
+import { estAllongeSurLeDos, obtenirMoteur, webglDisponible, type Moteur, type Vue } from '../engine3d/moteur'
+import type { ModeAnimation } from './Mouvement'
 import { nomMuscle } from './textes'
 
-function webglDisponible(): boolean {
-  try {
-    const c = document.createElement('canvas')
-    return !!(c.getContext('webgl2') || c.getContext('webgl'))
-  } catch {
-    return false
-  }
+/** Démarre le moteur et la carte graphique avant qu'on en ait besoin. */
+export async function prechauffer() {
+  if (!webglDisponible()) return
+  const m = await obtenirMoteur()
+  // un exercice avec tapis et haltères : toutes les matières sont préparées
+  m.prechauffer(animations.get('developpe-sol-halteres')!)
 }
 
-export default function Animation3D({
-  anim,
-  principaux,
-  compact = false,
-}: {
-  anim: Animation
-  principaux: string[]
-  /** séance guidée : seulement le mannequin et la légende */
-  compact?: boolean
-}) {
+/** complet : fiche exercice ; compact : séance guidée ; apercu3d : fenêtre d'aperçu */
+export default function Animation3D({ id, mode = 'complet' }: { id: string; mode?: ModeAnimation }) {
+  const anim = animations.get(id)!
+  const principaux = exerciceParId.get(id)!.musclesPrincipaux
   const scene = useRef<HTMLDivElement>(null)
-  const lecture = useRef<Lecture | null>(null)
+  const moteur = useRef<Moteur | null>(null)
   const legende = useRef<HTMLParagraphElement>(null)
   const barres = useRef<Record<string, HTMLDivElement | null>>({})
   const [enCours, setEnCours] = useState(true)
   const [vitesse, setVitesse] = useState(1)
+  const [vue, setVue] = useState<Vue>('iso')
   const [erreur, setErreur] = useState(false)
 
   // muscles affichés en barres : principaux d'abord, puis ceux qui travaillent le plus
@@ -42,30 +38,41 @@ export default function Animation3D({
   }, [anim, principaux])
 
   useEffect(() => {
-    if (!scene.current) return
+    const el = scene.current
+    if (!el) return
     if (!webglDisponible()) {
       setErreur(true)
       return
     }
-    let dernierePhase = -1
-    lecture.current = demarrerScene(scene.current, anim, {
-      surImage(phase, effort) {
-        if (phase !== dernierePhase && legende.current) {
-          legende.current.textContent = anim.phases[phase].legende
-          dernierePhase = phase
-        }
-        for (const m of muscles) {
-          const el = barres.current[m]
-          if (!el) continue
-          const e = Math.max(0, Math.min(1, effort[m] ?? 0))
-          el.style.width = `${Math.round(e * 100)}%`
-          el.style.background = `#${couleurEffort(e).getHexString()}`
-        }
-      },
-    })
-    // accès pour les vérifications automatiques
-    ;(scene.current as HTMLDivElement & { lecture?: Lecture }).lecture = lecture.current
-    return () => lecture.current?.detruire()
+    let annule = false
+    obtenirMoteur()
+      .then((m) => {
+        if (annule) return
+        moteur.current = m
+        m.afficher(el, anim, {
+          surPret: () => el.classList.add('pret3d'),
+          surPhase: (p) => {
+            if (legende.current) legende.current.textContent = anim.phases[p].legende
+          },
+          surEffort: (effortDe) => {
+            for (const id of muscles) {
+              const b = barres.current[id]
+              if (!b) continue
+              const e = Math.max(0.02, Math.min(1, effortDe(id)))
+              b.style.transform = `scaleX(${e.toFixed(3)})`
+              b.style.backgroundColor = couleurEffort(e)
+            }
+          },
+        })
+        // accès pour les vérifications automatiques
+        ;(el as HTMLDivElement & { moteur?: Moteur }).moteur = m
+      })
+      .catch(() => !annule && setErreur(true))
+    return () => {
+      annule = true
+      el.classList.remove('pret3d')
+      moteur.current?.quitter(el)
+    }
   }, [anim, muscles])
 
   if (erreur) return <div className="anim-absente">La 3D n'est pas disponible sur cet appareil.</div>
@@ -76,11 +83,16 @@ export default function Animation3D({
     ['face', estAllongeSurLeDos(anim) ? 'Côté pieds' : 'Face'],
     ['dessus', 'Dessus'],
   ]
+  const scene3d = (
+    <div className="scene3d" ref={scene}>
+      <img className="affiche3d" src={`${import.meta.env.BASE_URL}vignettes/${id}.webp`} alt="" />
+    </div>
+  )
 
-  if (compact) {
+  if (mode !== 'complet') {
     return (
-      <div className="anim3d compact">
-        <div className="scene3d" ref={scene} />
+      <div className={`anim3d ${mode}`}>
+        {scene3d}
         <p className="legende" ref={legende}>{anim.phases[0].legende}</p>
       </div>
     )
@@ -88,8 +100,8 @@ export default function Animation3D({
 
   return (
     <div className="anim3d">
-      <div className="scene3d" ref={scene} />
-      <p className="legende" ref={legende} aria-live="polite">{anim.phases[0].legende}</p>
+      {scene3d}
+      <p className="legende" ref={legende} aria-live="off">{anim.phases[0].legende}</p>
       <div className="barres">
         {muscles.map((m) => (
           <div key={m} className="barre-muscle">
@@ -100,14 +112,23 @@ export default function Animation3D({
       </div>
       <div className="commandes">
         {vues.map(([v, nom]) => (
-          <button key={v} className="puce" onClick={() => lecture.current?.setVue(v)}>{nom}</button>
+          <button
+            key={v}
+            className={v === vue ? 'puce on' : 'puce'}
+            onClick={() => {
+              setVue(v)
+              moteur.current?.setVue(v)
+            }}
+          >
+            {nom}
+          </button>
         ))}
       </div>
       <div className="commandes">
         <button
           className="puce"
           onClick={() => {
-            lecture.current?.setLecture(!enCours)
+            moteur.current?.setLecture(!enCours)
             setEnCours(!enCours)
           }}
         >
@@ -120,7 +141,7 @@ export default function Animation3D({
             onChange={(e) => {
               const v = parseFloat(e.target.value)
               setVitesse(v)
-              lecture.current?.setVitesse(v)
+              moteur.current?.setVitesse(v)
             }}
           />
           <span>{vitesse.toFixed(1).replace('.', ',')}x</span>

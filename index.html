@@ -7,9 +7,17 @@
     <link rel="icon" type="image/svg+xml" href="/sport-maison/favicon.svg" />
     <link rel="apple-touch-icon" href="/sport-maison/apple-touch-icon.png" />
     <title>Sport maison</title>
+    <!-- écran de démarrage : visible tout de suite, avant le chargement de l'appli -->
+    <style>
+      html, body { margin: 0; background: #111; }
+      .demarrage { min-height: 100vh; display: grid; place-content: center; justify-items: center; gap: 18px; font: 800 1.6rem system-ui, sans-serif; color: #e24b4a; }
+      .demarrage i { width: 120px; height: 4px; border-radius: 4px; background: #2a2a2a; overflow: hidden; }
+      .demarrage i::after { content: ''; display: block; width: 40%; height: 100%; border-radius: 4px; background: #e24b4a; animation: va 1s ease-in-out infinite alternate; }
+      @keyframes va { to { transform: translateX(150%); } }
+    </style>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root"><div class="demarrage">Sport maison<i></i></div></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

@@ -1,0 +1,218 @@
+{
+ "tapis": true,
+ "poses": {
+  "d": {
+   "bassin": [
+    0.846,
+    0.465,
+    0
+   ],
+   "tronc": {
+    "incl": 75.5
+   },
+   "piedD": [
+    0.76,
+    0.15,
+    0.12
+   ],
+   "poleGenou": [
+    0,
+    -1,
+    0
+   ],
+   "orteils": [
+    0.3,
+    -1,
+    0
+   ],
+   "mainD": [
+    1.32,
+    0.03,
+    0.22
+   ],
+   "poleCoude": [
+    -0.5,
+    1,
+    0.8
+   ],
+   "genouD": [
+    1.17,
+    0.22,
+    0.12
+   ],
+   "genouG": [
+    0.41,
+    0.29,
+    -0.1
+   ],
+   "piedG": [
+    0,
+    0.16,
+    -0.1
+   ],
+   "poleGenouG": [
+    0,
+    -1,
+    0
+   ],
+   "orteilsG": [
+    0.3,
+    -1,
+    0
+   ],
+   "effort": {
+    "abdos": 1,
+    "flechisseurs-hanche": 0.9,
+    "epaules-avant": 0.6,
+    "quadriceps": 0.4
+   }
+  },
+  "g": {
+   "bassin": [
+    0.846,
+    0.465,
+    0
+   ],
+   "tronc": {
+    "incl": 75.5
+   },
+   "piedD": [
+    0,
+    0.16,
+    0.1
+   ],
+   "poleGenou": [
+    0,
+    -1,
+    0
+   ],
+   "orteils": [
+    0.3,
+    -1,
+    0
+   ],
+   "mainD": [
+    1.32,
+    0.03,
+    0.22
+   ],
+   "poleCoude": [
+    -0.5,
+    1,
+    0.8
+   ],
+   "piedG": [
+    0.76,
+    0.15,
+    -0.12
+   ],
+   "genouG": [
+    1.17,
+    0.22,
+    -0.12
+   ],
+   "genouD": [
+    0.41,
+    0.29,
+    0.1
+   ],
+   "orteilsG": [
+    0.3,
+    -1,
+    0
+   ],
+   "effort": {
+    "abdos": 1,
+    "flechisseurs-hanche": 0.9,
+    "epaules-avant": 0.6,
+    "quadriceps": 0.4
+   }
+  },
+  "m": {
+   "bassin": [
+    0.8,
+    0.56,
+    0
+   ],
+   "tronc": {
+    "incl": 84
+   },
+   "piedD": [
+    0.38,
+    0.2,
+    0.12
+   ],
+   "poleGenou": [
+    1,
+    -0.6,
+    0
+   ],
+   "orteils": [
+    0.4,
+    -1,
+    0
+   ],
+   "mainD": [
+    1.32,
+    0.03,
+    0.22
+   ],
+   "poleCoude": [
+    -0.5,
+    1,
+    0.8
+   ],
+   "piedG": [
+    0.38,
+    0.2,
+    -0.12
+   ],
+   "poleGenouG": [
+    1,
+    -0.6,
+    0
+   ],
+   "orteilsG": [
+    0.4,
+    -1,
+    0
+   ],
+   "effort": {
+    "abdos": 1,
+    "flechisseurs-hanche": 0.9,
+    "epaules-avant": 0.6,
+    "quadriceps": 0.4
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "d",
+   "a": "m",
+   "duree": 0.22,
+   "nom": "genou gauche",
+   "legende": "En planche, on ramène un genou vers la poitrine puis l'autre"
+  },
+  {
+   "de": "m",
+   "a": "g",
+   "duree": 0.22,
+   "nom": "genou gauche",
+   "legende": "En planche, on ramène un genou vers la poitrine puis l'autre"
+  },
+  {
+   "de": "g",
+   "a": "m",
+   "duree": 0.22,
+   "nom": "genou droit",
+   "legende": "Les épaules restent au-dessus des mains, le bassin reste bas"
+  },
+  {
+   "de": "m",
+   "a": "d",
+   "duree": 0.22,
+   "nom": "genou droit",
+   "legende": "Les épaules restent au-dessus des mains, le bassin reste bas"
+  }
+ ]
+}

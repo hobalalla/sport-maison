@@ -1,7 +1,7 @@
 # sport-maison
 
-Application web gratuite pour faire des séances de sport à la maison (haltères, tapis ou sans matériel) :
-catalogue d'exercices, fiches avec animation 3D, générateur de séance et séance guidée.
+Application web gratuite pour faire des séances de sport à la maison (haltères, banc, tapis ou sans matériel) :
+catalogue d'exercices, fiches avec animation 3D, générateur de séance adapté aux courbatures du jour et séance guidée.
 
 - Adresse publique : https://hobalalla.github.io/sport-maison/
 - Cahier des charges : [docs/cahier-des-charges-v1.md](docs/cahier-des-charges-v1.md)
@@ -18,6 +18,8 @@ npm install
 npm run dev     # version de travail locale
 npm test        # tests : données, filtres, animations, générateur, déroulé de séance
 npm run build   # version de production dans dist/
+npm run vignettes  # images des exercices, tirées du modèle 3D (Playwright nécessaire)
+npm run zones      # corps cliquable des courbatures (Playwright nécessaire)
 ```
 
 ## Avancement
@@ -27,7 +29,12 @@ npm run build   # version de production dans dist/
 | 1. Mise en place | validée |
 | 2. Catalogue et filtres | à tester |
 | 3. Fiches exercice | à tester, consignes à relire avec le coach |
-| 4. Moteur 3D et 5 pilotes | à tester, animations à relire avec le coach |
-| 5. Animations des autres exercices | à tester : 44 animations (certaines simplifiées), à relire avec le coach |
+| 4. Moteur 3D et 5 pilotes | pilotes validés ; nouveau mannequin et nouveau moteur à tester |
+| 5. Animations des autres exercices | revues avec le nouveau moteur, à tester et à relire avec le coach |
 | 6. Générateur et séance guidée | à tester |
 | 7. Installation et hors ligne | à tester |
+| Ajout : 20 exercices sur banc | à tester, à relire avec le coach |
+| Ajout : courbatures du jour | à tester |
+| Ajout : aperçus dans la séance | à tester |
+
+Le corps du mannequin vient de MakeHuman (CC0, domaine public) : voir [outils/mannequin](outils/mannequin/README.md).

@@ -1,0 +1,45 @@
+{
+  "id": "ecarte-couche-halteres",
+  "nom": "Écarté couché haltères",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "pectoraux"
+  ],
+  "musclesSecondaires": [
+    "epaules-avant"
+  ],
+  "materiel": [
+    "banc",
+    "halteres"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "ecarte-sol-halteres"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Pause de 2 secondes bras ouverts, sans descendre plus bas que les épaules."
+  },
+  "depart": "Allongé sur le banc, pieds au sol. Haltères au-dessus de la poitrine, paumes face à face, coudes légèrement pliés.",
+  "execution": [
+    "Garde le même petit pli des coudes du début à la fin.",
+    "Ouvre les bras en arc de cercle sur les côtés.",
+    "Arrête à hauteur des épaules, quand la poitrine s'étire.",
+    "Referme les bras comme pour serrer un gros arbre."
+  ],
+  "respiration": "Inspire en ouvrant, souffle en refermant.",
+  "erreurs": [
+    "Haltères trop lourds",
+    "Coudes qui se plient et transforment le geste en développé",
+    "Descendre plus bas que les épaules"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

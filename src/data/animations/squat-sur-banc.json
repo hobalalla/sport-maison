@@ -1,0 +1,183 @@
+{
+ "banc": {
+  "x": -0.33
+ },
+ "poses": {
+  "haut": {
+   "bassin": [
+    0.17,
+    0.945,
+    0
+   ],
+   "tronc": {
+    "incl": 2
+   },
+   "piedD": [
+    0.2,
+    0.08,
+    0.16
+   ],
+   "poleGenou": [
+    1,
+    0.1,
+    0.25
+   ],
+   "orteils": [
+    1,
+    -0.1,
+    0.2
+   ],
+   "mainD": {
+    "tronc": [
+     0.5,
+     -0.05,
+     0.15
+    ]
+   },
+   "poleCoude": [
+    0,
+    -1,
+    0.3
+   ],
+   "effort": {
+    "quadriceps": 0.25,
+    "fessiers": 0.25,
+    "ischios": 0.2
+   }
+  },
+  "milieu": {
+   "bassin": [
+    -0.11,
+    0.68,
+    0
+   ],
+   "tronc": {
+    "incl": 36
+   },
+   "tete": -15,
+   "piedD": [
+    0.2,
+    0.08,
+    0.16
+   ],
+   "poleGenou": [
+    1,
+    0.1,
+    0.25
+   ],
+   "orteils": [
+    1,
+    -0.1,
+    0.2
+   ],
+   "mainD": {
+    "tronc": [
+     0.42,
+     0.27,
+     0.15
+    ]
+   },
+   "poleCoude": [
+    0,
+    -1,
+    0.3
+   ],
+   "effort": {
+    "quadriceps": 1,
+    "fessiers": 0.9,
+    "ischios": 0.6
+   }
+  },
+  "assis": {
+   "bassin": [
+    -0.21,
+    0.565,
+    0
+   ],
+   "tronc": {
+    "incl": 22
+   },
+   "tete": -10,
+   "piedD": [
+    0.2,
+    0.08,
+    0.16
+   ],
+   "poleGenou": [
+    1,
+    0.1,
+    0.25
+   ],
+   "orteils": [
+    1,
+    -0.1,
+    0.2
+   ],
+   "mainD": {
+    "tronc": [
+     0.48,
+     0.14,
+     0.15
+    ]
+   },
+   "poleCoude": [
+    0,
+    -1,
+    0.3
+   ],
+   "effort": {
+    "quadriceps": 0.5,
+    "fessiers": 0.45,
+    "ischios": 0.3
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "haut",
+   "a": "milieu",
+   "duree": 1.2,
+   "nom": "descente",
+   "legende": "On envoie les fesses en arrière vers le banc",
+   "intensite": 0.7
+  },
+  {
+   "de": "milieu",
+   "a": "assis",
+   "duree": 0.7,
+   "nom": "descente",
+   "legende": "On s'assied en douceur",
+   "intensite": 0.8
+  },
+  {
+   "de": "assis",
+   "a": "assis",
+   "duree": 0.5,
+   "nom": "bas",
+   "legende": "Assis, ventre serré, pieds bien à plat",
+   "intensite": 0.7
+  },
+  {
+   "de": "assis",
+   "a": "milieu",
+   "duree": 0.5,
+   "nom": "poussée",
+   "legende": "On pousse dans les talons, sans élan"
+  },
+  {
+   "de": "milieu",
+   "a": "haut",
+   "duree": 0.9,
+   "nom": "poussée",
+   "legende": "On se relève en soufflant"
+  },
+  {
+   "de": "haut",
+   "a": "haut",
+   "duree": 0.4,
+   "nom": "haut",
+   "legende": "Debout, bras devant",
+   "intensite": 0.6
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "tapis": true,
+ "poses": {
+  "bas": {
+   "bassin": [
+    0,
+    0.12,
+    0
+   ],
+   "tronc": {
+    "incl": 90
+   },
+   "mainD": [
+    1,
+    0.06,
+    0.2
+   ],
+   "poleCoude": [
+    0,
+    1,
+    0
+   ],
+   "piedD": [
+    -0.87,
+    0.08,
+    0.12
+   ],
+   "poleGenou": [
+    0,
+    1,
+    0
+   ],
+   "orteils": [
+    -1,
+    -0.3,
+    0
+   ],
+   "effort": {
+    "lombaires": 0.2,
+    "fessiers": 0.15
+   }
+  },
+  "haut": {
+   "bassin": [
+    0,
+    0.12,
+    0
+   ],
+   "tronc": {
+    "incl": 80
+   },
+   "mainD": [
+    0.93,
+    0.3,
+    0.2
+   ],
+   "poleCoude": [
+    0,
+    1,
+    0
+   ],
+   "piedD": [
+    -0.85,
+    0.26,
+    0.12
+   ],
+   "poleGenou": [
+    0,
+    1,
+    0
+   ],
+   "orteils": [
+    -1,
+    -0.3,
+    0
+   ],
+   "effort": {
+    "lombaires": 1,
+    "fessiers": 0.85,
+    "haut-du-dos": 0.6,
+    "ischios": 0.5,
+    "epaules-arriere": 0.3
+   },
+   "dos": -26,
+   "tete": -8
+  }
+ },
+ "phases": [
+  {
+   "de": "bas",
+   "a": "haut",
+   "duree": 1,
+   "nom": "montée",
+   "legende": "Bras, poitrine et jambes décollent de quelques centimètres"
+  },
+  {
+   "de": "haut",
+   "a": "haut",
+   "duree": 1.5,
+   "nom": "tenue",
+   "legende": "On tient 2 secondes, regard vers le sol"
+  },
+  {
+   "de": "haut",
+   "a": "bas",
+   "duree": 1.3,
+   "nom": "descente",
+   "legende": "Descente lente",
+   "intensite": 0.5
+  },
+  {
+   "de": "bas",
+   "a": "bas",
+   "duree": 0.4,
+   "nom": "repos",
+   "legende": "Allongé, on relâche"
+  }
+ ]
+}

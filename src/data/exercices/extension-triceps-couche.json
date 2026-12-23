@@ -1,0 +1,43 @@
+{
+  "id": "extension-triceps-couche",
+  "nom": "Extension triceps couché",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "triceps"
+  ],
+  "musclesSecondaires": [],
+  "materiel": [
+    "banc",
+    "halteres"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "extension-triceps-tete"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Descente en 4 secondes, ou un bras à la fois."
+  },
+  "depart": "Allongé sur le banc, pieds au sol. Haltères au-dessus des épaules, bras tendus, paumes face à face.",
+  "execution": [
+    "Garde les bras verticaux : seuls les avant-bras bougent.",
+    "Plie les coudes pour descendre les haltères de chaque côté de la tête.",
+    "Arrête quand les avant-bras passent sous l'horizontale.",
+    "Tends les bras en serrant l'arrière des bras."
+  ],
+  "respiration": "Inspire en descendant, souffle en tendant.",
+  "erreurs": [
+    "Coudes qui s'écartent",
+    "Bras qui basculent vers l'arrière",
+    "Haltères trop lourds près du visage"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

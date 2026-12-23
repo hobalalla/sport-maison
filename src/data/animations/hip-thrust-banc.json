@@ -1,0 +1,128 @@
+{
+ "tapis": false,
+ "banc": {
+  "x": -0.56,
+  "z": -0.225,
+  "angle": 90
+ },
+ "poses": {
+  "bas": {
+   "piedD": [
+    0.47,
+    0.08,
+    0.15
+   ],
+   "poleGenou": [
+    0,
+    1,
+    0.15
+   ],
+   "orteils": [
+    1,
+    -0.1,
+    0.15
+   ],
+   "mainD": {
+    "tronc": [
+     0.13,
+     -0.42,
+     0.15
+    ]
+   },
+   "poleCoude": [
+    -0.5,
+    0,
+    1
+   ],
+   "bassin": [
+    -0.09,
+    0.25,
+    0
+   ],
+   "tronc": {
+    "incl": -54
+   },
+   "tete": 12,
+   "effort": {
+    "fessiers": 0.5,
+    "ischios": 0.4,
+    "quadriceps": 0.4
+   }
+  },
+  "haut": {
+   "piedD": [
+    0.47,
+    0.08,
+    0.15
+   ],
+   "poleGenou": [
+    0,
+    1,
+    0.15
+   ],
+   "orteils": [
+    1,
+    -0.1,
+    0.15
+   ],
+   "mainD": {
+    "tronc": [
+     0.13,
+     -0.42,
+     0.15
+    ]
+   },
+   "poleCoude": [
+    -0.5,
+    0,
+    1
+   ],
+   "bassin": [
+    0,
+    0.545,
+    0
+   ],
+   "tronc": {
+    "incl": -89
+   },
+   "tete": 32,
+   "effort": {
+    "fessiers": 1,
+    "ischios": 0.7,
+    "quadriceps": 0.5
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "bas",
+   "a": "haut",
+   "duree": 1.1,
+   "nom": "montée",
+   "legende": "On pousse dans les talons pour monter le bassin"
+  },
+  {
+   "de": "haut",
+   "a": "haut",
+   "duree": 0.7,
+   "nom": "haut",
+   "legende": "Épaules, hanches et genoux alignés, fessiers serrés"
+  },
+  {
+   "de": "haut",
+   "a": "bas",
+   "duree": 1.8,
+   "nom": "descente",
+   "legende": "On redescend lentement",
+   "intensite": 0.7
+  },
+  {
+   "de": "bas",
+   "a": "bas",
+   "duree": 0.3,
+   "nom": "bas",
+   "legende": "Les fesses restent juste au-dessus du sol",
+   "intensite": 0.6
+  }
+ ]
+}

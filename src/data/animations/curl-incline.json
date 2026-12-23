@@ -1,0 +1,122 @@
+{
+ "halteres": "mains",
+ "prise": "supination",
+ "banc": {
+  "x": 0,
+  "dossier": 55
+ },
+ "poses": {
+  "bas": {
+   "bassin": [
+    0.045,
+    0.565,
+    0
+   ],
+   "tronc": {
+    "incl": -35
+   },
+   "tete": 10,
+   "piedD": [
+    0.55,
+    0.08,
+    0.2
+   ],
+   "poleGenou": [
+    1,
+    1,
+    0.15
+   ],
+   "orteils": [
+    1,
+    -0.1,
+    0.15
+   ],
+   "mainD": [
+    -0.21,
+    0.4,
+    0.27
+   ],
+   "poleCoude": [
+    -1,
+    -0.2,
+    0.1
+   ],
+   "effort": {
+    "biceps": 0.55,
+    "avant-bras": 0.4
+   }
+  },
+  "haut": {
+   "bassin": [
+    0.045,
+    0.565,
+    0
+   ],
+   "tronc": {
+    "incl": -35
+   },
+   "tete": 10,
+   "piedD": [
+    0.55,
+    0.08,
+    0.2
+   ],
+   "poleGenou": [
+    1,
+    1,
+    0.15
+   ],
+   "orteils": [
+    1,
+    -0.1,
+    0.15
+   ],
+   "mainD": [
+    -0.05,
+    0.86,
+    0.25
+   ],
+   "poleCoude": [
+    -0.2,
+    -1,
+    0.1
+   ],
+   "effort": {
+    "biceps": 1,
+    "avant-bras": 0.6
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "bas",
+   "a": "haut",
+   "duree": 1.2,
+   "nom": "montée",
+   "legende": "On monte, coudes immobiles"
+  },
+  {
+   "de": "haut",
+   "a": "haut",
+   "duree": 0.4,
+   "nom": "haut",
+   "legende": "On serre les biceps"
+  },
+  {
+   "de": "haut",
+   "a": "bas",
+   "duree": 2.0,
+   "nom": "descente",
+   "legende": "On redescend lentement",
+   "intensite": 0.7
+  },
+  {
+   "de": "bas",
+   "a": "bas",
+   "duree": 0.4,
+   "nom": "bas",
+   "legende": "Bras tendus, les biceps sont étirés",
+   "intensite": 0.6
+  }
+ ]
+}

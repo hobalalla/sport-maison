@@ -1,0 +1,9 @@
+<!doctype html>
+<!-- Page d'atelier (jamais publiée) : images des mouvements pour les vignettes et les contrôles. -->
+<meta charset="utf-8" />
+<body style="margin: 0; background: #14161a"></body>
+<script type="module">
+  import { obtenirMoteur } from '/src/engine3d/moteur.ts'
+  import { animations } from '/src/data/animations.ts'
+  window.atelier = { moteur: await obtenirMoteur(), animations }
+</script>

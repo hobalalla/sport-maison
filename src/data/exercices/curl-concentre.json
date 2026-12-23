@@ -1,0 +1,46 @@
+{
+  "id": "curl-concentre",
+  "nom": "Curl concentré",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "biceps"
+  ],
+  "musclesSecondaires": [
+    "avant-bras"
+  ],
+  "materiel": [
+    "banc",
+    "halteres"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Haltère plus léger, l'autre main aide un peu dans la montée."
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Descente en 4 secondes, ou pause de 2 secondes en haut."
+  },
+  "depart": "Assis au bout du banc, jambes écartées, buste penché. Coude calé contre l'intérieur de la cuisse, bras tendu.",
+  "execution": [
+    "Garde le coude calé contre la cuisse.",
+    "Plie le coude pour monter l'haltère vers l'épaule.",
+    "Serre le biceps en haut.",
+    "Redescends lentement jusqu'au bras tendu."
+  ],
+  "respiration": "Souffle en montant, inspire en descendant.",
+  "erreurs": [
+    "Buste qui se redresse pour aider",
+    "Coude qui quitte la cuisse",
+    "Poignet cassé"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 45,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "dips-banc",
+  "nom": "Dips sur banc",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "triceps"
+  ],
+  "musclesSecondaires": [
+    "epaules-avant",
+    "pectoraux"
+  ],
+  "materiel": [
+    "banc"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Genoux pliés à angle droit et petite descente."
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Jambes tendues, talons au sol, descente en 3 secondes."
+  },
+  "depart": "Assis au bord du banc, mains à côté des hanches, doigts vers l'avant. Avance les fesses devant le banc, jambes presque tendues.",
+  "execution": [
+    "Garde le dos tout près du banc.",
+    "Plie les coudes vers l'arrière pour descendre.",
+    "Arrête quand les bras sont presque à l'horizontale, pas plus bas.",
+    "Pousse dans les mains jusqu'aux bras tendus."
+  ],
+  "respiration": "Inspire en descendant, souffle en poussant.",
+  "erreurs": [
+    "Descendre trop bas : l'avant de l'épaule souffre",
+    "Coudes qui s'écartent",
+    "Fesses loin du banc",
+    "Épaules qui montent vers les oreilles"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 8,
+    "repos": 75
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

@@ -1,0 +1,257 @@
+{
+ "poses": {
+  "garde": {
+   "bassin": [
+    0.03,
+    0.91,
+    0
+   ],
+   "piedG": [
+    0.18,
+    0.08,
+    -0.14
+   ],
+   "piedD": [
+    -0.14,
+    0.08,
+    0.16
+   ],
+   "orteils": [
+    1,
+    -0.15,
+    0.4
+   ],
+   "orteilsG": [
+    1,
+    -0.15,
+    0.1
+   ],
+   "poleGenou": [
+    1,
+    0,
+    0.2
+   ],
+   "poleGenouG": [
+    1,
+    0,
+    -0.2
+   ],
+   "tronc": {
+    "incl": 6,
+    "rot": 8
+   },
+   "mainD": {
+    "tronc": [
+     0.2,
+     0.18,
+     0.1
+    ]
+   },
+   "mainG": {
+    "tronc": [
+     0.2,
+     0.18,
+     -0.1
+    ]
+   },
+   "poleCoude": [
+    0,
+    -1,
+    0.3
+   ],
+   "effort": {
+    "epaules-avant": 0.4,
+    "abdos": 0.3
+   },
+   "torsion": 8,
+   "regard": -14
+  },
+  "jab": {
+   "bassin": [
+    0.03,
+    0.91,
+    0
+   ],
+   "piedG": [
+    0.18,
+    0.08,
+    -0.14
+   ],
+   "piedD": [
+    -0.14,
+    0.08,
+    0.16
+   ],
+   "orteils": [
+    1,
+    -0.15,
+    0.4
+   ],
+   "orteilsG": [
+    1,
+    -0.15,
+    0.1
+   ],
+   "poleGenou": [
+    1,
+    0,
+    0.2
+   ],
+   "poleGenouG": [
+    1,
+    0,
+    -0.2
+   ],
+   "tronc": {
+    "incl": 6,
+    "rot": 0
+   },
+   "mainD": {
+    "tronc": [
+     0.2,
+     0.18,
+     0.1
+    ]
+   },
+   "mainG": {
+    "tronc": [
+     0.53,
+     0.12,
+     -0.08
+    ]
+   },
+   "poleCoude": [
+    0,
+    -1,
+    0.3
+   ],
+   "poleCoudeG": [
+    0,
+    -1,
+    0
+   ],
+   "effort": {
+    "epaules-avant": 1,
+    "triceps": 0.7,
+    "obliques": 0.5,
+    "abdos": 0.4
+   },
+   "torsion": -20,
+   "regard": 18
+  },
+  "direct": {
+   "bassin": [
+    0.03,
+    0.91,
+    0
+   ],
+   "piedG": [
+    0.18,
+    0.08,
+    -0.14
+   ],
+   "piedD": [
+    -0.14,
+    0.08,
+    0.16
+   ],
+   "orteils": [
+    1,
+    -0.15,
+    0.4
+   ],
+   "orteilsG": [
+    1,
+    -0.15,
+    0.1
+   ],
+   "poleGenou": [
+    1,
+    0,
+    0.2
+   ],
+   "poleGenouG": [
+    1,
+    0,
+    -0.2
+   ],
+   "tronc": {
+    "incl": 8,
+    "rot": 16
+   },
+   "mainG": {
+    "tronc": [
+     0.2,
+     0.18,
+     -0.1
+    ]
+   },
+   "mainD": {
+    "tronc": [
+     0.53,
+     0.12,
+     0.08
+    ]
+   },
+   "poleCoude": [
+    0,
+    -1,
+    0
+   ],
+   "poleCoudeG": [
+    0,
+    -1,
+    -0.3
+   ],
+   "effort": {
+    "epaules-avant": 1,
+    "triceps": 0.7,
+    "obliques": 0.7,
+    "abdos": 0.4,
+    "fessiers": 0.3
+   },
+   "torsion": 24,
+   "regard": -36
+  }
+ },
+ "phases": [
+  {
+   "de": "garde",
+   "a": "jab",
+   "duree": 0.25,
+   "nom": "gauche",
+   "legende": "Coup droit avec le bras avant, poing à hauteur d'épaule"
+  },
+  {
+   "de": "jab",
+   "a": "garde",
+   "duree": 0.3,
+   "nom": "garde",
+   "legende": "Le poing revient vite protéger le visage",
+   "intensite": 0.6
+  },
+  {
+   "de": "garde",
+   "a": "direct",
+   "duree": 0.3,
+   "nom": "droite",
+   "legende": "Bras arrière : on pivote le buste et le pied arrière"
+  },
+  {
+   "de": "direct",
+   "a": "garde",
+   "duree": 0.35,
+   "nom": "garde",
+   "legende": "Retour en garde, genoux souples",
+   "intensite": 0.6
+  },
+  {
+   "de": "garde",
+   "a": "garde",
+   "duree": 0.3,
+   "nom": "garde",
+   "legende": "On respire, on reste mobile"
+  }
+ ],
+ "prise": "poing"
+}

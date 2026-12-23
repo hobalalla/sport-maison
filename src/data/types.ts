@@ -1,5 +1,3 @@
-import type { Animation } from '../engine3d/types'
-
 export const CATEGORIES = ['Muscu', 'Cardio', 'Gainage', 'Mobilité', 'Corps entier'] as const
 export const NIVEAUX = ['Débutant', 'Intermédiaire', 'Avancé'] as const
 export const ZONES = { haut: 'Haut du corps', bas: 'Bas du corps', tronc: 'Tronc' } as const
@@ -15,6 +13,8 @@ export interface Materiel {
   disponibleV1: boolean
   /** mur, chaise : toujours considérés comme disponibles */
   toujoursDisponible: boolean
+  /** matériel qu'il peut remplacer (un banc inclinable sert aussi de banc plat) */
+  remplace?: string[]
 }
 
 export interface Muscle {
@@ -37,7 +37,7 @@ export interface Exercice {
   materiel: string[]
   /** matériel possible mais pas obligatoire (ex. fentes « aucun ou haltères ») */
   materielOptionnel: string[]
-  /** exercice du catalogue complet adapté au sol en attendant le banc */
+  /** version au sol ou debout d'un exercice qui se fait aussi sur banc */
   adapte?: boolean
   plusFacile: Variante | null
   plusDur: Variante | null
@@ -51,8 +51,6 @@ export interface Exercice {
   /** points d'attention et erreurs fréquentes */
   erreurs: string[]
   dosageDebutant: Dosage
-  /** positions clés du mannequin, rythme et effort de chaque muscle (absent tant que l'animation n'est pas faite) */
-  animation?: Animation
   /** textes relus par l'utilisateur et son ami coach ? */
   statutTextes: Statut
   statutAnimation: Statut

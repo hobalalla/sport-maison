@@ -1,0 +1,144 @@
+<!doctype html>
+<!-- Page d'atelier (jamais publiée), pilotée par outils/zones.cjs -->
+<meta charset="utf-8" />
+<body></body>
+<script type="module">
+  import * as T from 'three'
+  import { chargerCorps } from '/src/engine3d/corps.ts'
+  import { Mannequin } from '/src/engine3d/mannequin.ts'
+  import { creerClip, MUSCLES } from '/src/engine3d/squelette.ts'
+
+  const L = 300, H = 540, FIN = 2 // taille du dessin, finesse de l'image
+  const pose = { bassin: [0, 0.95, 0], tronc: { incl: 0 }, piedD: [0.02, 0.08, 0.17], mainD: { tronc: [0.03, -0.47, 0.42] }, poleCoude: [-1, 0, 0.6], orteils: [1, -0.1, 0.25], priseD: 'devant', effort: {} }
+  const clip = creerClip({ poses: { a: pose }, phases: [{ de: 'a', a: 'a', duree: 1, nom: '', legende: '' }] })
+  const m = new Mannequin(await chargerCorps())
+  m.appliquer(clip, 0)
+  const scene = new T.Scene()
+  scene.add(m.objet)
+  // corps figé dans cette position
+  const g = m.objet.geometry
+  const fige = new T.BufferGeometry()
+  const pos = new Float32Array(g.attributes.position.count * 3)
+  const v = new T.Vector3()
+  const os = m.objet.skeleton.boneMatrices, mat = new T.Matrix4(), un = new T.Vector3()
+  for (let i = 0; i < g.attributes.position.count; i++) {
+    v.set(0, 0, 0)
+    for (let k = 0; k < 4; k++) {
+      const w = g.attributes.skinWeight.getComponent(i, k)
+      if (w) v.addScaledVector(un.fromBufferAttribute(g.attributes.position, i).applyMatrix4(mat.fromArray(os, g.attributes.skinIndex.getComponent(i, k) * 16)), w)
+    }
+    v.toArray(pos, i * 3)
+  }
+  fige.setAttribute('position', new T.BufferAttribute(pos, 3))
+  fige.setAttribute('aMuscle', g.attributes.aMuscle)
+  fige.setAttribute('aPoids', g.attributes.aPoids)
+  fige.setIndex(g.index)
+  const masque = new T.ShaderMaterial({
+    uniforms: { m: { value: 0 } },
+    vertexShader: 'attribute vec2 aMuscle; attribute vec2 aPoids; uniform float m; varying float w; void main(){ w = (abs(aMuscle.x-m)<.5?aPoids.x:0.)+(abs(aMuscle.y-m)<.5?aPoids.y:0.); gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.); }',
+    fragmentShader: 'varying float w; void main(){ gl_FragColor=vec4(w,w,w,1.); }',
+  })
+  const plat = new T.Mesh(fige, masque)
+  const sceneMasque = new T.Scene()
+  sceneMasque.add(plat)
+  sceneMasque.background = new T.Color(0)
+  scene.add(new T.HemisphereLight(0xffffff, 0x59606c, 1.7))
+  const soleil = new T.DirectionalLight(0xffffff, 2.3)
+  scene.add(soleil)
+
+  const rendu = new T.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true })
+  rendu.setSize(L * FIN, H * FIN)
+  const demiH = 0.945, demiL = (demiH * L) / H, cy = 0.895
+  const c2d = document.createElement('canvas'); c2d.width = L * FIN; c2d.height = H * FIN
+  const x2d = c2d.getContext('2d', { willReadFrequently: true })
+  const resultat = { images: {}, zones: { largeur: L, hauteur: H } }
+
+  /** contours fermés de la zone > 0,5 (marching squares), simplifiés puis arrondis */
+  function contours(val, l, h) {
+    const seg = new Map()
+    const at = (x, y) => (x < 0 || y < 0 || x >= l || y >= h ? 0 : val[y * l + x])
+    const ajout = (a, b) => { const k = a.join(); (seg.get(k) ?? seg.set(k, []).get(k)).push(b) }
+    const S = 0.6
+    for (let y = -1; y < h; y++) for (let x = -1; x < l; x++) {
+      const [a, b, c, d] = [at(x, y), at(x + 1, y), at(x + 1, y + 1), at(x, y + 1)]
+      const code = (a > S ? 8 : 0) | (b > S ? 4 : 0) | (c > S ? 2 : 0) | (d > S ? 1 : 0)
+      if (code === 0 || code === 15) continue
+      const i = (p, q) => +((S - p) / (q - p)).toFixed(4)
+      const N = () => [x + i(a, b), y], E = () => [x + 1, y + i(b, c)], O = () => [x, y + i(a, d)], Su = () => [x + i(d, c), y + 1]
+      const t = { 1: [[O, Su]], 2: [[Su, E]], 3: [[O, E]], 4: [[E, N]], 5: [[E, N], [O, Su]], 6: [[Su, N]], 7: [[O, N]], 8: [[N, O]], 9: [[N, Su]], 10: [[N, O], [Su, E]], 11: [[N, E]], 12: [[E, O]], 13: [[E, Su]], 14: [[Su, O]] }[code]
+      for (const [p, q] of t) ajout(p(), q())
+    }
+    const sortie = []
+    for (const [k] of seg) {
+      let cle = k
+      const pts = []
+      while (seg.get(cle)?.length) { const s = seg.get(cle).pop(); pts.push(s); cle = s.join() }
+      if (pts.length > 8) sortie.push(pts)
+    }
+    return sortie
+  }
+  const aire = (p) => Math.abs(p.reduce((s, a, i) => { const b = p[(i + 1) % p.length]; return s + a[0] * b[1] - b[0] * a[1] }, 0)) / 2
+  function simplifier(p, tol) {
+    const garde = new Uint8Array(p.length); garde[0] = garde[p.length - 1] = 1
+    const pile = [[0, p.length - 1]]
+    while (pile.length) {
+      const [a, b] = pile.pop(); let max = 0, k = 0
+      const [ax, ay] = p[a], [bx, by] = p[b], d = Math.hypot(bx - ax, by - ay) || 1e-9
+      for (let i = a + 1; i < b; i++) {
+        const e = d < 1e-6 ? Math.hypot(p[i][0] - ax, p[i][1] - ay) : Math.abs((by - ay) * p[i][0] - (bx - ax) * p[i][1] + bx * ay - by * ax) / d
+        if (e > max) { max = e; k = i }
+      }
+      if (max > tol) { garde[k] = 1; pile.push([a, k], [k, b]) }
+    }
+    return p.filter((_, i) => garde[i])
+  }
+  // courbe lisse passant par le milieu des côtés
+  const chemin = (p) => {
+    const f = (n) => (n / FIN).toFixed(1)
+    const mi = (a, b) => [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2]
+    const m0 = mi(p[p.length - 1], p[0])
+    return `M${f(m0[0])} ${f(m0[1])}` + p.map((a, i) => { const m = mi(a, p[(i + 1) % p.length]); return `Q${f(a[0])} ${f(a[1])} ${f(m[0])} ${f(m[1])}` }).join('') + 'Z'
+  }
+
+  for (const [vue, s] of [['face', 1], ['dos', -1]]) {
+    const cam = new T.OrthographicCamera(-demiL, demiL, demiH, -demiH, 0.1, 10)
+    cam.position.set(3 * s, cy, 0)
+    cam.lookAt(0, cy, 0)
+    soleil.position.set(3 * s, 3, 1.6 * s)
+    rendu.setClearColor(0, 0)
+    rendu.render(scene, cam)
+    x2d.clearRect(0, 0, c2d.width, c2d.height)
+    x2d.drawImage(rendu.domElement, 0, 0)
+    resultat.images[vue] = c2d.toDataURL('image/webp', 0.85)
+    resultat.zones[vue] = {}
+    const l = c2d.width, h = c2d.height
+    const cartes = MUSCLES.map((nom, k) => {
+      masque.uniforms.m.value = k
+      rendu.render(sceneMasque, cam)
+      x2d.drawImage(rendu.domElement, 0, 0)
+      const px = x2d.getImageData(0, 0, c2d.width, c2d.height).data
+      const val = new Float32Array(l * h)
+      for (let i = 0; i < val.length; i++) val[i] = px[i * 4] / 255
+      return val
+    })
+    // chaque point appartient à un seul muscle : celui qui y est le plus marqué
+    const max = new Float32Array(l * h)
+    for (const c of cartes) for (let i = 0; i < max.length; i++) max[i] = Math.max(max[i], c[i])
+    MUSCLES.forEach((nom, k) => {
+      let val = cartes[k].map((w, i) => (w > 0.35 && w >= max[i] ? 1 : 0))
+      for (let tour = 0; tour < 3; tour++) { // léger flou : bords doux
+        const n = new Float32Array(val.length)
+        for (let y = 1; y < h - 1; y++) for (let x = 1; x < l - 1; x++) {
+          let t = 0
+          for (let dy = -1; dy <= 1; dy++) for (let dx = -1; dx <= 1; dx++) t += val[(y + dy) * l + x + dx]
+          n[y * l + x] = t / 9
+        }
+        val = n
+      }
+      const zones = contours(val, l, h).filter((p) => aire(p) > 180).map((p) => simplifier([...p, p[0]], 1.3).slice(0, -1)).filter((p) => p.length > 3)
+      const total = zones.reduce((t, p) => t + aire(p), 0)
+      if (total > 900) resultat.zones[vue][nom] = zones.map(chemin).join('')
+    })
+  }
+  window.resultat = resultat
+</script>

@@ -25,8 +25,13 @@ export function normaliser(texte: string): string {
 
 /** L'exercice est faisable si tout son matériel obligatoire est coché ou toujours disponible. */
 export function estFaisable(ex: Exercice, monMateriel: string[], materiels: Materiel[]): boolean {
-  const toujours = new Set(materiels.filter((m) => m.toujoursDisponible).map((m) => m.id))
-  return ex.materiel.every((m) => toujours.has(m) || monMateriel.includes(m))
+  if (ex.materiel.length === 0) return true
+  const dispo = new Set(monMateriel)
+  for (const m of materiels) {
+    if (m.toujoursDisponible) dispo.add(m.id)
+    if (monMateriel.includes(m.id)) m.remplace?.forEach((r) => dispo.add(r))
+  }
+  return ex.materiel.every((m) => dispo.has(m))
 }
 
 export function correspondAuMuscle(ex: Exercice, choix: string, muscles: Muscle[]): boolean {

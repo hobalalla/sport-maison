@@ -14,7 +14,7 @@ export default defineConfig({
       manifest: {
         name: 'Sport maison',
         short_name: 'Sport maison',
-        description: 'Séances de sport à la maison : haltères, tapis ou sans matériel.',
+        description: 'Séances de sport à la maison : haltères, banc, tapis ou sans matériel.',
         lang: 'fr',
         start_url: '/sport-maison/',
         scope: '/sport-maison/',
@@ -30,12 +30,12 @@ export default defineConfig({
       },
       workbox: {
         // tout est gardé sur l'appareil, 3D comprise : la séance marche en mode avion
-        globPatterns: ['**/*.{js,css,html,svg,png,ico,webmanifest}'],
+        globPatterns: ['**/*.{js,css,html,svg,png,webp,bin,ico,webmanifest}'],
         navigateFallback: '/sport-maison/index.html',
         cleanupOutdatedCaches: true,
       },
     }),
   ],
-  // Three.js pèse environ 570 ko ; il n'est chargé que sur les fiches avec animation
-  build: { chunkSizeWarningLimit: 700 },
+  // Three.js pèse environ 570 ko ; il est chargé en arrière-plan, après l'affichage de l'appli
+  build: { chunkSizeWarningLimit: 700, assetsInlineLimit: 0 },
 })

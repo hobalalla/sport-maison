@@ -1,0 +1,46 @@
+{
+  "id": "pompes-inclinees-banc",
+  "nom": "Pompes mains sur banc",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "pectoraux",
+    "triceps"
+  ],
+  "musclesSecondaires": [
+    "epaules-avant",
+    "abdos"
+  ],
+  "materiel": [
+    "banc"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "pompes-mur"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "pompes-classiques"
+  },
+  "depart": "Mains sur le banc, un peu plus larges que les épaules. Recule les pieds pour former une ligne droite des talons à la tête.",
+  "execution": [
+    "Serre le ventre et les fessiers.",
+    "Plie les coudes pour amener la poitrine vers le banc.",
+    "Arrête juste avant de toucher.",
+    "Pousse pour revenir bras tendus."
+  ],
+  "respiration": "Inspire en descendant, souffle en poussant.",
+  "erreurs": [
+    "Bassin qui tombe ou qui monte",
+    "Coudes à l'horizontale, loin du corps",
+    "Banc qui glisse : cale-le contre un mur"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

@@ -1,0 +1,100 @@
+{
+ "halteres": "mains",
+ "prise": "dedans",
+ "poses": {
+  "bas": {
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "mainD": {
+    "tronc": [
+     0.12,
+     -0.52,
+     0.16
+    ]
+   },
+   "poleCoude": [
+    -1,
+    0,
+    0.3
+   ],
+   "effort": {
+    "epaules-avant": 0.15
+   }
+  },
+  "haut": {
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "mainD": {
+    "tronc": [
+     0.52,
+     -0.05,
+     0.17
+    ]
+   },
+   "poleCoude": [
+    0,
+    -1,
+    0.3
+   ],
+   "effort": {
+    "epaules-avant": 1,
+    "haut-du-dos": 0.35,
+    "epaules-milieu": 0.3,
+    "abdos": 0.3
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "bas",
+   "a": "haut",
+   "duree": 1.2,
+   "nom": "montée",
+   "legende": "Les bras montent devant jusqu'à hauteur des épaules"
+  },
+  {
+   "de": "haut",
+   "a": "haut",
+   "duree": 0.4,
+   "nom": "haut",
+   "legende": "En haut : avant des épaules au maximum, sans balancer le buste"
+  },
+  {
+   "de": "haut",
+   "a": "bas",
+   "duree": 2,
+   "nom": "descente",
+   "legende": "Descente lente, contrôlée",
+   "intensite": 0.6
+  },
+  {
+   "de": "bas",
+   "a": "bas",
+   "duree": 0.4,
+   "nom": "bas",
+   "legende": "En bas : haltères devant les cuisses"
+  }
+ ]
+}

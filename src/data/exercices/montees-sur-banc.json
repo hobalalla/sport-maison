@@ -1,0 +1,50 @@
+{
+  "id": "montees-sur-banc",
+  "nom": "Montées sur banc",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "quadriceps",
+    "fessiers"
+  ],
+  "musclesSecondaires": [
+    "ischios",
+    "mollets"
+  ],
+  "materiel": [
+    "banc"
+  ],
+  "materielOptionnel": [
+    "halteres"
+  ],
+  "plusFacile": {
+    "id": "fentes-arriere"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Avec un haltère dans chaque main, ou descente en 3 secondes."
+  },
+  "depart": "Debout face au banc, posé bien à plat et stable. Un pied entier sur le banc.",
+  "execution": [
+    "Penche légèrement le buste vers l'avant.",
+    "Pousse dans le talon du pied posé sur le banc pour monter.",
+    "Tends la jambe et pose l'autre pied en haut.",
+    "Redescends lentement, le même pied reste sur le banc."
+  ],
+  "respiration": "Souffle en montant, inspire en descendant.",
+  "erreurs": [
+    "Pousser avec la jambe restée au sol",
+    "Genou qui rentre vers l'intérieur",
+    "Se laisser tomber à la descente",
+    "Banc instable"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 8,
+    "repos": 75,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

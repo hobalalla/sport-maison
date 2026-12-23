@@ -1,0 +1,118 @@
+{
+ "tapis": true,
+ "poses": {
+  "haut": {
+   "bassin": [
+    0.394,
+    0.312,
+    0
+   ],
+   "tronc": {
+    "incl": 57
+   },
+   "mainD": [
+    0.9,
+    0.03,
+    0.22
+   ],
+   "genouD": [
+    0,
+    0.06,
+    0.12
+   ],
+   "piedD": [
+    -0.32,
+    0.33,
+    0.1
+   ],
+   "poleCoude": [
+    -0.5,
+    1,
+    0.8
+   ],
+   "orteils": [
+    -0.7,
+    0.5,
+    0
+   ],
+   "effort": {
+    "pectoraux": 0.2,
+    "triceps": 0.25,
+    "epaules-avant": 0.2,
+    "abdos": 0.4
+   }
+  },
+  "bas": {
+   "bassin": [
+    0.467,
+    0.114,
+    0
+   ],
+   "tronc": {
+    "incl": 83.4
+   },
+   "mainD": [
+    0.9,
+    0.03,
+    0.22
+   ],
+   "genouD": [
+    0,
+    0.06,
+    0.12
+   ],
+   "piedD": [
+    -0.32,
+    0.33,
+    0.1
+   ],
+   "poleCoude": [
+    -0.5,
+    1,
+    0.8
+   ],
+   "orteils": [
+    -0.7,
+    0.5,
+    0
+   ],
+   "effort": {
+    "pectoraux": 1,
+    "triceps": 0.55,
+    "epaules-avant": 0.75,
+    "abdos": 0.5
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "haut",
+   "a": "bas",
+   "duree": 2,
+   "nom": "descente",
+   "intensite": 0.65,
+   "legende": "Descente en 2 s : la poitrine descend, corps droit des genoux à la tête"
+  },
+  {
+   "de": "bas",
+   "a": "bas",
+   "duree": 0.3,
+   "nom": "bas",
+   "legende": "En bas : poitrine près du sol, pectoraux étirés et sous tension"
+  },
+  {
+   "de": "bas",
+   "a": "haut",
+   "duree": 1.3,
+   "nom": "poussée",
+   "legende": "Poussée : pectoraux puis triceps, le corps remonte d'un bloc"
+  },
+  {
+   "de": "haut",
+   "a": "haut",
+   "duree": 0.5,
+   "nom": "haut",
+   "legende": "En haut : bras tendus, on souffle"
+  }
+ ]
+}

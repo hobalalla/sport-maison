@@ -1,0 +1,127 @@
+{
+ "halteres": "mains",
+ "prise": "haut",
+ "banc": {
+  "x": 0,
+  "angle": 180,
+  "dossier": 40
+ },
+ "poses": {
+  "bas": {
+   "bassin": [
+    0.02,
+    0.594,
+    0
+   ],
+   "tronc": {
+    "incl": 50
+   },
+   "tete": -15,
+   "piedD": [
+    -0.55,
+    0.13,
+    0.33
+   ],
+   "poleGenou": [
+    0.6,
+    -0.3,
+    1
+   ],
+   "orteils": [
+    0.55,
+    -0.8,
+    0.15
+   ],
+   "mainD": [
+    0.42,
+    0.36,
+    0.24
+   ],
+   "poleCoude": [
+    -1,
+    0.2,
+    0.4
+   ],
+   "effort": {
+    "dorsaux": 0.5,
+    "haut-du-dos": 0.45,
+    "biceps": 0.4,
+    "epaules-arriere": 0.35
+   }
+  },
+  "haut": {
+   "bassin": [
+    0.02,
+    0.594,
+    0
+   ],
+   "tronc": {
+    "incl": 50
+   },
+   "tete": -15,
+   "piedD": [
+    -0.55,
+    0.13,
+    0.33
+   ],
+   "poleGenou": [
+    0.6,
+    -0.3,
+    1
+   ],
+   "orteils": [
+    0.55,
+    -0.8,
+    0.15
+   ],
+   "mainD": [
+    0.2,
+    0.77,
+    0.31
+   ],
+   "poleCoude": [
+    -0.7,
+    1,
+    0.35
+   ],
+   "effort": {
+    "dorsaux": 1,
+    "haut-du-dos": 0.95,
+    "biceps": 0.7,
+    "epaules-arriere": 0.7
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "bas",
+   "a": "haut",
+   "duree": 1.2,
+   "nom": "montée",
+   "legende": "On tire les coudes vers le haut et l'arrière"
+  },
+  {
+   "de": "haut",
+   "a": "haut",
+   "duree": 0.4,
+   "nom": "haut",
+   "legende": "On serre les omoplates"
+  },
+  {
+   "de": "haut",
+   "a": "bas",
+   "duree": 2.0,
+   "nom": "descente",
+   "legende": "On redescend lentement",
+   "intensite": 0.7
+  },
+  {
+   "de": "bas",
+   "a": "bas",
+   "duree": 0.4,
+   "nom": "bas",
+   "legende": "Bras tendus sous les épaules",
+   "intensite": 0.6
+  }
+ ]
+}

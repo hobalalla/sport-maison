@@ -1,0 +1,104 @@
+{
+ "halteres": "mains",
+ "prise": "dedans",
+ "poses": {
+  "haut": {
+   "bassin": [
+    0,
+    0.93,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "mainD": {
+    "tronc": [
+     0.1,
+     -0.53,
+     0.14
+    ]
+   },
+   "effort": {
+    "ischios": 0.15,
+    "fessiers": 0.2,
+    "lombaires": 0.3,
+    "avant-bras": 0.4,
+    "haut-du-dos": 0.3
+   }
+  },
+  "bas": {
+   "bassin": [
+    -0.32,
+    0.84,
+    0
+   ],
+   "tronc": {
+    "incl": 75
+   },
+   "tete": -30,
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "poleGenou": [
+    1,
+    0,
+    0.1
+   ],
+   "mainD": [
+    0.16,
+    0.44,
+    0.14
+   ],
+   "poleCoude": [
+    -0.3,
+    0,
+    1
+   ],
+   "effort": {
+    "ischios": 1,
+    "fessiers": 0.8,
+    "lombaires": 0.7,
+    "avant-bras": 0.45,
+    "haut-du-dos": 0.45
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "haut",
+   "a": "bas",
+   "duree": 2.2,
+   "nom": "descente",
+   "legende": "Fesses loin en arrière, dos plat, haltères le long des jambes",
+   "intensite": 0.75
+  },
+  {
+   "de": "bas",
+   "a": "bas",
+   "duree": 0.4,
+   "nom": "bas",
+   "legende": "En bas : étirement derrière les cuisses, le dos ne s'arrondit pas"
+  },
+  {
+   "de": "bas",
+   "a": "haut",
+   "duree": 1.5,
+   "nom": "remontée",
+   "legende": "Remontée : ischios et fessiers ramènent le bassin vers l'avant"
+  },
+  {
+   "de": "haut",
+   "a": "haut",
+   "duree": 0.5,
+   "nom": "haut",
+   "legende": "En haut : on serre les fessiers sans se cambrer"
+  }
+ ]
+}

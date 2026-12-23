@@ -1,0 +1,46 @@
+{
+  "id": "kickback-triceps-banc",
+  "nom": "Kickback triceps sur banc",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "triceps"
+  ],
+  "musclesSecondaires": [
+    "epaules-arriere"
+  ],
+  "materiel": [
+    "banc",
+    "halteres"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "kickback-triceps"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Pause de 2 secondes bras tendu, descente en 3 secondes."
+  },
+  "depart": "Un genou et une main sur le banc, l'autre pied au sol. Dos plat, coude collé au corps et plié à angle droit.",
+  "execution": [
+    "Garde le bras le long du buste, immobile.",
+    "Tends l'avant-bras vers l'arrière.",
+    "Serre le triceps une seconde bras tendu.",
+    "Reviens à angle droit lentement."
+  ],
+  "respiration": "Souffle en tendant, inspire en revenant.",
+  "erreurs": [
+    "Coude qui descend",
+    "Élan avec l'épaule",
+    "Haltère trop lourd"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 12,
+    "repos": 45,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

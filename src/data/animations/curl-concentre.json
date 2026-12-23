@@ -1,0 +1,141 @@
+{
+ "halteres": "droite",
+ "prise": "supination",
+ "banc": {
+  "x": -0.24
+ },
+ "poses": {
+  "bas": {
+   "bassin": [
+    -0.02,
+    0.565,
+    0
+   ],
+   "tronc": {
+    "incl": 42
+   },
+   "tete": 15,
+   "piedD": [
+    0.42,
+    0.08,
+    0.34
+   ],
+   "poleGenou": [
+    1,
+    0.4,
+    0.6
+   ],
+   "orteils": [
+    1,
+    -0.1,
+    0.5
+   ],
+   "mainD": [
+    0.37,
+    0.37,
+    0.1
+   ],
+   "poleCoude": [
+    -0.3,
+    -0.3,
+    1
+   ],
+   "mainG": [
+    0.35,
+    0.6,
+    -0.3
+   ],
+   "poleCoudeG": [
+    -0.4,
+    0.2,
+    -1
+   ],
+   "effort": {
+    "biceps": 0.55,
+    "avant-bras": 0.4
+   }
+  },
+  "haut": {
+   "bassin": [
+    -0.02,
+    0.565,
+    0
+   ],
+   "tronc": {
+    "incl": 42
+   },
+   "tete": 15,
+   "piedD": [
+    0.42,
+    0.08,
+    0.34
+   ],
+   "poleGenou": [
+    1,
+    0.4,
+    0.6
+   ],
+   "orteils": [
+    1,
+    -0.1,
+    0.5
+   ],
+   "mainD": [
+    0.55,
+    0.74,
+    0.08
+   ],
+   "poleCoude": [
+    0,
+    -1,
+    0.1
+   ],
+   "mainG": [
+    0.35,
+    0.6,
+    -0.3
+   ],
+   "poleCoudeG": [
+    -0.4,
+    0.2,
+    -1
+   ],
+   "effort": {
+    "biceps": 1,
+    "avant-bras": 0.6
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "bas",
+   "a": "haut",
+   "duree": 1.2,
+   "nom": "montée",
+   "legende": "On monte l'haltère, coude calé contre la cuisse"
+  },
+  {
+   "de": "haut",
+   "a": "haut",
+   "duree": 0.4,
+   "nom": "haut",
+   "legende": "On serre le biceps"
+  },
+  {
+   "de": "haut",
+   "a": "bas",
+   "duree": 2.0,
+   "nom": "descente",
+   "legende": "On redescend lentement",
+   "intensite": 0.7
+  },
+  {
+   "de": "bas",
+   "a": "bas",
+   "duree": 0.4,
+   "nom": "bas",
+   "legende": "Bras tendu",
+   "intensite": 0.6
+  }
+ ]
+}

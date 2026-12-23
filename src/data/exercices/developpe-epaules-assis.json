@@ -1,0 +1,47 @@
+{
+  "id": "developpe-epaules-assis",
+  "nom": "Développé épaules assis",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "epaules-avant",
+    "triceps"
+  ],
+  "musclesSecondaires": [
+    "epaules-milieu",
+    "haut-du-dos"
+  ],
+  "materiel": [
+    "banc-inclinable",
+    "halteres"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Un bras à la fois avec un haltère léger."
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "developpe-epaules-debout"
+  },
+  "depart": "Dossier presque vertical, dos bien calé, pieds à plat. Haltères à hauteur d'épaules, coudes sous les poignets.",
+  "execution": [
+    "Colle le dos au dossier et serre le ventre.",
+    "Pousse les haltères au-dessus de la tête.",
+    "Tends les bras sans hausser les épaules.",
+    "Redescends lentement à hauteur d'épaules."
+  ],
+  "respiration": "Souffle en poussant, inspire en descendant.",
+  "erreurs": [
+    "Bas du dos qui se décolle et se creuse",
+    "Coudes loin derrière le corps",
+    "Haltères qui se cognent en haut"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 75
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

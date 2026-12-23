@@ -5,8 +5,15 @@ import { FILTRES_VIDES, filtrer, type Filtres } from '../src/logic/filtres'
 const f = (p: Partial<Filtres>) => filtrer(exercices, { ...FILTRES_VIDES, ...p }, materiels, muscles)
 
 describe('filtres du catalogue', () => {
-  it('avec haltères et tapis, tout le catalogue est visible', () => {
+  it('avec haltères et tapis, tous les exercices sans banc sont visibles', () => {
     expect(f({ monMateriel: ['halteres', 'tapis'] })).toHaveLength(49)
+  })
+
+  it('le banc plat ajoute ses exercices, le banc inclinable les a tous', () => {
+    const plat = f({ monMateriel: ['halteres', 'tapis', 'banc'] })
+    expect(plat.map((e) => e.id)).toContain('developpe-couche-halteres')
+    expect(plat.some((e) => e.materiel.includes('banc-inclinable'))).toBe(false)
+    expect(f({ monMateriel: ['halteres', 'tapis', 'banc-inclinable'] })).toHaveLength(exercices.length)
   })
 
   it('avec seulement le tapis, aucun exercice qui exige des haltères', () => {

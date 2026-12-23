@@ -1,0 +1,45 @@
+{
+  "id": "curl-incline",
+  "nom": "Curl incliné",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "biceps"
+  ],
+  "musclesSecondaires": [
+    "avant-bras"
+  ],
+  "materiel": [
+    "banc-inclinable",
+    "halteres"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "curl-biceps"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Descente en 4 secondes, bras complètement tendus en bas."
+  },
+  "depart": "Dossier relevé à environ 55°, dos calé. Laisse pendre les bras de chaque côté du banc, paumes vers l'avant.",
+  "execution": [
+    "Garde les coudes immobiles, à la verticale sous les épaules.",
+    "Plie les coudes pour monter les haltères.",
+    "Serre les biceps en haut.",
+    "Redescends lentement jusqu'aux bras tendus."
+  ],
+  "respiration": "Souffle en montant, inspire en descendant.",
+  "erreurs": [
+    "Coudes qui avancent",
+    "Épaules qui décollent du dossier",
+    "Descente relâchée"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

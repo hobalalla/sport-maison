@@ -1,0 +1,120 @@
+{
+ "halteres": "mains",
+ "prise": "haut",
+ "banc": {
+  "x": 0
+ },
+ "poses": {
+  "haut": {
+   "bassin": [
+    0.12,
+    0.565,
+    0
+   ],
+   "tronc": {
+    "incl": -90
+   },
+   "piedD": [
+    0.6,
+    0.08,
+    0.2
+   ],
+   "poleGenou": [
+    1,
+    1,
+    0.15
+   ],
+   "orteils": [
+    1,
+    -0.1,
+    0.15
+   ],
+   "mainD": [
+    -0.35,
+    1.09,
+    0.09
+   ],
+   "poleCoude": [
+    0,
+    0,
+    1
+   ],
+   "effort": {
+    "pectoraux": 0.5,
+    "epaules-avant": 0.3
+   }
+  },
+  "bas": {
+   "bassin": [
+    0.12,
+    0.565,
+    0
+   ],
+   "tronc": {
+    "incl": -90
+   },
+   "piedD": [
+    0.6,
+    0.08,
+    0.2
+   ],
+   "poleGenou": [
+    1,
+    1,
+    0.15
+   ],
+   "orteils": [
+    1,
+    -0.1,
+    0.15
+   ],
+   "mainD": [
+    -0.37,
+    0.62,
+    0.73
+   ],
+   "poleCoude": [
+    0,
+    -1,
+    0
+   ],
+   "effort": {
+    "pectoraux": 1,
+    "epaules-avant": 0.5
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "haut",
+   "a": "bas",
+   "duree": 2.2,
+   "nom": "descente",
+   "legende": "On ouvre les bras en arc de cercle, coudes à peine pliés",
+   "intensite": 0.6
+  },
+  {
+   "de": "bas",
+   "a": "bas",
+   "duree": 0.4,
+   "nom": "bas",
+   "legende": "La poitrine s'étire, bras à hauteur d'épaules",
+   "intensite": 0.9
+  },
+  {
+   "de": "bas",
+   "a": "haut",
+   "duree": 1.5,
+   "nom": "poussée",
+   "legende": "On referme comme pour serrer un arbre"
+  },
+  {
+   "de": "haut",
+   "a": "haut",
+   "duree": 0.4,
+   "nom": "haut",
+   "legende": "Haltères au-dessus de la poitrine",
+   "intensite": 0.7
+  }
+ ]
+}

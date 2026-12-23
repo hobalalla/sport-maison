@@ -1,13 +1,18 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { exerciceParId, exercices, materiels, muscles } from '../data'
 import { NIVEAUX } from '../data/types'
 import {
-  DUREES, ENVIES, ZONES_SEANCE, dureeBloc, dureeSeance, generer, remplacer,
+  DUREES, ENVIES, ZONES_SEANCE, dureeBloc, dureeSeance, generer, possible, remplacer,
   type Parametres, type Seance, type Section,
 } from '../logic/generateur'
 import { chargerReglages, enregistrerMateriel } from '../storage/reglages'
 import { chargerPreferences, enregistrerPreferences } from '../storage/preferencesSeance'
+import { memes } from '../logic/courbatures'
+import { chargerCourbatures, enregistrerCourbatures } from '../storage/courbaturesDuJour'
+import Apercu from './Apercu'
+import CorpsCourbatures from './CorpsCourbatures'
 import { lien } from './useRoute'
+import Vignette from './Vignette'
 import { dosageBloc } from './textes'
 
 const catalogue = { exercices, materiels, muscles }
@@ -44,12 +49,23 @@ export const minutes = (sec: number) => `${Math.round(sec / 60)} min`
 export default function Generateur({ seance, setSeance }: { seance: Seance | null; setSeance: (s: Seance | null) => void }) {
   const [prefs, setPrefs] = useState(chargerPreferences)
   const [monMateriel, setMonMateriel] = useState(() => chargerReglages().monMateriel)
+  const [courbatures, setCourbatures] = useState(chargerCourbatures)
+  const [apercu, setApercu] = useState<string | null>(null)
+  useEffect(() => enregistrerCourbatures(courbatures), [courbatures])
   useEffect(() => enregistrerPreferences(prefs), [prefs])
   useEffect(() => enregistrerMateriel(monMateriel), [monMateriel])
 
-  const parametres: Parametres = { ...prefs.parametres, monMateriel }
+  const parametres: Parametres = { ...prefs.parametres, monMateriel, courbatures }
   const maj = (p: Partial<Parametres>) => setPrefs({ ...prefs, parametres: { ...prefs.parametres, ...p } })
   const lancerGeneration = () => setSeance(generer(parametres, catalogue))
+  const { niveau } = prefs.parametres
+  const [restants, total] = useMemo(() => {
+    const sans = exercices.filter((e) => possible(e, { niveau, monMateriel }, catalogue))
+    return [sans.filter((e) => possible(e, { niveau, monMateriel, courbatures }, catalogue)).length, sans.length]
+  }, [niveau, monMateriel, courbatures])
+  const aRegenerer = seance && !memes(seance.parametres.courbatures, courbatures)
+  const vide = seance && seance.echauffement.length + seance.corps.length + seance.retourAuCalme.length === 0
+  const courte = seance && !vide && dureeSeance(seance) < seance.parametres.duree * 60 * 0.8
   const aCocher = materiels.filter((m) => m.disponibleV1 && !m.toujoursDisponible)
 
   return (
@@ -78,12 +94,17 @@ export default function Generateur({ seance, setSeance }: { seance: Seance | nul
         </div>
       </div>
 
+      <CorpsCourbatures courbatures={courbatures} setCourbatures={setCourbatures} restants={restants} total={total} />
+
       <button className="bouton-principal" onClick={lancerGeneration}>
         {seance ? 'Régénérer la séance' : 'Générer ma séance'}
       </button>
 
       {seance && (
         <div className="plan">
+          {aRegenerer && <p className="alerte" role="status">Tes courbatures ont changé : régénère la séance pour en tenir compte.</p>}
+          {vide && <p className="alerte">Aucun exercice possible avec ces courbatures. Repose-toi aujourd'hui, ou retire une zone.</p>}
+          {courte && <p className="alerte">Séance plus courte que demandé : peu d'exercices épargnent ces muscles. Essaie une autre zone ou une autre envie.</p>}
           <p className="resume-seance">
             Environ <strong>{minutes(dureeSeance(seance))}</strong> · {seance.parametres.envie} · {seance.parametres.zone} · {seance.parametres.niveau}
           </p>
@@ -94,18 +115,22 @@ export default function Generateur({ seance, setSeance }: { seance: Seance | nul
                 <span className="duree-section">{minutes(seance[section].reduce((t, b) => t + dureeBloc(b, section), 0))}</span>
               </h2>
               <ol className="liste-plan">
+                {seance[section].length === 0 && !vide && <li className="section-vide">Rien ici aujourd'hui, à cause des courbatures.</li>}
                 {seance[section].map((b, i) => {
                   const ex = exerciceParId.get(b.exerciceId)!
                   return (
                     <li key={`${b.exerciceId}-${i}`}>
-                      <a href={lien.exercice(ex.id)} className="nom-plan">{ex.nom}</a>
-                      <span className="dosage-plan">{dosageBloc(b)}</span>
+                      <button className="ouvrir-apercu" onClick={() => setApercu(ex.id)} aria-label={`Voir le mouvement : ${ex.nom}`}>
+                        <Vignette id={ex.id} />
+                        <span className="nom-plan">{ex.nom}</span>
+                        <span className="dosage-plan">{dosageBloc(b)}</span>
+                      </button>
                       <button
                         className="puce petite"
                         onClick={() => setSeance(remplacer(seance, section, i, catalogue))}
                         aria-label={`Remplacer ${ex.nom}`}
                       >
-                        ⇄ Remplacer
+                        ⇄<span className="mot"> Remplacer</span>
                       </button>
                     </li>
                   )
@@ -113,10 +138,11 @@ export default function Generateur({ seance, setSeance }: { seance: Seance | nul
               </ol>
             </div>
           ))}
-          <a className="bouton-principal lancer" href={lien.guidee}>▶ Lancer la séance</a>
+          {!vide && <a className="bouton-principal lancer" href={lien.guidee}>▶ Lancer la séance</a>}
           <p className="aide">Les réglages et le matériel coché sont gardés sur cet appareil. La séance elle-même n'est pas enregistrée.</p>
         </div>
       )}
+      {apercu && <Apercu id={apercu} fermer={() => setApercu(null)} />}
     </section>
   )
 }

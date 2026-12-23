@@ -1,0 +1,186 @@
+{
+ "poses": {
+  "haut": {
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "piedD": [
+    0.02,
+    0.08,
+    0.12
+   ],
+   "mainD": {
+    "tronc": [
+     0.02,
+     -0.4,
+     0.22
+    ]
+   },
+   "poleCoude": [
+    -0.5,
+    0,
+    1
+   ],
+   "effort": {
+    "quadriceps": 0.15,
+    "fessiers": 0.1,
+    "abdos": 0.2
+   }
+  },
+  "basD": {
+   "bassin": [
+    0.44,
+    0.54,
+    0
+   ],
+   "tronc": {
+    "incl": 4
+   },
+   "mainD": {
+    "tronc": [
+     0.02,
+     -0.4,
+     0.22
+    ]
+   },
+   "poleCoude": [
+    -0.5,
+    0,
+    1
+   ],
+   "piedG": [
+    -0.14,
+    0.15,
+    -0.13
+   ],
+   "piedD": [
+    0.64,
+    0.08,
+    0.12
+   ],
+   "poleGenouG": [
+    0.2,
+    -1,
+    -0.1
+   ],
+   "poleGenou": [
+    1,
+    0.2,
+    0
+   ],
+   "orteilsG": [
+    0.25,
+    -1,
+    0
+   ],
+   "orteils": [
+    1,
+    -0.15,
+    0.1
+   ],
+   "effort": {
+    "quadriceps": 1,
+    "fessiers": 0.9,
+    "ischios": 0.4,
+    "mollets": 0.35,
+    "abdos": 0.35
+   }
+  },
+  "basG": {
+   "bassin": [
+    0.44,
+    0.54,
+    0
+   ],
+   "tronc": {
+    "incl": 4
+   },
+   "mainD": {
+    "tronc": [
+     0.02,
+     -0.4,
+     0.22
+    ]
+   },
+   "poleCoude": [
+    -0.5,
+    0,
+    1
+   ],
+   "piedD": [
+    -0.14,
+    0.15,
+    0.13
+   ],
+   "piedG": [
+    0.64,
+    0.08,
+    -0.12
+   ],
+   "poleGenou": [
+    0.2,
+    -1,
+    0.1
+   ],
+   "poleGenouG": [
+    1,
+    0.2,
+    0
+   ],
+   "orteils": [
+    0.25,
+    -1,
+    0
+   ],
+   "orteilsG": [
+    1,
+    -0.15,
+    -0.1
+   ],
+   "effort": {
+    "quadriceps": 1,
+    "fessiers": 0.9,
+    "ischios": 0.4,
+    "mollets": 0.35,
+    "abdos": 0.35
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "haut",
+   "a": "basD",
+   "duree": 1.6,
+   "nom": "descente",
+   "legende": "Grand pas en avant, talon posé en premier, puis on descend tout droit",
+   "intensite": 0.7
+  },
+  {
+   "de": "basD",
+   "a": "haut",
+   "duree": 1.3,
+   "nom": "poussée",
+   "legende": "Poussée forte sur la jambe avant pour revenir"
+  },
+  {
+   "de": "haut",
+   "a": "basG",
+   "duree": 1.6,
+   "nom": "descente",
+   "legende": "Autre jambe : genou avant au-dessus de la cheville, buste droit",
+   "intensite": 0.7
+  },
+  {
+   "de": "basG",
+   "a": "haut",
+   "duree": 1.3,
+   "nom": "poussée",
+   "legende": "Retour : quadriceps et fessiers de la jambe avant au maximum"
+  }
+ ]
+}

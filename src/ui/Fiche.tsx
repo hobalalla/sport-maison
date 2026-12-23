@@ -1,11 +1,8 @@
-import { lazy, Suspense } from 'react'
 import { exerciceParId } from '../data'
 import type { Statut, Variante } from '../data/types'
 import { lien } from './useRoute'
+import Mouvement from './Mouvement'
 import { dosageTexte, materielTexte, nomMuscle } from './textes'
-
-// La 3D (Three.js) n'est chargée que sur les fiches qui en ont besoin
-const Animation3D = lazy(() => import('./Animation3D'))
 
 function BlocVariante({ titre, v }: { titre: string; v: Variante | null }) {
   if (!v) return null
@@ -47,17 +44,11 @@ export default function Fiche({ id }: { id: string }) {
       <div className="etiquettes">
         <span className={`etiquette cat-${ex.categorie.replace(/\s/g, '').toLowerCase()}`}>{ex.categorie}</span>
         <span className="etiquette">{ex.niveau}</span>
-        {ex.adapte && <span className="etiquette adapte">Adapté au sol en attendant le banc</span>}
+        {ex.adapte && <span className="etiquette adapte">Version sans banc</span>}
         {ex.impact && <span className="etiquette">Avec sauts</span>}
       </div>
 
-      {ex.animation ? (
-        <Suspense fallback={<div className="anim-absente">Chargement de la 3D…</div>}>
-          <Animation3D anim={ex.animation} principaux={ex.musclesPrincipaux} />
-        </Suspense>
-      ) : (
-        <div className="anim-absente">Animation 3D à venir</div>
-      )}
+      <Mouvement key={ex.id} id={ex.id} />
 
       <dl className="infos">
         <div><dt>Muscles principaux</dt><dd>{ex.musclesPrincipaux.map(nomMuscle).join(', ')}</dd></div>

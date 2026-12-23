@@ -1,0 +1,48 @@
+{
+  "id": "pompes-declinees-banc",
+  "nom": "Pompes pieds sur banc",
+  "categorie": "Muscu",
+  "niveau": "Avancé",
+  "musclesPrincipaux": [
+    "pectoraux",
+    "epaules-avant"
+  ],
+  "musclesSecondaires": [
+    "triceps",
+    "abdos"
+  ],
+  "materiel": [
+    "banc"
+  ],
+  "materielOptionnel": [
+    "tapis"
+  ],
+  "plusFacile": {
+    "id": "pompes-classiques"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Descente en 4 secondes avec une pause de 1 seconde en bas."
+  },
+  "depart": "Pointes de pieds sur le banc, mains au sol sous les épaules, un peu plus larges. Corps droit et gainé.",
+  "execution": [
+    "Serre le ventre et les fessiers.",
+    "Plie les coudes pour descendre la poitrine vers le sol.",
+    "Arrête juste avant que le visage touche.",
+    "Pousse fort pour revenir bras tendus."
+  ],
+  "respiration": "Inspire en descendant, souffle en poussant.",
+  "erreurs": [
+    "Bas du dos qui se creuse",
+    "Tête qui descend en premier",
+    "Coudes à l'horizontale, loin du corps"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 8,
+    "repos": 90
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

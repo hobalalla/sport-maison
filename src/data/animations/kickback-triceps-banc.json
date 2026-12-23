@@ -1,0 +1,174 @@
+{
+ "halteres": "droite",
+ "prise": "neutre",
+ "banc": {
+  "x": 0.25,
+  "z": -0.12
+ },
+ "poses": {
+  "bas": {
+   "bassin": [
+    0,
+    0.93,
+    0.01
+   ],
+   "tronc": {
+    "incl": 80
+   },
+   "tete": -22,
+   "piedD": [
+    -0.12,
+    0.08,
+    0.24
+   ],
+   "poleGenou": [
+    1,
+    0,
+    0.15
+   ],
+   "orteils": [
+    1,
+    -0.1,
+    0.1
+   ],
+   "piedG": [
+    -0.42,
+    0.5,
+    -0.12
+   ],
+   "poleGenouG": [
+    1,
+    -1,
+    0
+   ],
+   "orteilsG": [
+    -1,
+    -0.1,
+    0
+   ],
+   "mainG": [
+    0.47,
+    0.47,
+    -0.17
+   ],
+   "poleCoudeG": [
+    -0.6,
+    0.2,
+    -1
+   ],
+   "priseG": "sol",
+   "mainD": [
+    0.2,
+    0.73,
+    0.23
+   ],
+   "coudeD": [
+    0.2,
+    1,
+    0.24
+   ],
+   "effort": {
+    "triceps": 0.5,
+    "epaules-arriere": 0.35
+   }
+  },
+  "haut": {
+   "bassin": [
+    0,
+    0.93,
+    0.01
+   ],
+   "tronc": {
+    "incl": 80
+   },
+   "tete": -22,
+   "piedD": [
+    -0.12,
+    0.08,
+    0.24
+   ],
+   "poleGenou": [
+    1,
+    0,
+    0.15
+   ],
+   "orteils": [
+    1,
+    -0.1,
+    0.1
+   ],
+   "piedG": [
+    -0.42,
+    0.5,
+    -0.12
+   ],
+   "poleGenouG": [
+    1,
+    -1,
+    0
+   ],
+   "orteilsG": [
+    -1,
+    -0.1,
+    0
+   ],
+   "mainG": [
+    0.47,
+    0.47,
+    -0.17
+   ],
+   "poleCoudeG": [
+    -0.6,
+    0.2,
+    -1
+   ],
+   "priseG": "sol",
+   "mainD": [
+    -0.06,
+    0.99,
+    0.23
+   ],
+   "poleCoude": [
+    0.1,
+    1,
+    0.1
+   ],
+   "effort": {
+    "triceps": 1,
+    "epaules-arriere": 0.5
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "bas",
+   "a": "haut",
+   "duree": 1.0,
+   "nom": "montée",
+   "legende": "On tend l'avant-bras vers l'arrière"
+  },
+  {
+   "de": "haut",
+   "a": "haut",
+   "duree": 0.6,
+   "nom": "haut",
+   "legende": "Bras tendu, on serre le triceps"
+  },
+  {
+   "de": "haut",
+   "a": "bas",
+   "duree": 1.6,
+   "nom": "descente",
+   "legende": "On revient lentement",
+   "intensite": 0.7
+  },
+  {
+   "de": "bas",
+   "a": "bas",
+   "duree": 0.3,
+   "nom": "bas",
+   "legende": "Coude à angle droit, collé au corps",
+   "intensite": 0.6
+  }
+ ]
+}

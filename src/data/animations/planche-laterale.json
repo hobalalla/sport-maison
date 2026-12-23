@@ -1,0 +1,165 @@
+{
+ "tapis": true,
+ "poses": {
+  "a": {
+   "bassin": [
+    0.834,
+    0.435,
+    0
+   ],
+   "tronc": {
+    "incl": 80,
+    "rot": 90
+   },
+   "piedD": [
+    0,
+    0.08,
+    0
+   ],
+   "piedG": [
+    0,
+    0.2,
+    0
+   ],
+   "poleGenou": [
+    0,
+    0,
+    -1
+   ],
+   "poleGenouG": [
+    0,
+    0,
+    -1
+   ],
+   "orteils": [
+    0.2,
+    0,
+    -1
+   ],
+   "orteilsG": [
+    0.2,
+    0,
+    -1
+   ],
+   "coudeD": [
+    1.33,
+    0.04,
+    0
+   ],
+   "mainD": [
+    1.33,
+    0.04,
+    -0.27
+   ],
+   "mainG": {
+    "tronc": [
+     0.02,
+     -0.42,
+     -0.22
+    ]
+   },
+   "coudeG": {
+    "tronc": [
+     -0.08,
+     -0.22,
+     -0.36
+    ]
+   },
+   "effort": {
+    "obliques": 0.95,
+    "abdos": 0.55,
+    "fessiers": 0.5,
+    "epaules-avant": 0.4,
+    "epaules-milieu": 0.4
+   }
+  },
+  "b": {
+   "bassin": [
+    0.834,
+    0.445,
+    0
+   ],
+   "tronc": {
+    "incl": 80,
+    "rot": 90
+   },
+   "piedD": [
+    0,
+    0.08,
+    0
+   ],
+   "piedG": [
+    0,
+    0.2,
+    0
+   ],
+   "poleGenou": [
+    0,
+    0,
+    -1
+   ],
+   "poleGenouG": [
+    0,
+    0,
+    -1
+   ],
+   "orteils": [
+    0.2,
+    0,
+    -1
+   ],
+   "orteilsG": [
+    0.2,
+    0,
+    -1
+   ],
+   "coudeD": [
+    1.33,
+    0.04,
+    0
+   ],
+   "mainD": [
+    1.33,
+    0.04,
+    -0.27
+   ],
+   "mainG": {
+    "tronc": [
+     0.02,
+     -0.42,
+     -0.22
+    ]
+   },
+   "coudeG": {
+    "tronc": [
+     -0.08,
+     -0.22,
+     -0.36
+    ]
+   },
+   "effort": {
+    "obliques": 1,
+    "abdos": 0.6,
+    "fessiers": 0.55,
+    "epaules-avant": 0.4,
+    "epaules-milieu": 0.4
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 2,
+   "nom": "tenue",
+   "legende": "Coude sous l'épaule, bassin bien haut : chevilles, hanches et épaules alignées"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 2,
+   "nom": "tenue",
+   "legende": "Les obliques tiennent le bassin, on respire sans bloquer"
+  }
+ ]
+}

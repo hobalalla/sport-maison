@@ -1,0 +1,138 @@
+{
+ "tapis": true,
+ "poses": {
+  "a": {
+   "bassin": [
+    0,
+    0.24,
+    0
+   ],
+   "genouD": [
+    0.38,
+    0.08,
+    0.22
+   ],
+   "piedD": [
+    0.3,
+    0.08,
+    -0.19
+   ],
+   "orteils": [
+    0.3,
+    -0.2,
+    -1
+   ],
+   "genouG": [
+    -0.44,
+    0.08,
+    -0.12
+   ],
+   "piedG": [
+    -0.86,
+    0.07,
+    -0.13
+   ],
+   "orteilsG": [
+    -1,
+    -0.2,
+    0
+   ],
+   "tronc": {
+    "incl": 45
+   },
+   "mainD": [
+    0.42,
+    0.03,
+    0.31
+   ],
+   "poleCoude": [
+    -1,
+    0,
+    0.3
+   ],
+   "effort": {
+    "fessiers": 0.5,
+    "flechisseurs-hanche": 0.4
+   }
+  },
+  "b": {
+   "bassin": [
+    0,
+    0.24,
+    0
+   ],
+   "genouD": [
+    0.38,
+    0.08,
+    0.22
+   ],
+   "piedD": [
+    0.3,
+    0.08,
+    -0.19
+   ],
+   "orteils": [
+    0.3,
+    -0.2,
+    -1
+   ],
+   "genouG": [
+    -0.44,
+    0.08,
+    -0.12
+   ],
+   "piedG": [
+    -0.86,
+    0.07,
+    -0.13
+   ],
+   "orteilsG": [
+    -1,
+    -0.2,
+    0
+   ],
+   "tronc": {
+    "incl": 72
+   },
+   "tete": 15,
+   "mainD": [
+    0.86,
+    0.04,
+    0.2
+   ],
+   "poleCoude": [
+    0,
+    -1,
+    0
+   ],
+   "effort": {
+    "fessiers": 0.9,
+    "flechisseurs-hanche": 0.6
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 3,
+   "nom": "descente",
+   "legende": "Jambe avant pliée devant soi, l'autre allongée derrière : on descend le buste"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 5,
+   "nom": "tenue",
+   "legende": "On tient en respirant, la fesse avant s'étire"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 3,
+   "nom": "remontée",
+   "legende": "On remonte sur les mains, puis on changera de côté",
+   "intensite": 0.5
+  }
+ ]
+}

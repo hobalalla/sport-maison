@@ -9,7 +9,7 @@ import {
 
 const cat = { exercices, materiels, muscles }
 const parId = new Map(exercices.map((e) => [e.id, e]))
-const MATERIELS = [['halteres', 'tapis'], ['tapis'], ['halteres'], []]
+const MATERIELS = [['halteres', 'tapis'], ['tapis'], ['halteres'], [], ['halteres', 'tapis', 'banc-inclinable'], ['banc']]
 
 function* combinaisons(): Generator<Parametres> {
   for (const duree of DUREES)

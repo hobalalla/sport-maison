@@ -1,0 +1,48 @@
+{
+  "id": "squat-sur-banc",
+  "nom": "Assis-debout sur banc",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "quadriceps",
+    "fessiers"
+  ],
+  "musclesSecondaires": [
+    "ischios"
+  ],
+  "materiel": [
+    "banc"
+  ],
+  "materielOptionnel": [
+    "halteres"
+  ],
+  "plusFacile": {
+    "texte": "Mains en appui sur les cuisses pour s'aider à se lever."
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "squat-poids-corps"
+  },
+  "depart": "Debout dos au banc, pieds largeur d'épaules, bras tendus devant toi.",
+  "execution": [
+    "Envoie les fesses en arrière et descends vers le banc.",
+    "Assieds-toi en douceur, sans te laisser tomber.",
+    "Garde le ventre serré et le dos droit.",
+    "Pousse dans les talons pour te relever sans élan."
+  ],
+  "respiration": "Inspire en descendant, souffle en te relevant.",
+  "erreurs": [
+    "Se laisser tomber sur le banc",
+    "Genoux qui rentrent vers l'intérieur",
+    "Talons qui décollent",
+    "Prendre de l'élan avec le buste"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

@@ -1,0 +1,124 @@
+{
+ "banc": {
+  "x": -0.25,
+  "z": -0.225,
+  "angle": 90
+ },
+ "poses": {
+  "haut": {
+   "piedD": [
+    0.72,
+    0.08,
+    0.12
+   ],
+   "poleGenou": [
+    0,
+    1,
+    0.1
+   ],
+   "orteils": [
+    0.9,
+    0.35,
+    0.1
+   ],
+   "mainD": [
+    -0.15,
+    0.47,
+    0.23
+   ],
+   "poleCoude": [
+    -1,
+    0.2,
+    0.1
+   ],
+   "priseD": "sol",
+   "bassin": [
+    0.04,
+    0.52,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "effort": {
+    "triceps": 0.55,
+    "epaules-avant": 0.35,
+    "pectoraux": 0.3
+   }
+  },
+  "bas": {
+   "piedD": [
+    0.72,
+    0.08,
+    0.12
+   ],
+   "poleGenou": [
+    0,
+    1,
+    0.1
+   ],
+   "orteils": [
+    0.9,
+    0.35,
+    0.1
+   ],
+   "mainD": [
+    -0.15,
+    0.47,
+    0.23
+   ],
+   "poleCoude": [
+    -1,
+    0.2,
+    0.1
+   ],
+   "priseD": "sol",
+   "bassin": [
+    0.06,
+    0.31,
+    0
+   ],
+   "tronc": {
+    "incl": 2
+   },
+   "effort": {
+    "triceps": 1,
+    "epaules-avant": 0.65,
+    "pectoraux": 0.55
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "haut",
+   "a": "bas",
+   "duree": 2.0,
+   "nom": "descente",
+   "legende": "On descend, coudes vers l'arrière, dos près du banc",
+   "intensite": 0.6
+  },
+  {
+   "de": "bas",
+   "a": "bas",
+   "duree": 0.4,
+   "nom": "bas",
+   "legende": "Bras presque à l'horizontale, pas plus bas",
+   "intensite": 0.9
+  },
+  {
+   "de": "bas",
+   "a": "haut",
+   "duree": 1.3,
+   "nom": "poussée",
+   "legende": "On pousse dans les mains"
+  },
+  {
+   "de": "haut",
+   "a": "haut",
+   "duree": 0.4,
+   "nom": "haut",
+   "legende": "Bras tendus",
+   "intensite": 0.7
+  }
+ ]
+}

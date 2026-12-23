@@ -1,0 +1,222 @@
+{
+ "poses": {
+  "d": {
+   "bassin": [
+    0.02,
+    0.72,
+    0.32
+   ],
+   "tronc": {
+    "incl": 32
+   },
+   "tete": -10,
+   "piedD": [
+    0.04,
+    0.08,
+    0.42
+   ],
+   "poleGenou": [
+    1,
+    0.1,
+    0.2
+   ],
+   "orteils": [
+    1,
+    -0.15,
+    0.2
+   ],
+   "piedG": [
+    -0.36,
+    0.14,
+    0.24
+   ],
+   "poleGenouG": [
+    0.3,
+    -0.5,
+    0.3
+   ],
+   "orteilsG": [
+    0.2,
+    -1,
+    0
+   ],
+   "mainG": {
+    "tronc": [
+     0.36,
+     -0.32,
+     0.12
+    ]
+   },
+   "mainD": {
+    "tronc": [
+     -0.2,
+     -0.42,
+     0.26
+    ]
+   },
+   "poleCoude": [
+    -1,
+    -0.3,
+    0.2
+   ],
+   "effort": {
+    "fessiers": 1,
+    "quadriceps": 0.8,
+    "mollets": 0.5,
+    "abdos": 0.3
+   }
+  },
+  "air": {
+   "bassin": [
+    0,
+    0.98,
+    0
+   ],
+   "tronc": {
+    "incl": 15
+   },
+   "piedD": [
+    0,
+    0.22,
+    0.14
+   ],
+   "orteils": [
+    0.5,
+    -1,
+    0.1
+   ],
+   "poleGenou": [
+    1,
+    -0.2,
+    0
+   ],
+   "mainD": {
+    "tronc": [
+     0.05,
+     -0.5,
+     0.3
+    ]
+   },
+   "poleCoude": [
+    -1,
+    -0.3,
+    0.2
+   ],
+   "effort": {
+    "mollets": 0.8,
+    "fessiers": 0.6,
+    "quadriceps": 0.5
+   }
+  },
+  "g": {
+   "bassin": [
+    0.02,
+    0.72,
+    -0.32
+   ],
+   "tronc": {
+    "incl": 32
+   },
+   "tete": -10,
+   "piedG": [
+    0.04,
+    0.08,
+    -0.42
+   ],
+   "poleGenouG": [
+    1,
+    0.1,
+    -0.2
+   ],
+   "orteilsG": [
+    1,
+    -0.15,
+    -0.2
+   ],
+   "piedD": [
+    -0.36,
+    0.14,
+    -0.24
+   ],
+   "poleGenou": [
+    0.3,
+    -0.5,
+    -0.3
+   ],
+   "orteils": [
+    0.2,
+    -1,
+    0
+   ],
+   "mainD": {
+    "tronc": [
+     0.36,
+     -0.32,
+     -0.12
+    ]
+   },
+   "mainG": {
+    "tronc": [
+     -0.2,
+     -0.42,
+     -0.26
+    ]
+   },
+   "poleCoude": [
+    -1,
+    -0.3,
+    0.2
+   ],
+   "effort": {
+    "fessiers": 1,
+    "quadriceps": 0.8,
+    "mollets": 0.5,
+    "abdos": 0.3
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "d",
+   "a": "air",
+   "duree": 0.3,
+   "nom": "bond",
+   "legende": "On pousse sur la jambe d'appui pour bondir sur le côté"
+  },
+  {
+   "de": "air",
+   "a": "g",
+   "duree": 0.3,
+   "nom": "réception",
+   "legende": "Réception sur une jambe, l'autre passe derrière"
+  },
+  {
+   "de": "g",
+   "a": "g",
+   "duree": 0.25,
+   "nom": "tenue",
+   "legende": "On stabilise, genou au-dessus du pied"
+  },
+  {
+   "de": "g",
+   "a": "air",
+   "duree": 0.3,
+   "nom": "bond",
+   "legende": "On repart de l'autre côté"
+  },
+  {
+   "de": "air",
+   "a": "d",
+   "duree": 0.3,
+   "nom": "réception",
+   "legende": "Réception souple, le buste penché en avant"
+  },
+  {
+   "de": "d",
+   "a": "d",
+   "duree": 0.25,
+   "nom": "tenue",
+   "legende": "On stabilise avant de repartir"
+  }
+ ]
+}

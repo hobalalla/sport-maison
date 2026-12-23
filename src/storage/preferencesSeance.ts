@@ -4,7 +4,7 @@ import type { Parametres } from '../logic/generateur'
 const CLE = 'sport-maison.seance.v1'
 
 export interface PreferencesSeance {
-  parametres: Omit<Parametres, 'monMateriel'>
+  parametres: Omit<Parametres, 'monMateriel' | 'courbatures'>
   voix: boolean
 }
 

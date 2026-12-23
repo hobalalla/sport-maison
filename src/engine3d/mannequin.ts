@@ -1,241 +1,290 @@
 import {
-  BoxGeometry, Color, CylinderGeometry, Group, Mesh, MeshStandardMaterial, Quaternion, SphereGeometry, Vector3,
+  Bone, BoxGeometry, BufferAttribute, BufferGeometry, Color, CylinderGeometry, EdgesGeometry, Group, LineBasicMaterial, LineSegments, Mesh, MeshStandardMaterial, PlaneGeometry, Quaternion,
+  Skeleton, SkinnedMesh, Vector3,
 } from 'three'
-import type { Membre, Squelette } from './squelette'
+import { GRIS, ORANGE, ROUGE } from './couleurs'
+import { JOINTS_REPOS, MUSCLES, NB_OS, NOMS_OS, type Clip } from './squelette'
+import corps from './corps.json'
 import type { Animation } from './types'
 
-const HAUT = new Vector3(0, 1, 0)
-const GRIS = new Color(0xb3b3b3)
-const ORANGE = new Color(0xef9f27)
-const ROUGE = new Color(0xe24b4a)
+const couleur = (c: number[]) => new Color(`rgb(${c.join(',')})`)
 
-/** Gris = repos, orange = effort modéré, rouge = effort fort. */
-export function couleurEffort(e: number, cible = new Color()): Color {
-  e = Math.max(0, Math.min(1, e))
-  return e < 0.5 ? cible.copy(GRIS).lerp(ORANGE, e * 2) : cible.copy(ORANGE).lerp(ROUGE, (e - 0.5) * 2)
-}
+/** Corps en maillage souple, muscles colorés selon l'effort (calcul fait par la carte graphique). */
+export class Mannequin {
+  readonly objet: SkinnedMesh
+  private readonly effort = new Float32Array(MUSCLES.length)
+  private readonly squelette: Skeleton
+  /** position et rotation de chaque os à l'instant affiché */
+  readonly os = new Float32Array(NB_OS * 7)
 
-const mat = (c: number) => new MeshStandardMaterial({ color: c, roughness: 0.7, metalness: 0.05 })
-const sphere = new SphereGeometry(1, 24, 16)
-const cylindre = new CylinderGeometry(1, 1, 1, 18)
-
-function placerSegment(o: Mesh, a: Vector3, b: Vector3, rayon: number) {
-  const d = b.clone().sub(a)
-  const L = d.length()
-  o.position.copy(a).addScaledVector(d, 0.5)
-  o.scale.set(rayon, Math.max(L, 0.001), rayon)
-  if (L > 1e-6) o.quaternion.setFromUnitVectors(HAUT, d.normalize())
-}
-
-/** Ellipsoïde le long d'un segment, décalé vers « normale ». */
-function placerMuscle(o: Mesh, a: Vector3, b: Vector3, normale: Vector3, decalage: number, rayon: number, fraction = 0.8) {
-  const d = b.clone().sub(a)
-  const L = d.length()
-  o.position.copy(a).addScaledVector(d, 0.5).addScaledVector(normale, decalage)
-  o.scale.set(rayon, (L * fraction) / 2, rayon)
-  if (L > 1e-6) o.quaternion.setFromUnitVectors(HAUT, d.normalize())
-}
-
-/** Côté vers lequel l'articulation du milieu se plie (biceps, ischios du côté opposé…). */
-function cotePli(m: Membre, secours: Vector3): Vector3 {
-  const os = m.milieu.clone().sub(m.racine).normalize()
-  const suite = m.bout.clone().sub(m.milieu)
-  const n = suite.addScaledVector(os, -suite.dot(os))
-  if (n.length() < 0.03) return secours.clone().addScaledVector(os, -secours.dot(os)).normalize()
-  return n.normalize()
-}
-
-export interface Mannequin {
-  groupe: Group
-  maj(s: Squelette): void
-  /** muscles dessinés sur le mannequin */
-  muscles: string[]
-}
-
-/** centreX : milieu du mouvement le long du corps, pour centrer le tapis */
-export function creerMannequin(anim: Animation, centreX = 0): Mannequin {
-  const groupe = new Group()
-  const corps = mat(0xb3b3b3)
-  const articulation = mat(0x8a8a8a)
-  const ajouter = (geo: SphereGeometry | CylinderGeometry | BoxGeometry, m: MeshStandardMaterial) => {
-    const o = new Mesh(geo, m)
-    groupe.add(o)
-    return o
-  }
-
-  // Sol et tapis
-  if (anim.tapis) {
-    const tapis = new Mesh(new BoxGeometry(1.8, 0.012, 0.62), mat(0x3d6b8c))
-    tapis.position.set(centreX, 0.006, 0)
-    groupe.add(tapis)
-  }
-
-  if (anim.mur) {
-    const mur = new Mesh(new BoxGeometry(0.04, 2, 1.6), mat(0x5a5f66))
-    mur.material.transparent = true
-    mur.material.opacity = 0.55
-    if (anim.mur.axe === 'x') mur.position.set(anim.mur.position, 1, 0)
-    else {
-      mur.rotation.y = Math.PI / 2
-      mur.position.set(centreX, 1, anim.mur.position)
+  constructor(geometrie: BufferGeometry) {
+    const mat = new MeshStandardMaterial({ roughness: 0.62, metalness: 0 })
+    const effort = { value: this.effort }
+    mat.onBeforeCompile = (s) => {
+      s.uniforms.uEffort = effort
+      s.uniforms.uGris = { value: couleur(GRIS) }
+      s.uniforms.uOrange = { value: couleur(ORANGE) }
+      s.uniforms.uRouge = { value: couleur(ROUGE) }
+      s.uniforms.uShort = { value: new Color(0x434e5e) }
+      s.uniforms.uChaussures = { value: new Color(0x2a2f38) }
+      s.vertexShader = s.vertexShader
+        .replace('#include <common>', `#include <common>
+          uniform float uEffort[${MUSCLES.length}];
+          attribute vec2 aMuscle; attribute vec2 aPoids; attribute vec2 aTissu;
+          varying vec2 vMuscle; varying vec2 vTissu;`)
+        .replace('#include <begin_vertex>', `#include <begin_vertex>
+          vMuscle = vec2(aPoids.x * uEffort[int(aMuscle.x + .5)] + aPoids.y * uEffort[int(aMuscle.y + .5)], aPoids.x + aPoids.y);
+          vTissu = aTissu;`)
+      s.fragmentShader = s.fragmentShader
+        .replace('#include <common>', `#include <common>
+          uniform vec3 uGris, uOrange, uRouge, uShort, uChaussures;
+          varying vec2 vMuscle; varying vec2 vTissu;`)
+        .replace('#include <color_fragment>', `
+          float effort = clamp(vMuscle.x / max(vMuscle.y, .001), 0., 1.);
+          float zone = smoothstep(.32, .58, vMuscle.y);
+          float contour = smoothstep(.12, .4, vMuscle.y) * (1. - smoothstep(.45, .8, vMuscle.y));
+          vec3 peau = uGris * (1. - .13 * contour);
+          vec3 chaud = effort < .5 ? mix(uGris, uOrange, effort * 2.) : mix(uOrange, uRouge, effort * 2. - 1.);
+          float tissu = smoothstep(.42, .58, vTissu.x), semelle = smoothstep(.42, .58, vTissu.y);
+          vec3 c = mix(peau, uShort, tissu);
+          c = mix(c, uChaussures, semelle);
+          diffuseColor.rgb = mix(c, chaud, zone * smoothstep(.03, .2, effort) * mix(1., .82, tissu));`)
     }
-    groupe.add(mur)
-  }
-
-  // Matériaux des muscles : un par muscle, coloré selon l'effort
-  const matsMuscles = new Map<string, MeshStandardMaterial>()
-  const mm = (id: string) => {
-    if (!matsMuscles.has(id)) matsMuscles.set(id, mat(0xb3b3b3))
-    return matsMuscles.get(id)!
-  }
-
-  const bassin = ajouter(sphere, corps)
-  const ventre = ajouter(sphere, corps)
-  const thorax = ajouter(sphere, corps)
-  const cou = ajouter(cylindre, corps)
-  const tete = ajouter(sphere, corps)
-  const segBras = [0, 1].map(() => ({
-    haut: ajouter(cylindre, corps), bas: ajouter(cylindre, corps),
-    epaule: ajouter(sphere, corps), coude: ajouter(sphere, articulation), main: ajouter(sphere, articulation),
-  }))
-  const segJambes = [0, 1].map(() => ({
-    haut: ajouter(cylindre, corps), bas: ajouter(cylindre, corps),
-    genou: ajouter(sphere, articulation), cheville: ajouter(sphere, articulation), pied: ajouter(cylindre, corps),
-  }))
-
-  // Muscles (deux exemplaires : droite, gauche)
-  const paire = (id: string) => [ajouter(sphere, mm(id)), ajouter(sphere, mm(id))]
-  const M = {
-    pectoraux: paire('pectoraux'),
-    epaulesAvant: paire('epaules-avant'),
-    epaulesMilieu: paire('epaules-milieu'),
-    epaulesArriere: paire('epaules-arriere'),
-    dorsaux: paire('dorsaux'),
-    hautDuDos: [ajouter(sphere, mm('haut-du-dos'))],
-    lombaires: paire('lombaires'),
-    abdos: [ajouter(sphere, mm('abdos'))],
-    obliques: paire('obliques'),
-    fessiers: paire('fessiers'),
-    flechisseurs: paire('flechisseurs-hanche'),
-    biceps: paire('biceps'),
-    triceps: paire('triceps'),
-    avantBras: paire('avant-bras'),
-    quadriceps: paire('quadriceps'),
-    ischios: paire('ischios'),
-    mollets: paire('mollets'),
-  }
-
-  // Haltères
-  const fonte = mat(0x5e5e5e)
-  const disque = mat(0xba7517)
-  const haltere = () => {
-    const g = new Group()
-    const barre = new Mesh(cylindre, fonte)
-    barre.scale.set(0.016, 0.16, 0.016)
-    g.add(barre)
-    for (const y of [0.075, -0.075]) {
-      const p = new Mesh(cylindre, disque)
-      p.scale.set(0.055, 0.04, 0.055)
-      p.position.y = y
-      g.add(p)
+    this.squelette = new Skeleton(NOMS_OS.map(() => new Bone()))
+    // les matrices des os sont écrites directement par « appliquer » : rien à recalculer
+    this.squelette.update = function () {
+      if (this.boneTexture) this.boneTexture.needsUpdate = true
     }
-    groupe.add(g)
-    return g
-  }
-  const halteres =
-    anim.halteres === 'mains' ? [haltere(), haltere()] : anim.halteres === 'goblet' || anim.halteres === 'droite' ? [haltere()] : []
-
-  const tmp = new Vector3()
-  function local(s: Squelette, x: number, y: number, z: number) {
-    return tmp.set(x, y, z).applyQuaternion(s.quat).add(s.bassin).clone()
-  }
-  function ellipsoide(o: Mesh, s: Squelette, pos: Vector3, ex: number, ey: number, ez: number) {
-    o.position.copy(pos)
-    o.quaternion.copy(s.quat)
-    o.scale.set(ex, ey, ez)
+    this.objet = new SkinnedMesh(geometrie, mat)
+    this.objet.bind(this.squelette)
+    this.objet.frustumCulled = false
+    this.objet.castShadow = true
+    this.objet.receiveShadow = true
   }
 
-  function maj(s: Squelette) {
-    const r = s.repere
-    ellipsoide(bassin, s, local(s, 0, 0, 0), 0.11, 0.1, 0.17)
-    ellipsoide(ventre, s, local(s, 0, 0.17, 0), 0.105, 0.15, 0.16)
-    ellipsoide(thorax, s, local(s, 0, 0.37, 0), 0.12, 0.16, 0.2)
-    placerSegment(cou, s.poitrine, s.tete, 0.045)
-    tete.position.copy(s.tete)
-    tete.scale.setScalar(0.1)
+  /** Place le corps à l'instant t (secondes) du clip ; renvoie l'image courante. */
+  appliquer(clip: Clip, t: number): number {
+    const x = ((((t % clip.duree) + clip.duree) % clip.duree) / clip.duree) * clip.images
+    const i = Math.min(clip.images - 1, Math.floor(x))
+    const s = x - i
+    const a = i * NB_OS * 7
+    const b = ((i + 1) % clip.images) * NB_OS * 7
+    const src = clip.os
+    const m = this.squelette.boneMatrices as Float32Array
+    const os = this.os
+    for (let k = 0; k < NB_OS; k++) {
+      const o = k * 7
+      const ia = a + o
+      const ib = b + o
+      const signe =
+        src[ia + 3] * src[ib + 3] + src[ia + 4] * src[ib + 4] + src[ia + 5] * src[ib + 5] + src[ia + 6] * src[ib + 6] < 0 ? -s : s
+      const r = 1 - s
+      const px = src[ia] * r + src[ib] * s
+      const py = src[ia + 1] * r + src[ib + 1] * s
+      const pz = src[ia + 2] * r + src[ib + 2] * s
+      let qx = src[ia + 3] * r + src[ib + 3] * signe
+      let qy = src[ia + 4] * r + src[ib + 4] * signe
+      let qz = src[ia + 5] * r + src[ib + 5] * signe
+      let qw = src[ia + 6] * r + src[ib + 6] * signe
+      const l = 1 / Math.sqrt(qx * qx + qy * qy + qz * qz + qw * qw)
+      qx *= l; qy *= l; qz *= l; qw *= l
+      os[o] = px; os[o + 1] = py; os[o + 2] = pz
+      os[o + 3] = qx; os[o + 4] = qy; os[o + 5] = qz; os[o + 6] = qw
+      const m00 = 1 - 2 * (qy * qy + qz * qz), m01 = 2 * (qx * qy - qz * qw), m02 = 2 * (qx * qz + qy * qw)
+      const m10 = 2 * (qx * qy + qz * qw), m11 = 1 - 2 * (qx * qx + qz * qz), m12 = 2 * (qy * qz - qx * qw)
+      const m20 = 2 * (qx * qz - qy * qw), m21 = 2 * (qy * qz + qx * qw), m22 = 1 - 2 * (qx * qx + qy * qy)
+      const jx = JOINTS_REPOS[k * 3], jy = JOINTS_REPOS[k * 3 + 1], jz = JOINTS_REPOS[k * 3 + 2]
+      const e = k * 16
+      m[e] = m00; m[e + 1] = m10; m[e + 2] = m20; m[e + 3] = 0
+      m[e + 4] = m01; m[e + 5] = m11; m[e + 6] = m21; m[e + 7] = 0
+      m[e + 8] = m02; m[e + 9] = m12; m[e + 10] = m22; m[e + 11] = 0
+      m[e + 12] = px - (m00 * jx + m01 * jy + m02 * jz)
+      m[e + 13] = py - (m10 * jx + m11 * jy + m12 * jz)
+      m[e + 14] = pz - (m20 * jx + m21 * jy + m22 * jz)
+      m[e + 15] = 1
+    }
+    const n = MUSCLES.length
+    const j = ((i + 1) % clip.images) * n
+    for (let k = 0; k < n; k++) this.effort[k] = clip.effort[i * n + k] * (1 - s) + clip.effort[j + k] * s
+    return i
+  }
 
-    // Muscles du buste, dans le repère du tronc (x devant, y haut, z droite)
-    const cotes = [1, -1]
-    cotes.forEach((c, i) => {
-      ellipsoide(M.pectoraux[i], s, local(s, 0.095, 0.4, 0.085 * c), 0.04, 0.075, 0.085)
-      ellipsoide(M.dorsaux[i], s, local(s, -0.07, 0.3, 0.14 * c), 0.05, 0.13, 0.05)
-      ellipsoide(M.lombaires[i], s, local(s, -0.09, 0.12, 0.045 * c), 0.035, 0.09, 0.04)
-      ellipsoide(M.obliques[i], s, local(s, 0.03, 0.17, 0.14 * c), 0.07, 0.1, 0.035)
-      ellipsoide(M.fessiers[i], s, local(s, -0.085, -0.04, 0.075 * c), 0.05, 0.075, 0.075)
-      ellipsoide(M.flechisseurs[i], s, local(s, 0.075, -0.03, 0.085 * c), 0.035, 0.06, 0.04)
+  effortDe(muscle: string): number {
+    return this.effort[MUSCLES.indexOf(muscle)] ?? 0
+  }
+}
+
+// ---------------------------------------------------------------------------
+// Matériel
+// ---------------------------------------------------------------------------
+
+/** Assemble plusieurs formes colorées en une seule (un seul dessin pour la carte graphique). */
+function assembler(pieces: { g: BufferGeometry; c: number }[]): BufferGeometry {
+  const pos: number[] = []
+  const nor: number[] = []
+  const col: number[] = []
+  const idx: number[] = []
+  for (const { g, c } of pieces) {
+    const debut = pos.length / 3
+    pos.push(...(g.getAttribute('position').array as Float32Array))
+    nor.push(...(g.getAttribute('normal').array as Float32Array))
+    const k = new Color(c)
+    for (let i = 0; i < g.getAttribute('position').count; i++) col.push(k.r, k.g, k.b)
+    for (const i of g.getIndex()!.array) idx.push(i + debut)
+    g.dispose()
+  }
+  const r = new BufferGeometry()
+  r.setAttribute('position', new BufferAttribute(new Float32Array(pos), 3))
+  r.setAttribute('normal', new BufferAttribute(new Float32Array(nor), 3))
+  r.setAttribute('color', new BufferAttribute(new Float32Array(col), 3))
+  r.setIndex(idx)
+  return r
+}
+
+const matiere = new MeshStandardMaterial({ vertexColors: true, roughness: 0.55, metalness: 0.15 })
+const boite = (lx: number, ly: number, lz: number, x: number, y: number, z: number, incl = 0) => {
+  const g = new BoxGeometry(lx, ly, lz)
+  if (incl) g.rotateZ(incl)
+  return g.translate(x, y, z)
+}
+
+let geoHaltere: BufferGeometry | null = null
+function haltere(): Mesh {
+  if (!geoHaltere) {
+    const pieces = [{ g: new CylinderGeometry(0.0145, 0.0145, 0.15, 14) as BufferGeometry, c: 0xb9bec6 }]
+    for (const s of [1, -1]) {
+      pieces.push({ g: new CylinderGeometry(0.052, 0.052, 0.062, 6).translate(0, 0.1 * s, 0), c: 0x30343c })
+      pieces.push({ g: new CylinderGeometry(0.043, 0.052, 0.008, 6).rotateX(s > 0 ? 0 : Math.PI).translate(0, 0.135 * s, 0), c: 0xf29b1d })
+      pieces.push({ g: new CylinderGeometry(0.03, 0.03, 0.008, 14).translate(0, 0.066 * s, 0), c: 0x8a9099 })
+    }
+    geoHaltere = assembler(pieces)
+  }
+  const m = new Mesh(geoHaltere, matiere)
+  m.castShadow = true
+  return m
+}
+
+export const HAUTEUR_BANC = 0.44
+
+function banc(b: NonNullable<Animation['banc']>): Mesh {
+  const H = HAUTEUR_BANC
+  const housse = 0x3a4250
+  const acier = 0x9aa1ab
+  const a = ((b.dossier ?? 0) * Math.PI) / 180
+  const L = 0.78 // dossier
+  const pieces = [
+    // assise (x de -0,02 à 0,34), dossier (vers les x négatifs, relevé de « a »)
+    { g: boite(0.36, 0.06, 0.27, 0.17, H - 0.03, 0), c: housse },
+    { g: boite(L, 0.06, 0.27, -0.02 - (L / 2) * Math.cos(a) + 0.03 * Math.sin(a) * 0, H - 0.03 + (L / 2) * Math.sin(a), 0, -a), c: housse },
+    { g: boite(0.95, 0.045, 0.05, -0.2, 0.17, 0), c: acier },
+    { g: boite(0.045, 0.36, 0.05, 0.2, 0.2, 0), c: acier },
+    { g: boite(0.045, 0.045, 0.42, 0.27, 0.024, 0), c: acier },
+    { g: boite(0.045, 0.045, 0.5, -0.66, 0.024, 0), c: acier },
+    { g: boite(0.045, 0.16, 0.05, 0.24, 0.1, 0), c: acier },
+    { g: boite(0.045, 0.16, 0.05, -0.64, 0.1, 0), c: acier },
+  ]
+  // montant qui soutient le dossier
+  const hx = -0.02 - 0.5 * Math.cos(a)
+  const hy = H - 0.06 + 0.5 * Math.sin(a)
+  const bx = -0.45
+  const l = Math.hypot(hx - bx, hy - 0.18)
+  pieces.push({ g: new BoxGeometry(0.04, l, 0.05).rotateZ(-Math.atan2(hx - bx, hy - 0.18)).translate((hx + bx) / 2, (hy + 0.18) / 2, 0), c: acier })
+  const m = new Mesh(assembler(pieces), matiere)
+  m.position.set(b.x, 0, b.z ?? 0)
+  m.rotation.y = ((b.angle ?? 0) * Math.PI) / 180
+  m.castShadow = m.receiveShadow = true
+  return m
+}
+
+const main = (c: 'D' | 'G') => {
+  const i = NOMS_OS.indexOf('main' + c)
+  const m = corps.mains[c]
+  const d = new Vector3(...(m.doigts as [number, number, number]))
+  const p = new Vector3(...(m.paume as [number, number, number]))
+  return {
+    i,
+    creux: d.clone().multiplyScalar(0.082).addScaledVector(p, 0.032),
+    versHaltere: new Quaternion().setFromUnitVectors(new Vector3(0, 1, 0), new Vector3().crossVectors(d, p).normalize()),
+  }
+}
+const MAINS = [main('D'), main('G')]
+
+/** Tapis, mur, banc et haltères d'un exercice. */
+export class Decor {
+  readonly groupe = new Group()
+  private readonly halteres: Mesh[] = []
+  private readonly mode: NonNullable<Animation['halteres']>
+
+  constructor(anim: Animation, centreX: number) {
+    this.mode = anim.halteres ?? 'aucun'
+    if (anim.tapis) {
+      const tapis = new Mesh(assembler([
+        { g: boite(1.85, 0.012, 0.66, 0, 0.006, 0), c: 0x2f6f9f },
+        { g: boite(1.75, 0.002, 0.56, 0, 0.0128, 0), c: 0x377fb3 },
+      ]), matiere)
+      tapis.position.x = centreX
+      tapis.receiveShadow = true
+      this.groupe.add(tapis)
+    }
+    if (anim.mur) {
+      // face tournée vers la personne seulement : vu de derrière, le mur ne cache rien
+      const mur = new Mesh(new PlaneGeometry(1.7, 2.1), new MeshStandardMaterial({ color: 0x6c7480, transparent: true, opacity: 0.55, roughness: 0.9 }))
+      const s = Math.sign(anim.mur.position - (anim.mur.axe === 'x' ? centreX : 0)) || 1
+      if (anim.mur.axe === 'x') {
+        mur.position.set(anim.mur.position, 1.05, 0)
+        mur.rotation.y = (-s * Math.PI) / 2
+      } else {
+        mur.position.set(centreX, 1.05, anim.mur.position)
+        mur.rotation.y = s > 0 ? Math.PI : 0
+      }
+      mur.receiveShadow = true
+      const arete = new LineSegments(new EdgesGeometry(mur.geometry), new LineBasicMaterial({ color: 0x8b95a5 }))
+      mur.add(arete)
+      this.groupe.add(mur)
+    }
+    if (anim.banc) this.groupe.add(banc(anim.banc))
+    const nombre = this.mode === 'mains' ? 2 : this.mode === 'aucun' ? 0 : 1
+    for (let i = 0; i < nombre; i++) {
+      const h = haltere()
+      this.halteres.push(h)
+      this.groupe.add(h)
+    }
+  }
+
+  private readonly p = [new Vector3(), new Vector3()]
+  private readonly q = [new Quaternion(), new Quaternion()]
+
+  /** Les haltères suivent les mains. */
+  appliquer(os: Float32Array) {
+    if (this.halteres.length === 0) return
+    MAINS.forEach((m, k) => {
+      const o = m.i * 7
+      this.q[k].set(os[o + 3], os[o + 4], os[o + 5], os[o + 6])
+      this.p[k].copy(m.creux).applyQuaternion(this.q[k])
+      this.p[k].x += os[o]; this.p[k].y += os[o + 1]; this.p[k].z += os[o + 2]
     })
-    ellipsoide(M.hautDuDos[0], s, local(s, -0.1, 0.4, 0), 0.04, 0.11, 0.12)
-    ellipsoide(M.abdos[0], s, local(s, 0.085, 0.16, 0), 0.035, 0.13, 0.08)
-
-    s.bras.forEach((b, i) => {
-      const g = segBras[i]
-      placerSegment(g.haut, b.racine, b.milieu, 0.043)
-      placerSegment(g.bas, b.milieu, b.bout, 0.035)
-      g.epaule.position.copy(b.racine); g.epaule.scale.setScalar(0.055)
-      g.coude.position.copy(b.milieu); g.coude.scale.setScalar(0.042)
-      g.main.position.copy(b.bout); g.main.scale.setScalar(0.038)
-      M.epaulesAvant[i].position.copy(b.racine).addScaledVector(r.devant, 0.03)
-      M.epaulesAvant[i].scale.setScalar(0.05)
-      M.epaulesMilieu[i].position.copy(b.racine).addScaledVector(r.cote, 0.035 * (i === 0 ? 1 : -1))
-      M.epaulesMilieu[i].scale.setScalar(0.048)
-      M.epaulesArriere[i].position.copy(b.racine).addScaledVector(r.devant, -0.03)
-      M.epaulesArriere[i].scale.setScalar(0.05)
-      const pli = cotePli(b, r.devant)
-      placerMuscle(M.biceps[i], b.racine, b.milieu, pli, 0.02, 0.036)
-      placerMuscle(M.triceps[i], b.racine, b.milieu, pli, -0.02, 0.038)
-      placerMuscle(M.avantBras[i], b.milieu, b.bout, pli, 0.005, 0.037, 0.7)
-    })
-
-    s.jambes.forEach((j, i) => {
-      const g = segJambes[i]
-      placerSegment(g.haut, j.racine, j.milieu, 0.06)
-      placerSegment(g.bas, j.milieu, j.bout, 0.045)
-      g.genou.position.copy(j.milieu); g.genou.scale.setScalar(0.052)
-      g.cheville.position.copy(j.bout); g.cheville.scale.setScalar(0.042)
-      const talon = j.bout.clone().addScaledVector(s.orteils[i], -0.04)
-      const bout = j.bout.clone().addScaledVector(s.orteils[i], OS_PIED)
-      placerSegment(g.pied, talon, bout, 0.038)
-      // la cuisse se plie vers l'arrière : l'avant de la cuisse est à l'opposé du pli
-      const pli = cotePli(j, r.devant.clone().negate())
-      placerMuscle(M.ischios[i], j.racine, j.milieu, pli, 0.03, 0.052)
-      placerMuscle(M.quadriceps[i], j.racine, j.milieu, pli, -0.03, 0.055)
-      const os = j.bout.clone().sub(j.milieu).normalize()
-      const arriereJambe = pli.clone().addScaledVector(os, -pli.dot(os))
-      placerMuscle(M.mollets[i], j.milieu, j.bout, arriereJambe.lengthSq() > 1e-6 ? arriereJambe.normalize() : pli, 0.02, 0.045, 0.6)
-    })
-
-    // Haltères
-    if (anim.halteres === 'goblet' && halteres[0]) {
-      const centre = s.bras[0].bout.clone().add(s.bras[1].bout).multiplyScalar(0.5).addScaledVector(r.devant, 0.03)
-      halteres[0].position.copy(centre)
-      halteres[0].quaternion.copy(s.quat)
-    } else if (anim.halteres === 'mains' || anim.halteres === 'droite') {
-      halteres.forEach((h, i) => {
-        const b = s.bras[i]
-        h.position.copy(b.bout)
-        const avantBras = b.bout.clone().sub(b.milieu).normalize()
-        // axe de la poignée perpendiculaire à l'avant-bras
-        const ref = anim.prise === 'neutre' ? r.devant.clone() : anim.prise === 'tronc' ? r.haut.clone() : r.cote.clone()
-        const axe = ref.addScaledVector(avantBras, -ref.dot(avantBras))
-        if (axe.lengthSq() < 1e-6) axe.copy(r.cote)
-        h.quaternion.copy(new Quaternion().setFromUnitVectors(HAUT, axe.normalize()))
+    if (this.mode === 'mains' || this.mode === 'droite') {
+      this.halteres.forEach((h, k) => {
+        h.position.copy(this.p[k])
+        h.quaternion.copy(this.q[k]).multiply(MAINS[k].versHaltere)
       })
+      return
     }
-
-    for (const [id, m] of matsMuscles) couleurEffort(s.effort[id] ?? 0, m.color)
+    const h = this.halteres[0]
+    h.position.copy(this.p[0]).add(this.p[1]).multiplyScalar(0.5)
+    if (this.mode === 'suspendu') {
+      h.position.y -= 0.1
+      h.quaternion.identity()
+    } else {
+      const t = NOMS_OS.indexOf('thorax') * 7
+      h.quaternion.set(os[t + 3], os[t + 4], os[t + 5], os[t + 6])
+    }
   }
 
-  return { groupe, maj, muscles: [...matsMuscles.keys()] }
+  detruire() {
+    this.groupe.removeFromParent()
+    this.groupe.traverse((o) => {
+      if ((o instanceof Mesh || o instanceof LineSegments) && o.geometry !== geoHaltere) o.geometry.dispose()
+    })
+  }
 }
-
-const OS_PIED = 0.17

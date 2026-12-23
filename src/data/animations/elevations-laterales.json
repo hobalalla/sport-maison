@@ -1,0 +1,100 @@
+{
+ "halteres": "mains",
+ "prise": "devant",
+ "poses": {
+  "bas": {
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "mainD": {
+    "tronc": [
+     0.08,
+     -0.52,
+     0.24
+    ]
+   },
+   "poleCoude": [
+    -1,
+    0.3,
+    0.3
+   ],
+   "effort": {
+    "epaules-milieu": 0.15,
+    "haut-du-dos": 0.15
+   }
+  },
+  "haut": {
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "mainD": {
+    "tronc": [
+     0.1,
+     -0.04,
+     0.74
+    ]
+   },
+   "poleCoude": [
+    -0.2,
+    0.4,
+    0.2
+   ],
+   "effort": {
+    "epaules-milieu": 1,
+    "epaules-avant": 0.45,
+    "haut-du-dos": 0.45
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "bas",
+   "a": "haut",
+   "duree": 1.2,
+   "nom": "montée",
+   "legende": "Les bras montent sur les côtés jusqu'à hauteur des épaules, coudes un peu pliés"
+  },
+  {
+   "de": "haut",
+   "a": "haut",
+   "duree": 0.4,
+   "nom": "haut",
+   "legende": "En haut : pas plus haut que les épaules, épaules basses"
+  },
+  {
+   "de": "haut",
+   "a": "bas",
+   "duree": 2,
+   "nom": "descente",
+   "legende": "Descente lente en 2 s, sans laisser tomber",
+   "intensite": 0.6
+  },
+  {
+   "de": "bas",
+   "a": "bas",
+   "duree": 0.4,
+   "nom": "bas",
+   "legende": "En bas : on repart sans élan du buste"
+  }
+ ]
+}

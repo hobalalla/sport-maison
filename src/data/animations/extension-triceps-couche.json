@@ -1,0 +1,118 @@
+{
+ "halteres": "mains",
+ "prise": "neutre",
+ "banc": {
+  "x": 0
+ },
+ "poses": {
+  "haut": {
+   "bassin": [
+    0.12,
+    0.565,
+    0
+   ],
+   "tronc": {
+    "incl": -90
+   },
+   "piedD": [
+    0.6,
+    0.08,
+    0.2
+   ],
+   "poleGenou": [
+    1,
+    1,
+    0.15
+   ],
+   "orteils": [
+    1,
+    -0.1,
+    0.15
+   ],
+   "mainD": [
+    -0.36,
+    1.115,
+    0.18
+   ],
+   "poleCoude": [
+    1,
+    0.2,
+    0.1
+   ],
+   "effort": {
+    "triceps": 0.6
+   }
+  },
+  "bas": {
+   "bassin": [
+    0.12,
+    0.565,
+    0
+   ],
+   "tronc": {
+    "incl": -90
+   },
+   "piedD": [
+    0.6,
+    0.08,
+    0.2
+   ],
+   "poleGenou": [
+    1,
+    1,
+    0.15
+   ],
+   "orteils": [
+    1,
+    -0.1,
+    0.15
+   ],
+   "mainD": [
+    -0.6,
+    0.76,
+    0.18
+   ],
+   "poleCoude": [
+    0.5,
+    1,
+    0.05
+   ],
+   "effort": {
+    "triceps": 1
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "haut",
+   "a": "bas",
+   "duree": 2.0,
+   "nom": "descente",
+   "legende": "Les coudes plient, les bras restent verticaux",
+   "intensite": 0.6
+  },
+  {
+   "de": "bas",
+   "a": "bas",
+   "duree": 0.4,
+   "nom": "bas",
+   "legende": "Haltères de chaque côté de la tête",
+   "intensite": 0.9
+  },
+  {
+   "de": "bas",
+   "a": "haut",
+   "duree": 1.3,
+   "nom": "poussée",
+   "legende": "On tend les bras en serrant l'arrière des bras"
+  },
+  {
+   "de": "haut",
+   "a": "haut",
+   "duree": 0.4,
+   "nom": "haut",
+   "legende": "Bras tendus au-dessus des épaules",
+   "intensite": 0.7
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "hip-thrust-banc",
+  "nom": "Hip thrust sur banc",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "fessiers"
+  ],
+  "musclesSecondaires": [
+    "ischios",
+    "quadriceps"
+  ],
+  "materiel": [
+    "banc"
+  ],
+  "materielOptionnel": [
+    "halteres"
+  ],
+  "plusFacile": {
+    "id": "pont-fessier"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Avec un haltère posé sur le bassin, ou une jambe à la fois."
+  },
+  "depart": "Assis au sol, haut du dos contre le bord du banc, pieds à plat, largeur de hanches. Mains sur les hanches.",
+  "execution": [
+    "Pousse dans les talons pour monter le bassin.",
+    "Monte jusqu'à aligner épaules, hanches et genoux.",
+    "Serre fort les fessiers en haut, menton légèrement rentré.",
+    "Redescends lentement sans poser les fesses."
+  ],
+  "respiration": "Souffle en montant, inspire en descendant.",
+  "erreurs": [
+    "Bas du dos qui se creuse en haut",
+    "Pieds trop loin ou trop près",
+    "Pousser sur la pointe des pieds",
+    "Banc qui glisse : cale-le contre un mur"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 12,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

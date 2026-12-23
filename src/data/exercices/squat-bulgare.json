@@ -1,0 +1,49 @@
+{
+  "id": "squat-bulgare",
+  "nom": "Squat bulgare",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "quadriceps",
+    "fessiers"
+  ],
+  "musclesSecondaires": [
+    "ischios"
+  ],
+  "materiel": [
+    "banc"
+  ],
+  "materielOptionnel": [
+    "halteres"
+  ],
+  "plusFacile": {
+    "id": "fentes-arriere"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Avec un haltère dans chaque main."
+  },
+  "depart": "Dos au banc, à un grand pas devant. Pose le dessus du pied arrière sur le banc, l'autre pied bien à plat devant.",
+  "execution": [
+    "Garde le poids sur le pied avant.",
+    "Descends à la verticale en pliant les deux genoux.",
+    "Arrête quand la cuisse avant est proche de l'horizontale.",
+    "Pousse dans le talon avant pour remonter."
+  ],
+  "respiration": "Inspire en descendant, souffle en remontant.",
+  "erreurs": [
+    "Pied avant trop près du banc",
+    "Genou avant qui rentre vers l'intérieur",
+    "Pousser avec la jambe arrière",
+    "Buste qui s'effondre vers l'avant"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 8,
+    "repos": 75,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

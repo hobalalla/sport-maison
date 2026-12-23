@@ -1,0 +1,107 @@
+{
+ "halteres": "mains",
+ "prise": "devant",
+ "poses": {
+  "a": {
+   "bassin": [
+    0,
+    0.93,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "piedD": [
+    0.2,
+    0.08,
+    0.15
+   ],
+   "piedG": [
+    -0.18,
+    0.12,
+    -0.15
+   ],
+   "orteilsG": [
+    1,
+    -0.5,
+    -0.1
+   ],
+   "mainD": {
+    "tronc": [
+     0,
+     -0.55,
+     0.25
+    ]
+   },
+   "effort": {
+    "avant-bras": 0.95,
+    "abdos": 0.7,
+    "haut-du-dos": 0.6,
+    "obliques": 0.5,
+    "mollets": 0.3,
+    "quadriceps": 0.3
+   }
+  },
+  "b": {
+   "bassin": [
+    0,
+    0.93,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "piedG": [
+    0.2,
+    0.08,
+    -0.15
+   ],
+   "piedD": [
+    -0.18,
+    0.12,
+    0.15
+   ],
+   "orteils": [
+    1,
+    -0.5,
+    0.1
+   ],
+   "orteilsG": [
+    1,
+    -0.15,
+    -0.12
+   ],
+   "mainD": {
+    "tronc": [
+     0,
+     -0.55,
+     0.25
+    ]
+   },
+   "effort": {
+    "avant-bras": 0.95,
+    "abdos": 0.7,
+    "haut-du-dos": 0.6,
+    "obliques": 0.5,
+    "mollets": 0.3,
+    "quadriceps": 0.3
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 0.6,
+   "nom": "marche",
+   "legende": "Petits pas réguliers, épaules basses, haltères immobiles"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 0.6,
+   "nom": "marche",
+   "legende": "Buste droit, abdos serrés : les avant-bras tiennent la charge"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "crunch-assis-banc",
+  "nom": "Genoux-poitrine sur banc",
+  "categorie": "Gainage",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "abdos",
+    "flechisseurs-hanche"
+  ],
+  "musclesSecondaires": [
+    "quadriceps"
+  ],
+  "materiel": [
+    "banc"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Un genou à la fois, l'autre pied au sol."
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Descente en 4 secondes, sans jamais poser les pieds."
+  },
+  "depart": "Assis au bout du banc, mains accrochées aux bords derrière les hanches. Penche le buste en arrière et décolle les pieds.",
+  "execution": [
+    "Serre le ventre et garde les pieds décollés.",
+    "Ramène les genoux vers la poitrine en enroulant le bas du dos.",
+    "Avance le buste vers les genoux.",
+    "Allonge les jambes devant toi sans creuser le dos."
+  ],
+  "respiration": "Souffle en ramenant les genoux, inspire en allongeant.",
+  "erreurs": [
+    "Bas du dos qui se creuse",
+    "Élan avec les jambes",
+    "Épaules qui montent vers les oreilles"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

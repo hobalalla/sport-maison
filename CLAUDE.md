@@ -4,10 +4,16 @@
   une étape à la fois ; on ne passe à la suivante qu'après validation de l'utilisateur sur téléphone.
 - L'utilisateur n'est pas développeur : expliquer chaque test en termes simples, en français.
 - Tout le texte de l'appli est en français.
-- Organisation du code : `src/data`, `src/engine3d`, `src/logic`, `src/storage` (vide en V1), `src/ui`.
+- Organisation du code : `src/data`, `src/engine3d`, `src/logic`, `src/storage` (réglages), `src/ui`.
 - L'appli est servie sous `/sport-maison/` (voir `base` dans `vite.config.ts`).
 - Vérifier `npm run build` avant chaque envoi sur `main` : chaque envoi est mis en ligne automatiquement.
-- Animations 3D : format dans `src/engine3d/types.ts` (positions clés + phases + effort par muscle), stocké dans le
-  champ `animation` du fichier JSON de l'exercice. Repère : sol y = 0, personne tournée vers +x, côté droit vers +z.
-  `tests/animations.test.ts` vérifie la longueur des os et le sol. Vérifier aussi en images (Playwright) avant d'envoyer.
+- Animations 3D : un fichier par exercice dans `src/data/animations/`, format dans `src/engine3d/types.ts` (positions clés,
+  phases, effort par muscle). Repère : sol y = 0, personne tournée vers +x, côté droit vers +z.
+- Règle du moteur (`squelette.ts`) : un membre libre tourne autour de ses articulations, seul un pied ou une main en appui est
+  calculé à partir de sa position. Ne jamais déplacer une main libre en ligne droite : c'était la cause des bras qui « se téléportent ».
+- `tests/animations.test.ts` contrôle tout le trajet (sauts, vitesse, sol, appuis). Vérifier aussi en images avant d'envoyer :
+  `npx vite --port 5199` puis `node outils/planche.cjs sortie.png "squat-goblet:profil:6,planche:iso:1"`.
+- Après un changement d'animation : `npm run vignettes -- <id>` (images de `public/vignettes/`). Mannequin : `outils/mannequin/README.md`.
+- Un seul moteur 3D pour toute l'appli (`moteur.ts`), préparé en arrière-plan : ne pas en créer un par page.
+- Courbatures (`src/logic/courbatures.ts`) : tout choix d'exercice du générateur passe par `possible()`.
 - Une animation ou des consignes ne passent à « validée » qu'après relecture par l'utilisateur et son ami coach.
