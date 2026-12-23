@@ -17,7 +17,7 @@
   ],
   "charge": "moyen",
   "materielOptionnel": [],
-  "dossier": 80,
+  "dossier": 70,
   "plusFacile": {
     "texte": "Un bras à la fois avec un haltère léger."
   },
@@ -26,7 +26,7 @@
   "plusDur": {
     "id": "developpe-epaules-debout"
   },
-  "depart": "Dossier presque vertical, dos bien calé, pieds à plat. Haltères à hauteur d'épaules, coudes sous les poignets.",
+  "depart": "Dossier bien relevé, à environ 70°, dos bien calé, pieds à plat. Haltères à hauteur d'épaules, coudes sous les poignets.",
   "execution": [
     "Colle le dos au dossier et serre le ventre.",
     "Pousse les haltères au-dessus de la tête.",

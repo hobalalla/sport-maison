@@ -24,7 +24,7 @@ describe('réglage du banc', () => {
 
   it('les crans attendus', () => {
     const cran = (id: string) => cranBanc(exerciceParId.get(id)!)
-    expect(cran('developpe-epaules-assis')).toBe(1)
+    expect(cran('developpe-epaules-assis')).toBe(2)
     expect(cran('curl-incline')).toBe(3)
     for (const id of ['developpe-incline-halteres', 'rowing-poitrine-appuyee', 'oiseau-incline-banc']) expect(cran(id), id).toBe(5)
     for (const id of ['developpe-couche-halteres', 'hip-thrust-banc', 'pompes-declinees-banc']) expect(cran(id), id).toBe(9)

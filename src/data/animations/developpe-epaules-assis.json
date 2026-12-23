@@ -3,17 +3,17 @@
  "prise": "dedans",
  "banc": {
   "x": 0,
-  "dossier": 80
+  "dossier": 70
  },
  "poses": {
   "bas": {
    "bassin": [
-    0.1,
+    0.078,
     0.565,
     0
    ],
    "tronc": {
-    "incl": -10
+    "incl": -20
    },
    "piedD": [
     0.6,
@@ -32,7 +32,7 @@
    ],
    "mainD": {
     "tronc": [
-     0.09,
+     0.11,
      0.04,
      0.3
     ]
@@ -47,16 +47,17 @@
     "epaules-milieu": 0.5,
     "triceps": 0.5,
     "haut-du-dos": 0.3
-   }
+   },
+   "tete": 6
   },
   "haut": {
    "bassin": [
-    0.1,
+    0.078,
     0.565,
     0
    ],
    "tronc": {
-    "incl": -10
+    "incl": -20
    },
    "piedD": [
     0.6,
@@ -75,8 +76,8 @@
    ],
    "mainD": {
     "tronc": [
-     0.03,
-     0.57,
+     0.15,
+     0.55,
      0.2
     ]
    },
@@ -90,7 +91,8 @@
     "epaules-milieu": 0.7,
     "triceps": 0.9,
     "haut-du-dos": 0.5
-   }
+   },
+   "tete": 6
   }
  },
  "phases": [
