@@ -1,3 +1,4 @@
+import type { Niveau } from '../data/types'
 import { FILTRES_VIDES, type Filtres } from '../logic/filtres'
 
 // Seuls les réglages (matériel coché, filtres) sont gardés, dans le navigateur de l'appareil.
@@ -7,7 +8,9 @@ export function chargerReglages(): Filtres {
   try {
     const brut = localStorage.getItem(CLE)
     if (!brut) return FILTRES_VIDES
-    return { ...FILTRES_VIDES, ...(JSON.parse(brut) as Partial<Filtres>), recherche: '' }
+    // avant le choix de plusieurs niveaux, il n'y en avait qu'un seul : « niveau »
+    const { niveau, ...garde } = JSON.parse(brut) as Partial<Filtres> & { niveau?: Niveau | null }
+    return { ...FILTRES_VIDES, ...(niveau ? { niveaux: [niveau] } : {}), ...garde, recherche: '' }
   } catch {
     return FILTRES_VIDES
   }

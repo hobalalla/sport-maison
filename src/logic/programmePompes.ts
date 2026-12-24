@@ -131,7 +131,7 @@ export function seancePompes({ palier, marche }: Marche, monMateriel: string[], 
     ...(p.eveil ? [bloc(p.eveil, 1, 8, 0)] : []),
   ]
   return {
-    parametres: { duree: 20, envie: 'Muscu', zone: 'Haut du corps', niveau: 'Débutant', monMateriel, changements: 0 },
+    parametres: { duree: 20, envie: 'Muscu', zone: 'Haut du corps', niveaux: ['Débutant'], monMateriel, changements: 0 },
     echauffement,
     corps: [
       bloc(p.exercice, series, repetitions, p.repos),
@@ -139,7 +139,6 @@ export function seancePompes({ palier, marche }: Marche, monMateriel: string[], 
       ...(p.volume ? [bloc(...p.volume, 60)] : []),
       bloc(...p.gainage, 40),
     ],
-    retourAuCalme: [bloc('etirement-pectoraux-mur', 1, 30, 0), bloc('rotation-thoracique-sol', 1, 6, 0)],
     marcheFaite: { palier, marche },
     numeroPrincipal: echauffement.length + 1,
   }

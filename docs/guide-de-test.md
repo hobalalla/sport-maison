@@ -78,8 +78,12 @@ Squat goblet, pompes sur genoux, développé au sol haltères, rowing buste penc
 - [ ] Noter les fiches à refaire ou à améliorer, pour en parler avec le coach.
 
 ## Étape 6 : générateur et séance guidée
-- [ ] Onglet « Séance » : choisir 20 min, générer. Échauffement, corps de séance, retour au calme (avec étirement des ischios).
-- [ ] « Remplacer » change un exercice ; « Régénérer » propose une autre séance.
+- [ ] Onglet « Séance » : choisir 20 min, générer. Échauffement puis séance, sans étirements à la fin.
+- [ ] Cocher deux niveaux (Débutant et Intermédiaire) : la séance mélange les deux, jamais d'exercice avancé.
+- [ ] « ⇄ » ouvre une liste d'exercices pour les mêmes muscles : en choisir un, le mouvement s'anime, puis « Prendre cet exercice ».
+- [ ] Pendant un repos : « + 15 s » l'allonge, « Passer le repos » l'arrête sans sauter l'exercice.
+- [ ] Pendant la séance : « Changer d'exercice » remplace l'exercice et garde ta place.
+- [ ] Fermer l'appli en pleine séance, la rouvrir : « Reprendre la séance commencée » revient au bon exercice.
 - [ ] Lancer : la voix annonce l'exercice, le repos, les 10 dernières secondes ; bips à 3, 2, 1.
 - [ ] Exercice en répétitions : bouton « Série faite ». En durée : le minuteur enchaîne tout seul.
 - [ ] Pendant le repos : aperçu de l'exercice suivant.

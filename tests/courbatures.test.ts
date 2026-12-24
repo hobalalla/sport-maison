@@ -2,13 +2,14 @@ import { describe, expect, it } from 'vitest'
 import { exercices, materiels, muscles } from '../src/data'
 import zones from '../src/data/corps-zones.json'
 import { epargne, memes, suivante, type Courbatures } from '../src/logic/courbatures'
-import { ENVIES, ZONES_SEANCE, generer, remplacer, type Parametres, type Section, type Seance } from '../src/logic/generateur'
+import { ENVIES, ZONES_SEANCE, generer, type Parametres, type Section, type Seance } from '../src/logic/generateur'
+import { remplacer } from './outils'
 
 const cat = { exercices, materiels, muscles }
 const parId = new Map(exercices.map((e) => [e.id, e]))
-const tous = (s: Seance) => [...s.echauffement, ...s.corps, ...s.retourAuCalme].map((b) => parId.get(b.exerciceId)!)
+const tous = (s: Seance) => [...s.echauffement, ...s.corps].map((b) => parId.get(b.exerciceId)!)
 const p = (courbatures: Courbatures, plus: Partial<Parametres> = {}): Parametres => ({
-  duree: 30, envie: 'Muscu', zone: 'Corps entier', niveau: 'Avancé', monMateriel: ['halteres', 'tapis', 'banc-inclinable'], courbatures, ...plus,
+  duree: 30, envie: 'Muscu', zone: 'Corps entier', niveaux: ['Débutant', 'Intermédiaire', 'Avancé'], monMateriel: ['halteres', 'tapis', 'banc-inclinable'], courbatures, ...plus,
 })
 
 const CAS: Courbatures[] = [
@@ -38,14 +39,14 @@ describe('courbatures', () => {
     expect(epargne(rowing, { lombaires: 'forte' })).toBe(false)
   })
 
-  it('la séance épargne toujours les muscles choisis, échauffement, étirements et remplacements compris', () => {
+  it('la séance épargne toujours les muscles choisis, échauffement et remplacements compris', () => {
     for (const c of CAS)
       for (const envie of ENVIES)
         for (const zone of ZONES_SEANCE) {
           let s = generer(p(c, { envie, zone }), cat, 3)
           expect(tous(s).filter((e) => !epargne(e, c)).map((e) => e.id)).toEqual([])
-          for (const section of ['echauffement', 'corps', 'retourAuCalme'] as Section[])
-            for (let i = 0; i < s[section].length; i++) s = remplacer(s, section, i, cat, i + 5)
+          for (const section of ['echauffement', 'corps'] as Section[])
+            for (let i = 0; i < s[section].length; i++) s = remplacer(s, section, i, cat, i)
           expect(tous(s).filter((e) => !epargne(e, c)).map((e) => e.id)).toEqual([])
         }
   })

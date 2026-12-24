@@ -1,13 +1,14 @@
 import { describe, expect, it } from 'vitest'
 import { exercices, materiels, muscles } from '../src/data'
-import { CHARGES, NIVEAUX } from '../src/data/types'
+import { CHARGES } from '../src/data/types'
 import { changementsPossibles, DUREE_REGLAGE, jouable, type Changements } from '../src/logic/charges'
 import { etapes } from '../src/logic/deroule'
 import {
-  changementsDePoids, chargeDepart, completer, DUREES, dureeSeance, ENVIES, generer, pourDebloquer, remplacer, ZONES_SEANCE,
+  changementsDePoids, chargeDepart, completer, DUREES, dureeSeance, ENVIES, generer, pourDebloquer, ZONES_SEANCE,
   type Parametres, type Seance,
 } from '../src/logic/generateur'
 import { exercicesPour, muscleVise, niveauTravail, travailParMuscle } from '../src/logic/travail'
+import { CHOIX_NIVEAUX, remplacer } from './outils'
 
 const cat = { exercices, materiels, muscles }
 const parId = new Map(exercices.map((e) => [e.id, e]))
@@ -18,9 +19,9 @@ function* combinaisons(): Generator<Parametres> {
     for (const duree of DUREES)
       for (const envie of ENVIES)
         for (const zone of ZONES_SEANCE)
-          for (const niveau of NIVEAUX) for (const monMateriel of MATERIELS) yield { changements, duree, envie, zone, niveau, monMateriel }
+          for (const niveaux of CHOIX_NIVEAUX) for (const monMateriel of MATERIELS) yield { changements, duree, envie, zone, niveaux, monMateriel }
 }
-const nom = (p: Parametres) => `${p.changements} chgt ${p.duree} min ${p.envie} ${p.zone} ${p.niveau} [${p.monMateriel}]`
+const nom = (p: Parametres) => `${p.changements} chgt ${p.duree} min ${p.envie} ${p.zone} ${p.niveaux.join('+')} [${p.monMateriel}]`
 
 function verifier(s: Seance) {
   const p = s.parametres
@@ -53,7 +54,7 @@ describe('changements de poids des haltères', () => {
   it('« remplacer » n\'ajoute aucun changement de poids', () => {
     for (let s of toutes) {
       const avant = changementsDePoids(s).length
-      for (let i = 0; i < s.corps.length; i++) s = remplacer(s, 'corps', i, cat, i + 1)
+      for (let i = 0; i < s.corps.length; i++) s = remplacer(s, 'corps', i, cat, i)
       verifier(s)
       expect(changementsDePoids(s).length, nom(s.parametres)).toBeLessThanOrEqual(avant)
     }
@@ -76,7 +77,7 @@ describe('changements de poids des haltères', () => {
   })
 
   it('sans maximum choisi (« libre »), chaque exercice a son poids conseillé et rien n\'est compté', () => {
-    const s = generer({ duree: 30, envie: 'Muscu', zone: 'Haut du corps', niveau: 'Débutant', monMateriel: ['halteres'], changements: 'libre' }, cat, 2)
+    const s = generer({ duree: 30, envie: 'Muscu', zone: 'Haut du corps', niveaux: ['Débutant'], monMateriel: ['halteres'], changements: 'libre' }, cat, 2)
     for (const b of s.corps) expect(b.charge).toBe(parId.get(b.exerciceId)!.charge)
     expect(changementsDePoids(s)).toEqual([])
     expect(chargeDepart(s)).toBeUndefined()
@@ -84,11 +85,11 @@ describe('changements de poids des haltères', () => {
 })
 
 describe('muscles travaillés', () => {
-  const p: Parametres = { duree: 30, envie: 'Muscu', zone: 'Haut du corps', niveau: 'Débutant', monMateriel: ['halteres', 'tapis'], changements: 1 }
+  const p: Parametres = { duree: 30, envie: 'Muscu', zone: 'Haut du corps', niveaux: ['Débutant'], monMateriel: ['halteres', 'tapis'], changements: 1 }
 
   it('compte une série par muscle principal, une demie par muscle qui aide', () => {
     const s: Seance = {
-      parametres: p, echauffement: [], retourAuCalme: [],
+      parametres: p, echauffement: [],
       corps: [{ exerciceId: 'rowing-buste-penche', series: 3, repetitions: 10, repos: 75, parCote: false, charge: 'lourd' }],
     }
     const t = travailParMuscle(s, parId)
@@ -129,9 +130,9 @@ describe('muscles travaillés', () => {
   it('explique pourquoi un muscle ne peut pas être travaillé', () => {
     const base = { ...p, monMateriel: ['halteres', 'tapis'] }
     expect(pourDebloquer('dorsaux', base, cat)).toEqual({ niveau: 'Intermédiaire', materiel: ['banc'] })
-    expect(pourDebloquer('dorsaux', { ...base, niveau: 'Intermédiaire' }, cat)).toBeNull()
+    expect(pourDebloquer('dorsaux', { ...base, niveaux: ['Débutant', 'Intermédiaire'] }, cat)).toBeNull()
     expect(pourDebloquer('dorsaux', { ...base, monMateriel: ['halteres', 'banc'] }, cat)).toBeNull()
-    expect(pourDebloquer('dorsaux', { ...base, niveau: 'Avancé', courbatures: { biceps: 'forte', 'haut-du-dos': 'legere', pectoraux: 'legere' } }, cat)).toEqual({ courbatures: true })
+    expect(pourDebloquer('dorsaux', { ...base, niveaux: ['Débutant', 'Intermédiaire', 'Avancé'], courbatures: { biceps: 'forte', 'haut-du-dos': 'legere', pectoraux: 'legere' } }, cat)).toEqual({ courbatures: true })
     expect(pourDebloquer('pectoraux', { ...base, monMateriel: [] }, cat)).toBeNull()
   })
 })

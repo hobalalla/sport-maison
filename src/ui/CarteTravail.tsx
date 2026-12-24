@@ -15,7 +15,7 @@ function blocage(m: string, seance: Seance): string | null {
   if (!b) return null
   if (b.courbatures) return 'les exercices qui le travaillent touchent aussi un muscle courbaturé.'
   const pistes = [
-    b.niveau && `à partir du niveau ${b.niveau}`,
+    b.niveau && `en ajoutant le niveau ${b.niveau}`,
     b.materiel?.length && `avec : ${b.materiel.map((x) => materielParId.get(x)?.nom.toLowerCase()).join(' et ')}`,
   ].filter(Boolean)
   return pistes.length ? `possible ${pistes.join(', ou ')}.` : 'aucun exercice possible avec ces réglages.'

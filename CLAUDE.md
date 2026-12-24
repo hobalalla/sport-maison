@@ -19,6 +19,10 @@
 - Haltères (`src/logic/charges.ts`) : chaque exercice qui exige des haltères a une `charge` (lourd, moyen, leger). Une séance va du
   plus lourd au plus léger, avec un maximum de changements ; un exercice se fait à son poids ou un cran plus léger, jamais plus lourd.
 - Banc : `dossier` (angle) sur les exercices inclinés ; `src/logic/banc.ts` en déduit le cran du banc de l'utilisateur (1 = le plus droit, 9 = à plat).
+- Niveaux : `niveaux` est une liste. `possible()` ne laisse jamais passer plus dur que le plus dur choisi ; `candidatsCorps()` ne prend que
+  les niveaux choisis et ne complète avec plus simple que s'il manque d'exercices. Pas de retour au calme : l'utilisateur n'en veut pas.
+- Remplacement : `alternatives()` propose, `remplacerPar()` applique ; l'utilisateur choisit toujours lui-même.
+- Séance interrompue : `src/storage/seances.ts` garde la séance et l'étape ; `SeanceGuidee` propose de reprendre.
 - `generer()` tire plusieurs séances et garde la mieux notée (`noter()` : muscles couverts, changements, durée, voisins).
 - Muscles travaillés (`src/logic/travail.ts`) : 1 par série pour un muscle principal, une demie s'il aide.
 - Objectif pompes : paliers et doses dans `src/data/programmePompes.ts`, règles de progression dans `src/logic/programmePompes.ts`,

@@ -1,17 +1,18 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { lien, useRoute } from './useRoute'
 import Catalogue from './Catalogue'
 import Fiche from './Fiche'
 import Generateur from './Generateur'
 import Pompes, { PompesGuidees } from './Pompes'
 import SeanceGuidee from './SeanceGuidee'
-import type { Seance } from '../logic/generateur'
+import { chargerDerniereSeance, enregistrerDerniereSeance } from '../storage/seances'
 
 export default function App() {
   const route = useRoute()
-  // la séance générée reste en mémoire tant que la page est ouverte (rien n'est enregistré)
-  const [seance, setSeance] = useState<Seance | null>(null)
-  if (route.page === 'guidee') return <SeanceGuidee seance={seance} />
+  // la dernière séance préparée est gardée sur l'appareil : on la retrouve même si la page se recharge
+  const [seance, setSeance] = useState(chargerDerniereSeance)
+  useEffect(() => enregistrerDerniereSeance(seance), [seance])
+  if (route.page === 'guidee') return <SeanceGuidee seance={seance} changer={setSeance} />
   if (route.page === 'pompes-guidee') return <PompesGuidees />
   const ongletSeance = route.page === 'seance' || route.page === 'pompes'
   return (

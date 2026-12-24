@@ -4,11 +4,12 @@ import { PALIER_OBJECTIF, PALIERS } from '../data/programmePompes'
 import { chargeDepart, dureeSeance } from '../logic/generateur'
 import {
   apresSeance, courbaturesGenantes, demarrer, marcheDuJour, paliersPossibles, prochaineSeance, seancePompes,
-  type EtatPompes, type Marche, type Ressenti,
+  type EtatPompes, type Marche, type Ressenti, type SeancePompes,
 } from '../logic/programmePompes'
 import { chargerCourbatures } from '../storage/courbaturesDuJour'
 import { chargerPompes, enregistrerPompes } from '../storage/pompes'
 import { chargerReglages } from '../storage/reglages'
+import { chargerEnCours, effacerEnCours } from '../storage/seances'
 import Apercu from './Apercu'
 import SeanceGuidee from './SeanceGuidee'
 import { bancTexte, dosageBloc, NOM_REGLAGE, nomCourt, poidsBloc } from './textes'
@@ -69,6 +70,7 @@ export default function Pompes() {
   const [maintenant] = useState(() => Date.now())
   const [monMateriel] = useState(() => chargerReglages().monMateriel)
   const [apercu, setApercu] = useState<string | null>(null)
+  const [enCours] = useState(() => chargerEnCours<SeancePompes>('pompes'))
   const garder = (e: EtatPompes) => {
     enregistrerPompes(e)
     setEtat(e)
@@ -130,6 +132,11 @@ export default function Pompes() {
     <section className="pompes">
       <a className="retour" href={lien.seance}>← Séance</a>
       <h1>Objectif pompes</h1>
+      {enCours && (
+        <a className="reprendre" href={lien.pompesGo}>
+          {enCours.fini ? 'Dis comment s\'est passée ta séance' : 'Reprendre la séance commencée'} <span aria-hidden="true">›</span>
+        </a>
+      )}
       {duJour.pause > 0 && <p className="alerte">Ta dernière séance date de {duJour.pause} jours : on reprend un peu plus bas, pour repartir en douceur.</p>}
       {attendre && <p className="alerte">Tes muscles récupèrent encore. Prochaine séance conseillée : <strong>{new Date(attendre).toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' })}</strong>.</p>}
       {genants.length > 0 && <p className="alerte">Tu as indiqué des courbatures ({genants.map(nomCourt).join(', ')}). Attends qu'elles passent avant cette séance.</p>}
@@ -137,7 +144,7 @@ export default function Pompes() {
       <div className="objectif-jour">
         <span className="libelle">Aujourd'hui · palier {numeroPalier}, marche {duJour.marche + 1} sur {PALIERS[duJour.palier].marches.length}</span>
         <p className="gros"><strong>{objectif(duJour)}</strong> {nomExercice(duJour.palier).toLowerCase()}</p>
-        <p className="aide">Environ {Math.round(dureeSeance(seance) / 60)} min, échauffement et étirements compris.</p>
+        <p className="aide">Environ {Math.round(dureeSeance(seance) / 60)} min, échauffement compris.</p>
         <a className="bouton-principal lancer" href={lien.pompesGo}>▶ Lancer la séance</a>
       </div>
       {charge && <p className="depart-halteres">Avant de commencer : mets tes haltères en <strong>{NOM_REGLAGE[charge]}</strong>. Aucun changement ensuite.</p>}
@@ -148,7 +155,6 @@ export default function Pompes() {
 
       {partie('Échauffement', seance.echauffement)}
       {partie('La séance', seance.corps)}
-      {partie('Retour au calme', seance.retourAuCalme)}
 
       {etat.journal.length > 0 && (
         <>
@@ -180,6 +186,7 @@ function Bilan({ faite }: { faite: Marche }) {
     const avant = resultat?.avant ?? chargerPompes() ?? demarrer(faite.palier)
     const apres = apresSeance(avant, r, faite, Date.now(), chargerReglages().monMateriel, catalogue)
     setResultat({ avant, apres, garde: enregistrerPompes(apres) })
+    effacerEnCours('pompes')
   }
   const boutons: [Ressenti, string][] = [
     ['facile', 'Réussi, et j\'en avais encore'],
@@ -224,11 +231,16 @@ export function PompesGuidees() {
   const [seance] = useState(() => {
     const e = chargerPompes()
     const { monMateriel } = chargerReglages()
-    return e && seancePompes(marcheDuJour(e, Date.now(), monMateriel, catalogue), monMateriel, catalogue)
+    const duJour = e && marcheDuJour(e, Date.now(), monMateriel, catalogue)
+    // séance interrompue ou bilan pas encore donné : on la retrouve telle quelle
+    const enCours = chargerEnCours<SeancePompes>('pompes')
+    const faite = enCours?.seance.marcheFaite
+    if (enCours && (enCours.fini || (faite?.palier === duJour?.palier && faite?.marche === duJour?.marche))) return enCours.seance
+    return duJour && seancePompes(duJour, monMateriel, catalogue)
   })
   const fin = (faits: Set<number>): ReactNode =>
     seance && (faits.has(seance.numeroPrincipal)
       ? <Bilan faite={seance.marcheFaite} />
       : <p className="aide">Les pompes du jour n'ont pas été faites : ton avancement ne change pas.</p>)
-  return <SeanceGuidee seance={seance} retour={lien.pompes} fin={fin} />
+  return <SeanceGuidee genre="pompes" seance={seance} retour={lien.pompes} fin={fin} />
 }

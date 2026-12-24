@@ -23,7 +23,6 @@ export function etapes(s: Seance): Etape[] {
   const liste: { bloc: Bloc; section: Section }[] = [
     ...s.echauffement.map((bloc) => ({ bloc, section: 'echauffement' as const })),
     ...s.corps.map((bloc) => ({ bloc, section: 'corps' as const })),
-    ...s.retourAuCalme.map((bloc) => ({ bloc, section: 'retourAuCalme' as const })),
   ]
   const reglages = new Map(changementsDePoids(s).map((c) => [s.echauffement.length + c.index, c.charge]))
   const out: Etape[] = []
@@ -54,4 +53,4 @@ export function etapes(s: Seance): Etape[] {
   return out
 }
 
-export const nombreExercices = (s: Seance) => s.echauffement.length + s.corps.length + s.retourAuCalme.length
+export const nombreExercices = (s: Seance) => s.echauffement.length + s.corps.length

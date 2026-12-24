@@ -10,21 +10,27 @@ import { materielTexte, nomMuscle } from './textes'
 function Puces<T extends string>(props: {
   libelle: string
   valeurs: readonly T[]
-  choix: T | null
-  onChoix: (v: T | null) => void
+  choix: readonly T[]
+  onChoix: (v: T[]) => void
+  /** plusieurs réponses à la fois */
+  multi?: boolean
 }) {
   return (
     <div className="groupe-filtre" role="group" aria-label={props.libelle}>
       <span className="libelle">{props.libelle}</span>
       <div className="puces">
-        <button className={props.choix === null ? 'puce on' : 'puce'} onClick={() => props.onChoix(null)}>
+        <button className={props.choix.length === 0 ? 'puce on' : 'puce'} aria-pressed={props.choix.length === 0} onClick={() => props.onChoix([])}>
           Tous
         </button>
-        {props.valeurs.map((v) => (
-          <button key={v} className={props.choix === v ? 'puce on' : 'puce'} onClick={() => props.onChoix(v)}>
-            {v}
-          </button>
-        ))}
+        {props.valeurs.map((v) => {
+          const on = props.choix.includes(v)
+          const suite = on ? props.choix.filter((x) => x !== v) : props.multi ? [...props.choix, v] : [v]
+          return (
+            <button key={v} className={on ? 'puce on' : 'puce'} aria-pressed={on} onClick={() => props.onChoix(suite)}>
+              {v}
+            </button>
+          )
+        })}
       </div>
     </div>
   )
@@ -38,7 +44,7 @@ export default function Catalogue() {
   const liste = useMemo(() => filtrer(exercices, f, materiels, muscles), [f])
   const aCocher = materiels.filter((m) => m.disponibleV1 && !m.toujoursDisponible)
   const zones = Object.keys(ZONES) as Zone[]
-  const nbFiltres = [f.categorie, f.niveau, f.muscle].filter(Boolean).length
+  const nbFiltres = [f.categorie, f.niveaux.length, f.muscle].filter(Boolean).length
   const filtresActifs = nbFiltres > 0 || f.recherche
 
   return (
@@ -77,8 +83,8 @@ export default function Catalogue() {
 
       <details className="filtres">
         <summary>Filtres{nbFiltres > 0 ? ` (${nbFiltres} actif${nbFiltres > 1 ? 's' : ''})` : ''}</summary>
-        <Puces libelle="Catégorie" valeurs={CATEGORIES} choix={f.categorie} onChoix={(v) => maj({ categorie: v })} />
-        <Puces libelle="Niveau" valeurs={NIVEAUX} choix={f.niveau} onChoix={(v) => maj({ niveau: v })} />
+        <Puces libelle="Catégorie" valeurs={CATEGORIES} choix={f.categorie ? [f.categorie] : []} onChoix={([v]) => maj({ categorie: v ?? null })} />
+        <Puces libelle="Niveau" valeurs={NIVEAUX} multi choix={f.niveaux} onChoix={(v) => maj({ niveaux: v })} />
         <div className="groupe-filtre">
           <label className="libelle" htmlFor="filtre-muscle">Muscles</label>
           <select id="filtre-muscle" value={f.muscle ?? ''} onChange={(e) => maj({ muscle: e.target.value || null })}>

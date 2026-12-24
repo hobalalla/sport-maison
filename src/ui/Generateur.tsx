@@ -1,8 +1,8 @@
-import { Fragment, useEffect, useMemo, useState } from 'react'
+import { Fragment, useEffect, useMemo, useRef, useState } from 'react'
 import { exerciceParId, exercices, materiels, muscles } from '../data'
-import { NIVEAUX } from '../data/types'
+import { NIVEAUX, type Niveau } from '../data/types'
 import {
-  DUREES, ENVIES, ZONES_SEANCE, changementsDePoids, chargeDepart, dureeBloc, dureeCorps, dureeSeance, generer, possible, remplacer,
+  DUREES, ENVIES, ZONES_SEANCE, changementsDePoids, chargeDepart, dureeBloc, dureeCorps, dureeSeance, generer, possible,
   type Parametres, type Seance, type Section,
 } from '../logic/generateur'
 import { PALIERS } from '../data/programmePompes'
@@ -12,8 +12,10 @@ import { chargerPreferences, enregistrerPreferences } from '../storage/preferenc
 import { CHANGEMENTS, changementsPossibles, DUREE_REGLAGE } from '../logic/charges'
 import { memes } from '../logic/courbatures'
 import { chargerCourbatures, enregistrerCourbatures } from '../storage/courbaturesDuJour'
+import { chargerEnCours, effacerEnCours } from '../storage/seances'
 import Apercu from './Apercu'
 import CarteTravail from './CarteTravail'
+import ChoixRemplacant from './ChoixRemplacant'
 import CorpsCourbatures from './CorpsCourbatures'
 import { lien } from './useRoute'
 import Vignette from './Vignette'
@@ -42,10 +44,15 @@ function Choix<T extends string | number>(props: {
   )
 }
 
+/** Ajoute ou retire un niveau, en gardant toujours au moins un choix, du plus simple au plus dur. */
+const basculerNiveau = (niveaux: Niveau[], n: Niveau): Niveau[] => {
+  const suite = NIVEAUX.filter((x) => (x === n ? !niveaux.includes(x) : niveaux.includes(x)))
+  return suite.length ? suite : niveaux
+}
+
 const TITRES: Record<Section, string> = {
   echauffement: 'Échauffement',
   corps: 'Corps de séance',
-  retourAuCalme: 'Retour au calme',
 }
 
 export const minutes = (sec: number) => `${Math.round(sec / 60)} min`
@@ -56,21 +63,28 @@ export default function Generateur({ seance, setSeance }: { seance: Seance | nul
   const [courbatures, setCourbatures] = useState(chargerCourbatures)
   const [pompes] = useState(chargerPompes)
   const [apercu, setApercu] = useState<string | null>(null)
+  const [aRemplacer, setARemplacer] = useState<{ section: Section; index: number } | null>(null)
+  const [enCours, setEnCours] = useState(() => chargerEnCours('libre'))
   useEffect(() => enregistrerCourbatures(courbatures), [courbatures])
   useEffect(() => enregistrerPreferences(prefs), [prefs])
   useEffect(() => enregistrerMateriel(monMateriel), [monMateriel])
 
   const parametres: Parametres = { ...prefs.parametres, monMateriel, courbatures }
   const maj = (p: Partial<Parametres>) => setPrefs({ ...prefs, parametres: { ...prefs.parametres, ...p } })
-  const lancerGeneration = () => setSeance(generer(parametres, catalogue))
-  const { niveau } = prefs.parametres
+  const plan = useRef<HTMLDivElement>(null)
+  const lancerGeneration = () => {
+    setSeance(generer(parametres, catalogue))
+    requestAnimationFrame(() => plan.current?.scrollIntoView({ behavior: 'smooth' }))
+  }
+  const { niveaux } = prefs.parametres
   const [restants, total] = useMemo(() => {
-    const sans = exercices.filter((e) => possible(e, { niveau, monMateriel }, catalogue))
-    return [sans.filter((e) => possible(e, { niveau, monMateriel, courbatures }, catalogue)).length, sans.length]
-  }, [niveau, monMateriel, courbatures])
+    const sans = exercices.filter((e) => possible(e, { niveaux, monMateriel }, catalogue))
+    return [sans.filter((e) => possible(e, { niveaux, monMateriel, courbatures }, catalogue)).length, sans.length]
+  }, [niveaux, monMateriel, courbatures])
   const aRegenerer = seance && !memes(seance.parametres.courbatures, courbatures)
-  const vide = seance && seance.echauffement.length + seance.corps.length + seance.retourAuCalme.length === 0
+  const vide = seance && seance.echauffement.length + seance.corps.length === 0
   const courte = seance && !vide && dureeSeance(seance) < seance.parametres.duree * 60 * 0.8
+  const complete = seance?.corps.some((b) => !seance.parametres.niveaux.includes(exerciceParId.get(b.exerciceId)!.niveau))
   const { duree, changements = 1 } = prefs.parametres
   const maxPossible = changementsPossibles(changements, duree)
   const reglages = seance ? changementsDePoids(seance) : []
@@ -80,6 +94,14 @@ export default function Generateur({ seance, setSeance }: { seance: Seance | nul
   return (
     <section className="generateur">
       <h1>Ma séance</h1>
+      {enCours && !enCours.fini && (
+        <div className="bandeau-reprendre">
+          <a className="reprendre" href={lien.guidee} onClick={() => setSeance(enCours.seance)}>
+            Reprendre la séance commencée <span aria-hidden="true">›</span>
+          </a>
+          <button className="lien-bouton" onClick={() => { effacerEnCours('libre'); setEnCours(null) }}>Abandonner</button>
+        </div>
+      )}
       <a className="carte-pompes" href={lien.pompes}>
         <Vignette id="pompes-classiques" />
         <span>
@@ -91,7 +113,19 @@ export default function Generateur({ seance, setSeance }: { seance: Seance | nul
       <Choix libelle="Durée" valeurs={DUREES} choix={prefs.parametres.duree} onChoix={(v) => maj({ duree: v })} format={(v) => `${v} min`} />
       <Choix libelle="Envie" valeurs={ENVIES} choix={prefs.parametres.envie} onChoix={(v) => maj({ envie: v })} />
       <Choix libelle="Zone" valeurs={ZONES_SEANCE} choix={prefs.parametres.zone} onChoix={(v) => maj({ zone: v })} />
-      <Choix libelle="Niveau" valeurs={NIVEAUX} choix={prefs.parametres.niveau} onChoix={(v) => maj({ niveau: v })} />
+      <div className="groupe-filtre" role="group" aria-label="Niveaux">
+        <span className="libelle">Niveaux (un ou plusieurs)</span>
+        <div className="puces">
+          {NIVEAUX.map((n) => {
+            const on = niveaux.includes(n)
+            return (
+              <button key={n} className={on ? 'puce on' : 'puce'} aria-pressed={on} onClick={() => maj({ niveaux: basculerNiveau(niveaux, n) })}>
+                {on ? '✓ ' : ''}{n}
+              </button>
+            )
+          })}
+        </div>
+      </div>
       <div className="groupe-filtre">
         <span className="libelle">Mon matériel</span>
         <div className="puces">
@@ -144,12 +178,13 @@ export default function Generateur({ seance, setSeance }: { seance: Seance | nul
       </button>
 
       {seance && (
-        <div className="plan">
+        <div className="plan" ref={plan}>
           {aRegenerer && <p className="alerte" role="status">Tes courbatures ont changé : régénère la séance pour en tenir compte.</p>}
           {vide && <p className="alerte">Aucun exercice possible avec ces courbatures. Repose-toi aujourd'hui, ou retire une zone.</p>}
+          {complete && <p className="alerte">Pas assez d'exercices {seance.parametres.niveaux.join(' ou ').toLowerCase()} avec ton matériel : j'ai complété avec des plus simples.</p>}
           {courte && <p className="alerte">Séance plus courte que demandé : peu d'exercices épargnent ces muscles. Essaie une autre zone ou une autre envie.</p>}
           <p className="resume-seance">
-            Environ <strong>{minutes(dureeSeance(seance))}</strong> · {seance.parametres.envie} · {seance.parametres.zone} · {seance.parametres.niveau}
+            Environ <strong>{minutes(dureeSeance(seance))}</strong> · {seance.parametres.envie} · {seance.parametres.zone} · {seance.parametres.niveaux.join(', ')}
           </p>
           {seance.corps.length > 0 && <CarteTravail seance={seance} setSeance={setSeance} ouvrir={setApercu} />}
           {depart && (
@@ -158,7 +193,7 @@ export default function Generateur({ seance, setSeance }: { seance: Seance | nul
               {reglages.length === 0 ? 'Aucun changement ensuite.' : `Ensuite, ${reglages.length} changement${reglages.length > 1 ? 's' : ''}.`}
             </p>
           )}
-          {(['echauffement', 'corps', 'retourAuCalme'] as Section[]).map((section) => (
+          {(['echauffement', 'corps'] as Section[]).map((section) => (
             <div key={section}>
               <h2>
                 {TITRES[section]}{' '}
@@ -184,7 +219,7 @@ export default function Generateur({ seance, setSeance }: { seance: Seance | nul
                       </button>
                       <button
                         className="puce petite"
-                        onClick={() => setSeance(remplacer(seance, section, i, catalogue))}
+                        onClick={() => setARemplacer({ section, index: i })}
                         aria-label={`Remplacer ${ex.nom}`}
                       >
                         ⇄<span className="mot"> Remplacer</span>
@@ -197,9 +232,10 @@ export default function Generateur({ seance, setSeance }: { seance: Seance | nul
             </div>
           ))}
           {!vide && <a className="bouton-principal lancer" href={lien.guidee}>▶ Lancer la séance</a>}
-          <p className="aide">Les réglages et le matériel coché sont gardés sur cet appareil. La séance elle-même n'est pas enregistrée.</p>
+          <p className="aide">Ta séance et tes réglages sont gardés sur cet appareil.</p>
         </div>
       )}
+      {aRemplacer && seance && <ChoixRemplacant seance={seance} {...aRemplacer} choisir={setSeance} fermer={() => setARemplacer(null)} />}
       {apercu && <Apercu id={apercu} fermer={() => setApercu(null)} />}
     </section>
   )

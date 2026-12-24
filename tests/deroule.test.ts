@@ -6,7 +6,7 @@ import { etapes, nombreExercices, PREPARATION } from '../src/logic/deroule'
 const cat = { exercices, materiels, muscles }
 
 describe('déroulé de la séance guidée', () => {
-  const s = generer({ duree: 20, envie: 'Mixte', zone: 'Corps entier', niveau: 'Débutant', monMateriel: ['halteres', 'tapis'] }, cat, 3)
+  const s = generer({ duree: 20, envie: 'Mixte', zone: 'Corps entier', niveaux: ['Débutant'], monMateriel: ['halteres', 'tapis'] }, cat, 3)
   const e = etapes(s)
 
   it('commence par une préparation et finit par un effort', () => {
@@ -17,7 +17,7 @@ describe('déroulé de la séance guidée', () => {
   it('alterne effort et repos, avec toutes les séries de chaque exercice', () => {
     for (let i = 1; i < e.length; i++) expect(e[i].type).not.toBe(e[i - 1].type)
     const efforts = e.filter((x) => x.type === 'effort')
-    const attendu = [...s.echauffement, ...s.corps, ...s.retourAuCalme].reduce((t, b) => t + b.series, 0)
+    const attendu = [...s.echauffement, ...s.corps].reduce((t, b) => t + b.series, 0)
     expect(efforts).toHaveLength(attendu)
     expect(Math.max(...efforts.map((x) => (x.type === 'effort' ? x.numero : 0)))).toBe(nombreExercices(s))
   })

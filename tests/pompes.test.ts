@@ -31,7 +31,7 @@ describe('programme pompes', () => {
       for (const p of paliersPossibles(mat, cat))
         p.marches.forEach((_, marche) => {
           const s = seancePompes({ palier: p.index, marche }, mat, cat)
-          const tous = [...s.echauffement, ...s.corps, ...s.retourAuCalme]
+          const tous = [...s.echauffement, ...s.corps]
           const nom = `palier ${p.numero} marche ${marche + 1} [${mat}]`
           expect(dureeSeance(s) / 60, nom).toBeGreaterThanOrEqual(12)
           expect(dureeSeance(s) / 60, nom).toBeLessThanOrEqual(26)

@@ -75,10 +75,11 @@ La V1 compte six blocs fonctionnels, développés et validés l'un après l'autr
 
 ### 4. Générateur de séance
 
-- Paramètres : durée (10, 20, 30, 45 min), envie (muscu, cardio, mixte, mobilité), zone (haut du corps, bas du corps, corps entier), niveau, matériel coché.
-- Structure générée : échauffement (3 à 5 min), corps de séance, retour au calme avec mobilité (étirement des ischios inclus).
+- Paramètres : durée (10, 20, 30, 45 min), envie (muscu, cardio, mixte, mobilité), zone (haut du corps, bas du corps, corps entier), un ou plusieurs niveaux, matériel coché.
+- Structure générée : échauffement (3 à 5 min), puis corps de séance. Pas de retour au calme (retiré à la demande de l'utilisateur) : les étirements restent dans le catalogue et les séances de mobilité.
 - Règles d'équilibre : alterner les groupes musculaires, pousser et tirer, pas deux exercices d'impact à la suite, cardio sans saut proposé en premier.
-- Bouton pour remplacer un exercice par un autre équivalent, et pour régénérer la séance.
+- Bouton pour remplacer un exercice : l'utilisateur choisit dans une liste d'exercices qui travaillent les mêmes muscles, avec le mouvement animé. Possible aussi pendant la séance. Bouton pour régénérer la séance.
+- La séance préparée et la place dans la séance commencée sont gardées sur l'appareil : si la page se ferme, on reprend au même endroit.
 
 ### 5. Séance guidée
 

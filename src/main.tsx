@@ -11,3 +11,5 @@ createRoot(document.getElementById('root')!).render(
 )
 
 prechargerEnArrierePlan()
+// demande au navigateur de ne pas effacer l'avancement quand la place manque
+void navigator.storage?.persist?.().catch(() => {})
