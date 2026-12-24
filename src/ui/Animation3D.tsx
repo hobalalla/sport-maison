@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { animations } from '../data/animations'
 import { exerciceParId } from '../data'
+import { karaoke, RALENTI } from '../logic/consignes'
 import { couleurEffort } from '../engine3d/couleurs'
 import { estAllongeSurLeDos, obtenirMoteur, webglDisponible, type Moteur, type Vue } from '../engine3d/moteur'
 import Icone from './Icone'
@@ -15,16 +16,18 @@ export async function prechauffer() {
   m.prechauffer(animations.get('developpe-sol-halteres')!)
 }
 
-/** complet : fiche exercice ; compact : séance guidée ; apercu3d : fenêtre d'aperçu */
 export default function Animation3D({ id, mode = 'complet' }: { id: string; mode?: ModeAnimation }) {
   const anim = animations.get(id)!
-  const principaux = exerciceParId.get(id)!.musclesPrincipaux
+  const ex = exerciceParId.get(id)!
+  const principaux = ex.musclesPrincipaux
+  const texte = useMemo(() => karaoke(anim, ex.execution), [anim, ex])
   const scene = useRef<HTMLDivElement>(null)
   const moteur = useRef<Moteur | null>(null)
-  const legende = useRef<HTMLParagraphElement>(null)
+  const lignes = useRef<(HTMLLIElement | null)[]>([])
+  const phase = useRef(0)
   const barres = useRef<Record<string, HTMLDivElement | null>>({})
   const [enCours, setEnCours] = useState(true)
-  const [vitesse, setVitesse] = useState(1)
+  const [vitesse, setVitesse] = useState(texte.suivi ? RALENTI : 1)
   const [vue, setVue] = useState<Vue>('iso')
   const [erreur, setErreur] = useState(false)
 
@@ -37,6 +40,23 @@ export default function Animation3D({ id, mode = 'complet' }: { id: string; mode
       .sort((a, b) => Number(principaux.includes(b)) - Number(principaux.includes(a)) || max[b] - max[a])
       .slice(0, 6)
   }, [anim, principaux])
+
+  /** Éclaire la ligne du moment et règle l'allure du mannequin pour laisser le temps de la lire. */
+  const suivre = useRef(() => {})
+  suivre.current = () => {
+    const p = phase.current
+    texte.lignes.forEach((l, i) => lignes.current[i]?.classList.toggle('ici', texte.suivi && l.phases.includes(p)))
+    // texte plus long que la place disponible : la ligne éclairée reste visible
+    const ici = lignes.current[texte.lignes.findIndex((l) => l.phases.includes(p))]
+    const liste = ici?.parentElement
+    if (ici && liste && mode === 'lecture' && liste.scrollHeight > liste.clientHeight + 4) {
+      liste.scrollTop = ici.offsetTop - liste.offsetTop - (liste.clientHeight - ici.offsetHeight) / 2
+    }
+    const lente = mode === 'lecture' || (mode === 'complet' && texte.suivi && vitesse <= RALENTI)
+    const base = mode === 'complet' ? vitesse : 1
+    moteur.current?.setVitesse(lente ? Math.min(texte.vitesses[p], base) : base)
+  }
+  useEffect(() => suivre.current(), [mode, vitesse, texte])
 
   useEffect(() => {
     const el = scene.current
@@ -53,7 +73,8 @@ export default function Animation3D({ id, mode = 'complet' }: { id: string; mode
         m.afficher(el, anim, {
           surPret: () => el.classList.add('pret3d'),
           surPhase: (p) => {
-            if (legende.current) legende.current.textContent = anim.phases[p].legende
+            phase.current = p
+            suivre.current()
           },
           surEffort: (effortDe) => {
             for (const id of muscles) {
@@ -76,7 +97,20 @@ export default function Animation3D({ id, mode = 'complet' }: { id: string; mode
     }
   }, [anim, muscles])
 
-  if (erreur) return <div className="anim-absente">La 3D n'est pas disponible sur cet appareil.</div>
+  const consignes = (
+    <ol className={texte.suivi ? 'consignes suivi' : 'consignes'}>
+      {texte.lignes.map((l, i) => <li key={i} ref={(el) => { lignes.current[i] = el }}>{l.texte}</li>)}
+    </ol>
+  )
+
+  if (erreur) {
+    return (
+      <div className={`anim3d ${mode}`}>
+        <div className="anim-absente">La 3D n'est pas disponible sur cet appareil.</div>
+        {mode === 'lecture' && consignes}
+      </div>
+    )
+  }
 
   const vues: [Vue, string][] = [
     ['iso', 'Trois quarts'],
@@ -94,7 +128,7 @@ export default function Animation3D({ id, mode = 'complet' }: { id: string; mode
     return (
       <div className={`anim3d ${mode}`}>
         {scene3d}
-        <p className="legende" ref={legende}>{anim.phases[0].legende}</p>
+        {mode === 'lecture' && consignes}
       </div>
     )
   }
@@ -103,7 +137,7 @@ export default function Animation3D({ id, mode = 'complet' }: { id: string; mode
     <div className="anim3d">
       {scene3d}
       <div className="sous-scene">
-      <p className="legende" ref={legende} aria-live="off">{anim.phases[0].legende}</p>
+      {texte.suivi && consignes}
       <div className="barres">
         {muscles.map((m) => (
           <div key={m} className="barre-muscle">
@@ -142,9 +176,7 @@ export default function Animation3D({ id, mode = 'complet' }: { id: string; mode
           <input
             type="range" min={0.4} max={1.6} step={0.1} value={vitesse}
             onChange={(e) => {
-              const v = parseFloat(e.target.value)
-              setVitesse(v)
-              moteur.current?.setVitesse(v)
+              setVitesse(parseFloat(e.target.value))
             }}
           />
           <span>{vitesse.toFixed(1).replace('.', ',')}x</span>

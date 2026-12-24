@@ -203,5 +203,28 @@
    "nom": "bas",
    "legende": "Retour en planche sur les coudes"
   }
+ ],
+ "consignes": [
+  {
+   "texte": "Pose une main sous l'épaule, puis l'autre, et pousse jusqu'aux bras tendus.",
+   "phases": [
+    0,
+    1
+   ]
+  },
+  {
+   "texte": "Tiens, corps droit, bassin le plus stable possible.",
+   "phases": [
+    2
+   ]
+  },
+  {
+   "texte": "Repose un coude, puis l'autre.",
+   "phases": [
+    3,
+    4,
+    5
+   ]
+  }
  ]
 }

@@ -203,5 +203,32 @@
    "nom": "haut",
    "legende": "Bras tendus, ventre et fessiers serrés"
   }
+ ],
+ "consignes": [
+  {
+   "texte": "Descends en 5 secondes, corps droit : c'est ici que tu deviens fort.",
+   "phases": [
+    0
+   ]
+  },
+  {
+   "texte": "En bas, pose les genoux au sol.",
+   "phases": [
+    1
+   ]
+  },
+  {
+   "texte": "Remonte sur les genoux, sans forcer.",
+   "phases": [
+    2
+   ]
+  },
+  {
+   "texte": "Décolle les genoux, tends les jambes, ventre et fessiers serrés.",
+   "phases": [
+    3,
+    4
+   ]
+  }
  ]
 }

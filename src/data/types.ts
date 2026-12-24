@@ -51,6 +51,8 @@ export interface Exercice {
   plusDur: Variante | null
   mode: 'repetitions' | 'duree'
   impact: boolean
+  /** le point le plus important, en quelques mots : affiché pendant l'effort */
+  essentiel: string
   /** position de départ */
   depart: string
   /** exécution pas à pas */

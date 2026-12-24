@@ -304,5 +304,42 @@
    "nom": "debout",
    "legende": "Bien droit, puis on recommence"
   }
+ ],
+ "consignes": [
+  {
+   "texte": "Penche-toi, mains au sol, genoux souples.",
+   "phases": [
+    0
+   ]
+  },
+  {
+   "texte": "Avance les mains une après l'autre, jusqu'à la planche.",
+   "phases": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "texte": "Tiens un instant, corps droit, ventre serré.",
+   "phases": [
+    4
+   ]
+  },
+  {
+   "texte": "Reviens avec les mains, petits pas, les fesses remontent.",
+   "phases": [
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "texte": "Redresse-toi en déroulant le dos.",
+   "phases": [
+    8,
+    9
+   ]
+  }
  ]
 }

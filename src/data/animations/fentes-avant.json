@@ -182,5 +182,21 @@
    "nom": "poussée",
    "legende": "Retour : quadriceps et fessiers de la jambe avant au maximum"
   }
+ ],
+ "consignes": [
+  {
+   "texte": "Fais un grand pas en avant, talon posé en premier, puis descends tout droit.",
+   "phases": [
+    0,
+    2
+   ]
+  },
+  {
+   "texte": "Pousse fort sur la jambe avant pour revenir, puis change de jambe.",
+   "phases": [
+    1,
+    3
+   ]
+  }
  ]
 }

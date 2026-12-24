@@ -9,7 +9,7 @@ export default function Apercu({ id, fermer }: { id: string; fermer: () => void 
   const ex = exerciceParId.get(id)!
   return (
     <Feuille titre={ex.nom} fermer={fermer} pied={<a className="bouton second" href={lien.exercice(id)}>Voir la fiche complète</a>}>
-      <Mouvement key={id} id={id} mode="apercu3d" />
+      <Mouvement key={id} id={id} mode="lecture" />
       <p>
         <strong>{ex.musclesPrincipaux.map(nomMuscle).join(', ')}</strong>
         {ex.musclesSecondaires.length > 0 && <span className="discret">, avec l'aide de : {ex.musclesSecondaires.map(nomMuscle).join(', ').toLowerCase()}</span>}

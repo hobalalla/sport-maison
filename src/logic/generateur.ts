@@ -61,7 +61,7 @@ const SERIES_MAX = 5
 /** Pause entre deux exercices différents (au moins), en secondes. */
 export const TRANSITION = 20
 /** Pause entre deux exercices d'échauffement. */
-export const TRANSITION_DOUCE = 10
+export const TRANSITION_DOUCE = 15
 
 export function dureeEffort(b: Bloc): number {
   const une = b.secondes ?? (b.repetitions ?? 0) * (b.tempo ?? (b.adapte ? TEMPO_LENT : TEMPO_REP))
@@ -433,14 +433,17 @@ function essai(p: Parametres, prep: Preparation, suite: Charge[], rnd: () => num
     const reglage = suite.length ? suite[Math.min(suite.length - 1, Math.floor((total / budget) * suite.length))] : undefined
     const ctx: Contexte = { precedent, premierCardio, stricte: true, zoneDe, reglage }
     const possibles = pool.filter((x) => !tropLongs.has(x.id))
+    // séance mixte : le premier cardio et la première muscu passent avant l'alternance des muscles
+    const absent = p.envie === 'Mixte' && !corps.some((b) => categorieSlot(parId.get(b.exerciceId)!.categorie) === voulu)
     const trouve =
+      (absent ? choisir([possibles.filter((x) => categorieSlot(x.categorie) === voulu)], ctx, p, rnd, pris, poidsNiveau) : undefined) ??
       choisir([possibles.filter((x) => categorieSlot(x.categorie) === voulu), possibles], ctx, p, rnd, pris, poidsNiveau) ??
       choisir([secours.filter((x) => !tropLongs.has(x.id))], ctx, p, rnd, pris, poidsNiveau)
     if (!trouve) break
     // en muscu, mieux vaut une série de plus que deux exercices qui sollicitent les mêmes muscles
     // (tant que des séries en plus suffisent à remplir le temps)
     const enPlus = corps.reduce((t, b) => t + Math.max(0, SERIES_MAX - b.series) * (dureeEffort(b) + b.repos), 0)
-    if (!trouve.stricte && enPlus >= budget - total - 60 && (p.envie === 'Muscu' || p.envie === 'Mixte')) break
+    if (!trouve.stricte && !absent && enPlus >= budget - total - 60 && (p.envie === 'Muscu' || p.envie === 'Mixte')) break
     const e = trouve.e
     const b = ajusterDosage(e, p.niveaux, 'corps', reglage)
     // changer de poids prend du temps

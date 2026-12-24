@@ -16,6 +16,9 @@
 - Après un changement d'animation : `npm run vignettes -- <id>` (images de `public/vignettes/`). Mannequin : `outils/mannequin/README.md`.
 - Visuel « Grand bleu » : couleurs en variables au début de `src/ui/styles.css`, icônes dans `Icone.tsx` (pas d'emoji), choix dans un
   panneau qui monte du bas (`Feuille.tsx`). Un seul gros bouton blanc par écran, l'orange pour attirer l'œil et pour les muscles.
+- Consignes (`src/logic/consignes.ts`) : jamais de texte qui défile. Avant un nouvel exercice, texte entier sous le mannequin ralenti, la ligne du
+  moment éclairée par la couleur (pas par la graisse) ; pendant l'effort, seulement `essentiel` (50 caractères au plus). Plus de 4 phases : regrouper
+  avec `consignes` dans l'animation. Les gestes trop rapides affichent `execution` sans éclairage.
 - Pages : `useRoute.ts` (accueil, `#/seance/plan`, `#/seance/go`, `#/pompes`, `#/exercices`, fiches). Vérifier en 360×640, 390×780 et 1280×720.
 - Un seul moteur 3D pour toute l'appli (`moteur.ts`), préparé en arrière-plan : ne pas en créer un par page.
 - Courbatures (`src/logic/courbatures.ts`) : tout choix d'exercice du générateur passe par `possible()`.

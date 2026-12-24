@@ -182,5 +182,21 @@
    "nom": "poussée",
    "legende": "Retour en poussant sur la jambe avant : quadriceps et fessiers"
   }
+ ],
+ "consignes": [
+  {
+   "texte": "Fais un grand pas en arrière, buste droit, le genou arrière descend près du sol.",
+   "phases": [
+    0,
+    2
+   ]
+  },
+  {
+   "texte": "Pousse sur le talon avant pour revenir, puis change de jambe.",
+   "phases": [
+    1,
+    3
+   ]
+  }
  ]
 }

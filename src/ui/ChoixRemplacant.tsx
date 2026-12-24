@@ -50,6 +50,7 @@ export default function ChoixRemplacant({ seance, section, index, choisir, ferme
       )}
     >
       {choix && <Mouvement key={choix} id={choix} mode="apercu3d" />}
+      {choix && <p className="essentiel">{exerciceParId.get(choix)!.essentiel}</p>}
       {!choix && <p className="alerte">Aucun autre exercice possible ici, avec ton matériel et tes courbatures.</p>}
       {proches.length > 0 && (
         <>

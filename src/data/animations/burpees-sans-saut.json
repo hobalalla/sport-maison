@@ -374,5 +374,39 @@
    "nom": "debout",
    "legende": "Debout, on respire"
   }
+ ],
+ "consignes": [
+  {
+   "texte": "Accroupis-toi et pose les mains à plat devant les pieds.",
+   "phases": [
+    0
+   ]
+  },
+  {
+   "texte": "Recule une jambe, puis l'autre : planche, dos bien droit.",
+   "phases": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "texte": "Ramène une jambe, puis l'autre, pieds près des mains.",
+   "phases": [
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "texte": "Relève-toi en poussant dans les talons.",
+   "phases": [
+    10,
+    11
+   ]
+  }
  ]
 }

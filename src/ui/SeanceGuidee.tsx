@@ -85,6 +85,7 @@ export default function SeanceGuidee({ genre = 'libre', seance, changer, retour:
   const [faits, setFaits] = useState<Set<number>>(() => new Set(reprise?.fini ? reprise.faits : []))
   const [actif, setActif] = useState(reprise?.fini ? reprise.actif : 0) // secondes d'effort et de repos (hors pauses)
   const [remplace, setRemplace] = useState(false)
+  const [consignes, setConsignes] = useState(false) // consignes ouvertes à la demande : le chrono attend
   const voixRef = useRef(voix)
   voixRef.current = voix
   const actifRef = useRef(actif)
@@ -120,6 +121,7 @@ export default function SeanceGuidee({ genre = 'libre', seance, changer, retour:
       if (i >= liste.length) return terminer()
       const e = liste[Math.max(0, i)]
       setIndex(Math.max(0, i))
+      setConsignes(false)
       setReste(e.secondes ?? 0)
       // annonces vocales
       if (e.type === 'preparation') {
@@ -168,7 +170,7 @@ export default function SeanceGuidee({ genre = 'libre', seance, changer, retour:
 
   // minuteur
   useEffect(() => {
-    if (!etape || pause || fini || remplace) return
+    if (!etape || pause || fini || remplace || consignes) return
     let dernier = performance.now()
     const id = window.setInterval(() => {
       const maintenant = performance.now()
@@ -195,7 +197,7 @@ export default function SeanceGuidee({ genre = 'libre', seance, changer, retour:
       })
     }, 200)
     return () => window.clearInterval(id)
-  }, [etape, pause, fini, remplace, dire, terminerEtape])
+  }, [etape, pause, fini, remplace, consignes, dire, terminerEtape])
 
   // télécommande ou clavier : espace = pause / série faite, flèches = retour / passer
   useEffect(() => {
@@ -203,7 +205,8 @@ export default function SeanceGuidee({ genre = 'libre', seance, changer, retour:
       if (index < 0 || fini || remplace) return
       if (ev.key === ' ' || ev.key === 'Enter') {
         ev.preventDefault()
-        if (etape && etape.secondes === undefined) terminerEtape()
+        if (consignes) setConsignes(false)
+        else if (etape && etape.secondes === undefined) terminerEtape()
         else setPause((p) => !p)
       } else if (ev.key === 'ArrowRight') passer()
       else if (ev.key === 'ArrowLeft') retour()
@@ -312,14 +315,19 @@ export default function SeanceGuidee({ genre = 'libre', seance, changer, retour:
   const notes = [poidsBloc(bloc), bancTexte(ex)].filter(Boolean)
   const dose = `${bloc.secondes ? `${bloc.secondes} s` : `${bloc.repetitions} rép.`}${bloc.parCote ? ' par côté' : ''}`
   const principal: { texte: string; icone: NomIcone; action: () => void } | null =
-    etape.type === 'reglage' ? { texte: 'C\'est réglé', icone: 'coche', action: terminerEtape }
+    consignes ? { texte: 'J\'ai compris', icone: 'coche', action: () => setConsignes(false) }
+    : etape.type === 'reglage' ? { texte: 'C\'est réglé', icone: 'coche', action: terminerEtape }
     : etape.type === 'repos' ? { texte: 'Passer le repos', icone: 'passer', action: () => allerA(index + 1) }
     : etape.type === 'preparation' ? { texte: 'Je suis prêt', icone: 'lire', action: () => allerA(index + 1) }
     : total === undefined ? { texte: 'Série faite', icone: 'coche', action: terminerEtape }
     : null
 
+  // avant un nouvel exercice, les consignes entières s'affichent toutes seules
+  const nouveau = etape.type === 'preparation' || etape.type === 'reglage' || (etape.type === 'repos' && etape.nouvelExercice)
+  const lecture = nouveau || consignes
+
   return (
-    <section className={`guidee ${etape.type}`}>
+    <section className={`guidee ${etape.type}${lecture ? ' lecture' : ''}`}>
       <div className="scene-guidee">
         <header>
           <div className="segments" role="img" aria-label={`Exercice ${position.numero} sur ${nombreExercices(seance)}`}>
@@ -332,7 +340,13 @@ export default function SeanceGuidee({ genre = 'libre', seance, changer, retour:
         <h1>{titre}</h1>
         {etape.type !== 'effort' && <p className="ensuite">Ensuite : <strong>{ex.nom}</strong></p>}
         {notes.length > 0 && <p className="notes">{notes.map((n) => <span key={n}>{n}</span>)}</p>}
-        {!remplace && <Mouvement key={ex.id} id={ex.id} mode="compact" />}
+        {!remplace && <Mouvement key={ex.id} id={ex.id} mode={lecture ? 'lecture' : 'compact'} />}
+        {!lecture && (
+          <div className="rappel">
+            <p className="essentiel">{ex.essentiel}</p>
+            <button className="puce" onClick={() => { taire(); setConsignes(true) }}>Consignes</button>
+          </div>
+        )}
       </div>
 
       <div className="commandes-guidee">
@@ -354,7 +368,7 @@ export default function SeanceGuidee({ genre = 'libre', seance, changer, retour:
         {total !== undefined && <div className="jauge" aria-hidden="true"><i style={{ transform: `scaleX(${Math.max(0, Math.min(1, reste / Math.max(total, reste)))})` }} /></div>}
         {principal && (
           <div className="principal">
-            {etape.type === 'repos' && <button className="bouton second" onClick={() => setReste((r) => r + RALLONGE)}>+ {RALLONGE} s</button>}
+            {etape.type === 'repos' && !consignes && <button className="bouton second" onClick={() => setReste((r) => r + RALLONGE)}>+ {RALLONGE} s</button>}
             <button className="bouton enorme" onClick={principal.action}><Icone nom={principal.icone} taille={26} />{principal.texte}</button>
           </div>
         )}

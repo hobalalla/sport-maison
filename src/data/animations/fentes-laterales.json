@@ -220,5 +220,28 @@
    "nom": "poussée",
    "legende": "Retour au centre"
   }
+ ],
+ "consignes": [
+  {
+   "texte": "Fais un grand pas sur le côté, les fesses reculent, dos plat.",
+   "phases": [
+    0,
+    3
+   ]
+  },
+  {
+   "texte": "En bas, l'autre jambe reste tendue, talons au sol.",
+   "phases": [
+    1,
+    4
+   ]
+  },
+  {
+   "texte": "Pousse fort pour revenir au centre, puis change de côté.",
+   "phases": [
+    2,
+    5
+   ]
+  }
  ]
 }

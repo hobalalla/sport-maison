@@ -200,5 +200,28 @@
    "legende": "Descente lente",
    "intensite": 0.65
   }
+ ],
+ "consignes": [
+  {
+   "texte": "Tire un coude près du corps, l'autre bras reste tendu.",
+   "phases": [
+    0,
+    3
+   ]
+  },
+  {
+   "texte": "En haut, serre l'omoplate, haltère près de la hanche.",
+   "phases": [
+    1,
+    4
+   ]
+  },
+  {
+   "texte": "Descends lentement, dos plat, puis change de bras.",
+   "phases": [
+    2,
+    5
+   ]
+  }
  ]
 }

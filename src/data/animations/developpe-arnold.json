@@ -150,5 +150,28 @@
    "nom": "bas",
    "legende": "On repart sans élan"
   }
+ ],
+ "consignes": [
+  {
+   "texte": "Ouvre les coudes en tournant les paumes, qui te faisaient face.",
+   "phases": [
+    0
+   ]
+  },
+  {
+   "texte": "Pousse au-dessus de la tête, paumes vers l'avant, sans te cambrer.",
+   "phases": [
+    1,
+    2
+   ]
+  },
+  {
+   "texte": "Redescends en refermant les coudes, paumes face à toi.",
+   "phases": [
+    3,
+    4,
+    5
+   ]
+  }
  ]
 }

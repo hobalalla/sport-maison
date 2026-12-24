@@ -1,7 +1,8 @@
 import type { Charge } from '../data/types'
 import { changementsDePoids, dureeEffort, transition, type Bloc, type Seance, type Section } from './generateur'
 
-export const PREPARATION = 10
+/** le temps de lire les consignes du premier exercice */
+export const PREPARATION = 20
 
 export interface Position {
   bloc: Bloc

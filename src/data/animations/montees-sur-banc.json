@@ -226,5 +226,28 @@
    "legende": "On reprend appui au sol",
    "intensite": 0.6
   }
+ ],
+ "consignes": [
+  {
+   "texte": "Pousse dans le talon posé sur le banc et tends la jambe.",
+   "phases": [
+    0,
+    1
+   ]
+  },
+  {
+   "texte": "Debout sur le banc, bien stable.",
+   "phases": [
+    2
+   ]
+  },
+  {
+   "texte": "Redescends lentement, le même pied reste sur le banc.",
+   "phases": [
+    3,
+    4,
+    5
+   ]
+  }
  ]
 }

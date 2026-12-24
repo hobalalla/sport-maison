@@ -3,6 +3,14 @@
 Adresse : https://hobalalla.github.io/sport-maison/
 
 ## Nouveautés à tester en premier
+**Consignes qui se lisent enfin**
+- [ ] Lancer une séance : avant chaque nouvel exercice, les consignes entières s'affichent sous le mannequin, qui bouge au ralenti. La ligne du moment est éclairée avec un trait orange.
+- [ ] Le temps suffit pour lire (20 secondes avant le premier exercice, 15 entre deux échauffements). Sinon : « + 15 s » pendant un repos.
+- [ ] Pendant l'effort, une seule phrase courte reste affichée. Toucher « Consignes » : le chrono s'arrête et le texte revient. « J'ai compris » relance.
+- [ ] Gestes rapides (jumping jacks, montées de genoux) : le texte est affiché en entier, sans ligne éclairée. C'est voulu.
+- [ ] Sur une fiche d'exercice : même principe. Au-dessus de 0,5x, le mannequin reprend sa vitesse normale.
+- [ ] À relire avec le coach : la phrase courte de chaque exercice.
+
 **54 nouveaux exercices (130 au total)**
 - [ ] Onglet « Exercices » : regarder les nouveaux, par exemple Développé Arnold, Rowing en planche, Crunch vélo, Fentes latérales, Swing avec haltère, Chenille, Coups de pied avant.
 - [ ] Préparer plusieurs séances de suite : les exercices changent, y compris à l'échauffement.
@@ -82,12 +90,12 @@ Squat goblet, pompes sur genoux, développé au sol haltères, rowing buste penc
 - [ ] L'animation est fluide sur le téléphone.
 - [ ] Vues Trois quarts / Profil / Face (ou Côté pieds) / Dessus, rotation au doigt, zoom en pinçant.
 - [ ] Pause, vitesse de 0,4x à 1,6x.
-- [ ] Les muscles passent du gris à l'orange au bon moment, les barres suivent, la légende change avec la phase.
+- [ ] Les muscles passent du gris à l'orange au bon moment, les barres suivent, la ligne de consigne éclairée change avec le mouvement.
 - [ ] Avis du coach sur chaque mouvement (posture, amplitude, muscles colorés).
 
 ## Étape 5 : animations des autres exercices
 - [ ] Ouvrir chaque fiche : l'animation démarre, rien ne traverse le sol de façon gênante.
-- [ ] Le mouvement est reconnaissable et la légende correspond à ce qu'on voit.
+- [ ] Le mouvement est reconnaissable et les consignes correspondent à ce qu'on voit.
 - [ ] Les bons muscles se colorent (dont « milieu des épaules » sur les élévations latérales).
 - [ ] Noter les fiches à refaire ou à améliorer, pour en parler avec le coach.
 

@@ -74,6 +74,8 @@ export interface Animation {
   poses: Record<string, Pose>
   /** les phases s'enchaînent en boucle : chaque phase part de la pose où finit la précédente */
   phases: Phase[]
+  /** consignes regroupées pour la lecture suivie, quand les phases sont trop nombreuses ; chaque phase est dans une seule ligne */
+  consignes?: { texte: string; phases: number[] }[]
   /**
    * comment les haltères sont tenus : un dans chaque main, un seul vertical devant soi à deux mains (goblet),
    * un seul qui pend sous les deux mains, ou un seul dans la main droite

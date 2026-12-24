@@ -221,5 +221,28 @@
    "legende": "Retour à quatre pattes",
    "intensite": 0.6
   }
+ ],
+ "consignes": [
+  {
+   "texte": "Tends un bras devant et la jambe opposée derrière, bassin bien horizontal.",
+   "phases": [
+    0,
+    3
+   ]
+  },
+  {
+   "texte": "Tiens 2 secondes, comme avec un verre d'eau posé sur le dos.",
+   "phases": [
+    1,
+    4
+   ]
+  },
+  {
+   "texte": "Reviens à quatre pattes, puis change de côté.",
+   "phases": [
+    2,
+    5
+   ]
+  }
  ]
 }

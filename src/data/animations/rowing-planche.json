@@ -220,5 +220,28 @@
    "legende": "On repose, puis on recommence",
    "intensite": 0.8
   }
+ ],
+ "consignes": [
+  {
+   "texte": "En planche sur les haltères, tire un coude vers le plafond.",
+   "phases": [
+    0,
+    3
+   ]
+  },
+  {
+   "texte": "Garde le bassin face au sol : il ne tourne pas.",
+   "phases": [
+    1,
+    4
+   ]
+  },
+  {
+   "texte": "Repose l'haltère sans bruit, puis change de bras.",
+   "phases": [
+    2,
+    5
+   ]
+  }
  ]
 }

@@ -179,5 +179,28 @@
    "legende": "Debout, bras devant",
    "intensite": 0.6
   }
+ ],
+ "consignes": [
+  {
+   "texte": "Envoie les fesses en arrière et assieds-toi en douceur.",
+   "phases": [
+    0,
+    1
+   ]
+  },
+  {
+   "texte": "Assis, ventre serré, pieds bien à plat.",
+   "phases": [
+    2
+   ]
+  },
+  {
+   "texte": "Pousse dans les talons, sans élan, et relève-toi en soufflant.",
+   "phases": [
+    3,
+    4,
+    5
+   ]
+  }
  ]
 }

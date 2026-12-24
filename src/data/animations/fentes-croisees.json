@@ -225,5 +225,28 @@
    "nom": "poussée",
    "legende": "Retour debout"
   }
+ ],
+ "consignes": [
+  {
+   "texte": "Passe une jambe derrière l'autre, comme une révérence, bassin face à l'avant.",
+   "phases": [
+    0,
+    3
+   ]
+  },
+  {
+   "texte": "En bas, le poids reste sur le talon avant, genou stable.",
+   "phases": [
+    1,
+    4
+   ]
+  },
+  {
+   "texte": "Remonte avec la fesse de la jambe avant, puis change de jambe.",
+   "phases": [
+    2,
+    5
+   ]
+  }
  ]
 }

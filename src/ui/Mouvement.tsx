@@ -1,8 +1,13 @@
 import { useEffect, useState } from 'react'
+import { exerciceParId } from '../data'
 import { animation3DPrete, chargerAnimation3D } from './prechargement'
 import Vignette from './Vignette'
 
-export type ModeAnimation = 'complet' | 'compact' | 'apercu3d'
+/**
+ * complet : fiche exercice ; compact : pendant l'effort ; apercu3d : petite fenêtre ;
+ * lecture : consignes entières sous le mannequin ralenti, la ligne du moment s'éclaire
+ */
+export type ModeAnimation = 'complet' | 'compact' | 'apercu3d' | 'lecture'
 
 /** Le mouvement animé ; l'image fixe le remplace le temps que la 3D arrive (ou si elle n'arrive pas). */
 export default function Mouvement({ id, mode = 'complet' }: { id: string; mode?: ModeAnimation }) {
@@ -17,6 +22,7 @@ export default function Mouvement({ id, mode = 'complet' }: { id: string; mode?:
   return (
     <div className={`anim3d ${mode}`}>
       <div className="scene3d"><Vignette id={id} className="affiche3d" /></div>
+      {mode === 'lecture' && <ol className="consignes">{exerciceParId.get(id)!.execution.map((t) => <li key={t}>{t}</li>)}</ol>}
     </div>
   )
 }

@@ -147,5 +147,28 @@
    "nom": "tenue",
    "legende": "Seuls les avant-bras bougent"
   }
+ ],
+ "consignes": [
+  {
+   "texte": "Coudes pliés contre le corps, tourne les paumes vers le plafond.",
+   "phases": [
+    0,
+    1
+   ]
+  },
+  {
+   "texte": "Va au bout de la rotation, sans forcer.",
+   "phases": [
+    2
+   ]
+  },
+  {
+   "texte": "Retourne lentement les paumes vers le sol, coudes immobiles.",
+   "phases": [
+    3,
+    4,
+    5
+   ]
+  }
  ]
 }

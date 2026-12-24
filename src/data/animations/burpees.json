@@ -269,5 +269,37 @@
    "nom": "debout",
    "legende": "On enchaîne"
   }
+ ],
+ "consignes": [
+  {
+   "texte": "Accroupis-toi, mains à plat devant les pieds.",
+   "phases": [
+    0
+   ]
+  },
+  {
+   "texte": "Lance les pieds en arrière : planche, ventre serré.",
+   "phases": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "texte": "Ramène les pieds près des mains.",
+   "phases": [
+    4,
+    5
+   ]
+  },
+  {
+   "texte": "Relève-toi et saute, bras en l'air, puis amortis genoux souples.",
+   "phases": [
+    6,
+    7,
+    8,
+    9
+   ]
+  }
  ]
 }

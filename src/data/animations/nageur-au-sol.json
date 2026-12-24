@@ -176,5 +176,23 @@
    "nom": "devant",
    "legende": "Regard vers le sol, nuque longue"
   }
+ ],
+ "consignes": [
+  {
+   "texte": "Écarte les bras en grand arc de cercle, décollés du sol, jusqu'aux hanches.",
+   "phases": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "texte": "Reviens devant la tête par le même chemin, regard vers le sol.",
+   "phases": [
+    3,
+    4,
+    5
+   ]
+  }
  ]
 }

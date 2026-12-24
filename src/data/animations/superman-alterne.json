@@ -209,5 +209,28 @@
    "legende": "On repose doucement",
    "intensite": 0.6
   }
+ ],
+ "consignes": [
+  {
+   "texte": "Décolle ensemble un bras et la jambe opposée.",
+   "phases": [
+    0,
+    3
+   ]
+  },
+  {
+   "texte": "Allonge-toi le plus possible, regard vers le sol.",
+   "phases": [
+    1,
+    4
+   ]
+  },
+  {
+   "texte": "Repose doucement, puis change de côté.",
+   "phases": [
+    2,
+    5
+   ]
+  }
  ]
 }

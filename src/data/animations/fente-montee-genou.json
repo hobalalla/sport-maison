@@ -241,5 +241,28 @@
    "nom": "bas",
    "legende": "Le talon avant reste au sol"
   }
+ ],
+ "consignes": [
+  {
+   "texte": "Pousse sur la jambe avant pour remonter.",
+   "phases": [
+    0
+   ]
+  },
+  {
+   "texte": "Le genou arrière passe devant et monte, buste droit.",
+   "phases": [
+    1,
+    2
+   ]
+  },
+  {
+   "texte": "Repars en arrière, genou près du sol, talon avant posé.",
+   "phases": [
+    3,
+    4,
+    5
+   ]
+  }
  ]
 }

@@ -56,6 +56,7 @@ export default function Fiche({ id }: { id: string }) {
         <Mouvement key={ex.id} id={ex.id} />
       </header>
       <div className="panneau">
+        <p className="a-retenir"><Icone nom="coche" /><span>{ex.essentiel}</span></p>
         <dl className="infos">
           <div><dt>Muscles principaux</dt><dd>{ex.musclesPrincipaux.map(nomMuscle).join(', ')}</dd></div>
           {ex.musclesSecondaires.length > 0 && (

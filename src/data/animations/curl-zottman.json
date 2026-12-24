@@ -249,5 +249,33 @@
    "nom": "rotation",
    "legende": "Paumes vers l'avant, et on repart"
   }
+ ],
+ "consignes": [
+  {
+   "texte": "Monte les haltères, paumes vers le haut, comme un curl biceps.",
+   "phases": [
+    0
+   ]
+  },
+  {
+   "texte": "En haut, tourne les poignets : paumes vers l'avant.",
+   "phases": [
+    1,
+    2
+   ]
+  },
+  {
+   "texte": "Descends lentement, paumes vers le bas : les avant-bras freinent.",
+   "phases": [
+    3
+   ]
+  },
+  {
+   "texte": "En bas, tourne de nouveau les paumes vers l'avant.",
+   "phases": [
+    4,
+    5
+   ]
+  }
  ]
 }

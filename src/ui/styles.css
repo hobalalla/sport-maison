@@ -211,7 +211,14 @@ summary { cursor: pointer; padding: 14px 0; color: var(--texte-2); font-weight: 
 .pret3d .affiche3d { opacity: 0; }
 /* le sol se fond dans le bleu au-dessus de la légende */
 .fiche .scene3d, .scene-guidee .scene3d { mask-image: linear-gradient(#000 86%, transparent); }
-.legende { min-height: 2.7em; }
+.consignes { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.consignes li { padding: 5px 0 5px 14px; border-left: 4px solid #3a68cc; color: #dbe8ff; line-height: 1.28; }
+/* la graisse ne change jamais : le texte bougerait à chaque passage */
+.consignes.suivi li { color: #a9c6ff; transition: color 0.15s, border-color 0.15s; }
+.consignes.suivi li.ici { color: #fff; border-color: var(--orange); background: linear-gradient(90deg, rgba(255, 154, 77, 0.2), transparent 80%); }
+.essentiel { font-weight: 600; line-height: 1.2; }
+.a-retenir { display: flex; align-items: center; gap: 12px; font-size: 1.2rem; font-weight: 600; line-height: 1.2; }
+.a-retenir .icone { color: var(--orange); }
 .sous-scene { padding: 0 20px 16px; display: grid; gap: 12px; }
 .barres { display: grid; gap: 8px 16px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .barre-muscle { font-size: 0.88rem; color: #dbe8ff; }
@@ -222,8 +229,8 @@ summary { cursor: pointer; padding: 14px 0; color: var(--texte-2); font-weight: 
 .vitesse { display: inline-flex; align-items: center; gap: 8px; font-size: 0.92rem; }
 .vitesse input { width: 110px; accent-color: #fff; }
 .anim-absente { height: 180px; display: grid; place-items: center; color: var(--texte-2); }
-.feuille .apercu3d .scene3d { height: 34dvh; border-radius: 22px; background: var(--haut); }
-.feuille .apercu3d .legende { margin-top: 8px; }
+.feuille .apercu3d .scene3d, .feuille .lecture .scene3d { height: 34dvh; border-radius: 22px; background: var(--haut); }
+.feuille .consignes { margin: 12px 0; }
 
 /* ---------- Corps : courbatures et muscles travaillés ---------- */
 .corps { display: block; width: 100%; height: auto; user-select: none; -webkit-user-select: none; }
@@ -255,7 +262,6 @@ summary { cursor: pointer; padding: 14px 0; color: var(--texte-2); font-weight: 
 
 /* ---------- Objectif pompes ---------- */
 .pompes .heros-3d .scene3d { height: clamp(190px, 32dvh, 380px); }
-.pompes .heros-3d .legende { display: none; }
 .objectif-jour { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; padding-top: 4px; }
 .objectif-jour strong { font-size: clamp(3.6rem, 19vw, 5rem); font-weight: 700; line-height: 0.8; white-space: nowrap; }
 .objectif-jour span { text-align: right; line-height: 1.2; }
@@ -291,7 +297,6 @@ summary { cursor: pointer; padding: 14px 0; color: var(--texte-2); font-weight: 
 .pret .panneau { flex: none; padding-bottom: calc(20px + env(safe-area-inset-bottom)); }
 .pret .anim3d { flex: 1; display: flex; }
 .pret .scene3d { height: auto; min-height: 200px; flex: 1; }
-.pret .legende { display: none; }
 .pret .panneau > .bouton { flex: none; }
 .interrupteur { display: flex; align-items: center; justify-content: space-between; min-height: 48px; }
 .interrupteur input {
@@ -319,7 +324,24 @@ summary { cursor: pointer; padding: 14px 0; color: var(--texte-2); font-weight: 
 .notes { display: flex; flex-wrap: wrap; gap: 4px 16px; padding: 6px 20px 0; font-size: clamp(1.02rem, 3.1vmin, 2rem); color: var(--orange-clair); font-weight: 500; }
 .scene-guidee .anim3d { flex: 1; min-height: 0; display: flex; flex-direction: column; }
 .scene-guidee .scene3d { flex: 1; height: auto; min-height: 60px; }
-.scene-guidee .legende { padding: 4px 20px 6px; min-height: 0; color: #dbe8ff; font-size: clamp(0.95rem, 2.5vmin, 1.6rem); }
+.rappel { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 4px 16px 10px 20px; }
+.rappel .essentiel { font-size: clamp(1.15rem, 4vmin, 2.6rem); }
+.rappel .puce { flex: none; background: #0d3180; }
+/* consignes entières : le texte prend la place du grand chiffre */
+.scene-guidee .consignes { flex: none; max-height: 62%; overflow-y: auto; padding: 4px 16px 10px; font-size: clamp(1.02rem, 2.9vmin, 2rem); }
+.guidee.lecture .scene3d { min-height: 110px; }
+.guidee.lecture h1 { font-size: clamp(1.5rem, 5.6vmin, 3.2rem); }
+.guidee.lecture .commandes-guidee { gap: 10px; padding-top: 14px; }
+.guidee.lecture .mesure { align-items: center; }
+@media (max-height: 700px) and (orientation: portrait) {
+  .guidee.lecture header { padding: 8px 16px 4px; }
+  .guidee.lecture .commandes-guidee { gap: 6px; padding-top: 10px; }
+  .guidee.lecture .chiffre { font-size: 2.2rem; }
+  .guidee.lecture .bouton { min-height: 54px; }
+  .guidee.lecture footer button { min-height: 50px; padding: 2px; }
+  .guidee.lecture .consignes { gap: 2px; }
+  .guidee.lecture .consignes li { padding-block: 3px; line-height: 1.2; }
+}
 .commandes-guidee {
   position: relative; z-index: 1; margin-top: -24px; background: var(--fond); border-radius: 30px 30px 0 0;
   padding: 20px 16px calc(8px + env(safe-area-inset-bottom)); display: flex; flex-direction: column; gap: 14px;
@@ -328,6 +350,10 @@ summary { cursor: pointer; padding: 14px 0; color: var(--texte-2); font-weight: 
 .chiffre { font-size: clamp(5.4rem, 27vmin, 17rem); font-weight: 700; line-height: 0.76; display: flex; align-items: flex-end; font-variant-numeric: tabular-nums; }
 .chiffre small { font-size: clamp(1.2rem, 0.2em, 3rem); font-weight: 500; line-height: 1; padding-left: 8px; }
 .chiffre.mot { font-size: clamp(3.4rem, 15vmin, 9rem); }
+.guidee.lecture .chiffre { font-size: clamp(2.6rem, 10vmin, 6rem); line-height: 0.9; }
+.guidee.lecture .chiffre small { font-size: 0.45em; }
+.guidee.lecture .serie { display: flex; align-items: baseline; gap: 8px; }
+.guidee.lecture .serie strong { font-size: 1.2em; }
 .chiffre.urgent { color: var(--orange); }
 .serie { text-align: right; line-height: 1.2; font-size: clamp(1.05rem, 3vmin, 2rem); color: var(--texte-2); }
 .serie strong { display: block; font-size: 1.7em; font-weight: 600; color: #fff; white-space: nowrap; }
@@ -370,6 +396,15 @@ summary { cursor: pointer; padding: 14px 0; color: var(--texte-2); font-weight: 
   .pret .heros h1, .pret .sous-titre { padding-left: 20px; }
 }
 @media (max-height: 480px) and (orientation: landscape) {
+  /* téléphone couché : consignes à côté du mannequin */
+  .guidee.lecture .scene-guidee { flex: 1.9; }
+  .guidee.lecture .anim3d { flex-direction: row; align-items: stretch; }
+  .guidee.lecture .scene3d { flex: 1; }
+  .guidee.lecture .consignes { flex: 1.7; max-height: none; align-content: start; gap: 2px; padding: 4px 12px 0 4px; font-size: 1rem; }
+  .guidee.lecture .consignes li { padding-block: 3px; line-height: 1.2; }
+  .guidee.lecture .commandes-guidee { padding: 12px 16px; }
+  .guidee.lecture .principal { flex-wrap: wrap; }
+  .guidee.lecture .principal .bouton { flex: 1 0 100%; min-height: 50px; font-size: 1.1rem; }
   .chiffre { font-size: 6rem; }
   .bouton.enorme { min-height: 58px; }
 }

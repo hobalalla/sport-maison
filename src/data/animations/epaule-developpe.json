@@ -235,5 +235,40 @@
    "nom": "bas",
    "legende": "Poids dans les talons"
   }
+ ],
+ "consignes": [
+  {
+   "texte": "Relève-toi d'un coup, les haltères montent près du corps.",
+   "phases": [
+    0
+   ]
+  },
+  {
+   "texte": "Passe les coudes dessous : haltères aux épaules.",
+   "phases": [
+    1
+   ]
+  },
+  {
+   "texte": "Pousse au-dessus de la tête, ventre serré.",
+   "phases": [
+    2,
+    3
+   ]
+  },
+  {
+   "texte": "Reviens aux épaules, puis le long du corps.",
+   "phases": [
+    4,
+    5
+   ]
+  },
+  {
+   "texte": "Redescends dos plat, poids dans les talons.",
+   "phases": [
+    6,
+    7
+   ]
+  }
  ]
 }
