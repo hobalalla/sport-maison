@@ -346,9 +346,9 @@ function creerSol(): Mesh {
   c.width = c.height = 256
   const x = c.getContext('2d')!
   const g = x.createRadialGradient(128, 128, 10, 128, 128, 128)
-  g.addColorStop(0, 'rgba(74,82,96,1)')
-  g.addColorStop(0.55, 'rgba(52,58,69,0.85)')
-  g.addColorStop(1, 'rgba(30,33,40,0)')
+  g.addColorStop(0, 'rgba(52,86,164,0.95)')
+  g.addColorStop(0.55, 'rgba(42,76,154,0.7)')
+  g.addColorStop(1, 'rgba(24,60,140,0)')
   x.fillStyle = g
   x.fillRect(0, 0, 256, 256)
   const t = new CanvasTexture(c)

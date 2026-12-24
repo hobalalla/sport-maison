@@ -1,13 +1,13 @@
 import { useMemo, useState } from 'react'
-import { exerciceParId, exercices, materielParId, materiels, muscles } from '../data'
+import { catalogue, exerciceParId, materielParId, muscles } from '../data'
 import { ZONES, type Muscle, type Zone } from '../data/types'
 import { completer, pourDebloquer, type Seance } from '../logic/generateur'
 import { exercicesPour, muscleVise, niveauTravail, travailParMuscle } from '../logic/travail'
 import DeuxCorps from './DeuxCorps'
+import Icone from './Icone'
 import { nomCourt, nomMuscle } from './textes'
 
-const catalogue = { exercices, materiels, muscles }
-const COULEUR = { peu: 'legere', bien: 'forte' } as const
+export const COULEUR = { peu: 'legere', bien: 'forte' } as const
 
 /** Pourquoi ce muscle ne peut pas être travaillé, en une phrase. */
 function blocage(m: string, seance: Seance): string | null {
@@ -55,8 +55,7 @@ export default function CarteTravail({ seance, setSeance, ouvrir }: {
   const quiTravaillent = choisi ? exercicesPour(choisi, seance, exerciceParId) : []
 
   return (
-    <section className="carte-travail" aria-label="Muscles travaillés">
-      <h2>{p.envie === 'Mobilité' ? 'Ce que tu vas mobiliser' : 'Ce que tu vas travailler'}</h2>
+    <>
       <p className="bilan">
         {zones.map((z) => {
           const [fait, total] = compte(z)
@@ -67,27 +66,27 @@ export default function CarteTravail({ seance, setSeance, ouvrir }: {
 
       {choisi ? (
         <div className="detail-muscle" role="status">
-          <div className="haut-apercu">
+          <div className="haut-feuille">
             <strong>{nomMuscle(choisi)}</strong>
-            <button className="rond" onClick={() => setChoisi(null)} aria-label="Fermer le détail">✕</button>
+            <button className="rond" onClick={() => setChoisi(null)} aria-label="Fermer le détail"><Icone nom="croix" /></button>
           </div>
           {quiTravaillent.length === 0 && (
-            <p className="aide">
+            <p className="discret">
               {p.courbatures?.[choisi] ? 'Laissé tranquille à cause de tes courbatures.' : 'Aucun exercice de cette séance ne le fait travailler.'}
             </p>
           )}
           {quiTravaillent.map(({ ex, bloc, principal }, i) => (
             <button key={i} className="ligne-muscle" onClick={() => ouvrir(ex.id)}>
               <span>{ex.nom}</span>
-              <span className="aide">{bloc.series} série{bloc.series > 1 ? 's' : ''} · {principal ? 'muscle principal' : 'il aide'}</span>
+              <span className="discret">{bloc.series} série{bloc.series > 1 ? 's' : ''}, {principal ? 'muscle principal' : 'en aide'}</span>
             </button>
           ))}
           {mieuxPourLui && (
-            <button className="puce" onClick={() => setSeance(mieuxPourLui)}>＋ Échanger un exercice pour le travailler</button>
+            <button className="bouton second" onClick={() => setSeance(mieuxPourLui)}>Échanger un exercice pour le travailler</button>
           )}
         </div>
       ) : (
-        <p className="aide centre">Touche un muscle pour voir les exercices qui le travaillent.</p>
+        <p className="discret centre">Touche un muscle pour voir les exercices qui le travaillent.</p>
       )}
 
       {groupes.map(([titre, couleur, liste]) => liste.length > 0 && (
@@ -100,11 +99,11 @@ export default function CarteTravail({ seance, setSeance, ouvrir }: {
           </span>
         </div>
       ))}
-      {bloques.map(([m, texte]) => <p key={m} className="aide">{nomCourt(m)} : {texte}</p>)}
+      {bloques.map(([m, texte]) => <p key={m} className="discret">{nomCourt(m)} : {texte}</p>)}
       {mieux && (
-        <button className="puce completer" onClick={() => setSeance(mieux)}>＋ Compléter : échanger un exercice pour toucher un muscle oublié</button>
+        <button className="bouton second" onClick={() => setSeance(mieux)}>Échanger un exercice pour toucher un muscle oublié</button>
       )}
-      <p className="aide">Estimation d'après le nombre de séries. L'échauffement et les étirements ne sont pas comptés.</p>
-    </section>
+      <p className="discret">Estimation d'après le nombre de séries. L'échauffement et les étirements ne sont pas comptés.</p>
+    </>
   )
 }

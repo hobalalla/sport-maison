@@ -3,133 +3,94 @@ import { exercices, materiels, muscles } from '../data'
 import { CATEGORIES, NIVEAUX, ZONES, type Zone } from '../data/types'
 import { FILTRES_VIDES, filtrer, type Filtres } from '../logic/filtres'
 import { chargerReglages, enregistrerReglages } from '../storage/reglages'
+import ChoixMateriel, { materielResume } from './ChoixMateriel'
+import Feuille from './Feuille'
+import Icone from './Icone'
+import { nomMuscle } from './textes'
 import { lien } from './useRoute'
 import Vignette from './Vignette'
-import { materielTexte, nomMuscle } from './textes'
-
-function Puces<T extends string>(props: {
-  libelle: string
-  valeurs: readonly T[]
-  choix: readonly T[]
-  onChoix: (v: T[]) => void
-  /** plusieurs réponses à la fois */
-  multi?: boolean
-}) {
-  return (
-    <div className="groupe-filtre" role="group" aria-label={props.libelle}>
-      <span className="libelle">{props.libelle}</span>
-      <div className="puces">
-        <button className={props.choix.length === 0 ? 'puce on' : 'puce'} aria-pressed={props.choix.length === 0} onClick={() => props.onChoix([])}>
-          Tous
-        </button>
-        {props.valeurs.map((v) => {
-          const on = props.choix.includes(v)
-          const suite = on ? props.choix.filter((x) => x !== v) : props.multi ? [...props.choix, v] : [v]
-          return (
-            <button key={v} className={on ? 'puce on' : 'puce'} aria-pressed={on} onClick={() => props.onChoix(suite)}>
-              {v}
-            </button>
-          )
-        })}
-      </div>
-    </div>
-  )
-}
 
 export default function Catalogue() {
   const [f, setF] = useState<Filtres>(chargerReglages)
+  const [ouvert, setOuvert] = useState<'filtres' | 'materiel' | null>(null)
   useEffect(() => enregistrerReglages(f), [f])
   const maj = (p: Partial<Filtres>) => setF((ancien) => ({ ...ancien, ...p }))
 
   const liste = useMemo(() => filtrer(exercices, f, materiels, muscles), [f])
-  const aCocher = materiels.filter((m) => m.disponibleV1 && !m.toujoursDisponible)
   const zones = Object.keys(ZONES) as Zone[]
-  const nbFiltres = [f.categorie, f.niveaux.length, f.muscle].filter(Boolean).length
-  const filtresActifs = nbFiltres > 0 || f.recherche
+  const nbFiltres = f.niveaux.length + (f.muscle ? 1 : 0)
+  const compte = `${liste.length} exercice${liste.length > 1 ? 's' : ''}`
+  const effacer = () => setF({ ...FILTRES_VIDES, monMateriel: f.monMateriel })
 
   return (
-    <section>
-      <div className="mon-materiel">
-        <span className="libelle">Mon matériel</span>
-        <div className="puces">
-          {aCocher.map((m) => {
-            const coche = f.monMateriel.includes(m.id)
-            return (
-              <label key={m.id} className={coche ? 'puce case on' : 'puce case'}>
-                <input
-                  type="checkbox"
-                  checked={coche}
-                  onChange={() =>
-                    maj({ monMateriel: coche ? f.monMateriel.filter((x) => x !== m.id) : [...f.monMateriel, m.id] })
-                  }
-                />
-                {coche ? '✓ ' : ''}
-                {m.nom}
-              </label>
-            )
-          })}
+    <section className="catalogue">
+      <header className="tete">
+        <h1>Exercices</h1>
+        <div className="chercher">
+          <label className="recherche">
+            <Icone nom="loupe" />
+            <input type="search" placeholder="Rechercher" value={f.recherche} onChange={(e) => maj({ recherche: e.target.value })} aria-label="Rechercher un exercice" />
+          </label>
+          <button className="bouton-leger" onClick={() => setOuvert('filtres')} aria-haspopup="dialog"><Icone nom="filtre" />Filtres{nbFiltres > 0 && <b className="pastille">{nbFiltres}</b>}</button>
         </div>
-        <p className="aide">Mur et chaise sont toujours comptés comme disponibles. Un banc inclinable sert aussi de banc plat.</p>
+        <div className="puces defilantes" role="group" aria-label="Catégorie">
+          <button className="puce" aria-pressed={!f.categorie} onClick={() => maj({ categorie: null })}>Tous</button>
+          {CATEGORIES.map((c) => (
+            <button key={c} className="puce" aria-pressed={f.categorie === c} onClick={() => maj({ categorie: f.categorie === c ? null : c })}>{c}</button>
+          ))}
+        </div>
+      </header>
+      <div className="panneau">
+        <button className="rangee" onClick={() => setOuvert('materiel')} aria-haspopup="dialog">
+          <Icone nom="haltere" /><span>{materielResume(f.monMateriel)}</span><Icone nom="suite" taille={18} />
+        </button>
+        <div className="resume">
+          <strong>{compte}</strong>
+          {(nbFiltres > 0 || f.categorie || f.recherche) && <button className="bouton-leger" onClick={effacer}>Effacer les filtres</button>}
+        </div>
+        <ul className="lignes grille">
+          {liste.map((ex) => (
+            <li key={ex.id}>
+              <a className="ligne" href={lien.exercice(ex.id)}>
+                <Vignette id={ex.id} />
+                <span>
+                  <strong>{ex.nom}</strong>
+                  <span className="discret">{ex.musclesPrincipaux.map(nomMuscle).join(', ')}</span>
+                  <span className="note">{ex.niveau}</span>
+                </span>
+              </a>
+            </li>
+          ))}
+        </ul>
+        {liste.length === 0 && <p className="discret centre">Aucun exercice ne correspond. Efface les filtres ou coche plus de matériel.</p>}
       </div>
 
-      <input
-        type="search"
-        className="recherche"
-        placeholder="Rechercher un exercice"
-        value={f.recherche}
-        onChange={(e) => maj({ recherche: e.target.value })}
-        aria-label="Rechercher un exercice"
-      />
-
-      <details className="filtres">
-        <summary>Filtres{nbFiltres > 0 ? ` (${nbFiltres} actif${nbFiltres > 1 ? 's' : ''})` : ''}</summary>
-        <Puces libelle="Catégorie" valeurs={CATEGORIES} choix={f.categorie ? [f.categorie] : []} onChoix={([v]) => maj({ categorie: v ?? null })} />
-        <Puces libelle="Niveau" valeurs={NIVEAUX} multi choix={f.niveaux} onChoix={(v) => maj({ niveaux: v })} />
-        <div className="groupe-filtre">
-          <label className="libelle" htmlFor="filtre-muscle">Muscles</label>
+      {ouvert === 'materiel' && (
+        <Feuille titre="Mon matériel" fermer={() => setOuvert(null)} pied={<button className="bouton" onClick={() => setOuvert(null)}>Voir les {compte}</button>}>
+          <ChoixMateriel monMateriel={f.monMateriel} setMonMateriel={(monMateriel) => maj({ monMateriel })} />
+        </Feuille>
+      )}
+      {ouvert === 'filtres' && (
+        <Feuille titre="Filtres" fermer={() => setOuvert(null)} pied={<button className="bouton" onClick={() => setOuvert(null)}>Voir les {compte}</button>}>
+          <h3>Niveaux (un ou plusieurs)</h3>
+          <div className="puces">
+            {NIVEAUX.map((n) => {
+              const on = f.niveaux.includes(n)
+              return <button key={n} className="puce" aria-pressed={on} onClick={() => maj({ niveaux: on ? f.niveaux.filter((x) => x !== n) : [...f.niveaux, n] })}>{n}</button>
+            })}
+          </div>
+          <h3><label htmlFor="filtre-muscle">Muscles</label></h3>
           <select id="filtre-muscle" value={f.muscle ?? ''} onChange={(e) => maj({ muscle: e.target.value || null })}>
             <option value="">Tous les muscles</option>
             {zones.map((z) => (
               <optgroup key={z} label={ZONES[z]}>
                 <option value={`zone:${z}`}>{ZONES[z]} (tout)</option>
-                {muscles
-                  .filter((m) => m.zone === z)
-                  .map((m) => (
-                    <option key={m.id} value={m.id}>{m.nom}</option>
-                  ))}
+                {muscles.filter((m) => m.zone === z).map((m) => <option key={m.id} value={m.id}>{m.nom}</option>)}
               </optgroup>
             ))}
           </select>
-        </div>
-      </details>
-
-      <div className="resume">
-        <strong>{liste.length} exercice{liste.length > 1 ? 's' : ''}</strong>
-        {filtresActifs && (
-          <button className="lien-bouton" onClick={() => setF({ ...FILTRES_VIDES, monMateriel: f.monMateriel })}>
-            Effacer les filtres
-          </button>
-        )}
-      </div>
-
-      <ul className="cartes">
-        {liste.map((ex) => (
-          <li key={ex.id}>
-            <a className="carte" href={lien.exercice(ex.id)}>
-              <Vignette id={ex.id} />
-              <h2>{ex.nom}</h2>
-              <div className="etiquettes">
-                <span className={`etiquette cat-${ex.categorie.replace(/\s/g, '').toLowerCase()}`}>{ex.categorie}</span>
-                <span className="etiquette">{ex.niveau}</span>
-                {ex.adapte && <span className="etiquette adapte">Sans banc</span>}
-              </div>
-              <p className="muscles">{ex.musclesPrincipaux.map(nomMuscle).join(', ')}</p>
-              <p className="materiel">{materielTexte(ex.materiel, ex.materielOptionnel)}</p>
-            </a>
-          </li>
-        ))}
-      </ul>
-      {liste.length === 0 && <p className="vide">Aucun exercice ne correspond. Essaie d'effacer les filtres ou de cocher plus de matériel.</p>}
+        </Feuille>
+      )}
     </section>
   )
 }

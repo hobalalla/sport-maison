@@ -9,10 +9,9 @@ import { chargeDepart, dureeSeance, type Seance, type Section } from '../logic/g
 import { chargerPreferences, enregistrerPreferences } from '../storage/preferencesSeance'
 import { bip, debloquerSon, parler, taire } from './voix'
 import { lien } from './useRoute'
+import Icone, { type NomIcone } from './Icone'
 import Mouvement from './Mouvement'
-import { bancTexte, NOM_CHARGE, NOM_REGLAGE, poidsBloc } from './textes'
-
-const SECTIONS = { echauffement: 'Échauffement', corps: 'Séance' }
+import { bancTexte, minutes, NOM_CHARGE, NOM_REGLAGE, poidsBloc } from './textes'
 
 function dosageParle(p: Position): string {
   const b = p.bloc
@@ -48,13 +47,6 @@ function useEcranAllume(actif: boolean) {
       void verrou?.release().catch(() => {})
     }
   }, [actif])
-}
-
-function Visuel({ position }: { position: Position }) {
-  const ex = exerciceParId.get(position.bloc.exerciceId)!
-  return (
-    <Mouvement key={ex.id} id={ex.id} mode="compact" />
-  )
 }
 
 const numeroDe = (e: Etape) => (e.type === 'effort' ? e : e.prochain).numero
@@ -224,7 +216,7 @@ export default function SeanceGuidee({ genre = 'libre', seance, changer, retour:
     return (
       <section className="page-vide">
         <p>Aucune séance en cours.</p>
-        <a className="bouton-principal" href={adresseRetour}>Choisir une séance</a>
+        <a className="bouton" href={adresseRetour}>Choisir une séance</a>
       </section>
     )
   }
@@ -260,20 +252,22 @@ export default function SeanceGuidee({ genre = 'libre', seance, changer, retour:
     const tous = [...seance.echauffement, ...seance.corps]
     return (
       <section className="recap">
-        <h1>Séance terminée 🎉</h1>
-        <p className="gros">{duree(actif)} · {exs.length} exercice{exs.length > 1 ? 's' : ''} sur {nombreExercices(seance)}</p>
-        {fin?.(faits)}
-        <ul>
-          {tous.map((b, i) => (
-            <li key={i} className={faits.has(i + 1) ? 'fait' : 'saute'}>
-              {faits.has(i + 1) ? '✓' : '–'} {exerciceParId.get(b.exerciceId)!.nom}
-            </li>
-          ))}
-        </ul>
-        <div className="commandes">
-          <a className="bouton-principal" href={adresseRetour}>Retour à ma séance</a>
-          <a className="puce" href={lien.catalogue}>Exercices</a>
+        <header className="tete">
+          <h1>Séance terminée, bravo !</h1>
+          <p>{duree(actif)}, {exs.length} exercice{exs.length > 1 ? 's' : ''} sur {nombreExercices(seance)}</p>
+        </header>
+        <div className="panneau">
+          {fin?.(faits)}
+          <ul className="faits">
+            {tous.map((b, i) => (
+              <li key={i} className={faits.has(i + 1) ? 'fait' : 'saute'}>
+                <Icone nom={faits.has(i + 1) ? 'coche' : 'passer'} taille={18} /> {exerciceParId.get(b.exerciceId)!.nom}
+                {!faits.has(i + 1) && <span className="discret">passé</span>}
+              </li>
+            ))}
+          </ul>
         </div>
+        <div className="action"><a className="bouton" href={genre === 'pompes' ? adresseRetour : lien.seance}>Terminer</a></div>
       </section>
     )
   }
@@ -281,105 +275,97 @@ export default function SeanceGuidee({ genre = 'libre', seance, changer, retour:
   if (index < 0) {
     const depart = chargeDepart(seance)
     const premierBanc = [...seance.echauffement, ...seance.corps].map((b) => exerciceParId.get(b.exerciceId)!).find((e) => cranBanc(e) !== null)
-    const premier = liste[0].type === 'preparation' ? liste[0].prochain : null
+    const premier = numeroDe(liste[reprise?.index ?? 0])
+    const ex = exerciceParId.get([...seance.echauffement, ...seance.corps][premier - 1].exerciceId)!
     return (
       <section className="pret">
-        <h1>{reprise ? 'On reprend ?' : 'Prêt ?'}</h1>
-        <p className="gros">
-          {nombreExercices(seance)} exercices · environ {Math.round(dureeSeance(seance) / 60)} min
-        </p>
-        {premier && !reprise && <p>On commence par : <strong>{exerciceParId.get(premier.bloc.exerciceId)!.nom}</strong></p>}
-        {depart && <p className="depart-halteres">Mets d'abord tes haltères en <strong>{NOM_REGLAGE[depart]}</strong>.</p>}
-        {premierBanc && <p className="depart-halteres">Installe ton banc au <strong>cran {cranBanc(premierBanc)}</strong> pour : {premierBanc.nom.toLowerCase()}.</p>}
-        <label className="case-voix">
-          <input type="checkbox" checked={voix} onChange={(e) => setVoix(e.target.checked)} /> Annonces vocales
-        </label>
-        <button className="bouton-principal enorme" onClick={() => demarrer(reprise)}>
-          {reprise ? `▶ Reprendre à l'exercice ${numeroDe(liste[reprise.index])}` : '▶ C\'est parti'}
-        </button>
-        {reprise && <button className="puce" onClick={() => demarrer(null)}>Recommencer au début</button>}
-        <p className="aide">Astuce télé : le bouton ⛶ passe en plein écran. Écran du téléphone maintenu allumé pendant la séance.</p>
-        <a href={adresseRetour} className="retour">← Revenir à la séance</a>
+        <header className="heros">
+          <div className="outils"><a className="rond" href={adresseRetour} aria-label="Revenir à la séance"><Icone nom="retour" /></a></div>
+          <h1>{reprise ? 'On reprend ?' : 'Prêt ?'}</h1>
+          <p className="sous-titre">
+            {reprise ? `Exercice ${premier} sur ${nombreExercices(seance)} : ${ex.nom.toLowerCase()}` : `On commence par : ${ex.nom.toLowerCase()}`}
+          </p>
+          <Mouvement id={ex.id} mode="apercu3d" />
+        </header>
+        <div className="panneau">
+          {!reprise && depart && <p className="info"><Icone nom="haltere" /><span>Règle tes haltères en <strong>{NOM_REGLAGE[depart]}</strong>.</span></p>}
+          {!reprise && premierBanc && <p className="info"><Icone nom="coche" /><span>Installe ton banc au <strong>cran {cranBanc(premierBanc)}</strong> pour : {premierBanc.nom.toLowerCase()}.</span></p>}
+          <label className="interrupteur">
+            <span>Annonces à voix haute</span>
+            <input type="checkbox" role="switch" checked={voix} onChange={(e) => setVoix(e.target.checked)} />
+          </label>
+          <button className="bouton enorme" onClick={() => demarrer(reprise)}>
+            <Icone nom="lire" taille={26} />{reprise ? 'Reprendre' : 'C\'est parti'}
+          </button>
+          {reprise && <button className="bouton second" onClick={() => demarrer(null)}>Recommencer au début</button>}
+          <p className="discret centre">{nombreExercices(seance)} exercices, environ {minutes(dureeSeance(seance))}. L'écran reste allumé.</p>
+        </div>
       </section>
     )
   }
 
   const position: Position = etape.type === 'effort' ? etape : etape.prochain
-  const ex = exerciceParId.get(position.bloc.exerciceId)!
-  const enRepetitions = etape.type === 'effort' && etape.secondes === undefined
-  const titre =
-    etape.type === 'effort' ? ex.nom : etape.type === 'preparation' ? 'Prépare-toi' : etape.type === 'reglage' ? 'Change tes haltères' : 'Repos'
+  const bloc = position.bloc
+  const ex = exerciceParId.get(bloc.exerciceId)!
+  const total = etape.secondes
+  const titre = etape.type === 'effort' ? ex.nom : etape.type === 'preparation' ? 'Prépare-toi' : etape.type === 'reglage' ? 'Change tes haltères' : 'Repos'
+  const notes = [poidsBloc(bloc), bancTexte(ex)].filter(Boolean)
+  const dose = `${bloc.secondes ? `${bloc.secondes} s` : `${bloc.repetitions} rép.`}${bloc.parCote ? ' par côté' : ''}`
+  const principal: { texte: string; icone: NomIcone; action: () => void } | null =
+    etape.type === 'reglage' ? { texte: 'C\'est réglé', icone: 'coche', action: terminerEtape }
+    : etape.type === 'repos' ? { texte: 'Passer le repos', icone: 'passer', action: () => allerA(index + 1) }
+    : etape.type === 'preparation' ? { texte: 'Je suis prêt', icone: 'lire', action: () => allerA(index + 1) }
+    : total === undefined ? { texte: 'Série faite', icone: 'coche', action: terminerEtape }
+    : null
 
   return (
     <section className={`guidee ${etape.type}`}>
-      <header className="haut-guidee">
-        <span>
-          {SECTIONS[position.section]} · exercice {position.numero}/{nombreExercices(seance)}
-        </span>
-        <div className="outils">
-          <button className="rond" onClick={() => setVoix(!voix)} aria-label={voix ? 'Couper la voix' : 'Activer la voix'}>
-            {voix ? '🔊' : '🔇'}
-          </button>
-          <button className="rond" onClick={plein} aria-label="Plein écran">⛶</button>
-          <a className="rond" href={adresseRetour} aria-label="Quitter la séance" onClick={() => taire()}>✕</a>
-        </div>
-      </header>
-
-      <div className="corps-guidee">
-        <div className="infos-guidee">
-          <h1 className="titre-guidee">{titre}</h1>
-          {etape.type === 'effort' && position.bloc.series > 1 && (
-            <p className="serie">Série {position.serie} / {position.bloc.series}</p>
-          )}
-          {etape.type === 'effort' && poidsBloc(position.bloc) && <p className="poids-guidee">{poidsBloc(position.bloc)}</p>}
-          {etape.type === 'effort' && bancTexte(ex) && <p className="banc-guidee">{bancTexte(ex)}</p>}
-          {etape.type === 'reglage' ? (
-            <>
-              <p className="grand-poids">{NOM_REGLAGE[etape.charge]}</p>
-              <button className="bouton-principal enorme" onClick={terminerEtape}>✓ C'est réglé</button>
-            </>
-          ) : enRepetitions ? (
-            <>
-              <p className="minuteur">
-                {position.bloc.repetitions}
-                <small> rép.{position.bloc.parCote ? ' par côté' : ''}</small>
-              </p>
-              <button className="bouton-principal enorme" onClick={terminerEtape}>✓ Série faite</button>
-            </>
-          ) : (
-            <p className={`minuteur ${reste <= 3 ? 'urgent' : ''}`}>{chrono(reste)}</p>
-          )}
-          {etape.type === 'repos' && (
-            <div className="regler-repos">
-              <button className="commande" onClick={() => setReste((r) => r + RALLONGE)}>+ {RALLONGE} s</button>
-              <button className="commande" onClick={() => allerA(index + 1)}>Passer le repos</button>
-            </div>
-          )}
-          {etape.type !== 'effort' && (
-            <p className="ensuite">
-              Ensuite : <strong>{ex.nom}</strong>
-              <span>
-                {position.bloc.series > 1 ? `Série ${position.serie}/${position.bloc.series} · ` : ''}
-                {position.bloc.secondes ? `${position.bloc.secondes} s` : `${position.bloc.repetitions} rép.`}
-                {position.bloc.parCote ? ' par côté' : ''}
-              </span>
-              {bancTexte(ex) && <span className="banc-guidee">{bancTexte(ex)}</span>}
-            </p>
-          )}
-        </div>
-        <div className="visuel-guidee">
-          {!remplace && <Visuel position={position} />}
-          {changer && (
-            <button className="puce changer-exercice" onClick={() => { taire(); setRemplace(true) }}>⇄ Changer d'exercice</button>
-          )}
-        </div>
+      <div className="scene-guidee">
+        <header>
+          <div className="segments" role="img" aria-label={`Exercice ${position.numero} sur ${nombreExercices(seance)}`}>
+            {Array.from({ length: nombreExercices(seance) }, (_, i) => <i key={i} className={i + 1 < position.numero ? 'fait' : i + 1 === position.numero ? 'ici' : ''} />)}
+          </div>
+          <button className="rond" onClick={() => setVoix(!voix)} aria-label={voix ? 'Couper la voix' : 'Activer la voix'}><Icone nom={voix ? 'son' : 'muet'} /></button>
+          <button className="rond plein-ecran" onClick={plein} aria-label="Plein écran"><Icone nom="plein" /></button>
+          <a className="rond" href={adresseRetour} aria-label="Quitter la séance" onClick={() => taire()}><Icone nom="croix" /></a>
+        </header>
+        <h1>{titre}</h1>
+        {etape.type !== 'effort' && <p className="ensuite">Ensuite : <strong>{ex.nom}</strong></p>}
+        {notes.length > 0 && <p className="notes">{notes.map((n) => <span key={n}>{n}</span>)}</p>}
+        {!remplace && <Mouvement key={ex.id} id={ex.id} mode="compact" />}
       </div>
 
-      <footer className="bas-guidee">
-        <button className="commande" onClick={retour}>◀ Retour</button>
-        <button className="commande principale" onClick={() => setPause(!pause)}>{pause ? '▶ Reprendre' : '❚❚ Pause'}</button>
-        <button className="commande" onClick={passer}>Passer l'exercice</button>
-      </footer>
+      <div className="commandes-guidee">
+        <div className="mesure">
+          {etape.type === 'reglage' ? (
+            <p className="chiffre mot">{NOM_REGLAGE[etape.charge]}</p>
+          ) : (
+            <p className={`chiffre ${total !== undefined && reste <= 3 ? 'urgent' : ''}`}>
+              {total === undefined ? bloc.repetitions : chrono(reste)}
+              <small>{total === undefined ? <> rép.{bloc.parCote && <><br />par côté</>}</> : Math.ceil(reste) >= 60 ? '' : ' s'}</small>
+            </p>
+          )}
+          <p className="serie">
+            {bloc.series > 1 ? <>Série<strong>{position.serie} sur {bloc.series}</strong></> : etape.type !== 'effort' && <>À faire<strong>{dose}</strong></>}
+            {bloc.series > 1 && etape.type !== 'effort' && <span>{dose}</span>}
+            {etape.type === 'effort' && bloc.parCote && total !== undefined && <span>{reste > total / 2 ? 'premier côté' : 'autre côté'}</span>}
+          </p>
+        </div>
+        {total !== undefined && <div className="jauge" aria-hidden="true"><i style={{ transform: `scaleX(${Math.max(0, Math.min(1, reste / Math.max(total, reste)))})` }} /></div>}
+        {principal && (
+          <div className="principal">
+            {etape.type === 'repos' && <button className="bouton second" onClick={() => setReste((r) => r + RALLONGE)}>+ {RALLONGE} s</button>}
+            <button className="bouton enorme" onClick={principal.action}><Icone nom={principal.icone} taille={26} />{principal.texte}</button>
+          </div>
+        )}
+        <footer>
+          <button onClick={retour}><Icone nom="retour" />Retour</button>
+          <button onClick={() => setPause(!pause)}><Icone nom={pause ? 'lire' : 'pause'} />{pause ? 'Reprendre' : 'Pause'}</button>
+          {changer && <button onClick={() => { taire(); setRemplace(true) }} aria-label="Changer d'exercice"><Icone nom="echange" />Changer</button>}
+          <button onClick={passer} aria-label="Passer l'exercice"><Icone nom="passer" />Passer</button>
+        </footer>
+      </div>
+
       {remplace && (
         <ChoixRemplacant
           seance={seance}
@@ -388,7 +374,7 @@ export default function SeanceGuidee({ genre = 'libre', seance, changer, retour:
           fermer={() => setRemplace(false)}
         />
       )}
-      {pause && <div className="voile-pause" onClick={() => setPause(false)}>En pause · touche pour reprendre</div>}
+      {pause && <button className="voile-pause" onClick={() => setPause(false)}><Icone nom="lire" taille={64} />En pause<small>Touche l'écran pour reprendre</small></button>}
     </section>
   )
 }

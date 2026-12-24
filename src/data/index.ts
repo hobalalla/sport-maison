@@ -12,3 +12,5 @@ export const muscles = musclesJson as Muscle[]
 export const materielParId = new Map(materiels.map((m) => [m.id, m]))
 export const muscleParId = new Map(muscles.map((m) => [m.id, m]))
 export const exerciceParId = new Map(exercices.map((e) => [e.id, e]))
+
+export const catalogue = { exercices, materiels, muscles }

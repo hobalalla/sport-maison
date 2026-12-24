@@ -14,6 +14,9 @@
 - `tests/animations.test.ts` contrôle tout le trajet (sauts, vitesse, sol, appuis). Vérifier aussi en images avant d'envoyer :
   `npx vite --port 5199` puis `node outils/planche.cjs sortie.png "squat-goblet:profil:6,planche:iso:1"`.
 - Après un changement d'animation : `npm run vignettes -- <id>` (images de `public/vignettes/`). Mannequin : `outils/mannequin/README.md`.
+- Visuel « Grand bleu » : couleurs en variables au début de `src/ui/styles.css`, icônes dans `Icone.tsx` (pas d'emoji), choix dans un
+  panneau qui monte du bas (`Feuille.tsx`). Un seul gros bouton blanc par écran, l'orange pour attirer l'œil et pour les muscles.
+- Pages : `useRoute.ts` (accueil, `#/seance/plan`, `#/seance/go`, `#/pompes`, `#/exercices`, fiches). Vérifier en 360×640, 390×780 et 1280×720.
 - Un seul moteur 3D pour toute l'appli (`moteur.ts`), préparé en arrière-plan : ne pas en créer un par page.
 - Courbatures (`src/logic/courbatures.ts`) : tout choix d'exercice du générateur passe par `possible()`.
 - Haltères (`src/logic/charges.ts`) : chaque exercice qui exige des haltères a une `charge` (lourd, moyen, leger). Une séance va du

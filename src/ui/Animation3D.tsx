@@ -3,6 +3,7 @@ import { animations } from '../data/animations'
 import { exerciceParId } from '../data'
 import { couleurEffort } from '../engine3d/couleurs'
 import { estAllongeSurLeDos, obtenirMoteur, webglDisponible, type Moteur, type Vue } from '../engine3d/moteur'
+import Icone from './Icone'
 import type { ModeAnimation } from './Mouvement'
 import { nomMuscle } from './textes'
 
@@ -78,7 +79,7 @@ export default function Animation3D({ id, mode = 'complet' }: { id: string; mode
   if (erreur) return <div className="anim-absente">La 3D n'est pas disponible sur cet appareil.</div>
 
   const vues: [Vue, string][] = [
-    ['iso', 'Iso'],
+    ['iso', 'Trois quarts'],
     ['profil', 'Profil'],
     ['face', estAllongeSurLeDos(anim) ? 'Côté pieds' : 'Face'],
     ['dessus', 'Dessus'],
@@ -101,6 +102,7 @@ export default function Animation3D({ id, mode = 'complet' }: { id: string; mode
   return (
     <div className="anim3d">
       {scene3d}
+      <div className="sous-scene">
       <p className="legende" ref={legende} aria-live="off">{anim.phases[0].legende}</p>
       <div className="barres">
         {muscles.map((m) => (
@@ -114,7 +116,8 @@ export default function Animation3D({ id, mode = 'complet' }: { id: string; mode
         {vues.map(([v, nom]) => (
           <button
             key={v}
-            className={v === vue ? 'puce on' : 'puce'}
+            className="puce"
+            aria-pressed={v === vue}
             onClick={() => {
               setVue(v)
               moteur.current?.setVue(v)
@@ -132,7 +135,7 @@ export default function Animation3D({ id, mode = 'complet' }: { id: string; mode
             setEnCours(!enCours)
           }}
         >
-          {enCours ? '❚❚ Pause' : '▶ Lecture'}
+          <Icone nom={enCours ? 'pause' : 'lire'} taille={18} />{enCours ? 'Pause' : 'Lecture'}
         </button>
         <label className="vitesse">
           Vitesse
@@ -147,7 +150,8 @@ export default function Animation3D({ id, mode = 'complet' }: { id: string; mode
           <span>{vitesse.toFixed(1).replace('.', ',')}x</span>
         </label>
       </div>
-      <p className="aide">Gris = repos, orange = effort modéré, rouge = effort fort. Glisse pour tourner, pince ou molette pour zoomer.</p>
+      <p className="discret">Orange : effort modéré. Rouge : effort fort. Glisse sur l'image pour tourner autour, pince pour zoomer.</p>
+      </div>
     </div>
   )
 }

@@ -3,31 +3,39 @@
 Adresse : https://hobalalla.github.io/sport-maison/
 
 ## Nouveautés à tester en premier
+**Nouveau visuel « Grand bleu »**
+- [ ] En bas, trois onglets : Séance, Pompes, Exercices. Le retour du téléphone revient toujours à la page d'avant.
+- [ ] Accueil : les quatre cases (durée, envie, zone, niveau) s'ouvrent d'un appui. « Préparer ma séance » se voit sans faire défiler.
+- [ ] La séance préparée a sa page : durée, corps colorés, liste. « Lancer la séance » reste toujours en bas.
+- [ ] Pendant la séance : un grand chiffre, un seul gros bouton blanc, les commandes toujours au même endroit.
+- [ ] Lire l'écran à 3 m, téléphone au sol puis couché.
+- [ ] Si l'ancien visuel reste affiché : fermer l'appli et la rouvrir.
+
 **Palier banc dans « Objectif pompes »**
-- [ ] Avec « Banc inclinable » coché dans l'onglet « Séance », le palier « Mains sur le banc » apparaît entre la table et les genoux. L'avancement déjà fait est gardé.
+- [ ] Avec « Banc inclinable » coché dans « Mon matériel », le palier « Mains sur le banc » apparaît entre la table et les genoux. L'avancement déjà fait est gardé.
 - [ ] Pour aller à ce palier : en bas de la page, « Changer de palier ».
 
 **Réglage du banc**
-- [ ] Le cran du banc (1 = dossier le plus droit, 9 = à plat) s'affiche en jaune sur les fiches, dans la liste de la séance et pendant la séance. Il s'affiche dès le repos d'avant, et la voix l'annonce.
+- [ ] Le cran du banc (1 = dossier le plus droit, 9 = à plat) s'affiche en orange sur les fiches, dans la liste de la séance et pendant la séance. Il s'affiche dès le repos d'avant, et la voix l'annonce.
 - [ ] Mettre le banc au cran 2, puis 3, puis 5 : l'angle ressemble à celui du mannequin (développé épaules assis, curl incliné, développé incliné).
 - [x] Au cran 9, le banc est bien à plat.
 
 **Objectif pompes**
-- [ ] Onglet « Séance », carte « Objectif pompes » : choisir la phrase qui te ressemble. La séance du jour s'affiche, avec les paliers.
+- [ ] Onglet « Pompes » : choisir la phrase qui te ressemble. La séance du jour s'affiche, avec les paliers.
 - [ ] Lancer la séance. À la fin, répondre à la question sur les pompes : la prochaine séance s'adapte (plus dure, pareille ou plus facile).
 - [ ] Revenir sur la page le lendemain : elle conseille d'attendre un jour. Fermer et rouvrir l'appli : l'avancement est gardé.
 - [ ] Regarder les 7 nouveaux mouvements : pompes mains sur une table, descente lente, serrées, planche bras tendus, touches d'épaules, poignets, étirement des pectoraux.
 - [ ] Avec le coach : l'ordre des paliers, le nombre de répétitions et les textes.
 
 **Poids des haltères**
-- [ ] Onglet « Séance », « Changer le poids des haltères » : choisir « Jamais ». La séance générée annonce un seul poids à préparer, et aucun changement ensuite.
-- [ ] Choisir « 1 fois max », 45 min, Muscu, Haut du corps, puis régénérer plusieurs fois : au plus un encadré bleu « Change tes haltères », toujours vers plus léger.
+- [ ] Accueil, ligne du matériel, « Changer le poids des haltères pendant la séance » : choisir « Jamais ». La séance générée annonce un seul poids à préparer, et aucun changement ensuite.
+- [ ] Choisir « 1 fois au plus », 45 min, Muscu, Haut du corps, puis « Autre tirage » plusieurs fois : au plus un encadré « Change tes haltères », toujours vers plus léger.
 - [ ] Lancer une séance avec un changement : l'écran « Change tes haltères » attend l'appui sur « C'est réglé », sans chronomètre.
 - [ ] Remplacer un exercice (⇄) n'ajoute jamais de changement de poids.
 - [ ] Avec le coach : le poids conseillé (lourd, moyen, léger) sur les fiches des exercices avec haltères.
 
 **Carte des muscles travaillés**
-- [ ] Après « Générer », le corps de face et de dos montre en rouge les muscles bien travaillés, en orange ceux qui le sont un peu.
+- [ ] Sur la séance préparée, toucher les corps : le corps de face et de dos montre en rouge les muscles bien travaillés, en orange ceux qui le sont un peu.
 - [ ] Toucher un muscle : les exercices qui le travaillent s'affichent ; toucher un exercice ouvre son mouvement.
 - [ ] « Compléter » échange un exercice et colore un muscle de plus.
 
@@ -41,12 +49,12 @@ Adresse : https://hobalalla.github.io/sport-maison/
 - [ ] Relire les 20 fiches avec le coach (textes et mouvements « à valider »).
 
 **Courbatures**
-- [ ] Onglet « Séance », toucher « Des courbatures aujourd'hui ? ». Toucher une cuisse : orange (légère), encore : rouge (forte), encore : plus rien.
+- [ ] Accueil, toucher « Aucune courbature aujourd'hui ». Toucher une cuisse : orange (légère), encore : rouge (forte), encore : plus rien.
 - [ ] Le corps de face et de dos sont côte à côte. Le nombre d'exercices possibles change à chaque appui.
-- [ ] Générer : aucun exercice ne travaille ces muscles, même après « ⇄ » (remplacer).
+- [ ] Préparer la séance : aucun exercice ne travaille ces muscles, même après « ⇄ » (remplacer).
 
 **Aperçus et rapidité**
-- [ ] Dans la séance générée, chaque exercice a son image. La toucher ouvre le mouvement animé, sans quitter la séance.
+- [ ] Dans la séance préparée, chaque exercice a son image. La toucher ouvre le mouvement animé, sans quitter la séance.
 - [ ] Attendre 3 secondes au démarrage, puis ouvrir plusieurs fiches : la 3D arrive presque tout de suite.
 - [ ] Revenir d'une fiche à la liste : on retrouve le même endroit.
 
@@ -66,9 +74,9 @@ Adresse : https://hobalalla.github.io/sport-maison/
 ## Étape 4 : 3D (5 pilotes)
 Squat goblet, pompes sur genoux, développé au sol haltères, rowing buste penché, planche.
 - [ ] L'animation est fluide sur le téléphone.
-- [ ] Vues Iso / Profil / Face (ou Côté pieds) / Dessus, rotation au doigt, zoom en pinçant.
+- [ ] Vues Trois quarts / Profil / Face (ou Côté pieds) / Dessus, rotation au doigt, zoom en pinçant.
 - [ ] Pause, vitesse de 0,4x à 1,6x.
-- [ ] Les muscles passent du gris au rouge au bon moment, les barres suivent, la légende change avec la phase.
+- [ ] Les muscles passent du gris à l'orange au bon moment, les barres suivent, la légende change avec la phase.
 - [ ] Avis du coach sur chaque mouvement (posture, amplitude, muscles colorés).
 
 ## Étape 5 : animations des autres exercices
@@ -78,21 +86,21 @@ Squat goblet, pompes sur genoux, développé au sol haltères, rowing buste penc
 - [ ] Noter les fiches à refaire ou à améliorer, pour en parler avec le coach.
 
 ## Étape 6 : générateur et séance guidée
-- [ ] Onglet « Séance » : choisir 20 min, générer. Échauffement puis séance, sans étirements à la fin.
+- [ ] Accueil : choisir 20 min, « Préparer ma séance ». Échauffement puis séance, sans étirements à la fin.
 - [ ] Cocher deux niveaux (Débutant et Intermédiaire) : la séance mélange les deux, jamais d'exercice avancé.
 - [ ] « ⇄ » ouvre une liste d'exercices pour les mêmes muscles : en choisir un, le mouvement s'anime, puis « Prendre cet exercice ».
 - [ ] Pendant un repos : « + 15 s » l'allonge, « Passer le repos » l'arrête sans sauter l'exercice.
-- [ ] Pendant la séance : « Changer d'exercice » remplace l'exercice et garde ta place.
+- [ ] Pendant la séance : « Changer » remplace l'exercice et garde ta place.
 - [ ] Fermer l'appli en pleine séance, la rouvrir : « Reprendre la séance commencée » revient au bon exercice.
 - [ ] Lancer : la voix annonce l'exercice, le repos, les 10 dernières secondes ; bips à 3, 2, 1.
 - [ ] Exercice en répétitions : bouton « Série faite ». En durée : le minuteur enchaîne tout seul.
 - [ ] Pendant le repos : aperçu de l'exercice suivant.
 - [ ] Pause / Retour / Passer ; l'écran ne se met pas en veille.
-- [ ] Sur la télé : plein écran (⛶), nom et minuteur lisibles à 3 m. Avec un clavier ou une télécommande : Espace / OK = pause ou série faite, flèches = retour / passer.
+- [ ] Sur la télé : plein écran (icône en haut), nom et minuteur lisibles à 3 m. Avec un clavier ou une télécommande : Espace / OK = pause ou série faite, flèches = retour / passer.
 - [ ] Une séance de 20 minutes de bout en bout, téléphone au sol ou sur la télé.
 - [ ] Récapitulatif à la fin (rien n'est enregistré).
 
 ## Étape 7 : installation et hors ligne
-- [ ] Chrome sur Android : menu ⋮ → « Ajouter à l'écran d'accueil » (ou « Installer l'application »). L'icône rouge apparaît.
+- [ ] Chrome sur Android : menu ⋮ → « Ajouter à l'écran d'accueil » (ou « Installer l'application »). L'icône bleue apparaît.
 - [ ] Ouvrir l'appli une fois avec internet, puis passer en mode avion : catalogue, fiches, 3D et séance fonctionnent.
 - [ ] Voix en mode avion : dépend de la voix française installée sur le téléphone (Paramètres → Synthèse vocale).

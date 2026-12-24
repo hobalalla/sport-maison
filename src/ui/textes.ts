@@ -3,6 +3,8 @@ import type { Dosage, Exercice } from '../data/types'
 import { cranBanc } from '../logic/banc'
 import type { Bloc } from '../logic/generateur'
 
+export const minutes = (sec: number) => `${Math.round(sec / 60)} min`
+
 export const nomMuscle = (id: string) => muscleParId.get(id)?.nom ?? id
 /** sans la précision entre parenthèses */
 export const nomCourt = (id: string) => nomMuscle(id).replace(/ \(.*\)$/, '')

@@ -20,8 +20,8 @@ export default defineConfig({
         scope: '/sport-maison/',
         display: 'standalone',
         orientation: 'any',
-        background_color: '#111111',
-        theme_color: '#111111',
+        background_color: '#081f56',
+        theme_color: '#12409f',
         icons: [
           { src: 'icone-192.png', sizes: '192x192', type: 'image/png' },
           { src: 'icone-512.png', sizes: '512x512', type: 'image/png' },
@@ -30,7 +30,7 @@ export default defineConfig({
       },
       workbox: {
         // tout est gardé sur l'appareil, 3D comprise : la séance marche en mode avion
-        globPatterns: ['**/*.{js,css,html,svg,png,webp,bin,ico,webmanifest}'],
+        globPatterns: ['**/*.{js,css,html,svg,png,webp,bin,ico,woff2,webmanifest}'],
         navigateFallback: '/sport-maison/index.html',
         cleanupOutdatedCaches: true,
       },

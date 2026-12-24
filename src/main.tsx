@@ -2,6 +2,7 @@ import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import App from './ui/App'
 import { prechargerEnArrierePlan } from './ui/prechargement'
+import '@fontsource-variable/outfit'
 import './ui/styles.css'
 
 createRoot(document.getElementById('root')!).render(
