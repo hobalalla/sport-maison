@@ -1,0 +1,113 @@
+{
+ "prise": "dedans",
+ "halteres": "mains",
+ "poses": {
+  "bas": {
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "poleGenou": [
+    1,
+    0,
+    0.15
+   ],
+   "tete": -22,
+   "bassin": [
+    -0.2,
+    0.86,
+    0
+   ],
+   "tronc": {
+    "incl": 62
+   },
+   "mainD": [
+    0.25,
+    0.53,
+    0.2
+   ],
+   "poleCoude": [
+    -0.2,
+    0.3,
+    1
+   ],
+   "effort": {
+    "epaules-arriere": 0.25,
+    "haut-du-dos": 0.25,
+    "lombaires": 0.45,
+    "ischios": 0.3
+   }
+  },
+  "haut": {
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "poleGenou": [
+    1,
+    0,
+    0.15
+   ],
+   "tete": -22,
+   "bassin": [
+    -0.2,
+    0.86,
+    0
+   ],
+   "tronc": {
+    "incl": 62
+   },
+   "mainD": [
+    0.28,
+    0.8,
+    0.47
+   ],
+   "poleCoude": [
+    -0.2,
+    1,
+    1.3
+   ],
+   "effort": {
+    "epaules-arriere": 1,
+    "haut-du-dos": 0.95,
+    "dorsaux": 0.45,
+    "biceps": 0.5,
+    "lombaires": 0.5,
+    "ischios": 0.3
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "bas",
+   "a": "haut",
+   "duree": 1.2,
+   "nom": "tirage",
+   "legende": "On tire les coudes vers l'extérieur, loin du corps"
+  },
+  {
+   "de": "haut",
+   "a": "haut",
+   "duree": 0.4,
+   "nom": "haut",
+   "legende": "Coudes à hauteur du dos, omoplates serrées"
+  },
+  {
+   "de": "haut",
+   "a": "bas",
+   "duree": 2,
+   "nom": "descente",
+   "legende": "Descente lente, le dos reste plat",
+   "intensite": 0.65
+  },
+  {
+   "de": "bas",
+   "a": "bas",
+   "duree": 0.4,
+   "nom": "bas",
+   "legende": "Bras tendus sous les épaules"
+  }
+ ]
+}

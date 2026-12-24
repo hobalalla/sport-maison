@@ -1,0 +1,163 @@
+{
+ "poses": {
+  "bas": {
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "mainD": {
+    "tronc": [
+     0.05,
+     -0.55,
+     0.25
+    ]
+   },
+   "poleCoude": [
+    -1,
+    0,
+    0.3
+   ],
+   "priseD": "libre",
+   "effort": {
+    "epaules-milieu": 0.2
+   }
+  },
+  "devant": {
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "mainD": {
+    "tronc": [
+     0.53,
+     0,
+     0.22
+    ]
+   },
+   "poleCoude": [
+    0,
+    -1,
+    0.3
+   ],
+   "priseD": "libre",
+   "effort": {
+    "epaules-avant": 0.6,
+    "epaules-milieu": 0.4
+   }
+  },
+  "haut": {
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "mainD": {
+    "tronc": [
+     0.02,
+     0.56,
+     0.22
+    ]
+   },
+   "poleCoude": [
+    0,
+    0.2,
+    1
+   ],
+   "priseD": "libre",
+   "effort": {
+    "epaules-milieu": 0.6,
+    "epaules-avant": 0.4,
+    "haut-du-dos": 0.5
+   }
+  },
+  "cote": {
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "mainD": {
+    "tronc": [
+     -0.1,
+     0,
+     0.73
+    ]
+   },
+   "poleCoude": [
+    0,
+    -1,
+    0
+   ],
+   "priseD": "libre",
+   "effort": {
+    "epaules-milieu": 0.7,
+    "epaules-arriere": 0.6,
+    "haut-du-dos": 0.4
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "bas",
+   "a": "devant",
+   "duree": 0.8,
+   "nom": "cercle",
+   "legende": "Les bras tendus partent devant"
+  },
+  {
+   "de": "devant",
+   "a": "haut",
+   "duree": 0.8,
+   "nom": "cercle",
+   "legende": "Ils montent près des oreilles"
+  },
+  {
+   "de": "haut",
+   "a": "cote",
+   "duree": 0.8,
+   "nom": "cercle",
+   "legende": "Puis redescendent en arrière, le plus large possible"
+  },
+  {
+   "de": "cote",
+   "a": "bas",
+   "duree": 0.8,
+   "nom": "cercle",
+   "legende": "Un grand cercle, épaules relâchées"
+  }
+ ]
+}

@@ -1,0 +1,204 @@
+{
+ "prise": "haut",
+ "halteres": "mains",
+ "poses": {
+  "n": {
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "poleGenou": [
+    1,
+    0,
+    0.15
+   ],
+   "tete": -25,
+   "bassin": [
+    -0.12,
+    0.88,
+    0
+   ],
+   "tronc": {
+    "incl": 50
+   },
+   "mainD": [
+    0.27,
+    0.64,
+    0.17
+   ],
+   "poleCoude": [
+    -0.3,
+    0.2,
+    1
+   ],
+   "effort": {
+    "dorsaux": 0.3,
+    "haut-du-dos": 0.3,
+    "lombaires": 0.5,
+    "ischios": 0.3,
+    "avant-bras": 0.4
+   }
+  },
+  "d": {
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "poleGenou": [
+    1,
+    0,
+    0.15
+   ],
+   "tete": -25,
+   "bassin": [
+    -0.12,
+    0.88,
+    0
+   ],
+   "tronc": {
+    "incl": 50
+   },
+   "mainD": [
+    0.03,
+    0.87,
+    0.2
+   ],
+   "mainG": [
+    0.27,
+    0.64,
+    -0.17
+   ],
+   "poleCoude": [
+    -0.4,
+    1,
+    0.25
+   ],
+   "poleCoudeG": [
+    -0.3,
+    0.2,
+    -1
+   ],
+   "torsion": -8,
+   "effort": {
+    "dorsaux": 1,
+    "haut-du-dos": 0.85,
+    "epaules-arriere": 0.6,
+    "biceps": 0.65,
+    "lombaires": 0.5,
+    "obliques": 0.4,
+    "ischios": 0.3,
+    "avant-bras": 0.45
+   }
+  },
+  "g": {
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "poleGenou": [
+    1,
+    0,
+    0.15
+   ],
+   "tete": -25,
+   "bassin": [
+    -0.12,
+    0.88,
+    0
+   ],
+   "tronc": {
+    "incl": 50
+   },
+   "mainD": [
+    0.27,
+    0.64,
+    0.17
+   ],
+   "mainG": [
+    0.03,
+    0.87,
+    -0.2
+   ],
+   "poleCoude": [
+    -0.3,
+    0.2,
+    1
+   ],
+   "poleCoudeG": [
+    -0.4,
+    1,
+    -0.25
+   ],
+   "torsion": 8,
+   "effort": {
+    "dorsaux": 1,
+    "haut-du-dos": 0.85,
+    "epaules-arriere": 0.6,
+    "biceps": 0.65,
+    "lombaires": 0.5,
+    "obliques": 0.4,
+    "ischios": 0.3,
+    "avant-bras": 0.45
+   },
+   "piedG": [
+    0.02,
+    0.08,
+    -0.15
+   ],
+   "poleGenouG": [
+    1,
+    0,
+    -0.15
+   ]
+  }
+ },
+ "phases": [
+  {
+   "de": "n",
+   "a": "d",
+   "duree": 1,
+   "nom": "tirage",
+   "legende": "Un coude monte près du corps, l'autre bras reste tendu"
+  },
+  {
+   "de": "d",
+   "a": "d",
+   "duree": 0.3,
+   "nom": "haut",
+   "legende": "Haltère près de la hanche, omoplate serrée"
+  },
+  {
+   "de": "d",
+   "a": "n",
+   "duree": 1.3,
+   "nom": "descente",
+   "legende": "Descente lente, le dos reste plat",
+   "intensite": 0.65
+  },
+  {
+   "de": "n",
+   "a": "g",
+   "duree": 1,
+   "nom": "tirage",
+   "legende": "Autre bras, le buste ne se relève pas"
+  },
+  {
+   "de": "g",
+   "a": "g",
+   "duree": 0.3,
+   "nom": "haut",
+   "legende": "On serre l'omoplate"
+  },
+  {
+   "de": "g",
+   "a": "n",
+   "duree": 1.3,
+   "nom": "descente",
+   "legende": "Descente lente",
+   "intensite": 0.65
+  }
+ ]
+}

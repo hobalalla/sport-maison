@@ -1,0 +1,43 @@
+{
+  "id": "corde-a-sauter",
+  "nom": "Corde à sauter sans corde",
+  "categorie": "Cardio",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "mollets"
+  ],
+  "musclesSecondaires": [
+    "quadriceps",
+    "avant-bras"
+  ],
+  "materiel": [],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "step-jacks"
+  },
+  "mode": "duree",
+  "impact": true,
+  "plusDur": {
+    "texte": "Alterner un pied puis l'autre, comme un boxeur."
+  },
+  "depart": "Debout, pieds presque joints, coudes près du corps, mains à hauteur des hanches.",
+  "execution": [
+    "Fais de petits sauts sur l'avant des pieds.",
+    "Tourne les poignets comme avec une corde.",
+    "Garde les genoux souples.",
+    "Reste léger, sans bruit."
+  ],
+  "respiration": "Respire en rythme, sans bloquer.",
+  "erreurs": [
+    "Sauter trop haut",
+    "Atterrir sur les talons",
+    "Jambes raides"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "secondes": 30,
+    "repos": 30
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

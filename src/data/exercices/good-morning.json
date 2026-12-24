@@ -1,0 +1,44 @@
+{
+  "id": "good-morning",
+  "nom": "Salut buste penché",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "ischios",
+    "lombaires"
+  ],
+  "musclesSecondaires": [
+    "fessiers"
+  ],
+  "materiel": [],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Mains posées sur les hanches, mouvement plus court."
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "souleve-de-terre-roumain"
+  },
+  "depart": "Debout, pieds largeur de hanches, bras croisés sur la poitrine, genoux souples.",
+  "execution": [
+    "Recule les fesses comme pour fermer une porte.",
+    "Penche le buste en gardant le dos plat.",
+    "Arrête quand l'arrière des cuisses tire.",
+    "Remonte en poussant les hanches vers l'avant."
+  ],
+  "respiration": "Inspire en descendant, souffle en remontant.",
+  "erreurs": [
+    "Dos rond",
+    "Plier trop les genoux, comme un squat",
+    "Descendre trop bas",
+    "Cambrer en haut"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 12,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

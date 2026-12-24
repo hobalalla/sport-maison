@@ -1,0 +1,45 @@
+{
+  "id": "curl-zottman",
+  "nom": "Curl Zottman",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "biceps",
+    "avant-bras"
+  ],
+  "musclesSecondaires": [],
+  "materiel": [
+    "halteres"
+  ],
+  "charge": "moyen",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "curl-biceps"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Descente en 5 secondes, paumes vers le bas."
+  },
+  "depart": "Debout, haltères le long du corps, paumes vers l'avant, coudes près du corps.",
+  "execution": [
+    "Monte les haltères paumes vers le haut.",
+    "En haut, tourne les paumes vers l'avant.",
+    "Redescends lentement, paumes vers le bas.",
+    "En bas, retourne les paumes et recommence."
+  ],
+  "respiration": "Souffle en montant, inspire en redescendant.",
+  "erreurs": [
+    "Tourner pendant la descente",
+    "Descendre trop vite",
+    "Coudes qui bougent",
+    "Prendre trop lourd"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 8,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

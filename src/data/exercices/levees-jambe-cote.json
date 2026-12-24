@@ -1,0 +1,45 @@
+{
+  "id": "levees-jambe-cote",
+  "nom": "Levées de jambe sur le côté",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "fessiers"
+  ],
+  "musclesSecondaires": [
+    "obliques"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Mouvement plus petit, sans pause."
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Tenir 3 secondes en haut."
+  },
+  "depart": "Allongé sur le côté, tête posée sur le bras. Jambe du dessous pliée, jambe du dessus tendue.",
+  "execution": [
+    "Lève la jambe du dessus, talon en premier.",
+    "Garde le pied parallèle au sol.",
+    "Arrête avant que le bassin bascule.",
+    "Redescends lentement."
+  ],
+  "respiration": "Souffle en montant, inspire en redescendant.",
+  "erreurs": [
+    "Rouler vers l'arrière",
+    "Tourner la pointe du pied vers le plafond",
+    "Lancer la jambe"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 12,
+    "repos": 45,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

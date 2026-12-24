@@ -1,0 +1,229 @@
+{
+ "poses": {
+  "n": {
+   "mainD": {
+    "tronc": [
+     0.27,
+     -0.12,
+     0.05
+    ]
+   },
+   "mainG": {
+    "tronc": [
+     0.27,
+     -0.12,
+     -0.05
+    ]
+   },
+   "poleCoude": [
+    0,
+    -1,
+    0.5
+   ],
+   "priseD": "libre",
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "piedD": [
+    0.02,
+    0.08,
+    0.12
+   ],
+   "effort": {
+    "quadriceps": 0.15,
+    "fessiers": 0.15
+   }
+  },
+  "d": {
+   "mainD": {
+    "tronc": [
+     0.27,
+     -0.12,
+     0.05
+    ]
+   },
+   "mainG": {
+    "tronc": [
+     0.27,
+     -0.12,
+     -0.05
+    ]
+   },
+   "poleCoude": [
+    0,
+    -1,
+    0.5
+   ],
+   "priseD": "libre",
+   "bassin": [
+    -0.1,
+    0.6,
+    0.07
+   ],
+   "tronc": {
+    "incl": 14
+   },
+   "piedD": [
+    0.02,
+    0.08,
+    0.12
+   ],
+   "piedG": [
+    -0.52,
+    0.15,
+    0.3
+   ],
+   "orteils": [
+    1,
+    -0.12,
+    0.1
+   ],
+   "orteilsG": [
+    0.35,
+    -1,
+    0.1
+   ],
+   "poleGenou": [
+    1,
+    0.1,
+    0.12
+   ],
+   "poleGenouG": [
+    0.4,
+    -1,
+    -0.25
+   ],
+   "torsion": -6,
+   "effort": {
+    "fessiers": 1,
+    "quadriceps": 0.85,
+    "ischios": 0.4,
+    "mollets": 0.3
+   }
+  },
+  "g": {
+   "mainD": {
+    "tronc": [
+     0.27,
+     -0.12,
+     0.05
+    ]
+   },
+   "mainG": {
+    "tronc": [
+     0.27,
+     -0.12,
+     -0.05
+    ]
+   },
+   "poleCoude": [
+    0,
+    -1,
+    0.5
+   ],
+   "priseD": "libre",
+   "bassin": [
+    -0.1,
+    0.6,
+    -0.07
+   ],
+   "tronc": {
+    "incl": 14
+   },
+   "piedD": [
+    -0.52,
+    0.15,
+    -0.3
+   ],
+   "piedG": [
+    0.02,
+    0.08,
+    -0.12
+   ],
+   "orteils": [
+    0.35,
+    -1,
+    -0.1
+   ],
+   "orteilsG": [
+    1,
+    -0.12,
+    -0.1
+   ],
+   "poleGenou": [
+    0.4,
+    -1,
+    0.25
+   ],
+   "poleGenouG": [
+    1,
+    0.1,
+    -0.12
+   ],
+   "torsion": 6,
+   "effort": {
+    "fessiers": 1,
+    "quadriceps": 0.85,
+    "ischios": 0.4,
+    "mollets": 0.3
+   },
+   "poleCoudeG": [
+    0,
+    -1,
+    -0.5
+   ],
+   "priseG": "libre"
+  }
+ },
+ "phases": [
+  {
+   "de": "n",
+   "a": "d",
+   "duree": 1.5,
+   "nom": "descente",
+   "legende": "Une jambe passe derrière l'autre, comme une révérence",
+   "intensite": 0.75
+  },
+  {
+   "de": "d",
+   "a": "d",
+   "duree": 0.3,
+   "nom": "bas",
+   "legende": "Le poids reste sur le talon avant"
+  },
+  {
+   "de": "d",
+   "a": "n",
+   "duree": 1.2,
+   "nom": "poussée",
+   "legende": "La fesse de la jambe avant travaille pour remonter"
+  },
+  {
+   "de": "n",
+   "a": "g",
+   "duree": 1.5,
+   "nom": "descente",
+   "legende": "Autre jambe, bassin face à l'avant",
+   "intensite": 0.75
+  },
+  {
+   "de": "g",
+   "a": "g",
+   "duree": 0.3,
+   "nom": "bas",
+   "legende": "Buste droit, genou avant stable"
+  },
+  {
+   "de": "g",
+   "a": "n",
+   "duree": 1.2,
+   "nom": "poussée",
+   "legende": "Retour debout"
+  }
+ ]
+}

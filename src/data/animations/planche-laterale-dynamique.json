@@ -1,0 +1,179 @@
+{
+ "tapis": true,
+ "poses": {
+  "bas": {
+   "piedD": [
+    0.03,
+    0.08,
+    0
+   ],
+   "piedG": [
+    0.03,
+    0.2,
+    0
+   ],
+   "poleGenou": [
+    0,
+    0,
+    -1
+   ],
+   "poleGenouG": [
+    0,
+    0,
+    -1
+   ],
+   "orteils": [
+    0.2,
+    0,
+    -1
+   ],
+   "orteilsG": [
+    0.2,
+    0,
+    -1
+   ],
+   "coudeD": [
+    1.33,
+    0.04,
+    0
+   ],
+   "mainD": [
+    1.33,
+    0.04,
+    -0.27
+   ],
+   "mainG": {
+    "tronc": [
+     0.02,
+     -0.42,
+     -0.22
+    ]
+   },
+   "coudeG": {
+    "tronc": [
+     -0.08,
+     -0.22,
+     -0.36
+    ]
+   },
+   "bassin": [
+    0.86,
+    0.29,
+    0
+   ],
+   "tronc": {
+    "incl": 62.5,
+    "rot": 90
+   },
+   "effort": {
+    "obliques": 0.6,
+    "abdos": 0.4,
+    "fessiers": 0.35,
+    "epaules-milieu": 0.4
+   }
+  },
+  "haut": {
+   "piedD": [
+    0.03,
+    0.08,
+    0
+   ],
+   "piedG": [
+    0.03,
+    0.2,
+    0
+   ],
+   "poleGenou": [
+    0,
+    0,
+    -1
+   ],
+   "poleGenouG": [
+    0,
+    0,
+    -1
+   ],
+   "orteils": [
+    0.2,
+    0,
+    -1
+   ],
+   "orteilsG": [
+    0.2,
+    0,
+    -1
+   ],
+   "coudeD": [
+    1.33,
+    0.04,
+    0
+   ],
+   "mainD": [
+    1.33,
+    0.04,
+    -0.27
+   ],
+   "mainG": {
+    "tronc": [
+     0.02,
+     -0.42,
+     -0.22
+    ]
+   },
+   "coudeG": {
+    "tronc": [
+     -0.08,
+     -0.22,
+     -0.36
+    ]
+   },
+   "bassin": [
+    0.836,
+    0.47,
+    0
+   ],
+   "tronc": {
+    "incl": 84,
+    "rot": 90
+   },
+   "effort": {
+    "obliques": 1,
+    "abdos": 0.6,
+    "fessiers": 0.6,
+    "epaules-milieu": 0.45,
+    "epaules-avant": 0.35
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "bas",
+   "a": "haut",
+   "duree": 1,
+   "nom": "montée",
+   "legende": "Les obliques poussent le bassin vers le plafond"
+  },
+  {
+   "de": "haut",
+   "a": "haut",
+   "duree": 0.4,
+   "nom": "haut",
+   "legende": "Bassin un peu plus haut que la ligne du corps"
+  },
+  {
+   "de": "haut",
+   "a": "bas",
+   "duree": 1.5,
+   "nom": "descente",
+   "legende": "On redescend lentement, sans s'effondrer",
+   "intensite": 0.65
+  },
+  {
+   "de": "bas",
+   "a": "bas",
+   "duree": 0.3,
+   "nom": "bas",
+   "legende": "La hanche frôle le sol, on repart"
+  }
+ ]
+}

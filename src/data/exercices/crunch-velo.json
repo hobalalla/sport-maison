@@ -1,0 +1,47 @@
+{
+  "id": "crunch-velo",
+  "nom": "Crunch vélo",
+  "categorie": "Gainage",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "abdos",
+    "obliques"
+  ],
+  "musclesSecondaires": [
+    "flechisseurs-hanche"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "crunch"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Tendre la jambe plus près du sol et tenir 2 secondes de chaque côté."
+  },
+  "depart": "Allongé sur le dos, mains près des tempes, épaules décollées, genoux au-dessus des hanches.",
+  "execution": [
+    "Tends une jambe et ramène l'autre genou.",
+    "Tourne le buste : le coude va vers le genou opposé.",
+    "Marque un court arrêt.",
+    "Change de côté en pédalant lentement."
+  ],
+  "respiration": "Souffle à chaque rotation.",
+  "erreurs": [
+    "Tirer sur la nuque",
+    "Aller trop vite",
+    "Bas du dos qui décolle",
+    "Bouger seulement les coudes"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 45,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

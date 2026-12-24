@@ -1,0 +1,50 @@
+{
+  "id": "pull-over-sol",
+  "nom": "Pull-over au sol",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "dorsaux",
+    "pectoraux"
+  ],
+  "musclesSecondaires": [
+    "triceps",
+    "abdos"
+  ],
+  "materiel": [
+    "halteres",
+    "tapis"
+  ],
+  "charge": "moyen",
+  "materielOptionnel": [],
+  "adapte": true,
+  "plusFacile": {
+    "texte": "Plus léger, avec un mouvement plus court."
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "pull-over-haltere"
+  },
+  "depart": "Allongé sur le dos, genoux pliés. Tiens un haltère à deux mains au-dessus de la poitrine, bras presque tendus.",
+  "execution": [
+    "Vérifie que l'haltère est bien serré.",
+    "Descends-le lentement derrière la tête.",
+    "Arrête avant de cambrer le dos.",
+    "Ramène-le au-dessus de la poitrine."
+  ],
+  "respiration": "Inspire en descendant, souffle en remontant.",
+  "erreurs": [
+    "Bas du dos qui décolle",
+    "Plier et tendre les coudes",
+    "Descendre trop loin",
+    "Haltère mal vissé"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

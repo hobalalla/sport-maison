@@ -1,0 +1,123 @@
+{
+ "halteres": "mains",
+ "prise": "supination",
+ "banc": {
+  "x": 0,
+  "angle": 180,
+  "dossier": 40
+ },
+ "poses": {
+  "bas": {
+   "bassin": [
+    0.02,
+    0.594,
+    0
+   ],
+   "tronc": {
+    "incl": 50
+   },
+   "tete": -15,
+   "piedD": [
+    -0.55,
+    0.13,
+    0.33
+   ],
+   "poleGenou": [
+    0.6,
+    -0.3,
+    1
+   ],
+   "orteils": [
+    0.55,
+    -0.8,
+    0.15
+   ],
+   "mainD": [
+    0.42,
+    0.345,
+    0.21
+   ],
+   "effort": {
+    "biceps": 0.3,
+    "avant-bras": 0.3
+   },
+   "coudeD": [
+    0.41,
+    0.615,
+    0.21
+   ]
+  },
+  "haut": {
+   "bassin": [
+    0.02,
+    0.594,
+    0
+   ],
+   "tronc": {
+    "incl": 50
+   },
+   "tete": -15,
+   "piedD": [
+    -0.55,
+    0.13,
+    0.33
+   ],
+   "poleGenou": [
+    0.6,
+    -0.3,
+    1
+   ],
+   "orteils": [
+    0.55,
+    -0.8,
+    0.15
+   ],
+   "mainD": [
+    0.62,
+    0.77,
+    0.2
+   ],
+   "effort": {
+    "biceps": 1,
+    "avant-bras": 0.55
+   },
+   "coudeD": [
+    0.41,
+    0.615,
+    0.21
+   ]
+  }
+ },
+ "phases": [
+  {
+   "de": "bas",
+   "a": "haut",
+   "duree": 1.2,
+   "nom": "montée",
+   "legende": "Poitrine sur le dossier, on plie les coudes sans les bouger"
+  },
+  {
+   "de": "haut",
+   "a": "haut",
+   "duree": 0.4,
+   "nom": "haut",
+   "legende": "Biceps serrés en haut"
+  },
+  {
+   "de": "haut",
+   "a": "bas",
+   "duree": 2.0,
+   "nom": "descente",
+   "legende": "Descente lente jusqu'aux bras tendus",
+   "intensite": 0.7
+  },
+  {
+   "de": "bas",
+   "a": "bas",
+   "duree": 0.4,
+   "nom": "bas",
+   "legende": "Bras à la verticale, sans élan possible",
+   "intensite": 0.6
+  }
+ ]
+}

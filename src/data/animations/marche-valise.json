@@ -1,0 +1,123 @@
+{
+ "halteres": "droite",
+ "prise": "devant",
+ "poses": {
+  "a": {
+   "bassin": [
+    0,
+    0.93,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "piedD": [
+    0.2,
+    0.08,
+    0.15
+   ],
+   "piedG": [
+    -0.18,
+    0.12,
+    -0.15
+   ],
+   "orteilsG": [
+    1,
+    -0.5,
+    -0.1
+   ],
+   "mainD": {
+    "tronc": [
+     0,
+     -0.55,
+     0.25
+    ]
+   },
+   "effort": {
+    "obliques": 1,
+    "avant-bras": 0.9,
+    "abdos": 0.7,
+    "haut-du-dos": 0.5,
+    "lombaires": 0.4,
+    "mollets": 0.3,
+    "quadriceps": 0.3
+   },
+   "mainG": {
+    "tronc": [
+     0.12,
+     -0.53,
+     -0.22
+    ]
+   }
+  },
+  "b": {
+   "bassin": [
+    0,
+    0.93,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "piedG": [
+    0.2,
+    0.08,
+    -0.15
+   ],
+   "piedD": [
+    -0.18,
+    0.12,
+    0.15
+   ],
+   "orteils": [
+    1,
+    -0.5,
+    0.1
+   ],
+   "orteilsG": [
+    1,
+    -0.15,
+    -0.12
+   ],
+   "mainD": {
+    "tronc": [
+     0,
+     -0.55,
+     0.25
+    ]
+   },
+   "effort": {
+    "obliques": 1,
+    "avant-bras": 0.9,
+    "abdos": 0.7,
+    "haut-du-dos": 0.5,
+    "lombaires": 0.4,
+    "mollets": 0.3,
+    "quadriceps": 0.3
+   },
+   "mainG": {
+    "tronc": [
+     -0.12,
+     -0.53,
+     -0.22
+    ]
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 0.6,
+   "nom": "marche",
+   "legende": "Un seul haltère : le buste reste parfaitement droit"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 0.6,
+   "nom": "marche",
+   "legende": "Petits pas, l'épaule chargée ne descend pas"
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "poses": {
+  "g": {
+   "piedD": [
+    0.02,
+    0.08,
+    0.18
+   ],
+   "mainD": {
+    "tronc": [
+     0.26,
+     -0.06,
+     0.03
+    ]
+   },
+   "mainG": {
+    "tronc": [
+     0.26,
+     -0.1,
+     -0.03
+    ]
+   },
+   "poleCoude": [
+    -0.1,
+    0.15,
+    1
+   ],
+   "priseD": "libre",
+   "poleGenou": [
+    1,
+    0,
+    0.1
+   ],
+   "bassin": [
+    0,
+    0.93,
+    0
+   ],
+   "tronc": {
+    "incl": 2,
+    "rot": 18
+   },
+   "torsion": 42,
+   "effort": {
+    "obliques": 0.65,
+    "haut-du-dos": 0.35,
+    "lombaires": 0.3
+   }
+  },
+  "d": {
+   "piedD": [
+    0.02,
+    0.08,
+    0.18
+   ],
+   "mainD": {
+    "tronc": [
+     0.26,
+     -0.1,
+     0.03
+    ]
+   },
+   "mainG": {
+    "tronc": [
+     0.26,
+     -0.06,
+     -0.03
+    ]
+   },
+   "poleCoude": [
+    -0.1,
+    0.15,
+    1
+   ],
+   "priseD": "libre",
+   "poleGenou": [
+    1,
+    0,
+    0.1
+   ],
+   "bassin": [
+    0,
+    0.93,
+    0
+   ],
+   "tronc": {
+    "incl": 2,
+    "rot": -18
+   },
+   "torsion": -42,
+   "effort": {
+    "obliques": 0.65,
+    "haut-du-dos": 0.35,
+    "lombaires": 0.3
+   },
+   "piedG": [
+    0.02,
+    0.08,
+    -0.18
+   ],
+   "poleCoudeG": [
+    -0.1,
+    0.15,
+    -1
+   ],
+   "poleGenouG": [
+    1,
+    0,
+    -0.1
+   ],
+   "priseG": "libre"
+  }
+ },
+ "phases": [
+  {
+   "de": "g",
+   "a": "d",
+   "duree": 1.2,
+   "nom": "rotation",
+   "legende": "Bras pliés devant la poitrine, le buste tourne"
+  },
+  {
+   "de": "d",
+   "a": "d",
+   "duree": 0.2,
+   "nom": "droite",
+   "legende": "On regarde derrière soi, sans forcer"
+  },
+  {
+   "de": "d",
+   "a": "g",
+   "duree": 1.2,
+   "nom": "rotation",
+   "legende": "On passe de l'autre côté, en douceur"
+  },
+  {
+   "de": "g",
+   "a": "g",
+   "duree": 0.2,
+   "nom": "gauche",
+   "legende": "Les pieds ne bougent pas"
+  }
+ ]
+}

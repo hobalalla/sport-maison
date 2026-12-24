@@ -1,0 +1,245 @@
+{
+ "poses": {
+  "bas": {
+   "piedG": [
+    0,
+    0.08,
+    -0.11
+   ],
+   "piedD": [
+    -0.86,
+    0.15,
+    0.11
+   ],
+   "orteils": [
+    0.25,
+    -1,
+    0
+   ],
+   "poleGenou": [
+    0.2,
+    -1,
+    0.1
+   ],
+   "poleGenouG": [
+    1,
+    0.2,
+    0
+   ],
+   "orteilsG": [
+    1,
+    -0.12,
+    -0.05
+   ],
+   "mainD": {
+    "tronc": [
+     0.28,
+     -0.24,
+     0.16
+    ]
+   },
+   "mainG": {
+    "tronc": [
+     -0.16,
+     -0.4,
+     -0.23
+    ]
+   },
+   "poleCoude": [
+    -1,
+    -0.2,
+    0.2
+   ],
+   "bassin": [
+    -0.3,
+    0.56,
+    0
+   ],
+   "tronc": {
+    "incl": 10
+   },
+   "effort": {
+    "quadriceps": 0.95,
+    "fessiers": 0.9,
+    "ischios": 0.4
+   }
+  },
+  "milieu": {
+   "piedG": [
+    0,
+    0.08,
+    -0.11
+   ],
+   "piedD": [
+    -0.35,
+    0.34,
+    0.11
+   ],
+   "orteils": [
+    0.2,
+    -1,
+    0
+   ],
+   "poleGenou": [
+    1,
+    -0.2,
+    0
+   ],
+   "poleGenouG": [
+    1,
+    0.1,
+    0
+   ],
+   "orteilsG": [
+    1,
+    -0.12,
+    -0.05
+   ],
+   "mainD": {
+    "tronc": [
+     0.05,
+     -0.45,
+     0.22
+    ]
+   },
+   "mainG": {
+    "tronc": [
+     0.05,
+     -0.45,
+     -0.22
+    ]
+   },
+   "poleCoude": [
+    -1,
+    -0.2,
+    0.2
+   ],
+   "bassin": [
+    -0.1,
+    0.86,
+    -0.02
+   ],
+   "tronc": {
+    "incl": 8
+   },
+   "effort": {
+    "quadriceps": 0.9,
+    "fessiers": 0.9,
+    "mollets": 0.4,
+    "flechisseurs-hanche": 0.5
+   }
+  },
+  "haut": {
+   "piedG": [
+    0,
+    0.08,
+    -0.11
+   ],
+   "piedD": [
+    0.37,
+    0.58,
+    0.1
+   ],
+   "orteils": [
+    1,
+    -0.5,
+    0
+   ],
+   "poleGenou": [
+    1,
+    0,
+    0
+   ],
+   "poleGenouG": [
+    1,
+    0,
+    0
+   ],
+   "orteilsG": [
+    1,
+    -0.12,
+    -0.05
+   ],
+   "mainD": {
+    "tronc": [
+     -0.16,
+     -0.4,
+     0.23
+    ]
+   },
+   "mainG": {
+    "tronc": [
+     0.28,
+     -0.24,
+     -0.16
+    ]
+   },
+   "poleCoude": [
+    -1,
+    -0.2,
+    0.2
+   ],
+   "bassin": [
+    0,
+    0.95,
+    -0.03
+   ],
+   "tronc": {
+    "incl": 2
+   },
+   "effort": {
+    "flechisseurs-hanche": 0.95,
+    "quadriceps": 0.5,
+    "fessiers": 0.5,
+    "abdos": 0.5,
+    "mollets": 0.4
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "bas",
+   "a": "milieu",
+   "duree": 0.45,
+   "nom": "poussée",
+   "legende": "La jambe avant pousse pour remonter"
+  },
+  {
+   "de": "milieu",
+   "a": "haut",
+   "duree": 0.4,
+   "nom": "genou",
+   "legende": "Le genou arrière passe devant et monte"
+  },
+  {
+   "de": "haut",
+   "a": "haut",
+   "duree": 0.2,
+   "nom": "haut",
+   "legende": "Équilibre sur une jambe, buste droit"
+  },
+  {
+   "de": "haut",
+   "a": "milieu",
+   "duree": 0.45,
+   "nom": "recul",
+   "legende": "La jambe repart en arrière",
+   "intensite": 0.7
+  },
+  {
+   "de": "milieu",
+   "a": "bas",
+   "duree": 0.6,
+   "nom": "descente",
+   "legende": "Fente arrière : genou près du sol",
+   "intensite": 0.8
+  },
+  {
+   "de": "bas",
+   "a": "bas",
+   "duree": 0.2,
+   "nom": "bas",
+   "legende": "Le talon avant reste au sol"
+  }
+ ]
+}

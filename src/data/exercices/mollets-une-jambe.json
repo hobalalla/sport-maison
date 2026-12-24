@@ -1,0 +1,45 @@
+{
+  "id": "mollets-une-jambe",
+  "nom": "Mollets sur une jambe",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "mollets"
+  ],
+  "musclesSecondaires": [
+    "fessiers"
+  ],
+  "materiel": [
+    "mur"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "mollets-debout"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Un haltère dans une main, l'autre main sur le mur."
+  },
+  "depart": "Face au mur, mains posées pour l'équilibre, debout sur un pied.",
+  "execution": [
+    "Monte le plus haut possible sur la pointe.",
+    "Tiens une seconde.",
+    "Redescends en 2 secondes.",
+    "Fais toutes les répétitions, puis change de pied."
+  ],
+  "respiration": "Souffle en montant, inspire en redescendant.",
+  "erreurs": [
+    "S'appuyer fort sur le mur",
+    "Rebondir en bas",
+    "Pied qui roule vers l'extérieur"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 12,
+    "repos": 45,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

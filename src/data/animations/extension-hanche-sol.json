@@ -1,0 +1,146 @@
+{
+ "tapis": true,
+ "poses": {
+  "bas": {
+   "mainD": [
+    0.47,
+    0.03,
+    0.19
+   ],
+   "poleCoude": [
+    -1,
+    0,
+    0.3
+   ],
+   "piedG": [
+    -0.42,
+    0.07,
+    -0.1
+   ],
+   "poleGenouG": [
+    1,
+    -1,
+    0
+   ],
+   "orteilsG": [
+    -1,
+    -0.1,
+    0
+   ],
+   "bassin": [
+    0,
+    0.5,
+    0
+   ],
+   "tronc": {
+    "incl": 80
+   },
+   "piedD": [
+    -0.4,
+    0.1,
+    0.1
+   ],
+   "poleGenou": [
+    1,
+    -1,
+    0
+   ],
+   "orteils": [
+    -1,
+    -0.1,
+    0
+   ],
+   "effort": {
+    "fessiers": 0.2,
+    "abdos": 0.35
+   }
+  },
+  "haut": {
+   "mainD": [
+    0.47,
+    0.03,
+    0.19
+   ],
+   "poleCoude": [
+    -1,
+    0,
+    0.3
+   ],
+   "piedG": [
+    -0.42,
+    0.07,
+    -0.1
+   ],
+   "poleGenouG": [
+    1,
+    -1,
+    0
+   ],
+   "orteilsG": [
+    -1,
+    -0.1,
+    0
+   ],
+   "bassin": [
+    0,
+    0.5,
+    0
+   ],
+   "tronc": {
+    "incl": 80
+   },
+   "genouD": [
+    -0.44,
+    0.5,
+    0.11
+   ],
+   "piedD": [
+    -0.5,
+    0.92,
+    0.11
+   ],
+   "orteils": [
+    -1,
+    0.15,
+    0
+   ],
+   "effort": {
+    "fessiers": 1,
+    "ischios": 0.6,
+    "lombaires": 0.4,
+    "abdos": 0.4
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "bas",
+   "a": "haut",
+   "duree": 1.1,
+   "nom": "montée",
+   "legende": "Le talon pousse vers le plafond, genou plié"
+  },
+  {
+   "de": "haut",
+   "a": "haut",
+   "duree": 0.5,
+   "nom": "haut",
+   "legende": "Cuisse dans l'axe du dos, sans se cambrer"
+  },
+  {
+   "de": "haut",
+   "a": "bas",
+   "duree": 1.4,
+   "nom": "descente",
+   "legende": "On redescend lentement",
+   "intensite": 0.65
+  },
+  {
+   "de": "bas",
+   "a": "bas",
+   "duree": 0.3,
+   "nom": "bas",
+   "legende": "Le genou frôle le tapis, on repart"
+  }
+ ]
+}

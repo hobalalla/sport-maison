@@ -1,0 +1,51 @@
+{
+  "id": "rowing-alterne",
+  "nom": "Rowing alterné",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "dorsaux",
+    "haut-du-dos"
+  ],
+  "musclesSecondaires": [
+    "epaules-arriere",
+    "biceps",
+    "lombaires",
+    "obliques"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "charge": "moyen",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Plus léger, buste un peu plus haut."
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "rowing-buste-penche"
+  },
+  "depart": "Buste penché, dos plat, genoux souples. Un haltère dans chaque main, bras tendus.",
+  "execution": [
+    "Tire un coude vers l'arrière, près du corps.",
+    "Amène l'haltère vers la hanche.",
+    "Redescends lentement.",
+    "Change de bras, sans bouger le buste."
+  ],
+  "respiration": "Souffle en tirant, inspire en redescendant.",
+  "erreurs": [
+    "Dos rond",
+    "Buste qui tourne à chaque tirage",
+    "Élan",
+    "Regarder devant et casser la nuque"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 60,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

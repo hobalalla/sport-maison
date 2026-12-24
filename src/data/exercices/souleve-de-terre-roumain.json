@@ -18,12 +18,12 @@
   "charge": "lourd",
   "materielOptionnel": [],
   "plusFacile": {
-    "texte": "Charnière de hanche sans charge : mains sur les hanches, pousser les fesses en arrière dos plat, puis revenir debout."
+    "id": "good-morning"
   },
   "mode": "repetitions",
   "impact": false,
   "plusDur": {
-    "texte": "Soulevé de terre roumain sur une jambe, l'autre jambe tendue en arrière."
+    "id": "souleve-une-jambe"
   },
   "depart": "Debout, pieds largeur de hanches, genoux légèrement fléchis, un haltère dans chaque main devant les cuisses, paumes vers toi.",
   "execution": [

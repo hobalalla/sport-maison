@@ -1,0 +1,103 @@
+{
+ "prise": "pronation",
+ "halteres": "mains",
+ "poses": {
+  "bas": {
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "coudeD": {
+    "tronc": [
+     0,
+     -0.32,
+     0.21
+    ]
+   },
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "mainD": {
+    "tronc": [
+     0.03,
+     -0.59,
+     0.22
+    ]
+   },
+   "effort": {
+    "avant-bras": 0.4,
+    "biceps": 0.15
+   }
+  },
+  "haut": {
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "coudeD": {
+    "tronc": [
+     0,
+     -0.32,
+     0.21
+    ]
+   },
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "mainD": {
+    "tronc": [
+     0.17,
+     -0.11,
+     0.21
+    ]
+   },
+   "effort": {
+    "avant-bras": 1,
+    "biceps": 0.7
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "bas",
+   "a": "haut",
+   "duree": 1.2,
+   "nom": "montée",
+   "legende": "Paumes vers le bas, on plie les coudes sans les bouger"
+  },
+  {
+   "de": "haut",
+   "a": "haut",
+   "duree": 0.4,
+   "nom": "haut",
+   "legende": "Poignets droits, dans la ligne des avant-bras"
+  },
+  {
+   "de": "haut",
+   "a": "bas",
+   "duree": 2,
+   "nom": "descente",
+   "legende": "Descente lente en 2 secondes",
+   "intensite": 0.65
+  },
+  {
+   "de": "bas",
+   "a": "bas",
+   "duree": 0.4,
+   "nom": "bas",
+   "legende": "Bras presque tendus, paumes vers les cuisses"
+  }
+ ]
+}

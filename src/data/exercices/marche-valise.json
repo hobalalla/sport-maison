@@ -1,0 +1,49 @@
+{
+  "id": "marche-valise",
+  "nom": "Marche de la valise",
+  "categorie": "Corps entier",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "obliques",
+    "avant-bras"
+  ],
+  "musclesSecondaires": [
+    "abdos",
+    "haut-du-dos",
+    "lombaires"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "charge": "lourd",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Plus léger, ou sur place en levant les pieds."
+  },
+  "mode": "duree",
+  "impact": false,
+  "plusDur": {
+    "texte": "Ralentir les pas et lever un peu plus les genoux."
+  },
+  "depart": "Debout, un seul haltère à la main, le bras le long du corps, comme une valise.",
+  "execution": [
+    "Grandis-toi, épaules à la même hauteur.",
+    "Marche à petits pas, dans la pièce ou sur place.",
+    "Ne penche ni d'un côté ni de l'autre.",
+    "Change de main à la série suivante."
+  ],
+  "respiration": "Respire en rythme, sans bloquer.",
+  "erreurs": [
+    "Se pencher du côté opposé",
+    "Épaule qui descend",
+    "Pas trop grands"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "secondes": 30,
+    "repos": 45,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

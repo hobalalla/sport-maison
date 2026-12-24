@@ -1,0 +1,154 @@
+{
+ "halteres": "mains",
+ "poses": {
+  "bas": {
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "mainD": {
+    "tronc": [
+     0.23,
+     0.06,
+     0.14
+    ]
+   },
+   "poleCoude": [
+    0.4,
+    -1,
+    0.15
+   ],
+   "priseD": "dehors",
+   "effort": {
+    "epaules-avant": 0.45,
+    "epaules-milieu": 0.3,
+    "biceps": 0.3,
+    "abdos": 0.3
+   }
+  },
+  "milieu": {
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "mainD": {
+    "tronc": [
+     0.08,
+     0.2,
+     0.36
+    ]
+   },
+   "poleCoude": [
+    0.1,
+    -1,
+    0.6
+   ],
+   "priseD": "neutre",
+   "effort": {
+    "epaules-avant": 0.8,
+    "epaules-milieu": 0.7,
+    "triceps": 0.5,
+    "abdos": 0.35
+   }
+  },
+  "haut": {
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "mainD": {
+    "tronc": [
+     0.03,
+     0.53,
+     0.19
+    ]
+   },
+   "poleCoude": [
+    0,
+    -0.2,
+    1
+   ],
+   "priseD": "dedans",
+   "effort": {
+    "epaules-avant": 0.8,
+    "epaules-milieu": 0.8,
+    "triceps": 0.85,
+    "haut-du-dos": 0.4,
+    "abdos": 0.45
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "bas",
+   "a": "milieu",
+   "duree": 0.8,
+   "nom": "ouverture",
+   "legende": "On ouvre les coudes : les paumes, face à toi au départ, tournent"
+  },
+  {
+   "de": "milieu",
+   "a": "haut",
+   "duree": 0.8,
+   "nom": "poussée",
+   "legende": "On pousse au-dessus de la tête, paumes vers l'avant"
+  },
+  {
+   "de": "haut",
+   "a": "haut",
+   "duree": 0.4,
+   "nom": "haut",
+   "legende": "Bras tendus, abdos serrés, sans se cambrer"
+  },
+  {
+   "de": "haut",
+   "a": "milieu",
+   "duree": 1,
+   "nom": "descente",
+   "legende": "On redescend en refermant les coudes",
+   "intensite": 0.65
+  },
+  {
+   "de": "milieu",
+   "a": "bas",
+   "duree": 1,
+   "nom": "descente",
+   "legende": "Retour paumes face à toi, haltères devant les épaules",
+   "intensite": 0.65
+  },
+  {
+   "de": "bas",
+   "a": "bas",
+   "duree": 0.3,
+   "nom": "bas",
+   "legende": "On repart sans élan"
+  }
+ ]
+}

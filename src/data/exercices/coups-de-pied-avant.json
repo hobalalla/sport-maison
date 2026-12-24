@@ -1,0 +1,45 @@
+{
+  "id": "coups-de-pied-avant",
+  "nom": "Coups de pied avant",
+  "categorie": "Cardio",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "flechisseurs-hanche",
+    "quadriceps"
+  ],
+  "musclesSecondaires": [
+    "abdos",
+    "fessiers"
+  ],
+  "materiel": [],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Seulement la montée du genou, sans tendre la jambe."
+  },
+  "mode": "duree",
+  "impact": false,
+  "plusDur": {
+    "texte": "Coups de pied plus lents, une seconde de pause jambe tendue."
+  },
+  "depart": "Debout, poings devant le menton, genoux souples, de la place devant toi.",
+  "execution": [
+    "Monte d'abord le genou.",
+    "Tends la jambe devant toi, à hauteur du ventre.",
+    "Replie la jambe.",
+    "Repose le pied et change de côté."
+  ],
+  "respiration": "Souffle à chaque coup de pied.",
+  "erreurs": [
+    "Tendre le genou d'un coup sec",
+    "Se pencher trop en arrière",
+    "Laisser retomber le pied",
+    "Monter plus haut que ta souplesse"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "secondes": 30,
+    "repos": 30
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

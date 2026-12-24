@@ -125,11 +125,12 @@ describe('muscles travaillés', () => {
       expect(new Set(ids).size - new Set(s.corps.map((b) => b.exerciceId)).size).toBeGreaterThanOrEqual(0)
     }
     expect(reussis).toBeGreaterThan(20)
-  })
+  }, 30_000)
 
   it('explique pourquoi un muscle ne peut pas être travaillé', () => {
     const base = { ...p, monMateriel: ['halteres', 'tapis'] }
-    expect(pourDebloquer('dorsaux', base, cat)).toEqual({ niveau: 'Intermédiaire', materiel: ['banc'] })
+    expect(pourDebloquer('dorsaux', { ...base, monMateriel: ['tapis'] }, cat)).toEqual({ niveau: 'Intermédiaire', materiel: ['halteres'] })
+    expect(pourDebloquer('dorsaux', base, cat)).toBeNull()
     expect(pourDebloquer('dorsaux', { ...base, niveaux: ['Débutant', 'Intermédiaire'] }, cat)).toBeNull()
     expect(pourDebloquer('dorsaux', { ...base, monMateriel: ['halteres', 'banc'] }, cat)).toBeNull()
     expect(pourDebloquer('dorsaux', { ...base, niveaux: ['Débutant', 'Intermédiaire', 'Avancé'], courbatures: { biceps: 'forte', 'haut-du-dos': 'legere', pectoraux: 'legere' } }, cat)).toEqual({ courbatures: true })

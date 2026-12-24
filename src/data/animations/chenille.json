@@ -1,0 +1,308 @@
+{
+ "tapis": true,
+ "poses": {
+  "n": {
+   "piedD": [
+    0,
+    0.08,
+    0.12
+   ],
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "mainD": {
+    "tronc": [
+     0.03,
+     -0.55,
+     0.22
+    ]
+   },
+   "poleCoude": [
+    -0.5,
+    0,
+    1
+   ],
+   "effort": {
+    "abdos": 0.15
+   }
+  },
+  "pe": {
+   "poleCoude": [
+    -0.5,
+    1,
+    0.8
+   ],
+   "poleCoudeG": [
+    -0.5,
+    1,
+    -0.8
+   ],
+   "poleGenou": [
+    1,
+    -0.2,
+    0.1
+   ],
+   "bassin": [
+    -0.1,
+    0.86,
+    0
+   ],
+   "tronc": {
+    "incl": 136
+   },
+   "piedD": [
+    0,
+    0.08,
+    0.12
+   ],
+   "mainD": [
+    0.32,
+    0.03,
+    0.2
+   ],
+   "mainG": [
+    0.32,
+    0.03,
+    -0.2
+   ],
+   "tete": -10,
+   "effort": {
+    "ischios": 0.7,
+    "lombaires": 0.4,
+    "epaules-avant": 0.2
+   }
+  },
+  "p1": {
+   "poleCoude": [
+    -0.5,
+    1,
+    0.8
+   ],
+   "poleCoudeG": [
+    -0.5,
+    1,
+    -0.8
+   ],
+   "poleGenou": [
+    1,
+    -0.2,
+    0.1
+   ],
+   "bassin": [
+    0.13,
+    0.82,
+    0
+   ],
+   "tronc": {
+    "incl": 136
+   },
+   "piedD": [
+    0,
+    0.1,
+    0.12
+   ],
+   "orteils": [
+    1,
+    -0.4,
+    0.05
+   ],
+   "mainD": [
+    0.8,
+    0.03,
+    0.2
+   ],
+   "mainG": [
+    0.5,
+    0.03,
+    -0.2
+   ],
+   "tete": -10,
+   "effort": {
+    "ischios": 0.6,
+    "abdos": 0.5,
+    "epaules-avant": 0.5
+   }
+  },
+  "p2": {
+   "poleCoude": [
+    -0.5,
+    1,
+    0.8
+   ],
+   "poleCoudeG": [
+    -0.5,
+    1,
+    -0.8
+   ],
+   "poleGenou": [
+    1,
+    -0.2,
+    0.1
+   ],
+   "bassin": [
+    0.5,
+    0.7,
+    0
+   ],
+   "tronc": {
+    "incl": 114
+   },
+   "piedD": [
+    0,
+    0.13,
+    0.12
+   ],
+   "orteils": [
+    0.7,
+    -1,
+    0
+   ],
+   "mainD": [
+    0.8,
+    0.03,
+    0.2
+   ],
+   "mainG": [
+    1.1,
+    0.03,
+    -0.2
+   ],
+   "tete": -10,
+   "effort": {
+    "ischios": 0.4,
+    "abdos": 0.75,
+    "epaules-avant": 0.6,
+    "pectoraux": 0.4
+   }
+  },
+  "pl": {
+   "poleCoude": [
+    -0.5,
+    1,
+    0.8
+   ],
+   "poleCoudeG": [
+    -0.5,
+    1,
+    -0.8
+   ],
+   "poleGenou": [
+    0,
+    -1,
+    0
+   ],
+   "bassin": [
+    0.846,
+    0.435,
+    0
+   ],
+   "tronc": {
+    "incl": 72
+   },
+   "piedD": [
+    0,
+    0.16,
+    0.12
+   ],
+   "orteils": [
+    0.3,
+    -1,
+    0
+   ],
+   "mainD": [
+    1.32,
+    0.03,
+    0.22
+   ],
+   "mainG": [
+    1.32,
+    0.03,
+    -0.22
+   ],
+   "effort": {
+    "abdos": 0.95,
+    "epaules-avant": 0.6,
+    "pectoraux": 0.5,
+    "triceps": 0.4,
+    "obliques": 0.5
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "n",
+   "a": "pe",
+   "duree": 1.2,
+   "nom": "penché",
+   "legende": "On se penche, mains au sol, genoux souples"
+  },
+  {
+   "de": "pe",
+   "a": "p1",
+   "duree": 0.7,
+   "nom": "marche",
+   "legende": "Les mains avancent, une après l'autre"
+  },
+  {
+   "de": "p1",
+   "a": "p2",
+   "duree": 0.7,
+   "nom": "marche",
+   "legende": "Les jambes restent presque tendues"
+  },
+  {
+   "de": "p2",
+   "a": "pl",
+   "duree": 0.7,
+   "nom": "planche",
+   "legende": "Jusqu'à la planche"
+  },
+  {
+   "de": "pl",
+   "a": "pl",
+   "duree": 0.7,
+   "nom": "planche",
+   "legende": "Corps droit, ventre serré"
+  },
+  {
+   "de": "pl",
+   "a": "p2",
+   "duree": 0.7,
+   "nom": "retour",
+   "legende": "Les mains reviennent vers les pieds"
+  },
+  {
+   "de": "p2",
+   "a": "p1",
+   "duree": 0.7,
+   "nom": "retour",
+   "legende": "Les fesses remontent"
+  },
+  {
+   "de": "p1",
+   "a": "pe",
+   "duree": 0.7,
+   "nom": "retour",
+   "legende": "Petits pas de mains"
+  },
+  {
+   "de": "pe",
+   "a": "n",
+   "duree": 1.3,
+   "nom": "relevé",
+   "legende": "On se redresse en déroulant le dos"
+  },
+  {
+   "de": "n",
+   "a": "n",
+   "duree": 0.3,
+   "nom": "debout",
+   "legende": "Bien droit, puis on recommence"
+  }
+ ]
+}

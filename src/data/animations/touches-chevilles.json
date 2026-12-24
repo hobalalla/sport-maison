@@ -1,0 +1,153 @@
+{
+ "tapis": true,
+ "poses": {
+  "d": {
+   "piedD": [
+    0.45,
+    0.08,
+    0.15
+   ],
+   "poleGenou": [
+    0,
+    1,
+    0.1
+   ],
+   "orteils": [
+    1,
+    -0.1,
+    0.1
+   ],
+   "mainD": {
+    "tronc": [
+     0.06,
+     -0.55,
+     0.25
+    ]
+   },
+   "poleCoude": [
+    0,
+    1,
+    0.4
+   ],
+   "priseD": "libre",
+   "tete": 14,
+   "bassin": [
+    0,
+    0.125,
+    0
+   ],
+   "tronc": {
+    "incl": -74,
+    "lat": 13
+   },
+   "dos": 26,
+   "effort": {
+    "obliques": 1,
+    "abdos": 0.7
+   }
+  },
+  "g": {
+   "piedD": [
+    0.45,
+    0.08,
+    0.15
+   ],
+   "poleGenou": [
+    0,
+    1,
+    0.1
+   ],
+   "orteils": [
+    1,
+    -0.1,
+    0.1
+   ],
+   "mainD": {
+    "tronc": [
+     0.06,
+     -0.55,
+     0.25
+    ]
+   },
+   "poleCoude": [
+    0,
+    1,
+    0.4
+   ],
+   "priseD": "libre",
+   "tete": 14,
+   "bassin": [
+    0,
+    0.125,
+    0
+   ],
+   "tronc": {
+    "incl": -74,
+    "lat": -13
+   },
+   "dos": 26,
+   "effort": {
+    "obliques": 1,
+    "abdos": 0.7
+   },
+   "mainG": {
+    "tronc": [
+     0.06,
+     -0.55,
+     -0.25
+    ]
+   },
+   "piedG": [
+    0.45,
+    0.08,
+    -0.15
+   ],
+   "poleCoudeG": [
+    0,
+    1,
+    -0.4
+   ],
+   "poleGenouG": [
+    0,
+    1,
+    -0.1
+   ],
+   "orteilsG": [
+    1,
+    -0.1,
+    -0.1
+   ],
+   "priseG": "libre"
+  }
+ },
+ "phases": [
+  {
+   "de": "d",
+   "a": "g",
+   "duree": 0.9,
+   "nom": "inclinaison",
+   "legende": "Épaules décollées, une main glisse vers la cheville"
+  },
+  {
+   "de": "g",
+   "a": "g",
+   "duree": 0.2,
+   "nom": "touche",
+   "legende": "Les côtes se rapprochent de la hanche"
+  },
+  {
+   "de": "g",
+   "a": "d",
+   "duree": 0.9,
+   "nom": "inclinaison",
+   "legende": "Autre côté, sans tirer sur la nuque"
+  },
+  {
+   "de": "d",
+   "a": "d",
+   "duree": 0.2,
+   "nom": "touche",
+   "legende": "Les épaules ne se reposent pas"
+  }
+ ]
+}

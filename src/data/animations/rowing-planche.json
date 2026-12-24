@@ -1,0 +1,224 @@
+{
+ "halteres": "mains",
+ "tapis": true,
+ "poses": {
+  "n": {
+   "piedD": [
+    0,
+    0.16,
+    0.26
+   ],
+   "poleGenou": [
+    0,
+    -1,
+    0
+   ],
+   "orteils": [
+    0.3,
+    -1,
+    0
+   ],
+   "tete": -6,
+   "bassin": [
+    0.846,
+    0.46,
+    0
+   ],
+   "tronc": {
+    "incl": 72
+   },
+   "mainD": [
+    1.32,
+    0.09,
+    0.19
+   ],
+   "poleCoude": [
+    -0.5,
+    1,
+    0.8
+   ],
+   "priseD": "haut",
+   "effort": {
+    "abdos": 0.7,
+    "obliques": 0.5,
+    "dorsaux": 0.3,
+    "epaules-avant": 0.4,
+    "pectoraux": 0.3
+   }
+  },
+  "d": {
+   "piedD": [
+    0,
+    0.16,
+    0.26
+   ],
+   "poleGenou": [
+    0,
+    -1,
+    0
+   ],
+   "orteils": [
+    0.3,
+    -1,
+    0
+   ],
+   "tete": -6,
+   "bassin": [
+    0.846,
+    0.46,
+    -0.03
+   ],
+   "tronc": {
+    "incl": 72,
+    "rot": -4
+   },
+   "mainD": [
+    1.06,
+    0.46,
+    0.24
+   ],
+   "mainG": [
+    1.32,
+    0.09,
+    -0.19
+   ],
+   "poleCoude": [
+    -0.6,
+    1,
+    0.15
+   ],
+   "poleCoudeG": [
+    -0.5,
+    1,
+    -0.8
+   ],
+   "priseD": "haut",
+   "effort": {
+    "dorsaux": 1,
+    "abdos": 0.85,
+    "obliques": 0.85,
+    "biceps": 0.6,
+    "haut-du-dos": 0.7,
+    "epaules-avant": 0.4
+   }
+  },
+  "g": {
+   "piedD": [
+    0,
+    0.16,
+    0.26
+   ],
+   "poleGenou": [
+    0,
+    -1,
+    0
+   ],
+   "orteils": [
+    0.3,
+    -1,
+    0
+   ],
+   "tete": -6,
+   "bassin": [
+    0.846,
+    0.46,
+    0.03
+   ],
+   "tronc": {
+    "incl": 72,
+    "rot": 4
+   },
+   "mainD": [
+    1.32,
+    0.09,
+    0.19
+   ],
+   "mainG": [
+    1.06,
+    0.46,
+    -0.24
+   ],
+   "poleCoude": [
+    -0.5,
+    1,
+    0.8
+   ],
+   "poleCoudeG": [
+    -0.6,
+    1,
+    -0.15
+   ],
+   "priseD": "haut",
+   "effort": {
+    "dorsaux": 1,
+    "abdos": 0.85,
+    "obliques": 0.85,
+    "biceps": 0.6,
+    "haut-du-dos": 0.7,
+    "epaules-avant": 0.4
+   },
+   "piedG": [
+    0,
+    0.16,
+    -0.26
+   ],
+   "poleGenouG": [
+    0,
+    -1,
+    0
+   ],
+   "orteilsG": [
+    0.3,
+    -1,
+    0
+   ],
+   "priseG": "haut"
+  }
+ },
+ "phases": [
+  {
+   "de": "n",
+   "a": "d",
+   "duree": 1,
+   "nom": "tirage",
+   "legende": "En planche sur les haltères, on tire un coude vers le plafond"
+  },
+  {
+   "de": "d",
+   "a": "d",
+   "duree": 0.35,
+   "nom": "haut",
+   "legende": "Bassin face au sol : il ne tourne pas"
+  },
+  {
+   "de": "d",
+   "a": "n",
+   "duree": 1.2,
+   "nom": "descente",
+   "legende": "On repose l'haltère sans bruit",
+   "intensite": 0.8
+  },
+  {
+   "de": "n",
+   "a": "g",
+   "duree": 1,
+   "nom": "tirage",
+   "legende": "Autre bras, abdos et fessiers serrés"
+  },
+  {
+   "de": "g",
+   "a": "g",
+   "duree": 0.35,
+   "nom": "haut",
+   "legende": "Les pieds écartés aident à rester stable"
+  },
+  {
+   "de": "g",
+   "a": "n",
+   "duree": 1.2,
+   "nom": "descente",
+   "legende": "On repose, puis on recommence",
+   "intensite": 0.8
+  }
+ ]
+}

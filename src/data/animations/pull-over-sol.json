@@ -1,0 +1,119 @@
+{
+ "halteres": "suspendu",
+ "tapis": true,
+ "poses": {
+  "bas": {
+   "piedD": [
+    0.45,
+    0.08,
+    0.15
+   ],
+   "poleGenou": [
+    0,
+    1,
+    0.1
+   ],
+   "orteils": [
+    1,
+    -0.1,
+    0.1
+   ],
+   "bassin": [
+    0,
+    0.125,
+    0
+   ],
+   "tronc": {
+    "incl": -90
+   },
+   "mainD": [
+    -0.44,
+    0.68,
+    0.055
+   ],
+   "poleCoude": [
+    0.5,
+    0.2,
+    1
+   ],
+   "effort": {
+    "dorsaux": 0.4,
+    "pectoraux": 0.45,
+    "triceps": 0.35,
+    "abdos": 0.3
+   }
+  },
+  "haut": {
+   "piedD": [
+    0.45,
+    0.08,
+    0.15
+   ],
+   "poleGenou": [
+    0,
+    1,
+    0.1
+   ],
+   "orteils": [
+    1,
+    -0.1,
+    0.1
+   ],
+   "bassin": [
+    0,
+    0.125,
+    0
+   ],
+   "tronc": {
+    "incl": -90
+   },
+   "mainD": [
+    -0.97,
+    0.34,
+    0.055
+   ],
+   "poleCoude": [
+    0,
+    1,
+    0.6
+   ],
+   "effort": {
+    "dorsaux": 1,
+    "pectoraux": 0.75,
+    "triceps": 0.55,
+    "abdos": 0.5
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "bas",
+   "a": "haut",
+   "duree": 2,
+   "nom": "descente",
+   "legende": "On descend l'haltère derrière la tête, bras presque tendus"
+  },
+  {
+   "de": "haut",
+   "a": "haut",
+   "duree": 0.4,
+   "nom": "bas",
+   "legende": "Le bas du dos reste collé au tapis"
+  },
+  {
+   "de": "haut",
+   "a": "bas",
+   "duree": 1.4,
+   "nom": "remontée",
+   "legende": "On ramène l'haltère au-dessus de la poitrine",
+   "intensite": 0.65
+  },
+  {
+   "de": "bas",
+   "a": "bas",
+   "duree": 0.4,
+   "nom": "haut",
+   "legende": "Haltère au-dessus de la poitrine"
+  }
+ ]
+}

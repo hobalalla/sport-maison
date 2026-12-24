@@ -127,7 +127,7 @@ Chaque exercice est un fichier de données dans le code de l'appli : ajouter un 
 
 ## Liste des exercices V1
 
-La V1 contient 49 exercices faisables avec des haltères, un tapis ou sans matériel. Quatre exercices du catalogue complet sont adaptés au sol en attendant le banc (marqués « adapté »).
+La V1 contient 49 exercices faisables avec des haltères, un tapis ou sans matériel. Quatre exercices du catalogue complet sont adaptés au sol en attendant le banc (marqués « adapté »). Depuis, le catalogue est passé à 130 exercices : 20 avec banc, 7 pour l'objectif pompes, puis 54 pour varier les séances.
 
 | Exercice | Catégorie | Muscles | Matériel | Niveau | Plus facile |
 | --- | --- | --- | --- | --- | --- |

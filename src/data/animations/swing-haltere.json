@@ -1,0 +1,112 @@
+{
+ "halteres": "goblet",
+ "poses": {
+  "bas": {
+   "piedD": [
+    0.02,
+    0.08,
+    0.24
+   ],
+   "orteils": [
+    1,
+    -0.12,
+    0.25
+   ],
+   "poleGenou": [
+    1,
+    0.1,
+    0.25
+   ],
+   "poleCoude": [
+    -0.4,
+    -0.2,
+    1
+   ],
+   "bassin": [
+    -0.3,
+    0.82,
+    0
+   ],
+   "tronc": {
+    "incl": 60
+   },
+   "tete": -25,
+   "mainD": {
+    "tronc": [
+     0.2,
+     -0.49,
+     0.045
+    ]
+   },
+   "effort": {
+    "fessiers": 0.8,
+    "ischios": 0.95,
+    "lombaires": 0.7,
+    "avant-bras": 0.5
+   }
+  },
+  "haut": {
+   "piedD": [
+    0.02,
+    0.08,
+    0.24
+   ],
+   "orteils": [
+    1,
+    -0.12,
+    0.25
+   ],
+   "poleGenou": [
+    1,
+    0.1,
+    0.25
+   ],
+   "poleCoude": [
+    -0.4,
+    -0.2,
+    1
+   ],
+   "bassin": [
+    0.02,
+    0.93,
+    0
+   ],
+   "tronc": {
+    "incl": -3
+   },
+   "mainD": {
+    "tronc": [
+     0.52,
+     -0.04,
+     0.045
+    ]
+   },
+   "effort": {
+    "fessiers": 1,
+    "ischios": 0.6,
+    "abdos": 0.6,
+    "epaules-avant": 0.5,
+    "lombaires": 0.4,
+    "avant-bras": 0.5,
+    "quadriceps": 0.4
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "bas",
+   "a": "haut",
+   "duree": 0.65,
+   "nom": "élan",
+   "legende": "Les hanches se tendent d'un coup et lancent l'haltère"
+  },
+  {
+   "de": "haut",
+   "a": "bas",
+   "duree": 0.75,
+   "nom": "retour",
+   "legende": "L'haltère redescend entre les jambes, le dos reste plat",
+   "intensite": 0.85
+  }
+ ]
+}

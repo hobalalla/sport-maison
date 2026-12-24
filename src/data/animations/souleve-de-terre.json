@@ -1,0 +1,109 @@
+{
+ "prise": "devant",
+ "halteres": "mains",
+ "poses": {
+  "bas": {
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "mainD": {
+    "tronc": [
+     0.05,
+     -0.55,
+     0.26
+    ]
+   },
+   "poleCoude": [
+    -1,
+    0,
+    0.3
+   ],
+   "effort": {
+    "fessiers": 0.25,
+    "lombaires": 0.3,
+    "avant-bras": 0.45,
+    "haut-du-dos": 0.3
+   }
+  },
+  "haut": {
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "bassin": [
+    -0.3,
+    0.6,
+    0
+   ],
+   "tronc": {
+    "incl": 48
+   },
+   "poleGenou": [
+    1,
+    0.1,
+    0.25
+   ],
+   "tete": -28,
+   "mainD": [
+    0.09,
+    0.36,
+    0.27
+   ],
+   "poleCoude": [
+    -1,
+    0,
+    0.3
+   ],
+   "effort": {
+    "fessiers": 1,
+    "quadriceps": 0.8,
+    "ischios": 0.7,
+    "lombaires": 0.75,
+    "avant-bras": 0.6,
+    "haut-du-dos": 0.5
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "bas",
+   "a": "haut",
+   "duree": 2,
+   "nom": "descente",
+   "legende": "On plie hanches et genoux, haltères le long des jambes"
+  },
+  {
+   "de": "haut",
+   "a": "haut",
+   "duree": 0.4,
+   "nom": "bas",
+   "legende": "Dos plat, poitrine ouverte, poids dans les talons"
+  },
+  {
+   "de": "haut",
+   "a": "bas",
+   "duree": 1.4,
+   "nom": "poussée",
+   "legende": "On pousse le sol avec les pieds pour se relever",
+   "intensite": 0.65
+  },
+  {
+   "de": "bas",
+   "a": "bas",
+   "duree": 0.5,
+   "nom": "haut",
+   "legende": "Debout, fessiers serrés, sans se pencher en arrière"
+  }
+ ]
+}

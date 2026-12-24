@@ -1,0 +1,47 @@
+{
+  "id": "pont-une-jambe",
+  "nom": "Pont fessier sur une jambe",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "fessiers",
+    "ischios"
+  ],
+  "musclesSecondaires": [
+    "lombaires",
+    "abdos"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "pont-fessier"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Trois secondes de pause en haut."
+  },
+  "depart": "Allongé sur le dos, un pied à plat près des fesses, l'autre jambe tendue.",
+  "execution": [
+    "Pousse dans le talon et monte le bassin.",
+    "Garde les hanches à la même hauteur.",
+    "Serre la fesse une seconde.",
+    "Redescends lentement."
+  ],
+  "respiration": "Souffle en montant, inspire en redescendant.",
+  "erreurs": [
+    "Bassin qui penche d'un côté",
+    "Cambrer le bas du dos",
+    "Pousser sur la pointe du pied"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 8,
+    "repos": 60,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

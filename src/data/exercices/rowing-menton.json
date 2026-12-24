@@ -1,0 +1,49 @@
+{
+  "id": "rowing-menton",
+  "nom": "Rowing vertical",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "epaules-milieu",
+    "haut-du-dos"
+  ],
+  "musclesSecondaires": [
+    "epaules-avant",
+    "biceps",
+    "avant-bras"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "charge": "moyen",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "elevations-laterales"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Descente en 4 secondes à chaque répétition."
+  },
+  "depart": "Debout, pieds largeur de hanches. Un haltère dans chaque main devant les cuisses, paumes vers toi.",
+  "execution": [
+    "Tire les coudes vers le haut et vers les côtés.",
+    "Garde les haltères près du corps.",
+    "Arrête quand les coudes sont à hauteur des épaules.",
+    "Redescends lentement."
+  ],
+  "respiration": "Souffle en montant, inspire en redescendant.",
+  "erreurs": [
+    "Monter les coudes plus haut que les épaules (gêne possible à l'articulation)",
+    "Hausser les épaules vers les oreilles",
+    "Balancer le buste",
+    "Continuer malgré un pincement à l'épaule"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

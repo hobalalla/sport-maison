@@ -1,0 +1,45 @@
+{
+  "id": "squat-saute",
+  "nom": "Squat sauté",
+  "categorie": "Cardio",
+  "niveau": "Avancé",
+  "musclesPrincipaux": [
+    "quadriceps",
+    "fessiers"
+  ],
+  "musclesSecondaires": [
+    "mollets",
+    "ischios"
+  ],
+  "materiel": [],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "squat-poids-corps"
+  },
+  "mode": "repetitions",
+  "impact": true,
+  "plusDur": {
+    "texte": "Tourner d'un quart de tour à chaque saut."
+  },
+  "depart": "Debout, pieds largeur d'épaules, mains devant la poitrine.",
+  "execution": [
+    "Descends en squat.",
+    "Pousse fort et saute droit vers le haut.",
+    "Réceptionne-toi sur l'avant des pieds.",
+    "Plie aussitôt les genoux pour amortir."
+  ],
+  "respiration": "Inspire en descendant, souffle en sautant.",
+  "erreurs": [
+    "Réception jambes raides",
+    "Genoux qui rentrent",
+    "Enchaîner sans se stabiliser",
+    "Dos rond en bas"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 8,
+    "repos": 75
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

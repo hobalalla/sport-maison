@@ -1,0 +1,48 @@
+{
+  "id": "pompes-en-v",
+  "nom": "Pompes en V",
+  "categorie": "Muscu",
+  "niveau": "Avancé",
+  "musclesPrincipaux": [
+    "epaules-avant",
+    "triceps"
+  ],
+  "musclesSecondaires": [
+    "epaules-milieu",
+    "pectoraux",
+    "abdos"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "developpe-epaules-debout"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Pieds posés sur un banc ou une marche."
+  },
+  "depart": "Mains au sol largeur d'épaules, fesses très hautes : le corps forme un V à l'envers.",
+  "execution": [
+    "Garde les fesses hautes.",
+    "Plie les coudes et descends le haut du crâne vers le sol.",
+    "Arrête juste avant de toucher.",
+    "Pousse pour tendre les bras."
+  ],
+  "respiration": "Inspire en descendant, souffle en poussant.",
+  "erreurs": [
+    "Fesses qui descendent (cela devient une pompe normale)",
+    "Coudes grands ouverts",
+    "Poser la tête au sol",
+    "Continuer si la tête tourne"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 6,
+    "repos": 90
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

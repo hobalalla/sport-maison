@@ -1,0 +1,122 @@
+{
+ "halteres": "mains",
+ "prise": "haut",
+ "banc": {
+  "x": 0
+ },
+ "poses": {
+  "haut": {
+   "bassin": [
+    0.12,
+    0.565,
+    0
+   ],
+   "tronc": {
+    "incl": -90
+   },
+   "piedD": [
+    0.6,
+    0.08,
+    0.2
+   ],
+   "poleGenou": [
+    1,
+    1,
+    0.15
+   ],
+   "orteils": [
+    1,
+    -0.1,
+    0.15
+   ],
+   "mainD": [
+    -0.34,
+    1.11,
+    0.1
+   ],
+   "poleCoude": [
+    0.4,
+    0,
+    1
+   ],
+   "effort": {
+    "triceps": 0.5,
+    "pectoraux": 0.4,
+    "epaules-avant": 0.3
+   }
+  },
+  "bas": {
+   "bassin": [
+    0.12,
+    0.565,
+    0
+   ],
+   "tronc": {
+    "incl": -90
+   },
+   "piedD": [
+    0.6,
+    0.08,
+    0.2
+   ],
+   "poleGenou": [
+    1,
+    1,
+    0.15
+   ],
+   "orteils": [
+    1,
+    -0.1,
+    0.15
+   ],
+   "mainD": [
+    -0.24,
+    0.76,
+    0.17
+   ],
+   "effort": {
+    "triceps": 1,
+    "pectoraux": 0.8,
+    "epaules-avant": 0.55
+   },
+   "poleCoude": [
+    1,
+    -1.1,
+    0.25
+   ]
+  }
+ },
+ "phases": [
+  {
+   "de": "haut",
+   "a": "bas",
+   "duree": 2.0,
+   "nom": "descente",
+   "legende": "Coudes serrés contre le corps, on descend lentement",
+   "intensite": 0.6
+  },
+  {
+   "de": "bas",
+   "a": "bas",
+   "duree": 0.4,
+   "nom": "bas",
+   "legende": "Haltères tout près des côtes",
+   "intensite": 0.9
+  },
+  {
+   "de": "bas",
+   "a": "haut",
+   "duree": 1.3,
+   "nom": "poussée",
+   "legende": "On pousse : les triceps font le plus gros du travail"
+  },
+  {
+   "de": "haut",
+   "a": "haut",
+   "duree": 0.4,
+   "nom": "haut",
+   "legende": "Bras tendus, haltères l'un contre l'autre",
+   "intensite": 0.7
+  }
+ ]
+}

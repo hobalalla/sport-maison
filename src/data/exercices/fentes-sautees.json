@@ -1,0 +1,46 @@
+{
+  "id": "fentes-sautees",
+  "nom": "Fentes sautées",
+  "categorie": "Cardio",
+  "niveau": "Avancé",
+  "musclesPrincipaux": [
+    "quadriceps",
+    "fessiers"
+  ],
+  "musclesSecondaires": [
+    "ischios",
+    "mollets"
+  ],
+  "materiel": [],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "fente-montee-genou"
+  },
+  "mode": "repetitions",
+  "impact": true,
+  "plusDur": {
+    "texte": "Une seconde de pause en bas, sans élan des bras."
+  },
+  "depart": "En fente, un pied devant, l'autre derrière, buste droit.",
+  "execution": [
+    "Saute droit vers le haut.",
+    "Change de jambe en l'air.",
+    "Réceptionne-toi en douceur, en fente.",
+    "Stabilise-toi avant de repartir."
+  ],
+  "respiration": "Souffle en sautant, inspire à la réception.",
+  "erreurs": [
+    "Réception bruyante",
+    "Genou arrière qui tape le sol",
+    "Pieds alignés comme sur un fil",
+    "Buste qui plonge"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 6,
+    "repos": 75,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "squat-sumo",
+  "nom": "Squat sumo",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "fessiers",
+    "quadriceps"
+  ],
+  "musclesSecondaires": [
+    "ischios",
+    "lombaires"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "charge": "lourd",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "squat-goblet"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Deux secondes de pause en bas."
+  },
+  "depart": "Pieds plus larges que les épaules, pointes vers l'extérieur. Tiens un haltère à deux mains entre les jambes.",
+  "execution": [
+    "Descends tout droit, buste redressé.",
+    "Garde les genoux dans la direction des orteils.",
+    "Descends jusqu'aux cuisses presque parallèles au sol.",
+    "Pousse dans les talons pour remonter."
+  ],
+  "respiration": "Inspire en descendant, souffle en poussant.",
+  "erreurs": [
+    "Genoux qui rentrent",
+    "Buste qui plonge",
+    "Talons qui décollent",
+    "Pieds trop tournés"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 75
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

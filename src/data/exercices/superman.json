@@ -16,7 +16,7 @@
   ],
   "materielOptionnel": [],
   "plusFacile": {
-    "texte": "Un bras et une jambe : allongé sur le ventre, lever un bras et la jambe opposée, puis changer de côté."
+    "id": "superman-alterne"
   },
   "mode": "repetitions",
   "impact": false,

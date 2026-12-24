@@ -1,0 +1,48 @@
+{
+  "id": "planche-laterale-dynamique",
+  "nom": "Planche latérale, bassin qui monte",
+  "categorie": "Gainage",
+  "niveau": "Avancé",
+  "musclesPrincipaux": [
+    "obliques"
+  ],
+  "musclesSecondaires": [
+    "abdos",
+    "epaules-milieu",
+    "fessiers"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "planche-laterale"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Lever la jambe du dessus en haut du mouvement."
+  },
+  "depart": "En planche latérale, coude sous l'épaule, jambes tendues, pieds l'un sur l'autre.",
+  "execution": [
+    "Descends la hanche vers le sol, lentement.",
+    "Frôle le sol sans te poser.",
+    "Remonte le bassin un peu plus haut que la ligne du corps.",
+    "Garde les épaules immobiles."
+  ],
+  "respiration": "Souffle en montant, inspire en redescendant.",
+  "erreurs": [
+    "Se laisser tomber",
+    "Tourner la poitrine vers le sol",
+    "Épaule tassée",
+    "Coude mal placé"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 8,
+    "repos": 60,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

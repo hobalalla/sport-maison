@@ -3,6 +3,12 @@
 Adresse : https://hobalalla.github.io/sport-maison/
 
 ## Nouveautés à tester en premier
+**54 nouveaux exercices (130 au total)**
+- [ ] Onglet « Exercices » : regarder les nouveaux, par exemple Développé Arnold, Rowing en planche, Crunch vélo, Fentes latérales, Swing avec haltère, Chenille, Coups de pied avant.
+- [ ] Préparer plusieurs séances de suite : les exercices changent, y compris à l'échauffement.
+- [ ] Choisir « Intermédiaire » seul, zone « Bas du corps » : tous les exercices de la séance sont intermédiaires (avec haltères, tapis et banc).
+- [ ] Noter les fiches à corriger ou à retirer. À relire avec le coach en priorité : Swing, Épaulé et développé, Soulevé de terre (les deux), Rowing vertical, Pompes en V, et les exercices sautés.
+
 **Nouveau visuel « Grand bleu »**
 - [ ] En bas, trois onglets : Séance, Pompes, Exercices. Le retour du téléphone revient toujours à la page d'avant.
 - [ ] Accueil : les quatre cases (durée, envie, zone, niveau) s'ouvrent d'un appui. « Préparer ma séance » se voit sans faire défiler.
@@ -45,7 +51,7 @@ Adresse : https://hobalalla.github.io/sport-maison/
 - [ ] Les haltères restent bien dans les mains.
 
 **Banc**
-- [ ] Cocher « Banc plat » : 15 exercices de plus. Cocher « Banc inclinable » : 20 de plus (il sert aussi de banc plat).
+- [ ] Cocher « Banc plat » : 17 exercices de plus. Cocher « Banc inclinable » : 23 de plus (il sert aussi de banc plat).
 - [ ] Relire les 20 fiches avec le coach (textes et mouvements « à valider »).
 
 **Courbatures**
@@ -59,7 +65,7 @@ Adresse : https://hobalalla.github.io/sport-maison/
 - [ ] Revenir d'une fiche à la liste : on retrouve le même endroit.
 
 ## Étape 2 : catalogue et filtres
-- [ ] Le catalogue affiche 56 exercices (haltères et tapis cochés).
+- [ ] Le catalogue affiche 107 exercices (haltères et tapis cochés).
 - [ ] Décocher « Haltères » : plus aucun exercice qui *exige* des haltères. Ceux qui se font « aucun ou haltères » (fentes, mollets, shadow boxing) restent, car ils se font sans charge.
 - [ ] Tout décocher : il reste les exercices sans matériel, au mur ou à la chaise.
 - [ ] Ouvrir « Filtres » et combiner catégorie + niveau + muscle : le nombre d'exercices change, chaque carte correspond.

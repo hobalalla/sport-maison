@@ -1,0 +1,186 @@
+{
+ "poses": {
+  "n": {
+   "mainD": {
+    "tronc": [
+     0.05,
+     0.2,
+     0.15
+    ]
+   },
+   "poleCoude": [
+    0.1,
+    -0.1,
+    1
+   ],
+   "priseD": "libre",
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "piedD": [
+    0.02,
+    0.08,
+    0.12
+   ],
+   "effort": {
+    "abdos": 0.2
+   }
+  },
+  "d": {
+   "mainD": {
+    "tronc": [
+     0.05,
+     0.2,
+     0.15
+    ]
+   },
+   "poleCoude": [
+    0.6,
+    -0.5,
+    1
+   ],
+   "priseD": "libre",
+   "bassin": [
+    0,
+    0.94,
+    0.04
+   ],
+   "tronc": {
+    "incl": 12
+   },
+   "dos": 26,
+   "torsion": 30,
+   "tete": 8,
+   "piedD": [
+    0.02,
+    0.08,
+    0.1
+   ],
+   "piedG": [
+    0.33,
+    0.55,
+    -0.04
+   ],
+   "poleGenouG": [
+    1,
+    0.2,
+    0.1
+   ],
+   "orteilsG": [
+    1,
+    -0.5,
+    0
+   ],
+   "effort": {
+    "obliques": 0.9,
+    "abdos": 0.85,
+    "flechisseurs-hanche": 0.8,
+    "quadriceps": 0.3,
+    "mollets": 0.3
+   }
+  },
+  "g": {
+   "mainD": {
+    "tronc": [
+     0.05,
+     0.2,
+     0.15
+    ]
+   },
+   "poleCoude": [
+    0.6,
+    -0.5,
+    1
+   ],
+   "priseD": "libre",
+   "bassin": [
+    0,
+    0.94,
+    -0.04
+   ],
+   "tronc": {
+    "incl": 12
+   },
+   "dos": 26,
+   "torsion": -30,
+   "tete": 8,
+   "piedD": [
+    0.33,
+    0.55,
+    0.04
+   ],
+   "piedG": [
+    0.02,
+    0.08,
+    -0.1
+   ],
+   "poleGenouG": [
+    1,
+    0.2,
+    0.1
+   ],
+   "orteilsG": [
+    1,
+    -0.5,
+    0
+   ],
+   "effort": {
+    "obliques": 0.9,
+    "abdos": 0.85,
+    "flechisseurs-hanche": 0.8,
+    "quadriceps": 0.3,
+    "mollets": 0.3
+   },
+   "mainG": {
+    "tronc": [
+     0.05,
+     0.2,
+     -0.15
+    ]
+   },
+   "poleCoudeG": [
+    0.6,
+    -0.5,
+    -1
+   ],
+   "priseG": "libre"
+  }
+ },
+ "phases": [
+  {
+   "de": "n",
+   "a": "d",
+   "duree": 0.55,
+   "nom": "croisé",
+   "legende": "Le genou gauche monte vers le coude droit"
+  },
+  {
+   "de": "d",
+   "a": "n",
+   "duree": 0.55,
+   "nom": "retour",
+   "legende": "On se redresse complètement",
+   "intensite": 0.6
+  },
+  {
+   "de": "n",
+   "a": "g",
+   "duree": 0.55,
+   "nom": "croisé",
+   "legende": "Genou droit vers coude gauche"
+  },
+  {
+   "de": "g",
+   "a": "n",
+   "duree": 0.55,
+   "nom": "retour",
+   "legende": "Le ventre reste serré",
+   "intensite": 0.6
+  }
+ ]
+}

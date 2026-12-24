@@ -1,0 +1,45 @@
+{
+  "id": "y-au-sol",
+  "nom": "Bras en Y au sol",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "epaules-arriere",
+    "haut-du-dos"
+  ],
+  "musclesSecondaires": [
+    "lombaires"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Lever un seul bras à la fois."
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Tenir 3 secondes en haut à chaque répétition."
+  },
+  "depart": "À plat ventre, front près du sol, bras tendus devant toi, écartés en Y, pouces vers le plafond.",
+  "execution": [
+    "Descends les omoplates vers les hanches.",
+    "Lève les bras de quelques centimètres.",
+    "Tiens une seconde.",
+    "Repose doucement."
+  ],
+  "respiration": "Souffle en montant, inspire en redescendant.",
+  "erreurs": [
+    "Lever la tête et casser la nuque",
+    "Hausser les épaules",
+    "Donner un coup de reins"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 45
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

@@ -18,7 +18,7 @@
   "charge": "lourd",
   "materielOptionnel": [],
   "plusFacile": {
-    "texte": "Charge plus légère : même mouvement avec des haltères plus légers, en contrôlant bien la descente."
+    "id": "rowing-alterne"
   },
   "mode": "repetitions",
   "impact": false,

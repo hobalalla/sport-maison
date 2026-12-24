@@ -1,0 +1,45 @@
+{
+  "id": "battements-jambes",
+  "nom": "Battements de jambes",
+  "categorie": "Gainage",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "abdos"
+  ],
+  "musclesSecondaires": [
+    "flechisseurs-hanche",
+    "quadriceps"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Jambes plus hautes, battements plus lents."
+  },
+  "mode": "duree",
+  "impact": false,
+  "plusDur": {
+    "texte": "Jambes plus près du sol, sans creuser le dos."
+  },
+  "depart": "Allongé sur le dos, mains près des hanches, épaules un peu décollées, jambes tendues au-dessus du sol.",
+  "execution": [
+    "Colle le bas du dos au tapis.",
+    "Monte une jambe pendant que l'autre descend.",
+    "Fais de petits battements réguliers.",
+    "Remonte les jambes si le dos se creuse."
+  ],
+  "respiration": "Respire par petites expirations régulières.",
+  "erreurs": [
+    "Bas du dos qui décolle",
+    "Battements trop grands",
+    "Menton collé à la poitrine"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "secondes": 20,
+    "repos": 45
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

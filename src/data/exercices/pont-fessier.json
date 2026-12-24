@@ -18,7 +18,7 @@
   "mode": "repetitions",
   "impact": false,
   "plusDur": {
-    "texte": "Pont fessier sur une jambe, ou avec un haltère posé sur les hanches."
+    "id": "pont-une-jambe"
   },
   "depart": "Allongé sur le dos sur le tapis, genoux pliés, pieds à plat largeur de hanches, talons proches des fesses, bras le long du corps.",
   "execution": [

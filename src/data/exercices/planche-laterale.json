@@ -15,12 +15,12 @@
   ],
   "materielOptionnel": [],
   "plusFacile": {
-    "texte": "Sur le genou : appui sur l'avant-bras et le genou du bas, jambes fléchies, bassin bien haut."
+    "id": "planche-laterale-genoux"
   },
   "mode": "duree",
   "impact": false,
   "plusDur": {
-    "texte": "Planche latérale avec la jambe du haut levée."
+    "id": "planche-laterale-dynamique"
   },
   "depart": "Allongé sur le côté sur le tapis, appui sur l'avant-bras, coude sous l'épaule, jambes tendues l'une sur l'autre.",
   "execution": [

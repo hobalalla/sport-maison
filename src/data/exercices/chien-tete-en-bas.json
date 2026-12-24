@@ -1,0 +1,47 @@
+{
+  "id": "chien-tete-en-bas",
+  "nom": "Planche et V inversé",
+  "categorie": "Mobilité",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "ischios",
+    "mollets"
+  ],
+  "musclesSecondaires": [
+    "haut-du-dos",
+    "epaules-avant",
+    "abdos"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Genoux pliés en V inversé."
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Tendre une jambe vers le plafond en V inversé."
+  },
+  "depart": "En planche, bras tendus, corps droit.",
+  "execution": [
+    "Pousse les fesses vers le haut et vers l'arrière.",
+    "Allonge le dos, tête entre les bras.",
+    "Rapproche les talons du sol.",
+    "Reviens en planche."
+  ],
+  "respiration": "Souffle en reculant, inspire en revenant.",
+  "erreurs": [
+    "Dos rond pour garder les jambes tendues : plie les genoux",
+    "Épaules tassées",
+    "Aller trop vite"
+  ],
+  "dosageDebutant": {
+    "series": 2,
+    "repetitions": 8,
+    "repos": 15
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

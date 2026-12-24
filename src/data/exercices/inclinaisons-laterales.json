@@ -1,0 +1,48 @@
+{
+  "id": "inclinaisons-laterales",
+  "nom": "Inclinaisons latérales",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "obliques"
+  ],
+  "musclesSecondaires": [
+    "lombaires",
+    "avant-bras"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "charge": "moyen",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Sans haltère, main qui glisse le long de la jambe."
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Descente en 4 secondes."
+  },
+  "depart": "Debout, un haltère dans une main, l'autre main sur la hanche.",
+  "execution": [
+    "Incline le buste du côté de l'haltère.",
+    "Laisse l'haltère glisser le long de la jambe.",
+    "Remonte avec les muscles du côté opposé.",
+    "Fais toutes les répétitions, puis change de côté."
+  ],
+  "respiration": "Inspire en descendant, souffle en remontant.",
+  "erreurs": [
+    "Se pencher en avant ou en arrière",
+    "Tenir un haltère dans chaque main : ils s'équilibrent",
+    "Aller trop vite",
+    "Bassin qui part sur le côté"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 12,
+    "repos": 45,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

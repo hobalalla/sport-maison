@@ -1,0 +1,47 @@
+{
+  "id": "curl-araignee",
+  "nom": "Curl poitrine appuyée",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "biceps"
+  ],
+  "musclesSecondaires": [
+    "avant-bras"
+  ],
+  "materiel": [
+    "banc-inclinable",
+    "halteres"
+  ],
+  "charge": "leger",
+  "materielOptionnel": [],
+  "dossier": 40,
+  "plusFacile": {
+    "id": "curl-biceps"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Deux secondes de pause en haut."
+  },
+  "depart": "À plat ventre sur le dossier incliné, pieds au sol, bras à la verticale, paumes vers l'avant.",
+  "execution": [
+    "Garde la poitrine collée au dossier.",
+    "Plie les coudes sans les bouger.",
+    "Serre les biceps en haut.",
+    "Redescends lentement, bras tendus."
+  ],
+  "respiration": "Souffle en montant, inspire en redescendant.",
+  "erreurs": [
+    "Coudes qui partent en arrière",
+    "Décoller la poitrine",
+    "Descente trop rapide"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

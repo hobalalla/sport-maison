@@ -1,0 +1,126 @@
+{
+ "halteres": "droite",
+ "prise": "devant",
+ "poses": {
+  "haut": {
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "mainG": {
+    "tronc": [
+     0.02,
+     -0.4,
+     -0.21
+    ]
+   },
+   "poleCoudeG": [
+    -0.4,
+    0,
+    -1
+   ],
+   "poleCoude": [
+    -1,
+    0,
+    0.3
+   ],
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0,
+    "lat": -6
+   },
+   "mainD": {
+    "tronc": [
+     0.03,
+     -0.55,
+     0.24
+    ]
+   },
+   "effort": {
+    "obliques": 0.3,
+    "avant-bras": 0.4
+   }
+  },
+  "bas": {
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "mainG": {
+    "tronc": [
+     0.02,
+     -0.4,
+     -0.21
+    ]
+   },
+   "poleCoudeG": [
+    -0.4,
+    0,
+    -1
+   ],
+   "poleCoude": [
+    -1,
+    0,
+    0.3
+   ],
+   "bassin": [
+    0,
+    0.95,
+    -0.03
+   ],
+   "tronc": {
+    "incl": 0,
+    "lat": 20
+   },
+   "mainD": {
+    "tronc": [
+     0.03,
+     -0.55,
+     0.22
+    ]
+   },
+   "effort": {
+    "obliques": 0.95,
+    "avant-bras": 0.5,
+    "lombaires": 0.4
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "haut",
+   "a": "bas",
+   "duree": 1.6,
+   "nom": "descente",
+   "legende": "Le buste s'incline du côté de l'haltère, qui glisse le long de la jambe",
+   "intensite": 0.75
+  },
+  {
+   "de": "bas",
+   "a": "bas",
+   "duree": 0.3,
+   "nom": "bas",
+   "legende": "On reste bien de profil, sans se pencher en avant"
+  },
+  {
+   "de": "bas",
+   "a": "haut",
+   "duree": 1.3,
+   "nom": "remontée",
+   "legende": "Les obliques du côté opposé redressent le buste"
+  },
+  {
+   "de": "haut",
+   "a": "haut",
+   "duree": 0.3,
+   "nom": "haut",
+   "legende": "Bien droit, épaules basses"
+  }
+ ]
+}

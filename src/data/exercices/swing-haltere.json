@@ -1,0 +1,49 @@
+{
+  "id": "swing-haltere",
+  "nom": "Swing avec haltère",
+  "categorie": "Corps entier",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "fessiers",
+    "ischios"
+  ],
+  "musclesSecondaires": [
+    "lombaires",
+    "abdos",
+    "epaules-avant"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "charge": "moyen",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "good-morning"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Plus lourd, ou séries de 20."
+  },
+  "depart": "Debout, pieds plus larges que les hanches. Tiens fermement un haltère à deux mains. Dégage l'espace devant toi.",
+  "execution": [
+    "Recule les fesses, l'haltère passe entre les cuisses.",
+    "Garde le dos plat.",
+    "Tends les hanches d'un coup : c'est ce qui lance l'haltère.",
+    "Laisse-le revenir et accompagne-le avec les hanches."
+  ],
+  "respiration": "Souffle quand l'haltère monte, inspire quand il descend.",
+  "erreurs": [
+    "Lever l'haltère avec les bras",
+    "Dos rond",
+    "Plier comme pour un squat",
+    "Haltère mal vissé ou mains glissantes"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 12,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

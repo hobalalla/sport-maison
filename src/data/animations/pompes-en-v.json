@@ -1,0 +1,120 @@
+{
+ "tapis": true,
+ "poses": {
+  "bas": {
+   "mainD": [
+    0.6,
+    0.03,
+    0.24
+   ],
+   "piedD": [
+    -0.46,
+    0.16,
+    0.12
+   ],
+   "orteils": [
+    0.3,
+    -1,
+    0
+   ],
+   "poleGenou": [
+    0,
+    -1,
+    0
+   ],
+   "poleCoude": [
+    -0.7,
+    0.4,
+    1
+   ],
+   "bassin": [
+    0.02,
+    0.79,
+    0
+   ],
+   "tronc": {
+    "incl": 153
+   },
+   "tete": -10,
+   "effort": {
+    "epaules-avant": 1,
+    "triceps": 0.75,
+    "epaules-milieu": 0.55,
+    "pectoraux": 0.4,
+    "abdos": 0.5
+   }
+  },
+  "haut": {
+   "mainD": [
+    0.6,
+    0.03,
+    0.24
+   ],
+   "piedD": [
+    -0.46,
+    0.16,
+    0.12
+   ],
+   "orteils": [
+    0.3,
+    -1,
+    0
+   ],
+   "poleGenou": [
+    0,
+    -1,
+    0
+   ],
+   "poleCoude": [
+    -0.7,
+    0.4,
+    1
+   ],
+   "bassin": [
+    0,
+    0.9,
+    0
+   ],
+   "tronc": {
+    "incl": 145
+   },
+   "effort": {
+    "epaules-avant": 0.45,
+    "triceps": 0.45,
+    "epaules-milieu": 0.25,
+    "abdos": 0.4
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "bas",
+   "a": "haut",
+   "duree": 1.2,
+   "nom": "poussée",
+   "legende": "On pousse le sol pour remonter, les fesses restent hautes"
+  },
+  {
+   "de": "haut",
+   "a": "haut",
+   "duree": 0.4,
+   "nom": "haut",
+   "legende": "Bras tendus, le corps forme un V à l'envers"
+  },
+  {
+   "de": "haut",
+   "a": "bas",
+   "duree": 1.9,
+   "nom": "descente",
+   "legende": "On plie les coudes : le haut du crâne descend vers le sol",
+   "intensite": 0.65
+  },
+  {
+   "de": "bas",
+   "a": "bas",
+   "duree": 0.3,
+   "nom": "bas",
+   "legende": "Le front s'approche du sol, sans le toucher"
+  }
+ ]
+}

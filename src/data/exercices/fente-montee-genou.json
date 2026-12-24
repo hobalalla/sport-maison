@@ -1,0 +1,47 @@
+{
+  "id": "fente-montee-genou",
+  "nom": "Fente arrière et montée de genou",
+  "categorie": "Cardio",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "quadriceps",
+    "fessiers"
+  ],
+  "musclesSecondaires": [
+    "flechisseurs-hanche",
+    "ischios",
+    "mollets"
+  ],
+  "materiel": [],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "fentes-arriere"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Ajouter un petit saut en haut."
+  },
+  "depart": "Debout, pieds largeur de hanches, bras souples.",
+  "execution": [
+    "Fais une fente arrière.",
+    "Pousse sur la jambe avant pour remonter.",
+    "Monte le genou arrière devant toi.",
+    "Repars en arrière avec la même jambe, puis change de côté."
+  ],
+  "respiration": "Inspire en descendant, souffle en montant le genou.",
+  "erreurs": [
+    "Se jeter en arrière",
+    "Genou avant qui rentre",
+    "Buste qui plonge",
+    "Perdre l'équilibre : ralentis"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 45,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

@@ -1,0 +1,130 @@
+{
+ "halteres": "goblet",
+ "poses": {
+  "bas": {
+   "piedD": [
+    0.02,
+    0.08,
+    0.24
+   ],
+   "orteils": [
+    1,
+    -0.12,
+    0.25
+   ],
+   "poleGenou": [
+    1,
+    0.1,
+    0.25
+   ],
+   "bassin": [
+    0,
+    0.91,
+    0
+   ],
+   "tronc": {
+    "incl": 2,
+    "rot": 10
+   },
+   "torsion": 38,
+   "regard": -10,
+   "mainD": {
+    "tronc": [
+     0.36,
+     0.26,
+     0.045
+    ]
+   },
+   "poleCoude": [
+    0,
+    -1,
+    0.4
+   ],
+   "effort": {
+    "obliques": 0.5,
+    "epaules-avant": 0.6,
+    "epaules-milieu": 0.4,
+    "abdos": 0.4
+   }
+  },
+  "haut": {
+   "piedD": [
+    0.02,
+    0.08,
+    0.24
+   ],
+   "orteils": [
+    1,
+    -0.12,
+    0.25
+   ],
+   "poleGenou": [
+    1,
+    0.1,
+    0.25
+   ],
+   "bassin": [
+    -0.16,
+    0.7,
+    0
+   ],
+   "tronc": {
+    "incl": 28,
+    "rot": -12
+   },
+   "torsion": -38,
+   "regard": 10,
+   "tete": -8,
+   "mainD": {
+    "tronc": [
+     0.33,
+     -0.34,
+     0.045
+    ]
+   },
+   "poleCoude": [
+    0,
+    -1,
+    0.4
+   ],
+   "effort": {
+    "obliques": 1,
+    "abdos": 0.7,
+    "quadriceps": 0.55,
+    "fessiers": 0.5,
+    "epaules-avant": 0.4
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "bas",
+   "a": "haut",
+   "duree": 1,
+   "nom": "bûcheron",
+   "legende": "On tire l'haltère en diagonale, de l'épaule vers la hanche opposée"
+  },
+  {
+   "de": "haut",
+   "a": "haut",
+   "duree": 0.3,
+   "nom": "bas",
+   "legende": "Genoux fléchis, le buste a tourné, dos droit"
+  },
+  {
+   "de": "haut",
+   "a": "bas",
+   "duree": 1.5,
+   "nom": "remontée",
+   "legende": "On remonte par le même chemin, en contrôlant",
+   "intensite": 0.65
+  },
+  {
+   "de": "bas",
+   "a": "bas",
+   "duree": 0.3,
+   "nom": "haut",
+   "legende": "Haltère en haut d'un côté, bras presque tendus"
+  }
+ ]
+}

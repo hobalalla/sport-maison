@@ -1,0 +1,46 @@
+{
+  "id": "planche-ours",
+  "nom": "Planche de l'ours",
+  "categorie": "Gainage",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "abdos",
+    "quadriceps"
+  ],
+  "musclesSecondaires": [
+    "epaules-avant",
+    "obliques"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "bird-dog"
+  },
+  "mode": "duree",
+  "impact": false,
+  "plusDur": {
+    "texte": "Lever une main ou un pied, en alternant."
+  },
+  "depart": "À quatre pattes, mains sous les épaules, orteils retournés au sol.",
+  "execution": [
+    "Serre le ventre.",
+    "Décolle les genoux de quelques centimètres.",
+    "Garde le dos plat comme une table.",
+    "Tiens, puis repose les genoux."
+  ],
+  "respiration": "Respire normalement pendant toute la tenue.",
+  "erreurs": [
+    "Fesses trop hautes",
+    "Dos rond ou creusé",
+    "Bloquer sa respiration"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "secondes": 20,
+    "repos": 45
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "touches-chevilles",
+  "nom": "Touches de chevilles",
+  "categorie": "Gainage",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "obliques"
+  ],
+  "musclesSecondaires": [
+    "abdos"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Garder la tête posée au sol."
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Garder les épaules plus hautes et ralentir chaque touche."
+  },
+  "depart": "Allongé sur le dos, genoux pliés, pieds à plat, bras le long du corps, épaules décollées.",
+  "execution": [
+    "Penche le buste sur le côté.",
+    "Glisse la main vers la cheville.",
+    "Reviens au centre sans reposer les épaules.",
+    "Change de côté."
+  ],
+  "respiration": "Souffle à chaque touche.",
+  "erreurs": [
+    "Menton collé à la poitrine",
+    "Reposer les épaules",
+    "Rapprocher seulement la main, sans bouger le buste"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 12,
+    "repos": 45,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

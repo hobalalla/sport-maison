@@ -1,0 +1,47 @@
+{
+  "id": "planche-laterale-genoux",
+  "nom": "Planche latérale sur les genoux",
+  "categorie": "Gainage",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "obliques"
+  ],
+  "musclesSecondaires": [
+    "abdos",
+    "epaules-milieu",
+    "fessiers"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Tenir 10 secondes et recommencer."
+  },
+  "mode": "duree",
+  "impact": false,
+  "plusDur": {
+    "id": "planche-laterale"
+  },
+  "depart": "Sur le côté, coude sous l'épaule, genoux pliés vers l'arrière.",
+  "execution": [
+    "Appuie sur l'avant-bras et les genoux.",
+    "Monte le bassin.",
+    "Aligne genoux, hanches et épaules.",
+    "Tiens sans laisser le bassin descendre."
+  ],
+  "respiration": "Respire normalement pendant toute la tenue.",
+  "erreurs": [
+    "Coude trop loin de l'épaule",
+    "Bassin qui recule",
+    "Épaule tassée vers l'oreille"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "secondes": 20,
+    "repos": 45,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

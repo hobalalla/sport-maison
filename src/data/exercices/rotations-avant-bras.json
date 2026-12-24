@@ -1,0 +1,46 @@
+{
+  "id": "rotations-avant-bras",
+  "nom": "Rotations des avant-bras",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "avant-bras"
+  ],
+  "musclesSecondaires": [
+    "biceps"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "charge": "leger",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Avec un seul haltère, une main après l'autre."
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Tenir l'haltère par une extrémité."
+  },
+  "depart": "Debout, coudes pliés à angle droit et collés au corps, haltères légers.",
+  "execution": [
+    "Tourne les paumes vers le plafond.",
+    "Marque un court arrêt.",
+    "Tourne-les vers le sol.",
+    "Garde les coudes immobiles."
+  ],
+  "respiration": "Respire normalement, sans bloquer.",
+  "erreurs": [
+    "Coudes qui s'écartent",
+    "Prendre trop lourd",
+    "Aller par à-coups",
+    "Forcer en fin de rotation"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 12,
+    "repos": 45
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

@@ -1,0 +1,170 @@
+{
+ "tapis": true,
+ "poses": {
+  "d": {
+   "mainD": {
+    "tronc": [
+     0.07,
+     0.17,
+     0.14
+    ]
+   },
+   "poleCoude": [
+    0.2,
+    0.1,
+    1
+   ],
+   "priseD": "libre",
+   "tete": 16,
+   "bassin": [
+    0,
+    0.125,
+    0
+   ],
+   "tronc": {
+    "incl": -68
+   },
+   "dos": 30,
+   "torsion": 28,
+   "piedG": [
+    0.36,
+    0.5,
+    -0.08
+   ],
+   "poleGenouG": [
+    -1,
+    1,
+    0
+   ],
+   "orteilsG": [
+    1,
+    0.1,
+    0
+   ],
+   "piedD": [
+    0.83,
+    0.26,
+    0.1
+   ],
+   "poleGenou": [
+    0,
+    1,
+    0
+   ],
+   "orteils": [
+    1,
+    0.4,
+    0
+   ],
+   "effort": {
+    "abdos": 0.95,
+    "obliques": 1,
+    "flechisseurs-hanche": 0.6
+   }
+  },
+  "g": {
+   "mainD": {
+    "tronc": [
+     0.07,
+     0.17,
+     0.14
+    ]
+   },
+   "poleCoude": [
+    0.2,
+    0.1,
+    1
+   ],
+   "priseD": "libre",
+   "tete": 16,
+   "bassin": [
+    0,
+    0.125,
+    0
+   ],
+   "tronc": {
+    "incl": -68
+   },
+   "dos": 30,
+   "torsion": -28,
+   "piedG": [
+    0.83,
+    0.26,
+    -0.1
+   ],
+   "poleGenouG": [
+    0,
+    1,
+    0
+   ],
+   "orteilsG": [
+    1,
+    0.4,
+    0
+   ],
+   "piedD": [
+    0.36,
+    0.5,
+    0.08
+   ],
+   "poleGenou": [
+    -1,
+    1,
+    0
+   ],
+   "orteils": [
+    1,
+    0.1,
+    0
+   ],
+   "effort": {
+    "abdos": 0.95,
+    "obliques": 1,
+    "flechisseurs-hanche": 0.6
+   },
+   "mainG": {
+    "tronc": [
+     0.07,
+     0.17,
+     -0.14
+    ]
+   },
+   "poleCoudeG": [
+    0.2,
+    0.1,
+    -1
+   ],
+   "priseG": "libre"
+  }
+ },
+ "phases": [
+  {
+   "de": "d",
+   "a": "g",
+   "duree": 1,
+   "nom": "pédale",
+   "legende": "Le coude gauche va vers le genou droit, l'autre jambe se tend"
+  },
+  {
+   "de": "g",
+   "a": "g",
+   "duree": 0.25,
+   "nom": "tenue",
+   "legende": "C'est le buste qui tourne, pas seulement le coude"
+  },
+  {
+   "de": "g",
+   "a": "d",
+   "duree": 1,
+   "nom": "pédale",
+   "legende": "On pédale lentement : coude droit vers genou gauche"
+  },
+  {
+   "de": "d",
+   "a": "d",
+   "duree": 0.25,
+   "nom": "tenue",
+   "legende": "Le bas du dos reste collé au sol"
+  }
+ ]
+}

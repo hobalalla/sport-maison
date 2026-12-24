@@ -1,0 +1,163 @@
+{
+ "tapis": true,
+ "poses": {
+  "a": {
+   "genouD": [
+    0.47,
+    0.07,
+    0
+   ],
+   "genouG": [
+    0.47,
+    0.23,
+    0
+   ],
+   "piedD": [
+    0.47,
+    0.08,
+    0.42
+   ],
+   "piedG": [
+    0.47,
+    0.23,
+    0.42
+   ],
+   "orteils": [
+    0,
+    0,
+    1
+   ],
+   "orteilsG": [
+    0,
+    0,
+    1
+   ],
+   "coudeD": [
+    1.33,
+    0.04,
+    0
+   ],
+   "mainD": [
+    1.33,
+    0.04,
+    -0.27
+   ],
+   "mainG": {
+    "tronc": [
+     0.02,
+     -0.42,
+     -0.22
+    ]
+   },
+   "coudeG": {
+    "tronc": [
+     -0.08,
+     -0.22,
+     -0.36
+    ]
+   },
+   "bassin": [
+    0.885,
+    0.29,
+    0
+   ],
+   "tronc": {
+    "incl": 62,
+    "rot": 90
+   },
+   "effort": {
+    "obliques": 0.8,
+    "abdos": 0.45,
+    "fessiers": 0.45,
+    "epaules-milieu": 0.35
+   }
+  },
+  "b": {
+   "genouD": [
+    0.47,
+    0.07,
+    0
+   ],
+   "genouG": [
+    0.47,
+    0.23,
+    0
+   ],
+   "piedD": [
+    0.47,
+    0.08,
+    0.42
+   ],
+   "piedG": [
+    0.47,
+    0.23,
+    0.42
+   ],
+   "orteils": [
+    0,
+    0,
+    1
+   ],
+   "orteilsG": [
+    0,
+    0,
+    1
+   ],
+   "coudeD": [
+    1.33,
+    0.04,
+    0
+   ],
+   "mainD": [
+    1.33,
+    0.04,
+    -0.27
+   ],
+   "mainG": {
+    "tronc": [
+     0.02,
+     -0.42,
+     -0.22
+    ]
+   },
+   "coudeG": {
+    "tronc": [
+     -0.08,
+     -0.22,
+     -0.36
+    ]
+   },
+   "bassin": [
+    0.88,
+    0.3,
+    0
+   ],
+   "tronc": {
+    "incl": 63,
+    "rot": 90
+   },
+   "effort": {
+    "obliques": 0.85,
+    "abdos": 0.5,
+    "fessiers": 0.5,
+    "epaules-milieu": 0.35
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 2,
+   "nom": "tenue",
+   "legende": "Genoux au sol, coude sous l'épaule : genoux, hanches et épaules alignés"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 2,
+   "nom": "tenue",
+   "legende": "Le bassin reste haut, on respire normalement"
+  }
+ ]
+}

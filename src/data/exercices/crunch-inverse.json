@@ -1,0 +1,45 @@
+{
+  "id": "crunch-inverse",
+  "nom": "Crunch inversé",
+  "categorie": "Gainage",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "abdos"
+  ],
+  "musclesSecondaires": [
+    "flechisseurs-hanche",
+    "obliques"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Garder les fesses au sol et rapprocher seulement les genoux."
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "releves-de-jambes"
+  },
+  "depart": "Allongé sur le dos, bras le long du corps, genoux pliés au-dessus des hanches.",
+  "execution": [
+    "Serre le ventre.",
+    "Enroule le bassin : les fesses décollent.",
+    "Rapproche les genoux de la poitrine.",
+    "Déroule le dos lentement."
+  ],
+  "respiration": "Souffle en enroulant, inspire en déroulant.",
+  "erreurs": [
+    "Balancer les jambes",
+    "Pousser fort avec les bras",
+    "Laisser retomber les fesses"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 45
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

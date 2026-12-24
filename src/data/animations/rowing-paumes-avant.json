@@ -1,0 +1,115 @@
+{
+ "prise": "dehors",
+ "halteres": "mains",
+ "poses": {
+  "bas": {
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "poleGenou": [
+    1,
+    0,
+    0.15
+   ],
+   "tete": -25,
+   "bassin": [
+    -0.15,
+    0.88,
+    0
+   ],
+   "tronc": {
+    "incl": 48
+   },
+   "mainD": [
+    0.21,
+    0.64,
+    0.17
+   ],
+   "poleCoude": [
+    -1,
+    0.2,
+    0.2
+   ],
+   "effort": {
+    "dorsaux": 0.3,
+    "biceps": 0.3,
+    "lombaires": 0.45,
+    "ischios": 0.3,
+    "avant-bras": 0.4
+   }
+  },
+  "haut": {
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "poleGenou": [
+    1,
+    0,
+    0.15
+   ],
+   "tete": -25,
+   "bassin": [
+    -0.15,
+    0.88,
+    0
+   ],
+   "tronc": {
+    "incl": 48
+   },
+   "mainD": [
+    0.03,
+    0.86,
+    0.17
+   ],
+   "poleCoude": [
+    -1,
+    0.7,
+    0.05
+   ],
+   "effort": {
+    "dorsaux": 1,
+    "biceps": 0.9,
+    "haut-du-dos": 0.75,
+    "epaules-arriere": 0.4,
+    "lombaires": 0.5,
+    "ischios": 0.3,
+    "avant-bras": 0.5
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "bas",
+   "a": "haut",
+   "duree": 1.2,
+   "nom": "tirage",
+   "legende": "Paumes vers l'avant : on tire les coudes le long du corps"
+  },
+  {
+   "de": "haut",
+   "a": "haut",
+   "duree": 0.4,
+   "nom": "haut",
+   "legende": "Haltères près du ventre, omoplates serrées"
+  },
+  {
+   "de": "haut",
+   "a": "bas",
+   "duree": 2,
+   "nom": "descente",
+   "legende": "Descente lente jusqu'aux bras tendus",
+   "intensite": 0.65
+  },
+  {
+   "de": "bas",
+   "a": "bas",
+   "duree": 0.4,
+   "nom": "bas",
+   "legende": "Dos plat, genoux souples"
+  }
+ ]
+}

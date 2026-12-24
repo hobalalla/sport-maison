@@ -1,0 +1,49 @@
+{
+  "id": "developpe-arnold",
+  "nom": "Développé Arnold",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "epaules-avant",
+    "epaules-milieu"
+  ],
+  "musclesSecondaires": [
+    "triceps",
+    "haut-du-dos",
+    "abdos"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "charge": "moyen",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "developpe-epaules-debout"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Une seconde de pause en bas, puis descente en 3 secondes."
+  },
+  "depart": "Debout, abdos serrés. Haltères devant les épaules, coudes devant toi, paumes tournées vers ton visage.",
+  "execution": [
+    "Ouvre les coudes vers les côtés pendant que les paumes tournent.",
+    "Pousse au-dessus de la tête, paumes vers l'avant.",
+    "Redescends en refermant les coudes devant toi.",
+    "Finis avec les paumes face à toi."
+  ],
+  "respiration": "Souffle en poussant, inspire en descendant.",
+  "erreurs": [
+    "Creuser le bas du dos",
+    "Aller trop vite dans la rotation",
+    "Prendre trop lourd",
+    "Pousser avec les jambes"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 75
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

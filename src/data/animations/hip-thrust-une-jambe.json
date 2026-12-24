@@ -1,0 +1,160 @@
+{
+ "tapis": false,
+ "banc": {
+  "x": -0.56,
+  "z": -0.225,
+  "angle": 90
+ },
+ "poses": {
+  "bas": {
+   "piedD": [
+    0.45,
+    0.08,
+    0.08
+   ],
+   "poleGenou": [
+    0,
+    1,
+    0.15
+   ],
+   "orteils": [
+    1,
+    -0.1,
+    0.15
+   ],
+   "mainD": {
+    "tronc": [
+     0.13,
+     -0.42,
+     0.15
+    ]
+   },
+   "poleCoude": [
+    -0.5,
+    0,
+    1
+   ],
+   "bassin": [
+    -0.09,
+    0.25,
+    0
+   ],
+   "tronc": {
+    "incl": -54
+   },
+   "tete": 12,
+   "effort": {
+    "fessiers": 0.55,
+    "ischios": 0.45,
+    "quadriceps": 0.55,
+    "abdos": 0.4
+   },
+   "piedG": [
+    0.62,
+    0.62,
+    -0.1
+   ],
+   "poleGenouG": [
+    0,
+    1,
+    0
+   ],
+   "orteilsG": [
+    0.4,
+    1,
+    0
+   ]
+  },
+  "haut": {
+   "piedD": [
+    0.45,
+    0.08,
+    0.08
+   ],
+   "poleGenou": [
+    0,
+    1,
+    0.15
+   ],
+   "orteils": [
+    1,
+    -0.1,
+    0.15
+   ],
+   "mainD": {
+    "tronc": [
+     0.13,
+     -0.42,
+     0.15
+    ]
+   },
+   "poleCoude": [
+    -0.5,
+    0,
+    1
+   ],
+   "bassin": [
+    0,
+    0.545,
+    0
+   ],
+   "tronc": {
+    "incl": -89
+   },
+   "tete": 32,
+   "effort": {
+    "fessiers": 1,
+    "ischios": 0.8,
+    "quadriceps": 0.55,
+    "abdos": 0.4
+   },
+   "piedG": [
+    0.84,
+    0.6,
+    -0.1
+   ],
+   "poleGenouG": [
+    0,
+    1,
+    0
+   ],
+   "orteilsG": [
+    0.4,
+    1,
+    0
+   ]
+  }
+ },
+ "phases": [
+  {
+   "de": "bas",
+   "a": "haut",
+   "duree": 1.1,
+   "nom": "montée",
+   "legende": "Un seul pied pousse, le bassin monte"
+  },
+  {
+   "de": "haut",
+   "a": "haut",
+   "duree": 0.7,
+   "nom": "haut",
+   "legende": "Bassin bien horizontal, fessier serré"
+  },
+  {
+   "de": "haut",
+   "a": "bas",
+   "duree": 1.8,
+   "nom": "descente",
+   "legende": "Descente lente",
+   "intensite": 0.7
+  },
+  {
+   "de": "bas",
+   "a": "bas",
+   "duree": 0.3,
+   "nom": "bas",
+   "legende": "On repart sans poser les fesses",
+   "intensite": 0.6
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "poses": {
+  "bas": {
+   "mainD": {
+    "tronc": [
+     0.02,
+     -0.4,
+     0.21
+    ]
+   },
+   "poleCoude": [
+    -0.4,
+    0,
+    1
+   ],
+   "poleGenou": [
+    1,
+    0.1,
+    0.1
+   ],
+   "bassin": [
+    -0.17,
+    0.72,
+    0
+   ],
+   "tronc": {
+    "incl": 22
+   },
+   "piedD": [
+    0.02,
+    0.08,
+    0.13
+   ],
+   "effort": {
+    "mollets": 0.35,
+    "quadriceps": 0.6,
+    "fessiers": 0.3
+   }
+  },
+  "haut": {
+   "mainD": {
+    "tronc": [
+     0.02,
+     -0.4,
+     0.21
+    ]
+   },
+   "poleCoude": [
+    -0.4,
+    0,
+    1
+   ],
+   "poleGenou": [
+    1,
+    0.1,
+    0.1
+   ],
+   "bassin": [
+    -0.17,
+    0.79,
+    0
+   ],
+   "tronc": {
+    "incl": 22
+   },
+   "piedD": [
+    0,
+    0.16,
+    0.13
+   ],
+   "orteils": [
+    1,
+    -0.62,
+    0.1
+   ],
+   "effort": {
+    "mollets": 1,
+    "quadriceps": 0.65,
+    "fessiers": 0.35
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "bas",
+   "a": "haut",
+   "duree": 0.9,
+   "nom": "montée",
+   "legende": "Genoux fléchis, les talons montent"
+  },
+  {
+   "de": "haut",
+   "a": "haut",
+   "duree": 0.7,
+   "nom": "haut",
+   "legende": "On tient une seconde sur l'avant des pieds"
+  },
+  {
+   "de": "haut",
+   "a": "bas",
+   "duree": 1.3,
+   "nom": "descente",
+   "legende": "Les talons redescendent lentement",
+   "intensite": 0.65
+  },
+  {
+   "de": "bas",
+   "a": "bas",
+   "duree": 0.3,
+   "nom": "bas",
+   "legende": "Les genoux gardent le même angle du début à la fin"
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "poses": {
+  "sol": {
+   "mainD": {
+    "tronc": [
+     0.14,
+     -0.4,
+     0.4
+    ]
+   },
+   "poleCoude": [
+    -1,
+    -0.3,
+    0.1
+   ],
+   "priseD": "poing",
+   "bassin": [
+    0,
+    0.925,
+    0
+   ],
+   "tronc": {
+    "incl": 3
+   },
+   "piedD": [
+    0.02,
+    0.09,
+    0.09
+   ],
+   "orteils": [
+    1,
+    -0.35,
+    0.1
+   ],
+   "effort": {
+    "mollets": 0.8,
+    "avant-bras": 0.4,
+    "abdos": 0.3
+   }
+  },
+  "air": {
+   "mainD": {
+    "tronc": [
+     0.14,
+     -0.33,
+     0.4
+    ]
+   },
+   "poleCoude": [
+    -1,
+    -0.3,
+    0.1
+   ],
+   "priseD": "poing",
+   "bassin": [
+    0,
+    1.01,
+    0
+   ],
+   "tronc": {
+    "incl": 3
+   },
+   "piedD": [
+    0.02,
+    0.18,
+    0.09
+   ],
+   "orteils": [
+    0.8,
+    -1,
+    0.1
+   ],
+   "effort": {
+    "mollets": 1,
+    "avant-bras": 0.5,
+    "quadriceps": 0.4,
+    "abdos": 0.3
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "sol",
+   "a": "air",
+   "duree": 0.26,
+   "nom": "saut",
+   "legende": "Petits sauts sur l'avant des pieds, sans corde"
+  },
+  {
+   "de": "air",
+   "a": "sol",
+   "duree": 0.26,
+   "nom": "réception",
+   "legende": "Réception souple, les poignets tournent comme avec une corde"
+  }
+ ]
+}

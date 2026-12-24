@@ -1,0 +1,342 @@
+{
+ "poses": {
+  "n": {
+   "mainD": {
+    "tronc": [
+     0.2,
+     0.14,
+     0.1
+    ]
+   },
+   "poleCoude": [
+    0,
+    -1,
+    0.3
+   ],
+   "priseD": "poing",
+   "bassin": [
+    0,
+    0.93,
+    0
+   ],
+   "tronc": {
+    "incl": 3
+   },
+   "piedD": [
+    0.02,
+    0.08,
+    0.12
+   ],
+   "effort": {
+    "abdos": 0.3,
+    "epaules-avant": 0.3
+   }
+  },
+  "ad": {
+   "mainD": {
+    "tronc": [
+     0.2,
+     0.14,
+     0.1
+    ]
+   },
+   "poleCoude": [
+    0,
+    -1,
+    0.3
+   ],
+   "priseD": "poing",
+   "bassin": [
+    0,
+    0.94,
+    -0.03
+   ],
+   "tronc": {
+    "incl": -3
+   },
+   "piedG": [
+    0.02,
+    0.08,
+    -0.1
+   ],
+   "piedD": [
+    0.3,
+    0.62,
+    0.1
+   ],
+   "poleGenou": [
+    1,
+    0.5,
+    0
+   ],
+   "orteils": [
+    1,
+    -0.7,
+    0
+   ],
+   "effort": {
+    "flechisseurs-hanche": 0.9,
+    "quadriceps": 0.5,
+    "abdos": 0.6,
+    "fessiers": 0.3
+   }
+  },
+  "kd": {
+   "mainD": {
+    "tronc": [
+     0.2,
+     0.14,
+     0.1
+    ]
+   },
+   "poleCoude": [
+    0,
+    -1,
+    0.3
+   ],
+   "priseD": "poing",
+   "bassin": [
+    -0.03,
+    0.94,
+    -0.03
+   ],
+   "tronc": {
+    "incl": -12
+   },
+   "dos": 6,
+   "piedG": [
+    0.02,
+    0.08,
+    -0.1
+   ],
+   "piedD": [
+    0.74,
+    0.98,
+    0.1
+   ],
+   "poleGenou": [
+    0,
+    1,
+    0
+   ],
+   "orteils": [
+    0.3,
+    1,
+    0
+   ],
+   "effort": {
+    "quadriceps": 1,
+    "flechisseurs-hanche": 1,
+    "abdos": 0.7,
+    "fessiers": 0.4,
+    "mollets": 0.3
+   }
+  },
+  "ag": {
+   "mainD": {
+    "tronc": [
+     0.2,
+     0.14,
+     0.1
+    ]
+   },
+   "poleCoude": [
+    0,
+    -1,
+    0.3
+   ],
+   "priseD": "poing",
+   "bassin": [
+    0,
+    0.94,
+    0.03
+   ],
+   "tronc": {
+    "incl": -3
+   },
+   "piedG": [
+    0.3,
+    0.62,
+    -0.1
+   ],
+   "piedD": [
+    0.02,
+    0.08,
+    0.1
+   ],
+   "poleGenou": [
+    1,
+    0.5,
+    0
+   ],
+   "orteils": [
+    1,
+    -0.7,
+    0
+   ],
+   "effort": {
+    "flechisseurs-hanche": 0.9,
+    "quadriceps": 0.5,
+    "abdos": 0.6,
+    "fessiers": 0.3
+   },
+   "mainG": {
+    "tronc": [
+     0.2,
+     0.14,
+     -0.1
+    ]
+   },
+   "poleCoudeG": [
+    0,
+    -1,
+    -0.3
+   ],
+   "poleGenouG": [
+    1,
+    0.5,
+    0
+   ],
+   "orteilsG": [
+    1,
+    -0.7,
+    0
+   ],
+   "priseG": "poing"
+  },
+  "kg": {
+   "mainD": {
+    "tronc": [
+     0.2,
+     0.14,
+     0.1
+    ]
+   },
+   "poleCoude": [
+    0,
+    -1,
+    0.3
+   ],
+   "priseD": "poing",
+   "bassin": [
+    -0.03,
+    0.94,
+    0.03
+   ],
+   "tronc": {
+    "incl": -12
+   },
+   "dos": 6,
+   "piedG": [
+    0.74,
+    0.98,
+    -0.1
+   ],
+   "piedD": [
+    0.02,
+    0.08,
+    0.1
+   ],
+   "poleGenou": [
+    0,
+    1,
+    0
+   ],
+   "orteils": [
+    0.3,
+    1,
+    0
+   ],
+   "effort": {
+    "quadriceps": 1,
+    "flechisseurs-hanche": 1,
+    "abdos": 0.7,
+    "fessiers": 0.4,
+    "mollets": 0.3
+   },
+   "mainG": {
+    "tronc": [
+     0.2,
+     0.14,
+     -0.1
+    ]
+   },
+   "poleCoudeG": [
+    0,
+    -1,
+    -0.3
+   ],
+   "poleGenouG": [
+    0,
+    1,
+    0
+   ],
+   "orteilsG": [
+    0.3,
+    1,
+    0
+   ],
+   "priseG": "poing"
+  }
+ },
+ "phases": [
+  {
+   "de": "n",
+   "a": "ad",
+   "duree": 0.4,
+   "nom": "genou",
+   "legende": "Le genou monte d'abord"
+  },
+  {
+   "de": "ad",
+   "a": "kd",
+   "duree": 0.28,
+   "nom": "coup de pied",
+   "legende": "Puis le pied part devant, à hauteur du ventre"
+  },
+  {
+   "de": "kd",
+   "a": "ad",
+   "duree": 0.28,
+   "nom": "retour",
+   "legende": "On replie la jambe"
+  },
+  {
+   "de": "ad",
+   "a": "n",
+   "duree": 0.4,
+   "nom": "pose",
+   "legende": "On repose le pied en contrôle",
+   "intensite": 0.7
+  },
+  {
+   "de": "n",
+   "a": "ag",
+   "duree": 0.4,
+   "nom": "genou",
+   "legende": "Autre jambe : genou d'abord"
+  },
+  {
+   "de": "ag",
+   "a": "kg",
+   "duree": 0.28,
+   "nom": "coup de pied",
+   "legende": "La jambe se tend sans claquer"
+  },
+  {
+   "de": "kg",
+   "a": "ag",
+   "duree": 0.28,
+   "nom": "retour",
+   "legende": "On replie la jambe"
+  },
+  {
+   "de": "ag",
+   "a": "n",
+   "duree": 0.4,
+   "nom": "pose",
+   "legende": "La garde reste haute",
+   "intensite": 0.7
+  }
+ ]
+}

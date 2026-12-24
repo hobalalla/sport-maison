@@ -1,0 +1,102 @@
+{
+ "prise": "dedans",
+ "halteres": "mains",
+ "poses": {
+  "bas": {
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "mainD": {
+    "tronc": [
+     0.17,
+     -0.52,
+     0.15
+    ]
+   },
+   "poleCoude": [
+    -0.2,
+    0.3,
+    1
+   ],
+   "effort": {
+    "epaules-milieu": 0.2,
+    "haut-du-dos": 0.2
+   }
+  },
+  "haut": {
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "mainD": {
+    "tronc": [
+     0.2,
+     -0.13,
+     0.24
+    ]
+   },
+   "poleCoude": [
+    0,
+    0.35,
+    1
+   ],
+   "effort": {
+    "epaules-milieu": 1,
+    "haut-du-dos": 0.85,
+    "epaules-avant": 0.4,
+    "biceps": 0.5,
+    "avant-bras": 0.4
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "bas",
+   "a": "haut",
+   "duree": 1.2,
+   "nom": "montée",
+   "legende": "Les coudes montent sur les côtés, les haltères glissent près du corps"
+  },
+  {
+   "de": "haut",
+   "a": "haut",
+   "duree": 0.4,
+   "nom": "haut",
+   "legende": "Coudes à hauteur des épaules, pas plus haut"
+  },
+  {
+   "de": "haut",
+   "a": "bas",
+   "duree": 2,
+   "nom": "descente",
+   "legende": "Descente lente, sans lâcher",
+   "intensite": 0.65
+  },
+  {
+   "de": "bas",
+   "a": "bas",
+   "duree": 0.4,
+   "nom": "bas",
+   "legende": "Bras tendus devant les cuisses, épaules basses"
+  }
+ ]
+}

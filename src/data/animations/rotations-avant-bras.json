@@ -1,0 +1,151 @@
+{
+ "halteres": "mains",
+ "poses": {
+  "bas": {
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "coudeD": {
+    "tronc": [
+     0,
+     -0.32,
+     0.21
+    ]
+   },
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "mainD": {
+    "tronc": [
+     0.27,
+     -0.33,
+     0.22
+    ]
+   },
+   "priseD": "pronation",
+   "effort": {
+    "avant-bras": 0.9,
+    "biceps": 0.3
+   }
+  },
+  "m": {
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "coudeD": {
+    "tronc": [
+     0,
+     -0.32,
+     0.21
+    ]
+   },
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "mainD": {
+    "tronc": [
+     0.27,
+     -0.33,
+     0.22
+    ]
+   },
+   "priseD": "neutre",
+   "effort": {
+    "avant-bras": 0.6,
+    "biceps": 0.3
+   }
+  },
+  "haut": {
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "coudeD": {
+    "tronc": [
+     0,
+     -0.32,
+     0.21
+    ]
+   },
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "mainD": {
+    "tronc": [
+     0.27,
+     -0.33,
+     0.22
+    ]
+   },
+   "priseD": "supination",
+   "effort": {
+    "avant-bras": 0.9,
+    "biceps": 0.3
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "bas",
+   "a": "m",
+   "duree": 0.7,
+   "nom": "rotation",
+   "legende": "Coudes pliés contre le corps, les avant-bras tournent"
+  },
+  {
+   "de": "m",
+   "a": "haut",
+   "duree": 0.7,
+   "nom": "rotation",
+   "legende": "Paumes vers le plafond"
+  },
+  {
+   "de": "haut",
+   "a": "haut",
+   "duree": 0.4,
+   "nom": "tenue",
+   "legende": "On va au bout de la rotation, sans forcer"
+  },
+  {
+   "de": "haut",
+   "a": "m",
+   "duree": 0.7,
+   "nom": "rotation",
+   "legende": "On retourne lentement les haltères"
+  },
+  {
+   "de": "m",
+   "a": "bas",
+   "duree": 0.7,
+   "nom": "rotation",
+   "legende": "Paumes vers le sol, coudes immobiles"
+  },
+  {
+   "de": "bas",
+   "a": "bas",
+   "duree": 0.4,
+   "nom": "tenue",
+   "legende": "Seuls les avant-bras bougent"
+  }
+ ]
+}

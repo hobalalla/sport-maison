@@ -1,0 +1,118 @@
+{
+ "tapis": true,
+ "poses": {
+  "bas": {
+   "piedD": [
+    0,
+    0.16,
+    0.12
+   ],
+   "orteils": [
+    0.4,
+    -1,
+    0
+   ],
+   "mainD": [
+    1.32,
+    0.03,
+    0.22
+   ],
+   "poleGenou": [
+    0,
+    -1,
+    0
+   ],
+   "poleCoude": [
+    -0.5,
+    1,
+    0.8
+   ],
+   "bassin": [
+    0.846,
+    0.435,
+    0
+   ],
+   "tronc": {
+    "incl": 72
+   },
+   "effort": {
+    "abdos": 0.6,
+    "epaules-avant": 0.4,
+    "quadriceps": 0.3
+   }
+  },
+  "haut": {
+   "piedD": [
+    0,
+    0.16,
+    0.12
+   ],
+   "orteils": [
+    1,
+    -1,
+    0
+   ],
+   "mainD": [
+    1.32,
+    0.03,
+    0.22
+   ],
+   "poleGenou": [
+    0,
+    -1,
+    0
+   ],
+   "poleCoude": [
+    -0.5,
+    1,
+    0.8
+   ],
+   "bassin": [
+    0.6,
+    0.79,
+    0
+   ],
+   "tronc": {
+    "incl": 136
+   },
+   "tete": 8,
+   "effort": {
+    "ischios": 0.7,
+    "mollets": 0.65,
+    "haut-du-dos": 0.5,
+    "epaules-avant": 0.4
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "bas",
+   "a": "haut",
+   "duree": 1.6,
+   "nom": "recul",
+   "legende": "Depuis la planche, les fesses montent et reculent"
+  },
+  {
+   "de": "haut",
+   "a": "haut",
+   "duree": 1.6,
+   "nom": "V inversé",
+   "legende": "On pousse les talons vers le sol, dos long"
+  },
+  {
+   "de": "haut",
+   "a": "bas",
+   "duree": 1.4,
+   "nom": "retour",
+   "legende": "Retour en planche, ventre serré",
+   "intensite": 0.65
+  },
+  {
+   "de": "bas",
+   "a": "bas",
+   "duree": 0.5,
+   "nom": "planche",
+   "legende": "Épaules au-dessus des mains"
+  }
+ ]
+}

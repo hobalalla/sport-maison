@@ -1,0 +1,239 @@
+{
+ "prise": "devant",
+ "halteres": "mains",
+ "poses": {
+  "bas": {
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "bassin": [
+    -0.3,
+    0.6,
+    0
+   ],
+   "tronc": {
+    "incl": 48
+   },
+   "poleGenou": [
+    1,
+    0.1,
+    0.25
+   ],
+   "tete": -28,
+   "mainD": [
+    0.09,
+    0.36,
+    0.27
+   ],
+   "poleCoude": [
+    -1,
+    0,
+    0.3
+   ],
+   "effort": {
+    "fessiers": 1,
+    "quadriceps": 0.8,
+    "ischios": 0.7,
+    "lombaires": 0.75,
+    "avant-bras": 0.6,
+    "haut-du-dos": 0.5
+   }
+  },
+  "tire": {
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "bassin": [
+    0,
+    0.96,
+    0
+   ],
+   "tronc": {
+    "incl": 3
+   },
+   "mainD": {
+    "tronc": [
+     0.16,
+     -0.27,
+     0.27
+    ]
+   },
+   "poleCoude": [
+    -0.4,
+    0.5,
+    1
+   ],
+   "effort": {
+    "fessiers": 0.8,
+    "haut-du-dos": 0.8,
+    "quadriceps": 0.5,
+    "biceps": 0.5,
+    "epaules-milieu": 0.5
+   }
+  },
+  "epaules": {
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "mainD": {
+    "tronc": [
+     0.12,
+     0.02,
+     0.22
+    ]
+   },
+   "poleCoude": [
+    1,
+    -1,
+    0.3
+   ],
+   "effort": {
+    "epaules-avant": 0.4,
+    "biceps": 0.4,
+    "abdos": 0.35,
+    "quadriceps": 0.2
+   }
+  },
+  "tete": {
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "mainD": {
+    "tronc": [
+     0.02,
+     0.57,
+     0.2
+    ]
+   },
+   "poleCoude": [
+    0.5,
+    -0.2,
+    1
+   ],
+   "effort": {
+    "epaules-avant": 1,
+    "epaules-milieu": 0.65,
+    "triceps": 0.85,
+    "abdos": 0.5
+   }
+  },
+  "debout": {
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "mainD": {
+    "tronc": [
+     0.05,
+     -0.55,
+     0.26
+    ]
+   },
+   "poleCoude": [
+    -1,
+    0,
+    0.3
+   ],
+   "effort": {
+    "fessiers": 0.25,
+    "lombaires": 0.3,
+    "avant-bras": 0.45,
+    "haut-du-dos": 0.3
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "bas",
+   "a": "tire",
+   "duree": 0.7,
+   "nom": "tirage",
+   "legende": "On se relève d'un coup, les haltères montent près du corps"
+  },
+  {
+   "de": "tire",
+   "a": "epaules",
+   "duree": 0.5,
+   "nom": "épaules",
+   "legende": "Les coudes passent dessous : haltères aux épaules"
+  },
+  {
+   "de": "epaules",
+   "a": "tete",
+   "duree": 1,
+   "nom": "poussée",
+   "legende": "On pousse au-dessus de la tête"
+  },
+  {
+   "de": "tete",
+   "a": "tete",
+   "duree": 0.3,
+   "nom": "haut",
+   "legende": "Bras tendus, ventre serré"
+  },
+  {
+   "de": "tete",
+   "a": "epaules",
+   "duree": 0.9,
+   "nom": "descente",
+   "legende": "Retour aux épaules",
+   "intensite": 0.6
+  },
+  {
+   "de": "epaules",
+   "a": "debout",
+   "duree": 0.8,
+   "nom": "descente",
+   "legende": "Haltères le long du corps",
+   "intensite": 0.6
+  },
+  {
+   "de": "debout",
+   "a": "bas",
+   "duree": 1.2,
+   "nom": "descente",
+   "legende": "On redescend, dos plat",
+   "intensite": 0.7
+  },
+  {
+   "de": "bas",
+   "a": "bas",
+   "duree": 0.2,
+   "nom": "bas",
+   "legende": "Poids dans les talons"
+  }
+ ]
+}

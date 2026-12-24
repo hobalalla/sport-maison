@@ -1,0 +1,46 @@
+{
+  "id": "squat-coups-de-poing",
+  "nom": "Squat et coups de poing",
+  "categorie": "Cardio",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "quadriceps",
+    "epaules-avant"
+  ],
+  "musclesSecondaires": [
+    "fessiers",
+    "obliques",
+    "triceps"
+  ],
+  "materiel": [],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Sans squat : seulement les coups de poing."
+  },
+  "mode": "duree",
+  "impact": false,
+  "plusDur": {
+    "id": "thruster-halteres"
+  },
+  "depart": "Debout, pieds largeur d'épaules, poings devant le menton.",
+  "execution": [
+    "Descends en squat, sans aller trop bas.",
+    "Remonte et envoie un poing devant toi.",
+    "Redescends, poings au menton.",
+    "Remonte et envoie l'autre poing."
+  ],
+  "respiration": "Souffle à chaque coup de poing.",
+  "erreurs": [
+    "Genoux qui rentrent",
+    "Tendre le coude d'un coup sec",
+    "Baisser l'autre main",
+    "Dos rond"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "secondes": 30,
+    "repos": 30
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

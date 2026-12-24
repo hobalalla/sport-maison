@@ -1,0 +1,131 @@
+{
+ "mur": {
+  "axe": "x",
+  "position": 0.5
+ },
+ "poses": {
+  "bas": {
+   "mainD": [
+    0.45,
+    1.25,
+    0.2
+   ],
+   "poleCoude": [
+    -0.3,
+    -1,
+    0.4
+   ],
+   "piedG": [
+    -0.24,
+    0.4,
+    -0.09
+   ],
+   "poleGenouG": [
+    1,
+    -0.4,
+    0
+   ],
+   "orteilsG": [
+    -0.4,
+    -1,
+    0
+   ],
+   "bassin": [
+    0,
+    0.95,
+    0.04
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "piedD": [
+    0.02,
+    0.08,
+    0.07
+   ],
+   "effort": {
+    "mollets": 0.2
+   }
+  },
+  "haut": {
+   "mainD": [
+    0.45,
+    1.25,
+    0.2
+   ],
+   "poleCoude": [
+    -0.3,
+    -1,
+    0.4
+   ],
+   "piedG": [
+    -0.24,
+    0.4,
+    -0.09
+   ],
+   "poleGenouG": [
+    1,
+    -0.4,
+    0
+   ],
+   "orteilsG": [
+    -0.4,
+    -1,
+    0
+   ],
+   "bassin": [
+    0,
+    1.03,
+    0.04
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "piedD": [
+    0,
+    0.16,
+    0.07
+   ],
+   "orteils": [
+    1,
+    -0.62,
+    0.1
+   ],
+   "effort": {
+    "mollets": 1,
+    "fessiers": 0.3
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "bas",
+   "a": "haut",
+   "duree": 1,
+   "nom": "montée",
+   "legende": "Sur un pied, on monte le plus haut possible sur la pointe"
+  },
+  {
+   "de": "haut",
+   "a": "haut",
+   "duree": 0.7,
+   "nom": "haut",
+   "legende": "Une seconde en haut, mollet serré"
+  },
+  {
+   "de": "haut",
+   "a": "bas",
+   "duree": 1.7,
+   "nom": "descente",
+   "legende": "Descente lente en 2 secondes",
+   "intensite": 0.65
+  },
+  {
+   "de": "bas",
+   "a": "bas",
+   "duree": 0.3,
+   "nom": "bas",
+   "legende": "Les mains sur le mur servent seulement d'équilibre"
+  }
+ ]
+}

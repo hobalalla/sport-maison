@@ -1,0 +1,155 @@
+{
+ "poses": {
+  "bas": {
+   "piedD": [
+    0.02,
+    0.08,
+    0.16
+   ],
+   "bassin": [
+    -0.27,
+    0.54,
+    0
+   ],
+   "tronc": {
+    "incl": 36
+   },
+   "tete": -16,
+   "poleGenou": [
+    1,
+    0.2,
+    0.35
+   ],
+   "mainD": {
+    "tronc": [
+     0.32,
+     -0.2,
+     0.1
+    ]
+   },
+   "poleCoude": [
+    0,
+    -1,
+    0.4
+   ],
+   "effort": {
+    "quadriceps": 0.9,
+    "fessiers": 0.85,
+    "ischios": 0.4
+   }
+  },
+  "sol": {
+   "piedD": [
+    0.02,
+    0.12,
+    0.14
+   ],
+   "orteils": [
+    1,
+    -0.7,
+    0.1
+   ],
+   "bassin": [
+    0,
+    0.97,
+    0
+   ],
+   "tronc": {
+    "incl": 4
+   },
+   "mainD": {
+    "tronc": [
+     -0.08,
+     -0.53,
+     0.25
+    ]
+   },
+   "poleCoude": [
+    -1,
+    0,
+    0.4
+   ],
+   "effort": {
+    "quadriceps": 1,
+    "fessiers": 0.9,
+    "mollets": 0.9
+   }
+  },
+  "air": {
+   "piedD": [
+    0.02,
+    0.28,
+    0.14
+   ],
+   "orteils": [
+    0.6,
+    -1,
+    0.1
+   ],
+   "bassin": [
+    0,
+    1.13,
+    0
+   ],
+   "tronc": {
+    "incl": 2
+   },
+   "mainD": {
+    "tronc": [
+     -0.14,
+     -0.52,
+     0.27
+    ]
+   },
+   "poleCoude": [
+    -1,
+    0,
+    0.4
+   ],
+   "effort": {
+    "quadriceps": 0.4,
+    "fessiers": 0.3,
+    "mollets": 0.6
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "bas",
+   "a": "sol",
+   "duree": 0.3,
+   "nom": "poussée",
+   "legende": "On pousse fort dans le sol…"
+  },
+  {
+   "de": "sol",
+   "a": "air",
+   "duree": 0.2,
+   "nom": "saut",
+   "legende": "… et on décolle, corps bien droit"
+  },
+  {
+   "de": "air",
+   "a": "sol",
+   "duree": 0.2,
+   "nom": "réception",
+   "legende": "Réception sur l'avant des pieds",
+   "intensite": 0.8
+  },
+  {
+   "de": "sol",
+   "a": "bas",
+   "duree": 0.45,
+   "nom": "amorti",
+   "legende": "On amortit en pliant les genoux, sans bruit",
+   "intensite": 0.8
+  },
+  {
+   "de": "bas",
+   "a": "bas",
+   "duree": 0.3,
+   "nom": "bas",
+   "legende": "On se stabilise avant de repartir"
+  }
+ ]
+}

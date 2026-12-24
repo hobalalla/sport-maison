@@ -1,0 +1,47 @@
+{
+  "id": "chenille",
+  "nom": "Chenille",
+  "categorie": "Corps entier",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "abdos",
+    "epaules-avant"
+  ],
+  "musclesSecondaires": [
+    "ischios",
+    "pectoraux",
+    "triceps"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Plier davantage les genoux et s'arrêter avant la planche."
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Ajouter une pompe en planche."
+  },
+  "depart": "Debout au bout du tapis, pieds largeur de hanches.",
+  "execution": [
+    "Penche-toi et pose les mains au sol, genoux souples.",
+    "Avance les mains jusqu'à la planche.",
+    "Tiens une seconde, ventre serré.",
+    "Reviens avec les mains, puis redresse-toi."
+  ],
+  "respiration": "Respire en rythme, sans bloquer.",
+  "erreurs": [
+    "Bassin qui tombe en planche",
+    "Se relever trop vite",
+    "Dos qui se creuse"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 6,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

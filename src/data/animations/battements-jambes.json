@@ -1,0 +1,140 @@
+{
+ "tapis": true,
+ "poses": {
+  "d": {
+   "mainD": [
+    0.05,
+    0.04,
+    0.27
+   ],
+   "poleCoude": [
+    0,
+    1,
+    0.3
+   ],
+   "poleGenou": [
+    0,
+    1,
+    0
+   ],
+   "orteils": [
+    1,
+    0.5,
+    0
+   ],
+   "orteilsG": [
+    1,
+    0.5,
+    0
+   ],
+   "tete": 18,
+   "dos": 18,
+   "bassin": [
+    0,
+    0.125,
+    0
+   ],
+   "tronc": {
+    "incl": -78
+   },
+   "piedD": [
+    0.78,
+    0.42,
+    0.09
+   ],
+   "piedG": [
+    0.84,
+    0.2,
+    -0.09
+   ],
+   "effort": {
+    "abdos": 0.95,
+    "flechisseurs-hanche": 0.8,
+    "quadriceps": 0.4
+   }
+  },
+  "g": {
+   "mainD": [
+    0.05,
+    0.04,
+    0.27
+   ],
+   "poleCoude": [
+    0,
+    1,
+    0.3
+   ],
+   "poleGenou": [
+    0,
+    1,
+    0
+   ],
+   "orteils": [
+    1,
+    0.5,
+    0
+   ],
+   "orteilsG": [
+    1,
+    0.5,
+    0
+   ],
+   "tete": 18,
+   "dos": 18,
+   "bassin": [
+    0,
+    0.125,
+    0
+   ],
+   "tronc": {
+    "incl": -78
+   },
+   "piedD": [
+    0.84,
+    0.2,
+    0.09
+   ],
+   "piedG": [
+    0.78,
+    0.42,
+    -0.09
+   ],
+   "effort": {
+    "abdos": 0.95,
+    "flechisseurs-hanche": 0.8,
+    "quadriceps": 0.4
+   },
+   "mainG": [
+    0.05,
+    0.04,
+    -0.27
+   ],
+   "poleCoudeG": [
+    0,
+    1,
+    -0.3
+   ],
+   "poleGenouG": [
+    0,
+    1,
+    0
+   ]
+  }
+ },
+ "phases": [
+  {
+   "de": "d",
+   "a": "g",
+   "duree": 0.38,
+   "nom": "battement",
+   "legende": "Jambes tendues, petits battements au-dessus du sol"
+  },
+  {
+   "de": "g",
+   "a": "d",
+   "duree": 0.38,
+   "nom": "battement",
+   "legende": "Le bas du dos reste collé au tapis"
+  }
+ ]
+}

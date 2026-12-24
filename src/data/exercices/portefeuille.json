@@ -1,0 +1,46 @@
+{
+  "id": "portefeuille",
+  "nom": "Portefeuille",
+  "categorie": "Gainage",
+  "niveau": "Avancé",
+  "musclesPrincipaux": [
+    "abdos"
+  ],
+  "musclesSecondaires": [
+    "flechisseurs-hanche",
+    "obliques",
+    "quadriceps"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "crunch-inverse"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Garder les pieds et les épaules décollés entre deux répétitions."
+  },
+  "depart": "Allongé sur le dos, bras tendus derrière la tête, jambes tendues.",
+  "execution": [
+    "Colle le bas du dos au sol.",
+    "Monte le buste et les jambes en même temps.",
+    "Va toucher tes pieds avec les mains.",
+    "Redescends lentement."
+  ],
+  "respiration": "Souffle en montant, inspire en descendant.",
+  "erreurs": [
+    "Prendre de l'élan avec les bras",
+    "Bas du dos qui se creuse",
+    "Retomber d'un coup"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 8,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

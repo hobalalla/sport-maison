@@ -1,0 +1,117 @@
+{
+ "tapis": true,
+ "poses": {
+  "bas": {
+   "mainD": [
+    0.05,
+    0.04,
+    0.27
+   ],
+   "poleCoude": [
+    0,
+    1,
+    0.3
+   ],
+   "poleGenou": [
+    -0.6,
+    1,
+    0
+   ],
+   "bassin": [
+    0,
+    0.125,
+    0
+   ],
+   "tronc": {
+    "incl": -90
+   },
+   "piedD": [
+    0.42,
+    0.5,
+    0.1
+   ],
+   "orteils": [
+    1,
+    0.2,
+    0
+   ],
+   "effort": {
+    "abdos": 0.4,
+    "flechisseurs-hanche": 0.35
+   }
+  },
+  "haut": {
+   "mainD": [
+    0.05,
+    0.04,
+    0.27
+   ],
+   "poleCoude": [
+    0,
+    1,
+    0.3
+   ],
+   "poleGenou": [
+    -0.6,
+    1,
+    0
+   ],
+   "bassin": [
+    -0.03,
+    0.235,
+    0
+   ],
+   "tronc": {
+    "incl": -109
+   },
+   "dos": 30,
+   "tete": 12,
+   "piedD": [
+    0.1,
+    0.8,
+    0.1
+   ],
+   "orteils": [
+    0.5,
+    1,
+    0
+   ],
+   "effort": {
+    "abdos": 1,
+    "flechisseurs-hanche": 0.55,
+    "obliques": 0.4
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "bas",
+   "a": "haut",
+   "duree": 1.1,
+   "nom": "montée",
+   "legende": "Les abdos enroulent le bassin : les fesses décollent"
+  },
+  {
+   "de": "haut",
+   "a": "haut",
+   "duree": 0.35,
+   "nom": "haut",
+   "legende": "Les genoux viennent vers la poitrine, sans élan"
+  },
+  {
+   "de": "haut",
+   "a": "bas",
+   "duree": 1.7,
+   "nom": "descente",
+   "legende": "On déroule lentement, vertèbre par vertèbre",
+   "intensite": 0.65
+  },
+  {
+   "de": "bas",
+   "a": "bas",
+   "duree": 0.3,
+   "nom": "bas",
+   "legende": "Genoux au-dessus des hanches"
+  }
+ ]
+}

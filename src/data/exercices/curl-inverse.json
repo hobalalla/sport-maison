@@ -1,0 +1,45 @@
+{
+  "id": "curl-inverse",
+  "nom": "Curl inversé",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "avant-bras",
+    "biceps"
+  ],
+  "musclesSecondaires": [],
+  "materiel": [
+    "halteres"
+  ],
+  "charge": "leger",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "curl-marteau"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Descente en 4 secondes."
+  },
+  "depart": "Debout, haltères devant les cuisses, paumes vers toi, coudes près du corps.",
+  "execution": [
+    "Plie les coudes en gardant les paumes vers le bas.",
+    "Garde les poignets droits.",
+    "Monte jusqu'aux épaules sans avancer les coudes.",
+    "Redescends lentement."
+  ],
+  "respiration": "Souffle en montant, inspire en redescendant.",
+  "erreurs": [
+    "Poignets cassés",
+    "Prendre aussi lourd que pour un curl normal",
+    "Coudes qui avancent",
+    "Balancer le buste"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

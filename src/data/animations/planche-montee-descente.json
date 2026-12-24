@@ -1,0 +1,207 @@
+{
+ "tapis": true,
+ "poses": {
+  "bas": {
+   "piedD": [
+    0,
+    0.16,
+    0.16
+   ],
+   "poleGenou": [
+    0,
+    -1,
+    0
+   ],
+   "orteils": [
+    0.25,
+    -1,
+    0
+   ],
+   "coudeD": [
+    1.35,
+    0.04,
+    0.19
+   ],
+   "mainD": [
+    1.62,
+    0.04,
+    0.12
+   ],
+   "coudeG": [
+    1.35,
+    0.04,
+    -0.19
+   ],
+   "mainG": [
+    1.62,
+    0.04,
+    -0.12
+   ],
+   "bassin": [
+    0.885,
+    0.29,
+    0
+   ],
+   "tronc": {
+    "incl": 83
+   },
+   "effort": {
+    "abdos": 0.85,
+    "epaules-avant": 0.5,
+    "triceps": 0.3,
+    "obliques": 0.5
+   }
+  },
+  "m1": {
+   "piedD": [
+    0,
+    0.16,
+    0.16
+   ],
+   "poleGenou": [
+    0,
+    -1,
+    0
+   ],
+   "orteils": [
+    0.25,
+    -1,
+    0
+   ],
+   "coudeG": [
+    1.35,
+    0.04,
+    -0.19
+   ],
+   "mainG": [
+    1.62,
+    0.04,
+    -0.12
+   ],
+   "bassin": [
+    0.87,
+    0.35,
+    0
+   ],
+   "tronc": {
+    "incl": 79,
+    "rot": -8
+   },
+   "mainD": [
+    1.38,
+    0.03,
+    0.24
+   ],
+   "poleCoude": [
+    -0.5,
+    1,
+    0.8
+   ],
+   "effort": {
+    "abdos": 0.9,
+    "epaules-avant": 0.75,
+    "triceps": 0.8,
+    "obliques": 0.75,
+    "pectoraux": 0.5
+   }
+  },
+  "haut": {
+   "piedD": [
+    0,
+    0.16,
+    0.16
+   ],
+   "poleGenou": [
+    0,
+    -1,
+    0
+   ],
+   "orteils": [
+    0.25,
+    -1,
+    0
+   ],
+   "bassin": [
+    0.846,
+    0.435,
+    0
+   ],
+   "tronc": {
+    "incl": 72.5
+   },
+   "mainD": [
+    1.38,
+    0.03,
+    0.24
+   ],
+   "mainG": [
+    1.38,
+    0.03,
+    -0.24
+   ],
+   "poleCoude": [
+    -0.5,
+    1,
+    0.8
+   ],
+   "poleCoudeG": [
+    -0.5,
+    1,
+    -0.8
+   ],
+   "effort": {
+    "abdos": 0.8,
+    "epaules-avant": 0.6,
+    "triceps": 0.6,
+    "obliques": 0.5,
+    "pectoraux": 0.4
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "bas",
+   "a": "m1",
+   "duree": 0.8,
+   "nom": "montée",
+   "legende": "Depuis les coudes, une main se pose sous l'épaule…"
+  },
+  {
+   "de": "m1",
+   "a": "haut",
+   "duree": 0.8,
+   "nom": "montée",
+   "legende": "… puis l'autre : on pousse jusqu'aux bras tendus"
+  },
+  {
+   "de": "haut",
+   "a": "haut",
+   "duree": 0.4,
+   "nom": "haut",
+   "legende": "Corps droit, bassin le plus stable possible"
+  },
+  {
+   "de": "haut",
+   "a": "m1",
+   "duree": 0.8,
+   "nom": "descente",
+   "legende": "On repose un coude…",
+   "intensite": 0.8
+  },
+  {
+   "de": "m1",
+   "a": "bas",
+   "duree": 0.8,
+   "nom": "descente",
+   "legende": "… puis l'autre",
+   "intensite": 0.8
+  },
+  {
+   "de": "bas",
+   "a": "bas",
+   "duree": 0.4,
+   "nom": "bas",
+   "legende": "Retour en planche sur les coudes"
+  }
+ ]
+}

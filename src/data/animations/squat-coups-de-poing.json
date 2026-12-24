@@ -1,0 +1,181 @@
+{
+ "poses": {
+  "bas": {
+   "mainD": {
+    "tronc": [
+     0.2,
+     0.16,
+     0.1
+    ]
+   },
+   "poleCoude": [
+    0,
+    -1,
+    0.3
+   ],
+   "priseD": "poing",
+   "bassin": [
+    -0.25,
+    0.6,
+    0
+   ],
+   "tronc": {
+    "incl": 28
+   },
+   "piedD": [
+    0.02,
+    0.08,
+    0.18
+   ],
+   "poleGenou": [
+    1,
+    0.2,
+    0.3
+   ],
+   "tete": -10,
+   "effort": {
+    "quadriceps": 0.95,
+    "fessiers": 0.8,
+    "ischios": 0.3
+   }
+  },
+  "d": {
+   "mainD": {
+    "tronc": [
+     0.53,
+     0.1,
+     0.06
+    ]
+   },
+   "poleCoude": [
+    0,
+    -1,
+    0
+   ],
+   "priseD": "poing",
+   "bassin": [
+    0,
+    0.93,
+    0
+   ],
+   "tronc": {
+    "incl": 4,
+    "rot": 6
+   },
+   "piedD": [
+    0.02,
+    0.08,
+    0.18
+   ],
+   "mainG": {
+    "tronc": [
+     0.2,
+     0.16,
+     -0.1
+    ]
+   },
+   "poleCoudeG": [
+    0,
+    -1,
+    -0.3
+   ],
+   "torsion": 26,
+   "regard": -30,
+   "effort": {
+    "epaules-avant": 0.95,
+    "triceps": 0.6,
+    "obliques": 0.6,
+    "quadriceps": 0.4,
+    "fessiers": 0.4
+   }
+  },
+  "g": {
+   "mainD": {
+    "tronc": [
+     0.2,
+     0.16,
+     0.1
+    ]
+   },
+   "poleCoude": [
+    0,
+    -1,
+    0.3
+   ],
+   "priseD": "poing",
+   "bassin": [
+    0,
+    0.93,
+    0
+   ],
+   "tronc": {
+    "incl": 4,
+    "rot": -6
+   },
+   "piedD": [
+    0.02,
+    0.08,
+    0.18
+   ],
+   "mainG": {
+    "tronc": [
+     0.53,
+     0.1,
+     -0.06
+    ]
+   },
+   "poleCoudeG": [
+    0,
+    -1,
+    0
+   ],
+   "torsion": -26,
+   "regard": 30,
+   "effort": {
+    "epaules-avant": 0.95,
+    "triceps": 0.6,
+    "obliques": 0.6,
+    "quadriceps": 0.4,
+    "fessiers": 0.4
+   },
+   "piedG": [
+    0.02,
+    0.08,
+    -0.18
+   ],
+   "priseG": "poing"
+  }
+ },
+ "phases": [
+  {
+   "de": "bas",
+   "a": "d",
+   "duree": 0.65,
+   "nom": "poing droit",
+   "legende": "On remonte du squat en envoyant le poing droit"
+  },
+  {
+   "de": "d",
+   "a": "bas",
+   "duree": 0.75,
+   "nom": "squat",
+   "legende": "On redescend, poings devant le menton",
+   "intensite": 0.8
+  },
+  {
+   "de": "bas",
+   "a": "g",
+   "duree": 0.65,
+   "nom": "poing gauche",
+   "legende": "On remonte, poing gauche"
+  },
+  {
+   "de": "g",
+   "a": "bas",
+   "duree": 0.75,
+   "nom": "squat",
+   "legende": "Dos droit, talons au sol",
+   "intensite": 0.8
+  }
+ ]
+}

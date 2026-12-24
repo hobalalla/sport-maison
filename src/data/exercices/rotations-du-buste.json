@@ -1,0 +1,44 @@
+{
+  "id": "rotations-du-buste",
+  "nom": "Rotations du buste",
+  "categorie": "Mobilité",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "obliques"
+  ],
+  "musclesSecondaires": [
+    "haut-du-dos",
+    "lombaires"
+  ],
+  "materiel": [],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Mouvement plus petit, mains sur les hanches."
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Bras tendus sur les côtés."
+  },
+  "depart": "Debout, pieds largeur d'épaules, genoux souples, bras pliés devant la poitrine.",
+  "execution": [
+    "Tourne le buste d'un côté.",
+    "Laisse le regard suivre.",
+    "Reviens et passe de l'autre côté.",
+    "Garde les pieds à plat."
+  ],
+  "respiration": "Souffle à chaque rotation.",
+  "erreurs": [
+    "Donner des à-coups",
+    "Tourner les genoux",
+    "Se pencher en avant"
+  ],
+  "dosageDebutant": {
+    "series": 2,
+    "repetitions": 10,
+    "repos": 15,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

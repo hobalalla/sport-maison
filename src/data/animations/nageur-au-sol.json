@@ -1,0 +1,180 @@
+{
+ "tapis": true,
+ "poses": {
+  "devant": {
+   "piedD": [
+    -0.85,
+    0.08,
+    0.12
+   ],
+   "poleGenou": [
+    0,
+    1,
+    0
+   ],
+   "orteils": [
+    -1,
+    -0.3,
+    0
+   ],
+   "dos": -14,
+   "tete": -4,
+   "bassin": [
+    0,
+    0.12,
+    0
+   ],
+   "tronc": {
+    "incl": 85
+   },
+   "mainD": [
+    1,
+    0.24,
+    0.2
+   ],
+   "poleCoude": [
+    0,
+    0.4,
+    1
+   ],
+   "priseD": "libre",
+   "effort": {
+    "haut-du-dos": 0.7,
+    "lombaires": 0.7,
+    "epaules-arriere": 0.6
+   }
+  },
+  "cote": {
+   "piedD": [
+    -0.85,
+    0.08,
+    0.12
+   ],
+   "poleGenou": [
+    0,
+    1,
+    0
+   ],
+   "orteils": [
+    -1,
+    -0.3,
+    0
+   ],
+   "dos": -14,
+   "tete": -4,
+   "bassin": [
+    0,
+    0.12,
+    0
+   ],
+   "tronc": {
+    "incl": 85
+   },
+   "mainD": [
+    0.5,
+    0.26,
+    0.74
+   ],
+   "poleCoude": [
+    0,
+    1,
+    0
+   ],
+   "priseD": "libre",
+   "effort": {
+    "haut-du-dos": 0.95,
+    "lombaires": 0.7,
+    "epaules-arriere": 1,
+    "epaules-milieu": 0.4
+   }
+  },
+  "hanches": {
+   "piedD": [
+    -0.85,
+    0.08,
+    0.12
+   ],
+   "poleGenou": [
+    0,
+    1,
+    0
+   ],
+   "orteils": [
+    -1,
+    -0.3,
+    0
+   ],
+   "dos": -14,
+   "tete": -4,
+   "bassin": [
+    0,
+    0.12,
+    0
+   ],
+   "tronc": {
+    "incl": 85
+   },
+   "mainD": [
+    -0.04,
+    0.22,
+    0.29
+   ],
+   "poleCoude": [
+    0,
+    1,
+    0.4
+   ],
+   "priseD": "libre",
+   "effort": {
+    "haut-du-dos": 1,
+    "lombaires": 0.75,
+    "epaules-arriere": 0.8,
+    "triceps": 0.3
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "devant",
+   "a": "cote",
+   "duree": 1,
+   "nom": "ouverture",
+   "legende": "Les bras décollés du sol dessinent un grand arc de cercle"
+  },
+  {
+   "de": "cote",
+   "a": "hanches",
+   "duree": 1,
+   "nom": "arrière",
+   "legende": "Les mains descendent jusqu'aux hanches, omoplates serrées"
+  },
+  {
+   "de": "hanches",
+   "a": "hanches",
+   "duree": 0.3,
+   "nom": "arrière",
+   "legende": "Les bras ne touchent pas le sol"
+  },
+  {
+   "de": "hanches",
+   "a": "cote",
+   "duree": 1,
+   "nom": "retour",
+   "legende": "Retour par le même chemin, comme un nageur"
+  },
+  {
+   "de": "cote",
+   "a": "devant",
+   "duree": 1,
+   "nom": "retour",
+   "legende": "Les bras reviennent devant la tête"
+  },
+  {
+   "de": "devant",
+   "a": "devant",
+   "duree": 0.3,
+   "nom": "devant",
+   "legende": "Regard vers le sol, nuque longue"
+  }
+ ]
+}

@@ -149,7 +149,7 @@ describe('générateur de séance', () => {
 
   it('avec tout le matériel, on n\'a que les niveaux choisis (même « Débutant et Avancé » sans intermédiaire)', () => {
     for (const niveaux of [['Débutant'], ['Intermédiaire'], ['Débutant', 'Intermédiaire'], ['Débutant', 'Avancé']] as Niveau[][])
-      for (const zone of ZONES_SEANCE.filter((z) => niveaux.includes('Débutant') || z !== 'Bas du corps'))
+      for (const zone of ZONES_SEANCE)
         for (const g of [1, 2, 3, 4]) {
           const p: Parametres = { duree: 30, envie: 'Muscu', zone, niveaux, monMateriel: ['halteres', 'tapis', 'banc-inclinable'] }
           for (const b of generer(p, cat, g).corps) expect(niveaux, `${nom(p)} : ${b.exerciceId}`).toContain(parId.get(b.exerciceId)!.niveau)

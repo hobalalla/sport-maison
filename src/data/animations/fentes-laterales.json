@@ -1,0 +1,224 @@
+{
+ "poses": {
+  "n": {
+   "mainD": {
+    "tronc": [
+     0.27,
+     -0.12,
+     0.05
+    ]
+   },
+   "mainG": {
+    "tronc": [
+     0.27,
+     -0.12,
+     -0.05
+    ]
+   },
+   "poleCoude": [
+    0,
+    -1,
+    0.5
+   ],
+   "priseD": "libre",
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "piedD": [
+    0.02,
+    0.08,
+    0.1
+   ],
+   "effort": {
+    "quadriceps": 0.15,
+    "fessiers": 0.15
+   }
+  },
+  "d": {
+   "mainD": {
+    "tronc": [
+     0.27,
+     -0.12,
+     0.05
+    ]
+   },
+   "mainG": {
+    "tronc": [
+     0.27,
+     -0.12,
+     -0.05
+    ]
+   },
+   "poleCoude": [
+    0,
+    -1,
+    0.5
+   ],
+   "priseD": "libre",
+   "bassin": [
+    -0.25,
+    0.58,
+    0.56
+   ],
+   "tronc": {
+    "incl": 38
+   },
+   "tete": -18,
+   "piedD": [
+    0.02,
+    0.08,
+    0.72
+   ],
+   "piedG": [
+    0.02,
+    0.08,
+    -0.1
+   ],
+   "poleGenou": [
+    1,
+    0.1,
+    0.1
+   ],
+   "poleGenouG": [
+    1,
+    0,
+    0
+   ],
+   "orteils": [
+    1,
+    -0.12,
+    0.12
+   ],
+   "effort": {
+    "quadriceps": 1,
+    "fessiers": 0.95,
+    "ischios": 0.45,
+    "mollets": 0.3
+   }
+  },
+  "g": {
+   "mainD": {
+    "tronc": [
+     0.27,
+     -0.12,
+     0.05
+    ]
+   },
+   "mainG": {
+    "tronc": [
+     0.27,
+     -0.12,
+     -0.05
+    ]
+   },
+   "poleCoude": [
+    0,
+    -1,
+    0.5
+   ],
+   "priseD": "libre",
+   "bassin": [
+    -0.25,
+    0.58,
+    -0.56
+   ],
+   "tronc": {
+    "incl": 38
+   },
+   "tete": -18,
+   "piedD": [
+    0.02,
+    0.08,
+    0.1
+   ],
+   "piedG": [
+    0.02,
+    0.08,
+    -0.72
+   ],
+   "poleGenou": [
+    1,
+    0,
+    0
+   ],
+   "poleGenouG": [
+    1,
+    0.1,
+    -0.1
+   ],
+   "orteils": [
+    1,
+    -0.12,
+    0.12
+   ],
+   "effort": {
+    "quadriceps": 1,
+    "fessiers": 0.95,
+    "ischios": 0.45,
+    "mollets": 0.3
+   },
+   "poleCoudeG": [
+    0,
+    -1,
+    -0.5
+   ],
+   "orteilsG": [
+    1,
+    -0.12,
+    -0.12
+   ],
+   "priseG": "libre"
+  }
+ },
+ "phases": [
+  {
+   "de": "n",
+   "a": "d",
+   "duree": 1.5,
+   "nom": "descente",
+   "legende": "Grand pas sur le côté, les fesses reculent",
+   "intensite": 0.75
+  },
+  {
+   "de": "d",
+   "a": "d",
+   "duree": 0.3,
+   "nom": "bas",
+   "legende": "L'autre jambe reste tendue, talons au sol"
+  },
+  {
+   "de": "d",
+   "a": "n",
+   "duree": 1.2,
+   "nom": "poussée",
+   "legende": "On pousse fort pour revenir au centre"
+  },
+  {
+   "de": "n",
+   "a": "g",
+   "duree": 1.5,
+   "nom": "descente",
+   "legende": "Autre côté, genou dans l'axe du pied",
+   "intensite": 0.75
+  },
+  {
+   "de": "g",
+   "a": "g",
+   "duree": 0.3,
+   "nom": "bas",
+   "legende": "Dos plat, poitrine ouverte"
+  },
+  {
+   "de": "g",
+   "a": "n",
+   "duree": 1.2,
+   "nom": "poussée",
+   "legende": "Retour au centre"
+  }
+ ]
+}

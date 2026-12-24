@@ -1,0 +1,47 @@
+{
+  "id": "extension-hanche-sol",
+  "nom": "Talon vers le plafond, à quatre pattes",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "fessiers"
+  ],
+  "musclesSecondaires": [
+    "ischios",
+    "abdos",
+    "lombaires"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Sur les avant-bras, mouvement plus petit."
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Tenir 3 secondes en haut, sans bouger le dos."
+  },
+  "depart": "À quatre pattes, mains sous les épaules, genoux sous les hanches.",
+  "execution": [
+    "Garde le genou plié.",
+    "Pousse un talon vers le plafond.",
+    "Arrête quand la cuisse est dans l'axe du dos.",
+    "Redescends sans poser le genou."
+  ],
+  "respiration": "Souffle en montant, inspire en redescendant.",
+  "erreurs": [
+    "Creuser le bas du dos",
+    "Bassin qui tourne",
+    "Lancer la jambe"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 12,
+    "repos": 45,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "souleve-une-jambe",
+  "nom": "Soulevé de terre sur une jambe",
+  "categorie": "Muscu",
+  "niveau": "Avancé",
+  "musclesPrincipaux": [
+    "ischios",
+    "fessiers"
+  ],
+  "musclesSecondaires": [
+    "lombaires",
+    "obliques",
+    "mollets"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "charge": "moyen",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "souleve-de-terre-roumain"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Sans reposer le pied arrière entre les répétitions."
+  },
+  "depart": "Debout sur une jambe, genou souple, haltères devant les cuisses. L'autre pied est juste décollé.",
+  "execution": [
+    "Penche le buste pendant que la jambe arrière monte.",
+    "Garde le bassin face au sol.",
+    "Arrête quand l'arrière de la cuisse tire.",
+    "Remonte en serrant la fesse."
+  ],
+  "respiration": "Inspire en descendant, souffle en remontant.",
+  "erreurs": [
+    "Bassin qui s'ouvre sur le côté",
+    "Dos rond",
+    "Genou d'appui qui rentre",
+    "Aller trop vite et perdre l'équilibre"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 8,
+    "repos": 75,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

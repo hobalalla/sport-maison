@@ -1,0 +1,48 @@
+{
+  "id": "rowing-paumes-avant",
+  "nom": "Rowing paumes vers l'avant",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "dorsaux",
+    "biceps"
+  ],
+  "musclesSecondaires": [
+    "haut-du-dos",
+    "lombaires"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "charge": "lourd",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "rowing-alterne"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Une seconde de pause en haut, descente en 3 secondes."
+  },
+  "depart": "Buste penché, dos plat, genoux souples. Bras tendus, paumes tournées vers l'avant.",
+  "execution": [
+    "Tire les coudes vers l'arrière, collés au corps.",
+    "Amène les haltères vers le bas du ventre.",
+    "Serre les omoplates.",
+    "Redescends lentement."
+  ],
+  "respiration": "Souffle en tirant, inspire en redescendant.",
+  "erreurs": [
+    "Dos rond",
+    "Plier surtout les poignets",
+    "Buste qui se relève",
+    "Coudes qui s'écartent"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 75
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

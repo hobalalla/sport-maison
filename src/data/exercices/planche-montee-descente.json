@@ -1,0 +1,48 @@
+{
+  "id": "planche-montee-descente",
+  "nom": "Planche montée-descente",
+  "categorie": "Gainage",
+  "niveau": "Avancé",
+  "musclesPrincipaux": [
+    "abdos",
+    "triceps"
+  ],
+  "musclesSecondaires": [
+    "epaules-avant",
+    "obliques",
+    "pectoraux"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "planche-bras-tendus"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Alterner le bras qui commence, sans aucune pause."
+  },
+  "depart": "En planche sur les avant-bras, pieds un peu écartés.",
+  "execution": [
+    "Pose une main à la place du coude, puis l'autre.",
+    "Pousse jusqu'aux bras tendus.",
+    "Repose un coude, puis l'autre.",
+    "Change de bras de départ à chaque série."
+  ],
+  "respiration": "Respire en rythme, sans bloquer.",
+  "erreurs": [
+    "Bassin qui se balance",
+    "Dos qui se creuse",
+    "Mains trop loin devant",
+    "Aller trop vite"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 8,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

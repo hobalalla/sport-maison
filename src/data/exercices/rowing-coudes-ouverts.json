@@ -1,0 +1,49 @@
+{
+  "id": "rowing-coudes-ouverts",
+  "nom": "Rowing coudes ouverts",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "epaules-arriere",
+    "haut-du-dos"
+  ],
+  "musclesSecondaires": [
+    "dorsaux",
+    "biceps",
+    "lombaires"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "charge": "moyen",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "oiseau"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Deux secondes de pause en haut, omoplates serrées."
+  },
+  "depart": "Buste penché, dos plat, genoux souples. Bras tendus sous les épaules, paumes vers les jambes.",
+  "execution": [
+    "Tire les coudes vers l'extérieur, loin du corps.",
+    "Arrête quand les coudes arrivent à hauteur du dos.",
+    "Serre les omoplates une seconde.",
+    "Redescends lentement."
+  ],
+  "respiration": "Souffle en tirant, inspire en redescendant.",
+  "erreurs": [
+    "Dos rond",
+    "Coudes qui se collent au corps",
+    "Buste qui se relève",
+    "Tirer avec la nuque"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

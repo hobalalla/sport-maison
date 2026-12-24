@@ -1,0 +1,253 @@
+{
+ "halteres": "mains",
+ "poses": {
+  "bas": {
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "coudeD": {
+    "tronc": [
+     0,
+     -0.32,
+     0.21
+    ]
+   },
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "mainD": {
+    "tronc": [
+     0.03,
+     -0.59,
+     0.22
+    ]
+   },
+   "priseD": "supination",
+   "effort": {
+    "biceps": 0.2,
+    "avant-bras": 0.3
+   }
+  },
+  "haut": {
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "coudeD": {
+    "tronc": [
+     0,
+     -0.32,
+     0.21
+    ]
+   },
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "mainD": {
+    "tronc": [
+     0.17,
+     -0.11,
+     0.21
+    ]
+   },
+   "priseD": "supination",
+   "effort": {
+    "biceps": 1,
+    "avant-bras": 0.55
+   }
+  },
+  "tour": {
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "coudeD": {
+    "tronc": [
+     0,
+     -0.32,
+     0.21
+    ]
+   },
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "mainD": {
+    "tronc": [
+     0.17,
+     -0.11,
+     0.21
+    ]
+   },
+   "priseD": "neutre",
+   "effort": {
+    "biceps": 0.7,
+    "avant-bras": 0.7
+   }
+  },
+  "hautp": {
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "coudeD": {
+    "tronc": [
+     0,
+     -0.32,
+     0.21
+    ]
+   },
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "mainD": {
+    "tronc": [
+     0.17,
+     -0.11,
+     0.21
+    ]
+   },
+   "priseD": "pronation",
+   "effort": {
+    "biceps": 0.5,
+    "avant-bras": 0.9
+   }
+  },
+  "basp": {
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "coudeD": {
+    "tronc": [
+     0,
+     -0.32,
+     0.21
+    ]
+   },
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "mainD": {
+    "tronc": [
+     0.03,
+     -0.59,
+     0.22
+    ]
+   },
+   "priseD": "pronation",
+   "effort": {
+    "biceps": 0.2,
+    "avant-bras": 0.8
+   }
+  },
+  "tourb": {
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "coudeD": {
+    "tronc": [
+     0,
+     -0.32,
+     0.21
+    ]
+   },
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "mainD": {
+    "tronc": [
+     0.03,
+     -0.59,
+     0.22
+    ]
+   },
+   "priseD": "neutre",
+   "effort": {
+    "biceps": 0.15,
+    "avant-bras": 0.5
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "bas",
+   "a": "haut",
+   "duree": 1.2,
+   "nom": "montée",
+   "legende": "On monte paumes vers le haut, comme un curl biceps"
+  },
+  {
+   "de": "haut",
+   "a": "tour",
+   "duree": 0.35,
+   "nom": "rotation",
+   "legende": "En haut, on tourne les poignets"
+  },
+  {
+   "de": "tour",
+   "a": "hautp",
+   "duree": 0.35,
+   "nom": "rotation",
+   "legende": "Paumes vers l'avant"
+  },
+  {
+   "de": "hautp",
+   "a": "basp",
+   "duree": 2,
+   "nom": "descente",
+   "legende": "Descente lente paumes vers le bas : les avant-bras freinent"
+  },
+  {
+   "de": "basp",
+   "a": "tourb",
+   "duree": 0.35,
+   "nom": "rotation",
+   "legende": "En bas, on tourne de nouveau"
+  },
+  {
+   "de": "tourb",
+   "a": "bas",
+   "duree": 0.35,
+   "nom": "rotation",
+   "legende": "Paumes vers l'avant, et on repart"
+  }
+ ]
+}

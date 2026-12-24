@@ -1,0 +1,169 @@
+{
+ "tapis": true,
+ "poses": {
+  "bas": {
+   "piedD": [
+    0.42,
+    0.1,
+    -0.02
+   ],
+   "genouD": [
+    0.34,
+    0.1,
+    0.22
+   ],
+   "poleGenouG": [
+    0,
+    0,
+    1
+   ],
+   "orteils": [
+    0.4,
+    0,
+    1
+   ],
+   "orteilsG": [
+    0.25,
+    -0.1,
+    1
+   ],
+   "mainD": [
+    -0.98,
+    0.06,
+    0.08
+   ],
+   "poleCoude": [
+    0,
+    0,
+    1
+   ],
+   "mainG": [
+    -0.34,
+    0.05,
+    0.34
+   ],
+   "poleCoudeG": [
+    0,
+    1,
+    -0.3
+   ],
+   "priseD": "libre",
+   "tete": 0,
+   "bassin": [
+    0,
+    0.22,
+    0
+   ],
+   "tronc": {
+    "incl": -90,
+    "rot": -90
+   },
+   "piedG": [
+    0.86,
+    0.2,
+    0
+   ],
+   "effort": {
+    "fessiers": 0.3
+   }
+  },
+  "haut": {
+   "piedD": [
+    0.42,
+    0.1,
+    -0.02
+   ],
+   "genouD": [
+    0.34,
+    0.1,
+    0.22
+   ],
+   "poleGenouG": [
+    0,
+    0,
+    1
+   ],
+   "orteils": [
+    0.4,
+    0,
+    1
+   ],
+   "orteilsG": [
+    0.25,
+    -0.1,
+    1
+   ],
+   "mainD": [
+    -0.98,
+    0.06,
+    0.08
+   ],
+   "poleCoude": [
+    0,
+    0,
+    1
+   ],
+   "mainG": [
+    -0.34,
+    0.05,
+    0.34
+   ],
+   "poleCoudeG": [
+    0,
+    1,
+    -0.3
+   ],
+   "priseD": "libre",
+   "tete": 0,
+   "bassin": [
+    0,
+    0.22,
+    0
+   ],
+   "tronc": {
+    "incl": -90,
+    "rot": -90
+   },
+   "piedG": [
+    0.74,
+    0.72,
+    -0.04
+   ],
+   "effort": {
+    "fessiers": 1,
+    "obliques": 0.4
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "bas",
+   "a": "haut",
+   "duree": 1,
+   "nom": "montée",
+   "legende": "Allongé sur le côté, la jambe du dessus monte, tendue"
+  },
+  {
+   "de": "haut",
+   "a": "haut",
+   "duree": 0.5,
+   "nom": "haut",
+   "legende": "Le pied reste parallèle au sol"
+  },
+  {
+   "de": "haut",
+   "a": "bas",
+   "duree": 1.6,
+   "nom": "descente",
+   "legende": "Descente lente, sans laisser tomber",
+   "intensite": 0.65
+  },
+  {
+   "de": "bas",
+   "a": "bas",
+   "duree": 0.3,
+   "nom": "bas",
+   "legende": "Les hanches restent l'une au-dessus de l'autre"
+  }
+ ]
+}

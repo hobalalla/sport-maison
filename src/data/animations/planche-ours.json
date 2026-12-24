@@ -1,0 +1,160 @@
+{
+ "tapis": true,
+ "poses": {
+  "bas": {
+   "mainD": [
+    0.5,
+    0.03,
+    0.19
+   ],
+   "poleCoude": [
+    -1,
+    0,
+    0.3
+   ],
+   "piedD": [
+    -0.42,
+    0.15,
+    0.11
+   ],
+   "orteils": [
+    0.35,
+    -1,
+    0
+   ],
+   "poleGenou": [
+    1,
+    -1,
+    0
+   ],
+   "bassin": [
+    0,
+    0.5,
+    0
+   ],
+   "tronc": {
+    "incl": 80
+   },
+   "effort": {
+    "abdos": 0.4,
+    "quadriceps": 0.3,
+    "epaules-avant": 0.35
+   }
+  },
+  "haut": {
+   "mainD": [
+    0.5,
+    0.03,
+    0.19
+   ],
+   "poleCoude": [
+    -1,
+    0,
+    0.3
+   ],
+   "piedD": [
+    -0.42,
+    0.15,
+    0.11
+   ],
+   "orteils": [
+    0.35,
+    -1,
+    0
+   ],
+   "poleGenou": [
+    1,
+    -1,
+    0
+   ],
+   "bassin": [
+    -0.03,
+    0.545,
+    0
+   ],
+   "tronc": {
+    "incl": 87
+   },
+   "effort": {
+    "abdos": 0.9,
+    "quadriceps": 0.75,
+    "epaules-avant": 0.55,
+    "obliques": 0.5,
+    "flechisseurs-hanche": 0.4
+   }
+  },
+  "b": {
+   "mainD": [
+    0.5,
+    0.03,
+    0.19
+   ],
+   "poleCoude": [
+    -1,
+    0,
+    0.3
+   ],
+   "piedD": [
+    -0.42,
+    0.15,
+    0.11
+   ],
+   "orteils": [
+    0.35,
+    -1,
+    0
+   ],
+   "poleGenou": [
+    1,
+    -1,
+    0
+   ],
+   "bassin": [
+    -0.03,
+    0.553,
+    0
+   ],
+   "tronc": {
+    "incl": 87
+   },
+   "effort": {
+    "abdos": 0.95,
+    "quadriceps": 0.8,
+    "epaules-avant": 0.55,
+    "obliques": 0.5,
+    "flechisseurs-hanche": 0.4
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "bas",
+   "a": "haut",
+   "duree": 0.9,
+   "nom": "montée",
+   "legende": "À quatre pattes, les genoux décollent de quelques centimètres"
+  },
+  {
+   "de": "haut",
+   "a": "b",
+   "duree": 1.8,
+   "nom": "tenue",
+   "legende": "Dos plat comme une table, on respire"
+  },
+  {
+   "de": "b",
+   "a": "haut",
+   "duree": 1.8,
+   "nom": "tenue",
+   "legende": "Le ventre est serré, les genoux ne bougent pas"
+  },
+  {
+   "de": "haut",
+   "a": "bas",
+   "duree": 0.9,
+   "nom": "repos",
+   "legende": "On effleure le sol, puis on repart",
+   "intensite": 0.6
+  }
+ ]
+}

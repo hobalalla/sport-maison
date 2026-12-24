@@ -1,0 +1,47 @@
+{
+  "id": "nageur-au-sol",
+  "nom": "Nageur au sol",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "haut-du-dos",
+    "epaules-arriere"
+  ],
+  "musclesSecondaires": [
+    "lombaires",
+    "dorsaux"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "y-au-sol"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Faire le mouvement avec une petite bouteille d'eau dans chaque main."
+  },
+  "depart": "À plat ventre, bras tendus devant la tête, poitrine légèrement décollée.",
+  "execution": [
+    "Dessine un grand arc avec les bras, jusqu'aux hanches.",
+    "Garde les bras décollés du sol.",
+    "Serre les omoplates à l'arrivée.",
+    "Reviens par le même chemin."
+  ],
+  "respiration": "Souffle vers les hanches, inspire en revenant.",
+  "erreurs": [
+    "Poser les bras à chaque passage",
+    "Lever la tête",
+    "Aller trop vite",
+    "Cambrer fort le bas du dos"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 8,
+    "repos": 45
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

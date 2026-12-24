@@ -1,0 +1,48 @@
+{
+  "id": "developpe-serre-banc",
+  "nom": "Développé serré haltères",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "triceps",
+    "pectoraux"
+  ],
+  "musclesSecondaires": [
+    "epaules-avant"
+  ],
+  "materiel": [
+    "banc",
+    "halteres"
+  ],
+  "charge": "lourd",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "developpe-couche-halteres"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Descente en 4 secondes."
+  },
+  "depart": "Allongé sur le banc, pieds au sol. Haltères au-dessus de la poitrine, paumes face à face, proches l'un de l'autre.",
+  "execution": [
+    "Descends en gardant les coudes contre le corps.",
+    "Arrête près des côtes.",
+    "Pousse vers le haut.",
+    "Serre les triceps en haut."
+  ],
+  "respiration": "Inspire en descendant, souffle en poussant.",
+  "erreurs": [
+    "Coudes qui s'écartent",
+    "Haltères qui se cognent",
+    "Dos très cambré",
+    "Descente trop rapide"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 75
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "epaule-developpe",
+  "nom": "Épaulé et développé",
+  "categorie": "Corps entier",
+  "niveau": "Avancé",
+  "musclesPrincipaux": [
+    "fessiers",
+    "epaules-avant"
+  ],
+  "musclesSecondaires": [
+    "quadriceps",
+    "ischios",
+    "haut-du-dos",
+    "triceps",
+    "epaules-milieu"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "charge": "moyen",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "thruster-halteres"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Descendre les haltères jusqu'au sol à chaque répétition."
+  },
+  "depart": "Debout, un haltère de chaque côté, pieds largeur de hanches.",
+  "execution": [
+    "Descends les haltères le long des jambes, dos plat.",
+    "Relève-toi d'un coup et passe les coudes sous les haltères.",
+    "Pousse au-dessus de la tête.",
+    "Reviens aux épaules, puis le long du corps."
+  ],
+  "respiration": "Souffle en te relevant et en poussant, inspire en descendant.",
+  "erreurs": [
+    "Dos rond au départ",
+    "Tirer avec les bras avant les jambes",
+    "Se cambrer en haut",
+    "Prendre trop lourd"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 6,
+    "repos": 90
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

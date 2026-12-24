@@ -1,0 +1,44 @@
+{
+  "id": "cercles-de-bras",
+  "nom": "Grands cercles de bras",
+  "categorie": "Mobilité",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "epaules-milieu"
+  ],
+  "musclesSecondaires": [
+    "epaules-avant",
+    "epaules-arriere",
+    "haut-du-dos"
+  ],
+  "materiel": [],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Cercles plus petits, bras pliés."
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Un bras vers l'avant, l'autre vers l'arrière."
+  },
+  "depart": "Debout, pieds largeur de hanches, bras relâchés.",
+  "execution": [
+    "Monte les bras tendus devant toi.",
+    "Passe près des oreilles.",
+    "Redescends par les côtés, le plus large possible.",
+    "Change de sens à la deuxième série."
+  ],
+  "respiration": "Inspire en montant, souffle en descendant.",
+  "erreurs": [
+    "Cambrer le dos",
+    "Hausser les épaules",
+    "Forcer si l'épaule pince"
+  ],
+  "dosageDebutant": {
+    "series": 2,
+    "repetitions": 10,
+    "repos": 15
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

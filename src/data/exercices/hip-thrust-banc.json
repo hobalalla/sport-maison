@@ -22,7 +22,7 @@
   "mode": "repetitions",
   "impact": false,
   "plusDur": {
-    "texte": "Avec un haltère posé sur le bassin, ou une jambe à la fois."
+    "id": "hip-thrust-une-jambe"
   },
   "depart": "Assis au sol, haut du dos contre le bord du banc, pieds à plat, largeur de hanches. Mains sur les hanches.",
   "execution": [

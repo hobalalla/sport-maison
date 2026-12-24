@@ -1,0 +1,48 @@
+{
+  "id": "hip-thrust-une-jambe",
+  "nom": "Hip thrust sur une jambe",
+  "categorie": "Muscu",
+  "niveau": "Avancé",
+  "musclesPrincipaux": [
+    "fessiers",
+    "ischios"
+  ],
+  "musclesSecondaires": [
+    "quadriceps",
+    "abdos"
+  ],
+  "materiel": [
+    "banc"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "hip-thrust-banc"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Trois secondes de pause en haut."
+  },
+  "depart": "Haut du dos appuyé sur le côté du banc, un pied au sol, l'autre jambe tendue devant toi.",
+  "execution": [
+    "Cale bien le banc contre un mur.",
+    "Pousse dans le talon et monte le bassin.",
+    "Garde les hanches à la même hauteur.",
+    "Redescends lentement."
+  ],
+  "respiration": "Souffle en montant, inspire en redescendant.",
+  "erreurs": [
+    "Bassin qui penche",
+    "Cambrer le dos",
+    "Banc qui glisse",
+    "Pousser sur la pointe du pied"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 8,
+    "repos": 75,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

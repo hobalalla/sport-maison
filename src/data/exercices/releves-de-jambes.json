@@ -13,12 +13,12 @@
   ],
   "materielOptionnel": [],
   "plusFacile": {
-    "texte": "Genoux fléchis : même mouvement en gardant les genoux pliés à 90°, ce qui allège le levier."
+    "id": "crunch-inverse"
   },
   "mode": "repetitions",
   "impact": false,
   "plusDur": {
-    "texte": "Relevés de jambes avec le bassin qui décolle en haut."
+    "id": "portefeuille"
   },
   "depart": "Allongé sur le dos sur le tapis, jambes tendues, bras le long du corps, paumes au sol.",
   "execution": [

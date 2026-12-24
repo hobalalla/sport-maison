@@ -1,0 +1,101 @@
+{
+ "halteres": "mains",
+ "poses": {
+  "bas": {
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "mainD": {
+    "tronc": [
+     0.16,
+     -0.51,
+     0.17
+    ]
+   },
+   "poleCoude": [
+    -1,
+    0.2,
+    0.4
+   ],
+   "priseD": "devant",
+   "effort": {
+    "epaules-milieu": 0.15,
+    "haut-du-dos": 0.15
+   }
+  },
+  "haut": {
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "mainD": {
+    "tronc": [
+     0.32,
+     0.3,
+     0.42
+    ]
+   },
+   "poleCoude": [
+    -0.2,
+    -0.6,
+    1
+   ],
+   "priseD": "haut",
+   "effort": {
+    "epaules-milieu": 0.95,
+    "epaules-avant": 0.6,
+    "haut-du-dos": 0.75
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "bas",
+   "a": "haut",
+   "duree": 1.2,
+   "nom": "montée",
+   "legende": "Les bras montent en diagonale, pouces vers le haut"
+  },
+  {
+   "de": "haut",
+   "a": "haut",
+   "duree": 0.4,
+   "nom": "haut",
+   "legende": "Ton corps dessine un Y, épaules loin des oreilles"
+  },
+  {
+   "de": "haut",
+   "a": "bas",
+   "duree": 2,
+   "nom": "descente",
+   "legende": "Descente lente et contrôlée",
+   "intensite": 0.65
+  },
+  {
+   "de": "bas",
+   "a": "bas",
+   "duree": 0.4,
+   "nom": "bas",
+   "legende": "Haltères devant les cuisses"
+  }
+ ]
+}

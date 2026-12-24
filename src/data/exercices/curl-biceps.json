@@ -18,7 +18,7 @@
   "mode": "repetitions",
   "impact": false,
   "plusDur": {
-    "texte": "Curl avec 3 secondes de descente, ou haltères plus lourds."
+    "id": "curl-zottman"
   },
   "depart": "Debout, pieds largeur de hanches, un haltère dans chaque main le long du corps, paumes vers l'avant.",
   "execution": [

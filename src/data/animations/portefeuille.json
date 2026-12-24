@@ -1,0 +1,124 @@
+{
+ "tapis": true,
+ "poses": {
+  "bas": {
+   "orteils": [
+    0.6,
+    1,
+    0
+   ],
+   "poleGenou": [
+    0,
+    1,
+    0
+   ],
+   "bassin": [
+    0,
+    0.125,
+    0
+   ],
+   "tronc": {
+    "incl": -90
+   },
+   "mainD": {
+    "tronc": [
+     0.08,
+     0.54,
+     0.17
+    ]
+   },
+   "poleCoude": [
+    0,
+    -0.3,
+    1
+   ],
+   "priseD": "libre",
+   "piedD": [
+    0.86,
+    0.13,
+    0.08
+   ],
+   "effort": {
+    "abdos": 0.4,
+    "flechisseurs-hanche": 0.3
+   }
+  },
+  "haut": {
+   "orteils": [
+    -0.2,
+    1,
+    0
+   ],
+   "poleGenou": [
+    0,
+    1,
+    0
+   ],
+   "bassin": [
+    0,
+    0.125,
+    0
+   ],
+   "tronc": {
+    "incl": -46
+   },
+   "dos": 26,
+   "tete": 6,
+   "mainD": {
+    "tronc": [
+     0.52,
+     -0.02,
+     0.13
+    ]
+   },
+   "poleCoude": [
+    0,
+    -0.3,
+    1
+   ],
+   "priseD": "libre",
+   "piedD": [
+    0.56,
+    0.75,
+    0.08
+   ],
+   "effort": {
+    "abdos": 1,
+    "flechisseurs-hanche": 0.85,
+    "obliques": 0.4,
+    "quadriceps": 0.4
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "bas",
+   "a": "haut",
+   "duree": 1.1,
+   "nom": "montée",
+   "legende": "Buste et jambes montent en même temps"
+  },
+  {
+   "de": "haut",
+   "a": "haut",
+   "duree": 0.3,
+   "nom": "haut",
+   "legende": "Les mains vont vers les pieds, en équilibre sur les fesses"
+  },
+  {
+   "de": "haut",
+   "a": "bas",
+   "duree": 1.6,
+   "nom": "descente",
+   "legende": "Descente lente des deux côtés",
+   "intensite": 0.65
+  },
+  {
+   "de": "bas",
+   "a": "bas",
+   "duree": 0.3,
+   "nom": "bas",
+   "legende": "Bras derrière la tête, bas du dos collé au sol"
+  }
+ ]
+}

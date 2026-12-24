@@ -7,8 +7,8 @@ import { CATEGORIES, CHARGES, NIVEAUX } from '../src/data/types'
 const dossier = path.resolve(__dirname, '../src/data/exercices')
 
 describe('fichiers d\'exercices', () => {
-  it('contient les 49 exercices de la V1, les 20 sur banc et les 7 du programme pompes', () => {
-    expect(exercices).toHaveLength(76)
+  it('contient les 49 exercices de la V1, les 20 sur banc, les 7 du programme pompes et les 54 ajoutés ensuite', () => {
+    expect(exercices).toHaveLength(130)
   })
 
   it('chaque fichier porte le nom de son id, et les ids sont uniques', () => {

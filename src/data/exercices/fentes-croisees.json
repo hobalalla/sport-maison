@@ -1,0 +1,48 @@
+{
+  "id": "fentes-croisees",
+  "nom": "Fentes croisées",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "fessiers"
+  ],
+  "musclesSecondaires": [
+    "quadriceps",
+    "ischios",
+    "mollets"
+  ],
+  "materiel": [],
+  "materielOptionnel": [
+    "halteres"
+  ],
+  "plusFacile": {
+    "id": "fentes-arriere"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Un haltère dans chaque main."
+  },
+  "depart": "Debout, pieds largeur de hanches, mains devant la poitrine.",
+  "execution": [
+    "Passe une jambe derrière l'autre, en diagonale.",
+    "Descends, le poids sur le talon avant.",
+    "Garde le bassin face à l'avant.",
+    "Remonte, puis change de jambe."
+  ],
+  "respiration": "Inspire en descendant, souffle en poussant.",
+  "erreurs": [
+    "Croiser trop loin et perdre l'équilibre",
+    "Genou avant qui rentre",
+    "Bassin qui tourne",
+    "Continuer si le genou fait mal"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 8,
+    "repos": 60,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

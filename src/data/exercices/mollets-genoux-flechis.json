@@ -1,0 +1,45 @@
+{
+  "id": "mollets-genoux-flechis",
+  "nom": "Mollets genoux fléchis",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "mollets"
+  ],
+  "musclesSecondaires": [
+    "quadriceps",
+    "fessiers"
+  ],
+  "materiel": [],
+  "materielOptionnel": [
+    "halteres"
+  ],
+  "plusFacile": {
+    "texte": "Dos contre un mur pour l'équilibre."
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Un haltère posé sur chaque cuisse."
+  },
+  "depart": "Debout, genoux pliés comme pour un quart de squat, mains sur les hanches.",
+  "execution": [
+    "Monte les talons.",
+    "Tiens une seconde sur l'avant des pieds.",
+    "Redescends lentement.",
+    "Garde les genoux pliés tout le temps."
+  ],
+  "respiration": "Souffle en montant, inspire en redescendant.",
+  "erreurs": [
+    "Tendre les genoux en montant",
+    "Se pencher trop en avant",
+    "Mouvement trop rapide"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 15,
+    "repos": 45
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

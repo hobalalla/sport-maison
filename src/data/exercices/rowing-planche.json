@@ -1,0 +1,52 @@
+{
+  "id": "rowing-planche",
+  "nom": "Rowing en planche",
+  "categorie": "Gainage",
+  "niveau": "Avancé",
+  "musclesPrincipaux": [
+    "dorsaux",
+    "abdos"
+  ],
+  "musclesSecondaires": [
+    "obliques",
+    "haut-du-dos",
+    "biceps",
+    "epaules-avant"
+  ],
+  "materiel": [
+    "halteres",
+    "tapis"
+  ],
+  "charge": "moyen",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "rowing-alterne"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Une pompe entre chaque tirage."
+  },
+  "depart": "En planche, bras tendus, une main sur chaque haltère posé au sol. Pieds écartés pour être stable.",
+  "execution": [
+    "Serre les abdos et les fessiers.",
+    "Tire un coude vers le plafond, haltère près des côtes.",
+    "Garde le bassin face au sol.",
+    "Repose sans bruit, puis change de bras."
+  ],
+  "respiration": "Souffle en tirant, inspire en reposant.",
+  "erreurs": [
+    "Bassin qui tourne",
+    "Fesses trop hautes",
+    "Haltères ronds qui roulent : prends des haltères à bords plats, ou reste sur le rowing alterné",
+    "Tirer par à-coups"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 6,
+    "repos": 75,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

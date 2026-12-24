@@ -1,0 +1,213 @@
+{
+ "tapis": true,
+ "poses": {
+  "n": {
+   "orteils": [
+    -1,
+    -0.3,
+    0
+   ],
+   "poleGenou": [
+    0,
+    1,
+    0
+   ],
+   "poleCoude": [
+    0,
+    1,
+    0
+   ],
+   "bassin": [
+    0,
+    0.12,
+    0
+   ],
+   "tronc": {
+    "incl": 90
+   },
+   "mainD": [
+    1,
+    0.06,
+    0.2
+   ],
+   "piedD": [
+    -0.87,
+    0.08,
+    0.12
+   ],
+   "effort": {
+    "lombaires": 0.2,
+    "fessiers": 0.15
+   }
+  },
+  "d": {
+   "orteils": [
+    -1,
+    -0.3,
+    0
+   ],
+   "poleGenou": [
+    0,
+    1,
+    0
+   ],
+   "poleCoude": [
+    0,
+    1,
+    0
+   ],
+   "bassin": [
+    0,
+    0.12,
+    0
+   ],
+   "tronc": {
+    "incl": 85
+   },
+   "mainD": [
+    0.95,
+    0.36,
+    0.2
+   ],
+   "mainG": [
+    1,
+    0.07,
+    -0.2
+   ],
+   "piedD": [
+    -0.87,
+    0.08,
+    0.12
+   ],
+   "piedG": [
+    -0.83,
+    0.3,
+    -0.12
+   ],
+   "dos": -14,
+   "tete": -6,
+   "effort": {
+    "lombaires": 0.95,
+    "fessiers": 0.8,
+    "haut-du-dos": 0.5,
+    "ischios": 0.45,
+    "epaules-arriere": 0.4
+   }
+  },
+  "g": {
+   "orteils": [
+    -1,
+    -0.3,
+    0
+   ],
+   "poleGenou": [
+    0,
+    1,
+    0
+   ],
+   "poleCoude": [
+    0,
+    1,
+    0
+   ],
+   "bassin": [
+    0,
+    0.12,
+    0
+   ],
+   "tronc": {
+    "incl": 85
+   },
+   "mainD": [
+    1,
+    0.07,
+    0.2
+   ],
+   "mainG": [
+    0.95,
+    0.36,
+    -0.2
+   ],
+   "piedD": [
+    -0.83,
+    0.3,
+    0.12
+   ],
+   "piedG": [
+    -0.87,
+    0.08,
+    -0.12
+   ],
+   "dos": -14,
+   "tete": -6,
+   "effort": {
+    "lombaires": 0.95,
+    "fessiers": 0.8,
+    "haut-du-dos": 0.5,
+    "ischios": 0.45,
+    "epaules-arriere": 0.4
+   },
+   "poleCoudeG": [
+    0,
+    1,
+    0
+   ],
+   "poleGenouG": [
+    0,
+    1,
+    0
+   ],
+   "orteilsG": [
+    -1,
+    -0.3,
+    0
+   ]
+  }
+ },
+ "phases": [
+  {
+   "de": "n",
+   "a": "d",
+   "duree": 0.9,
+   "nom": "montée",
+   "legende": "Un bras et la jambe opposée décollent ensemble"
+  },
+  {
+   "de": "d",
+   "a": "d",
+   "duree": 0.9,
+   "nom": "tenue",
+   "legende": "On s'allonge le plus possible, regard vers le sol"
+  },
+  {
+   "de": "d",
+   "a": "n",
+   "duree": 0.9,
+   "nom": "descente",
+   "legende": "On repose doucement",
+   "intensite": 0.6
+  },
+  {
+   "de": "n",
+   "a": "g",
+   "duree": 0.9,
+   "nom": "montée",
+   "legende": "Autre bras, autre jambe"
+  },
+  {
+   "de": "g",
+   "a": "g",
+   "duree": 0.9,
+   "nom": "tenue",
+   "legende": "Le ventre reste au sol, sans à-coup"
+  },
+  {
+   "de": "g",
+   "a": "n",
+   "duree": 0.9,
+   "nom": "descente",
+   "legende": "On repose doucement",
+   "intensite": 0.6
+  }
+ ]
+}

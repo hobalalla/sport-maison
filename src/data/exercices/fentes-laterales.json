@@ -1,0 +1,48 @@
+{
+  "id": "fentes-laterales",
+  "nom": "Fentes latérales",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "quadriceps",
+    "fessiers"
+  ],
+  "musclesSecondaires": [
+    "ischios",
+    "mollets"
+  ],
+  "materiel": [],
+  "materielOptionnel": [
+    "halteres"
+  ],
+  "plusFacile": {
+    "texte": "Pas plus court, descente à mi-hauteur."
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Un haltère tenu contre la poitrine."
+  },
+  "depart": "Debout, pieds largeur de hanches, mains devant la poitrine.",
+  "execution": [
+    "Fais un grand pas sur le côté.",
+    "Recule les fesses et plie cette jambe.",
+    "Garde l'autre jambe tendue, talons au sol.",
+    "Pousse fort pour revenir, puis change de côté."
+  ],
+  "respiration": "Inspire en descendant, souffle en poussant.",
+  "erreurs": [
+    "Genou qui rentre vers l'intérieur",
+    "Talon qui décolle",
+    "Dos rond",
+    "Pas trop court"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 8,
+    "repos": 60,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

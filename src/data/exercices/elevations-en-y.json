@@ -1,0 +1,47 @@
+{
+  "id": "elevations-en-y",
+  "nom": "Élévations en Y",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "epaules-milieu",
+    "haut-du-dos"
+  ],
+  "musclesSecondaires": [
+    "epaules-avant"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "charge": "leger",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Sans haltère, juste le mouvement des bras."
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Deux secondes de pause en haut."
+  },
+  "depart": "Debout, bras devant les cuisses, haltères légers, pouces vers l'avant.",
+  "execution": [
+    "Monte les bras en diagonale, entre le devant et le côté.",
+    "Garde les pouces vers le plafond.",
+    "Arrête un peu au-dessus des épaules : ton corps dessine un Y.",
+    "Redescends lentement."
+  ],
+  "respiration": "Souffle en montant, inspire en redescendant.",
+  "erreurs": [
+    "Hausser les épaules",
+    "Prendre trop lourd",
+    "Se pencher en arrière",
+    "Lâcher la descente"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

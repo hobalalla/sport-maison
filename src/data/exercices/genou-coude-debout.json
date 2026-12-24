@@ -1,0 +1,44 @@
+{
+  "id": "genou-coude-debout",
+  "nom": "Genou-coude debout",
+  "categorie": "Cardio",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "obliques",
+    "abdos"
+  ],
+  "musclesSecondaires": [
+    "flechisseurs-hanche",
+    "quadriceps"
+  ],
+  "materiel": [],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Mains sur les hanches, monter seulement les genoux."
+  },
+  "mode": "duree",
+  "impact": false,
+  "plusDur": {
+    "id": "crunch-velo"
+  },
+  "depart": "Debout, mains près des tempes, coudes ouverts.",
+  "execution": [
+    "Monte un genou.",
+    "Tourne le buste pour rapprocher le coude opposé.",
+    "Redresse-toi complètement.",
+    "Change de côté, en rythme."
+  ],
+  "respiration": "Souffle à chaque croisement.",
+  "erreurs": [
+    "Tirer sur la nuque",
+    "Baisser seulement la tête",
+    "Jambe d'appui raide"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "secondes": 30,
+    "repos": 30
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}
