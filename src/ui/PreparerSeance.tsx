@@ -6,7 +6,10 @@ import { DUREES, ENVIES, ZONES_SEANCE, possible, type Parametres, type Seance } 
 import { chargerCourbatures, enregistrerCourbatures } from '../storage/courbaturesDuJour'
 import { chargerPreferences, enregistrerPreferences } from '../storage/preferencesSeance'
 import { chargerReglages, enregistrerMateriel } from '../storage/reglages'
-import { chargerEnCours, effacerEnCours } from '../storage/seances'
+import { jourDe } from '../logic/dates'
+import { conseil, fatigue } from '../logic/journal'
+import { chargerJournal, solderEnCours } from '../storage/journal'
+import { chargerEnCours } from '../storage/seances'
 import ChoixMateriel, { materielResume } from './ChoixMateriel'
 import CorpsCourbatures from './CorpsCourbatures'
 import Feuille from './Feuille'
@@ -45,11 +48,13 @@ export default function PreparerSeance({ seance, setSeance }: { seance: Seance |
   const [courbatures, setCourbatures] = useState(chargerCourbatures)
   const [enCours, setEnCours] = useState(() => chargerEnCours('libre'))
   const [ouvert, setOuvert] = useState<Reglage | null>(null)
+  const [recent] = useState(() => fatigue(chargerJournal(), jourDe()))
   useEffect(() => enregistrerCourbatures(courbatures), [courbatures])
   useEffect(() => enregistrerPreferences(prefs), [prefs])
   useEffect(() => enregistrerMateriel(monMateriel), [monMateriel])
 
   const p = prefs.parametres
+  const idee = conseil(recent, p)
   const maj = (x: Partial<Parametres>) => setPrefs({ ...prefs, parametres: { ...p, ...x } })
   const fermer = () => setOuvert(null)
   const [restants, total] = useMemo(() => {
@@ -96,7 +101,7 @@ export default function PreparerSeance({ seance, setSeance }: { seance: Seance |
         {enCours && !enCours.fini && (
           <div className="reprendre">
             <a href={lien.guidee} onClick={() => setSeance(enCours.seance)}><Icone nom="lire" />Reprendre la séance commencée</a>
-            <button onClick={() => { effacerEnCours('libre'); setEnCours(null) }} aria-label="Abandonner la séance commencée"><Icone nom="croix" /></button>
+            <button onClick={() => { solderEnCours('libre', true); setEnCours(null) }} aria-label="Abandonner la séance commencée"><Icone nom="croix" /></button>
           </div>
         )}
         <div className="tuiles">
@@ -105,6 +110,7 @@ export default function PreparerSeance({ seance, setSeance }: { seance: Seance |
           {tuile('zone', 'Zone', p.zone)}
           {tuile('intensite', 'Intensité', p.intensite ?? 'Normale')}
         </div>
+        {idee && <p className="idee"><span>{idee.texte}</span><button className="puce" onClick={() => maj(idee.reglage)}>{idee.bouton}</button></p>}
         <div className="rangees">
           {rangee('haltere', materielResume(monMateriel), 'materiel')}
           {rangee('cible', techniquesResume(p.techniques), 'techniques')}

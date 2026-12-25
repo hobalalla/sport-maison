@@ -5,7 +5,7 @@ import { convertirNiveaux } from './conversion'
 // La dernière séance préparée et la séance commencée, gardées sur l'appareil :
 // si le téléphone ferme la page, on reprend au même endroit.
 const CLE_DERNIERE = 'sport-maison.derniere-seance.v1'
-const cleEnCours = (genre: Genre) => `sport-maison.en-cours.${genre}.v1`
+export const cleEnCours = (genre: Genre) => `sport-maison.en-cours.${genre}.v1`
 /** Au-delà, on ne propose plus de reprendre. */
 const VALABLE = 12 * 3600 * 1000
 
@@ -65,5 +65,12 @@ export function chargerEnCours<S extends Seance = Seance>(genre: Genre, maintena
   if (e) e.seance = actuelle(e.seance)!
   return e && valide(e.seance) && Array.isArray(e.faits) && e.index >= 0 && maintenant - e.date < VALABLE ? e : null
 }
+/** Une séance abandonnée ou oubliée, quel que soit son âge (pour la compter si elle était assez avancée). */
+export function enCoursOublie(genre: Genre): EnCours | null {
+  const e = lire<EnCours>(cleEnCours(genre))
+  if (e) e.seance = actuelle(e.seance)!
+  return e && valide(e.seance) && Array.isArray(e.faits) && Number.isFinite(e.date) ? e : null
+}
+export const estPerime = (e: EnCours, maintenant = Date.now()) => maintenant - e.date >= VALABLE
 export const enregistrerEnCours = (genre: Genre, e: EnCours) => ecrire(cleEnCours(genre), e)
 export const effacerEnCours = (genre: Genre) => ecrire(cleEnCours(genre), null)

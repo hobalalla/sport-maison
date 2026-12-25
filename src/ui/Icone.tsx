@@ -20,6 +20,8 @@ const TRACES = {
   loupe: 'M11 18a7 7 0 100-14 7 7 0 000 14zM16 16l5 5',
   plus: 'M12 5v14M5 12h14',
   moins: 'M5 12h14',
+  semaine: 'M5 6h14v14H5zM5 10.5h14M9 3.5V7M15 3.5V7M9 15l2 2 4-4',
+  copie: 'M12 4v11M7.5 10.5L12 15l4.5-4.5M5 20h14',
   cible: 'M12 21a9 9 0 100-18 9 9 0 000 18zM12 16a4 4 0 100-8 4 4 0 000 8z',
 } as const
 

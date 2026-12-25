@@ -85,6 +85,22 @@ export function apresSeance(e: EtatPompes, ressenti: Ressenti, faite: Marche, ma
   return { palier: suite.palier, marche: suite.marche, durs: change ? 0 : durs, rates: change ? 0 : rates, journal }
 }
 
+/**
+ * Supprimer une séance enregistrée par erreur : on rejoue les suivantes comme si elle n'avait pas eu lieu.
+ * Si le palier a été changé à la main depuis, ce choix est gardé et seule la ligne du journal disparaît.
+ */
+export function retirerSeance(e: EtatPompes, date: string, avant: Omit<EtatPompes, 'journal'>, monMateriel: string[], cat: Catalogue): EtatPompes {
+  const i = e.journal.findIndex((x) => x.date === date)
+  if (i < 0) return e
+  const journal = e.journal.filter((_, k) => k !== i)
+  const rejouer = (liste: EtatPompes['journal']) =>
+    liste.reduce<EtatPompes>((s, x) => apresSeance(s, x.ressenti, x, Date.parse(x.date), monMateriel, cat), { ...avant, journal: [] })
+  const avec = rejouer(e.journal.slice(i))
+  if (avec.palier !== e.palier || avec.marche !== e.marche) return { ...e, journal }
+  const { palier, marche, durs, rates } = rejouer(e.journal.slice(i + 1))
+  return { palier, marche, durs, rates, journal }
+}
+
 /** Muscles des pompes encore courbaturés : mieux vaut attendre. */
 export const courbaturesGenantes = (palier: number, c: Courbatures, cat: Catalogue): string[] => {
   const ex = cat.exercices.find((e) => e.id === PALIERS[palier].exercice)!

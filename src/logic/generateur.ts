@@ -20,6 +20,8 @@ export interface Parametres {
   intensite?: Intensite
   /** dose personnelle de chaque exercice déjà noté (voir effort.ts) */
   crans?: Crans
+  /** muscles qui ont travaillé hier : on les choisit moins (voir journal.ts) */
+  menager?: string[]
   monMateriel: string[]
   /** muscles à laisser tranquilles aujourd'hui */
   courbatures?: Courbatures
@@ -361,7 +363,8 @@ function preparer(p: Parametres, cat: Catalogue): Preparation {
   const pool = candidatsCorps(p, cat)
   // autant de chances pour chaque technique choisie, même si elle compte peu d'exercices
   const nb = new Map(TECHNIQUES.map((t) => [t, pool.filter((e) => e.technique === t).length]))
-  const envies = new Map(cat.exercices.map((e) => [e.id, (p.techniques.includes(e.technique) ? 10 / Math.max(5, nb.get(e.technique)!) : 0.1) * elan(e, p, cat)]))
+  const menage = (e: Exercice) => (e.categorie !== 'Mobilité' && e.musclesPrincipaux.some((m) => p.menager?.includes(m)) ? 0.15 : 1)
+  const envies = new Map(cat.exercices.map((e) => [e.id, (p.techniques.includes(e.technique) ? 10 / Math.max(5, nb.get(e.technique)!) : 0.1) * elan(e, p, cat) * menage(e)]))
   const durees = new Map<string, number>()
   return {
     dureeMini: (e, reglage) => {

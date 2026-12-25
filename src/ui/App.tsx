@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { solderEnCours } from '../storage/journal'
 import { chargerDerniereSeance, enregistrerDerniereSeance } from '../storage/seances'
 import Catalogue from './Catalogue'
 import Fiche from './Fiche'
@@ -7,10 +8,16 @@ import Plan from './Plan'
 import Pompes, { PompesGuidees } from './Pompes'
 import PreparerSeance from './PreparerSeance'
 import SeanceGuidee from './SeanceGuidee'
+import Semaine from './Semaine'
 import { lien, useRoute, type Route } from './useRoute'
+
+// une séance oubliée en route la veille compte quand même si elle était assez avancée
+solderEnCours('libre')
+solderEnCours('pompes')
 
 const ONGLETS: { nom: string; icone: NomIcone; adresse: string; pages: Route['page'][] }[] = [
   { nom: 'Séance', icone: 'chrono', adresse: lien.seance, pages: ['seance', 'plan'] },
+  { nom: 'Ma semaine', icone: 'semaine', adresse: lien.semaine, pages: ['semaine'] },
   { nom: 'Pompes', icone: 'escalier', adresse: lien.pompes, pages: ['pompes'] },
   { nom: 'Exercices', icone: 'liste', adresse: lien.catalogue, pages: ['catalogue', 'exercice'] },
 ]
@@ -27,6 +34,7 @@ export default function App() {
       <main className="ecran" key={route.page === 'exercice' ? route.id : route.page}>
         {route.page === 'seance' && <PreparerSeance seance={seance} setSeance={setSeance} />}
         {route.page === 'plan' && <Plan seance={seance} setSeance={setSeance} />}
+        {route.page === 'semaine' && <Semaine />}
         {route.page === 'pompes' && <Pompes />}
         {route.page === 'catalogue' && <Catalogue />}
         {route.page === 'exercice' && <Fiche key={route.id} id={route.id} />}

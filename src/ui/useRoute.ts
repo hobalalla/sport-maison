@@ -4,6 +4,7 @@ import { useEffect, useLayoutEffect, useState } from 'react'
 export type Route =
   | { page: 'seance' }
   | { page: 'plan' }
+  | { page: 'semaine' }
   | { page: 'guidee' }
   | { page: 'pompes' }
   | { page: 'pompes-guidee' }
@@ -15,6 +16,7 @@ function lire(): Route {
   const [page, id] = h.split('/')
   if (page === 'exercice' && id) return { page: 'exercice', id: decodeURIComponent(id) }
   if (page === 'exercices') return { page: 'catalogue' }
+  if (page === 'semaine') return { page: 'semaine' }
   if (page === 'pompes') return { page: id === 'go' ? 'pompes-guidee' : 'pompes' }
   if (page === 'seance' && id === 'go') return { page: 'guidee' }
   if (page === 'seance' && id === 'plan') return { page: 'plan' }
@@ -49,6 +51,7 @@ export const oublierPosition = (page: 'plan') => positions.delete(page)
 export const lien = {
   seance: '#/',
   plan: '#/seance/plan',
+  semaine: '#/semaine',
   guidee: '#/seance/go',
   pompes: '#/pompes',
   pompesGo: '#/pompes/go',

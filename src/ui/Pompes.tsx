@@ -7,6 +7,7 @@ import {
   type EtatPompes, type Marche, type Ressenti, type SeancePompes,
 } from '../logic/programmePompes'
 import { chargerCourbatures } from '../storage/courbaturesDuJour'
+import { chargerJournal, garderActivite } from '../storage/journal'
 import { chargerPompes, enregistrerPompes } from '../storage/pompes'
 import { chargerReglages } from '../storage/reglages'
 import { chargerEnCours, effacerEnCours } from '../storage/seances'
@@ -177,13 +178,17 @@ export default function Pompes() {
 }
 
 /** La question de fin de séance, qui décide de la suite. */
-function Bilan({ faite }: { faite: Marche }) {
+function Bilan({ faite, passage }: { faite: Marche; passage: string }) {
   const [resultat, setResultat] = useState<{ avant: EtatPompes; apres: EtatPompes; garde: boolean } | null>(null)
   const repondre = (r: Ressenti) => {
     const avant = resultat?.avant ?? chargerPompes() ?? demarrer(faite.palier)
     const apres = apresSeance(avant, r, faite, Date.now(), chargerReglages().monMateriel, catalogue)
     setResultat({ avant, apres, garde: enregistrerPompes(apres) })
     effacerEnCours('pompes')
+    // la séance du journal retient l'avancement d'avant : la supprimer permet de revenir en arrière
+    const a = chargerJournal().find((x) => x.id === passage)
+    const { journal: _, ...depart } = avant
+    if (a) garderActivite({ ...a, pompes: { date: apres.journal.at(-1)!.date, avant: depart } })
   }
   const boutons: [Ressenti, string][] = [
     ['facile', 'Réussi, et j\'en avais encore'],
@@ -205,7 +210,7 @@ function Bilan({ faite }: { faite: Marche }) {
   const objectifAtteint = resultat && faite.palier === PALIER_OBJECTIF && resultat.apres.palier > PALIER_OBJECTIF
   return (
     <div className="bilan-pompes">
-      <h2>{objectif(faite)} {nomExercice(faite.palier).toLowerCase()} : alors ?</h2>
+      <h2>{objectif(faite)} {nomExercice(faite.palier).toLowerCase()}, alors{'\u00a0'}?</h2>
       <div className="options">
         {boutons.map(([r, texte]) => (
           <button key={r} className="option" aria-pressed={choisi === r} onClick={() => repondre(r)}>{texte}{choisi === r && <Icone nom="coche" />}</button>
@@ -235,9 +240,9 @@ export function PompesGuidees() {
     if (enCours && (enCours.fini || (faite?.palier === duJour?.palier && faite?.marche === duJour?.marche))) return enCours.seance
     return duJour && seancePompes(duJour, monMateriel, catalogue)
   })
-  const fin = (faits: Set<number>): ReactNode =>
+  const fin = (faits: Set<number>, passage: string): ReactNode =>
     seance && (faits.has(seance.numeroPrincipal)
-      ? <Bilan faite={seance.marcheFaite} />
+      ? <Bilan faite={seance.marcheFaite} passage={passage} />
       : <p className="discret">Les pompes du jour n'ont pas été faites : ton avancement ne change pas.</p>)
   return <SeanceGuidee genre="pompes" seance={seance} retour={lien.pompes} fin={fin} />
 }

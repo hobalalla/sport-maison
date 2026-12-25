@@ -55,7 +55,7 @@ export function qualiteCouverture(s: Seance, cat: Catalogue, parId: Map<string, 
   let n = 0
   for (const m of cat.muscles) {
     const x = t[m.id]
-    if (x && muscleVise(m, s.parametres)) n += 1 + Math.min(x, SEUIL_BIEN) / SEUIL_BIEN
+    if (x && muscleVise(m, s.parametres) && !s.parametres.menager?.includes(m.id)) n += 1 + Math.min(x, SEUIL_BIEN) / SEUIL_BIEN
   }
   return n
 }

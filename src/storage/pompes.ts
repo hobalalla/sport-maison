@@ -2,7 +2,7 @@ import { PALIERS } from '../data/programmePompes'
 import type { EtatPompes } from '../logic/programmePompes'
 
 // Avancement du programme pompes, gardé seulement sur cet appareil.
-const CLE = 'sport-maison.pompes.v2'
+export const CLE = 'sport-maison.pompes.v2'
 /** v1 : avant l'ajout du palier « mains sur le banc » (numéro 2 en partant de 0) */
 const CLE_V1 = 'sport-maison.pompes.v1'
 

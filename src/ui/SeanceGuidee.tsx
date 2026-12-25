@@ -8,6 +8,8 @@ import { etapes, nombreExercices, type Etape, type Position } from '../logic/der
 import { chargeDepart, dureeSeance, type Seance, type Section } from '../logic/generateur'
 import { annonce, apresAvis, seNote, type Avis } from '../logic/effort'
 import { chargerEfforts, enregistrerEffort } from '../storage/efforts'
+import { compte } from '../logic/journal'
+import { garderSeance, solderEnCours } from '../storage/journal'
 import AvisRapide from './AvisRapide'
 import { nouveauNumero } from './creerSeance'
 import { chargerPreferences, enregistrerPreferences } from '../storage/preferencesSeance'
@@ -73,7 +75,7 @@ export default function SeanceGuidee({ genre = 'libre', seance, changer, retour:
   /** page où l'on revient en quittant */
   retour?: string
   /** ce qui s'affiche à la fin, selon les numéros des exercices faits */
-  fin?: (faits: Set<number>) => ReactNode
+  fin?: (faits: Set<number>, passage: string) => ReactNode
 }) {
   const liste = useMemo(() => (seance ? etapes(seance) : []), [seance])
   // séance interrompue (page fermée, téléphone en veille…) : on propose de reprendre au même endroit
@@ -92,6 +94,7 @@ export default function SeanceGuidee({ genre = 'libre', seance, changer, retour:
   // chaque passage a son numéro : refaire la même séance un autre jour compte à nouveau
   const [passage, setPassage] = useState(() => reprise?.passage ?? nouveauNumero())
   const [efforts, setEfforts] = useState(chargerEfforts)
+  const [comptee, setComptee] = useState(false) // ajoutée à « Ma semaine »
   const [consignes, setConsignes] = useState(false) // consignes ouvertes à la demande : le chrono attend
   const voixRef = useRef(voix)
   voixRef.current = voix
@@ -113,6 +116,15 @@ export default function SeanceGuidee({ genre = 'libre', seance, changer, retour:
     if (fini && !(genre === 'pompes' && principal && faits.has(principal))) return effacerEnCours(genre)
     enregistrerEnCours(genre, { seance, index: Math.max(0, index), faits: [...faits], actif: Math.round(actifRef.current), fini, passage, date: Date.now() })
   }, [seance, genre, index, faits, fini, passage])
+
+  // séance finie : elle s'ajoute toute seule à « Ma semaine » si elle est assez avancée
+  const compter = useCallback(() => {
+    if (seance) setComptee(garderSeance(genre, seance, [...faits], actifRef.current / 60, passage))
+  }, [seance, genre, faits, passage])
+  useEffect(() => {
+    const principal = (seance as { numeroPrincipal?: number } | null)?.numeroPrincipal // les pompes du jour suffisent
+    if (fini && seance && (compte(faits.size, nombreExercices(seance)) || (principal && faits.has(principal)))) compter()
+  }, [fini, seance, faits, compter])
 
   const dire = useCallback((t: string) => voixRef.current && parler(t), [])
   const etape: Etape | undefined = liste[index]
@@ -151,6 +163,8 @@ export default function SeanceGuidee({ genre = 'libre', seance, changer, retour:
   /** Recommence la séance, ou la reprend là où elle s'était arrêtée. */
   const demarrer = (e: typeof reprise) => {
     debloquerSon()
+    // une autre séance était en route : elle compte si elle était assez avancée
+    if (!e && chargerEnCours(genre)?.seance.id !== seance?.id) solderEnCours(genre, true)
     setFaits(new Set(e?.faits))
     setActif(e?.actif ?? 0)
     if (!e) setPassage(nouveauNumero())
@@ -290,9 +304,11 @@ export default function SeanceGuidee({ genre = 'libre', seance, changer, retour:
         <header className="tete">
           <h1>Séance terminée, bravo !</h1>
           <p>{duree(actif)}, {exs.length} exercice{exs.length > 1 ? 's' : ''} sur {nombreExercices(seance)}</p>
+          {comptee ? <a className="bouton-leger" href={lien.semaine}><Icone nom="coche" taille={18} />Ajoutée à ma semaine</a>
+            : exs.length > 0 && <button className="bouton-leger" onClick={compter}><Icone nom="plus" taille={18} />Compter dans ma semaine</button>}
         </header>
         <div className="panneau">
-          {fin?.(faits)}
+          {fin?.(faits, passage)}
           {genre === 'libre' && exs.some(aNoter) && <p className="discret">C'était comment ? Ta réponse règle la dose de la prochaine fois. Sans réponse, rien ne change.</p>}
           <ul className="faits">
             {tous.map((b, i) => (

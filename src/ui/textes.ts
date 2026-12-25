@@ -4,6 +4,9 @@ import { cranBanc } from '../logic/banc'
 import type { Bloc } from '../logic/generateur'
 
 export const minutes = (sec: number) => `${Math.round(sec / 60)} min`
+/** 50 min, 1 h, 2 h 05 */
+export const heures = (min: number) => (min < 60 ? `${min} min` : `${Math.floor(min / 60)} h${min % 60 ? ` ${String(min % 60).padStart(2, '0')}` : ''}`)
+export const nombre = (n: number) => n.toLocaleString('fr-FR')
 
 export const nomMuscle = (id: string) => muscleParId.get(id)?.nom ?? id
 /** sans la précision entre parenthèses */

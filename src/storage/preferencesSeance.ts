@@ -5,7 +5,7 @@ import { convertirNiveaux } from './conversion'
 const CLE = 'sport-maison.seance.v1'
 
 export interface PreferencesSeance {
-  parametres: Omit<Parametres, 'monMateriel' | 'courbatures' | 'crans'>
+  parametres: Omit<Parametres, 'monMateriel' | 'courbatures' | 'crans' | 'menager'>
   voix: boolean
 }
 
