@@ -169,6 +169,7 @@ interface Cle extends Squelette {
   qTronc: Quaternion
   dos: number
   torsion: number
+  epaules: [number, number]
   bras: [CleMembre, CleMembre]
   jambes: [CleMembre, CleMembre]
 }
@@ -177,8 +178,8 @@ const RELEVE = 0.045
 /** Montée de l'épaule quand le bras se lève (0 = bras le long du corps). */
 const montee = (u: Vector3, haut: Vector3) => RELEVE * lisse(-0.15, 0.95, u.dot(haut))
 
-function epaule(poitrine: Vector3, qThorax: Quaternion, s: number, lever: number): Vector3 {
-  return tourne(new Vector3(0, -0.03 + lever, (OS.epaule - lever * 0.45) * s), qThorax).add(poitrine)
+function epaule(poitrine: Vector3, qThorax: Quaternion, s: number, lever: number, [avance, hausse]: [number, number]): Vector3 {
+  return tourne(new Vector3(avance, -0.03 + lever + hausse, (OS.epaule - lever * 0.45 - Math.abs(avance) * 0.3) * s), qThorax).add(poitrine)
 }
 /** Ramène une main ou un pied trop loin à portée du membre. */
 function aPortee(racine: Vector3, bout: Vector3, l1: number, l2: number): Vector3 {
@@ -224,6 +225,7 @@ function resoudreCle(pose: Pose, anim?: Animation): Cle {
   const bassin = v(pose.bassin)
   const { qBassin, qThorax, poitrine } = tronc(bassin, qTronc, dos, torsion)
   const flexionTete = (pose.tete ?? 0) * DEG
+  const epaules = pose.epaules ?? [0, 0]
   const cible = (c: Cible) => (Array.isArray(c) ? v(c) : tourne(v(c.tronc), qThorax).add(poitrine))
   const r = { devant: tourne(X, qThorax), haut: tourne(Y, qThorax), cote: tourne(Z, qThorax) }
   const b = { devant: tourne(X, qBassin), cote: tourne(Z, qBassin) }
@@ -236,10 +238,10 @@ function resoudreCle(pose: Pose, anim?: Animation): Cle {
     const choisi = i === 0 ? pose.poleCoude : (pose.poleCoudeG ?? (pose.poleCoude && miroirV(pose.poleCoude)))
     const pole = choisi ? v(choisi) : r.devant.clone().negate().addScaledVector(r.cote, 0.5 * s).addScaledVector(r.haut, -0.3)
     let lever = 0
-    let racine = epaule(poitrine, qThorax, s, 0)
+    let racine = epaule(poitrine, qThorax, s, 0, epaules)
     let milieu = racine
     for (let k = 0; k < 6; k++) {
-      racine = epaule(poitrine, qThorax, s, lever)
+      racine = epaule(poitrine, qThorax, s, lever, epaules)
       bout = aPortee(racine, bout, OS.bras, OS.avantBras)
       milieu = ik(racine, bout, OS.bras, OS.avantBras, impose ? cible(impose).sub(racine) : pole)
       lever = montee(milieu.clone().sub(racine).normalize(), r.haut)
@@ -259,6 +261,7 @@ function resoudreCle(pose: Pose, anim?: Animation): Cle {
       : anim?.prise ?? (anim?.halteres === 'droite' && i === 1 ? 'libre' : PRISE_AUTO[anim?.halteres ?? ''] ?? 'libre')
     const prise = (i === 0 ? pose.priseD : (pose.priseG ?? pose.priseD)) ?? auto
     const { q: ext, poigne } = orienterMain(i, prise, f, d.axe, qThorax, versMur)
+    if (pose.poignet) ext.multiply(rot(Z, pose.poignet * DEG))
     const segment = base(f, d.axe)
     return {
       racine, milieu, bout, ...d, extremite: ext, poigne, extRel: segment.invert().multiply(ext), fixe: Array.isArray(but),
@@ -284,7 +287,7 @@ function resoudreCle(pose: Pose, anim?: Animation): Cle {
   }) as [CleMembre, CleMembre]
 
   return {
-    qTronc, dos, torsion, bassin, poitrine, qBassin, qThorax, flexionTete, regard: (pose.regard ?? 0) * DEG,
+    qTronc, dos, torsion, epaules, bassin, poitrine, qBassin, qThorax, flexionTete, regard: (pose.regard ?? 0) * DEG,
     tete: centreTete(poitrine, qThorax, flexionTete), bras, jambes, effort: { ...pose.effort },
   }
 }
@@ -387,6 +390,7 @@ export function creerLecteur(anim: Animation): Lecteur {
     const bassin = vec((c) => c.bassin)
     const tr = tronc(bassin, quat((c) => c.qTronc), nombre((c) => c.dos), nombre((c) => c.torsion))
     const hautBuste = tourne(Y, tr.qThorax)
+    const epaules: [number, number] = [nombre((c) => c.epaules[0]), nombre((c) => c.epaules[1])]
 
     const membre = (g: (c: Cle) => CleMembre, bras: boolean, cote: number): Membre => {
       const s = cote === 0 ? 1 : -1
@@ -394,7 +398,7 @@ export function creerLecteur(anim: Animation): Lecteur {
       const qSeg = (bras ? tr.qThorax : tr.qBassin).clone().multiply(quat((c) => g(c).q))
       const u = tourne(X, qSeg)
       const axe = tourne(Y, qSeg)
-      const racine = bras ? epaule(tr.poitrine, tr.qThorax, s, montee(u, hautBuste)) : hanche(bassin, tr.qBassin, s)
+      const racine = bras ? epaule(tr.poitrine, tr.qThorax, s, montee(u, hautBuste), epaules) : hanche(bassin, tr.qBassin, s)
       const enAppui = bras ? phases[i].bras[cote] : phases[i].jambes[cote]
       const poigne = nombre((c) => g(c).poigne)
       if (enAppui) {

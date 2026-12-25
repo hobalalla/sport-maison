@@ -34,6 +34,8 @@ export interface Pose {
   tete?: number
   /** rotation de la tête sur le côté, en degrés (positif = vers la gauche) */
   regard?: number
+  /** épaules avancées et haussées, en mètres (ex. [0, 0.05] = haussement d'épaules) */
+  epaules?: [number, number]
   mainD: Cible
   mainG?: Cible
   piedD: Cible
@@ -54,6 +56,8 @@ export interface Pose {
   /** orientation des mains dans cette position (sinon celle de l'animation, ou automatique) */
   priseD?: Prise
   priseG?: Prise
+  /** pliage des poignets en degrés : positif = la paume se rapproche de l'avant-bras */
+  poignet?: number
   /** intensité de chaque muscle dans cette position, de 0 à 1 */
   effort: Record<string, number>
 }
@@ -78,9 +82,10 @@ export interface Animation {
   consignes?: { texte: string; phases: number[] }[]
   /**
    * comment les haltères sont tenus : un dans chaque main, un seul vertical devant soi à deux mains (goblet),
-   * un seul qui pend sous les deux mains, ou un seul dans la main droite
+   * un seul qui pend sous les deux mains, un seul dans la main droite, un seul en travers du bassin (traverse),
+   * ou un seul coincé entre les pieds
    */
-  halteres?: 'aucun' | 'mains' | 'goblet' | 'suspendu' | 'droite'
+  halteres?: 'aucun' | 'mains' | 'goblet' | 'suspendu' | 'droite' | 'traverse' | 'pieds'
   /** orientation des mains pendant tout l'exercice */
   prise?: Prise
   tapis?: boolean

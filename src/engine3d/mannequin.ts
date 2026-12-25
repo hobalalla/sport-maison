@@ -252,6 +252,10 @@ const main = (c: 'D' | 'G') => {
   }
 }
 const MAINS = [main('D'), main('G')]
+const PIEDS = [NOMS_OS.indexOf('piedD'), NOMS_OS.indexOf('piedG')]
+const JAMBE = NOMS_OS.indexOf('jambe1D')
+/** haltère couché dans la largeur du corps */
+const EN_TRAVERS = new Quaternion().setFromAxisAngle(new Vector3(1, 0, 0), Math.PI / 2)
 
 /** Tapis, mur, banc et haltères d'un exercice. */
 export class Decor {
@@ -317,7 +321,19 @@ export class Decor {
       return
     }
     const h = this.halteres[0]
+    if (this.mode === 'pieds') {
+      PIEDS.forEach((i, k) => this.p[k].set(os[i * 7], os[i * 7 + 1], os[i * 7 + 2]))
+      const j = JAMBE * 7
+      h.quaternion.set(os[j + 3], os[j + 4], os[j + 5], os[j + 6])
+      h.position.copy(this.p[0]).add(this.p[1]).multiplyScalar(0.5).add(new Vector3(0.07, -0.02, 0).applyQuaternion(h.quaternion))
+      return
+    }
     h.position.copy(this.p[0]).add(this.p[1]).multiplyScalar(0.5)
+    if (this.mode === 'traverse') {
+      h.quaternion.copy(EN_TRAVERS)
+      h.position.y -= 0.03
+      return
+    }
     if (this.mode === 'suspendu') {
       h.position.y -= 0.1
       h.quaternion.identity()
