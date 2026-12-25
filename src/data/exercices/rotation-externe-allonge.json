@@ -2,7 +2,7 @@
   "id": "rotation-externe-allonge",
   "nom": "Rotation externe, allongé sur le côté",
   "categorie": "Muscu",
-  "niveau": "Débutant",
+  "technique": "Simple",
   "musclesPrincipaux": [
     "epaules-arriere"
   ],

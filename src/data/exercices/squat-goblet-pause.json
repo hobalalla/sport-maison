@@ -2,7 +2,7 @@
   "id": "squat-goblet-pause",
   "nom": "Squat goblet avec pause",
   "categorie": "Muscu",
-  "niveau": "Débutant",
+  "technique": "Simple",
   "musclesPrincipaux": [
     "quadriceps",
     "fessiers"

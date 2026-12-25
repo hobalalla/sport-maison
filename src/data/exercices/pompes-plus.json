@@ -2,7 +2,7 @@
   "id": "pompes-plus",
   "nom": "Pompes plus (omoplates)",
   "categorie": "Muscu",
-  "niveau": "Débutant",
+  "technique": "Simple",
   "musclesPrincipaux": [
     "pectoraux",
     "epaules-avant"

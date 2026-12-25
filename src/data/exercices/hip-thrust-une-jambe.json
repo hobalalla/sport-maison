@@ -2,7 +2,8 @@
   "id": "hip-thrust-une-jambe",
   "nom": "Hip thrust sur une jambe",
   "categorie": "Muscu",
-  "niveau": "Avancé",
+  "technique": "À apprendre",
+  "exigeant": true,
   "musclesPrincipaux": [
     "fessiers",
     "ischios"

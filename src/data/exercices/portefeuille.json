@@ -2,7 +2,8 @@
   "id": "portefeuille",
   "nom": "Portefeuille",
   "categorie": "Gainage",
-  "niveau": "Avancé",
+  "technique": "À apprendre",
+  "exigeant": true,
   "musclesPrincipaux": [
     "abdos"
   ],

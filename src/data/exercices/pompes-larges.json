@@ -2,7 +2,8 @@
   "id": "pompes-larges",
   "nom": "Pompes larges",
   "categorie": "Muscu",
-  "niveau": "Intermédiaire",
+  "technique": "À apprendre",
+  "exigeant": true,
   "musclesPrincipaux": [
     "pectoraux"
   ],

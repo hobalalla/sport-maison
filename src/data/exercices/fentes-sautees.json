@@ -2,7 +2,8 @@
   "id": "fentes-sautees",
   "nom": "Fentes sautées",
   "categorie": "Cardio",
-  "niveau": "Avancé",
+  "technique": "À apprendre",
+  "exigeant": true,
   "musclesPrincipaux": [
     "quadriceps",
     "fessiers"

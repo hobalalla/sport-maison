@@ -2,7 +2,8 @@
   "id": "sissy-squat",
   "nom": "Sissy squat",
   "categorie": "Muscu",
-  "niveau": "Avancé",
+  "technique": "Technique",
+  "exigeant": true,
   "musclesPrincipaux": [
     "quadriceps"
   ],

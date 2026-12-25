@@ -2,7 +2,8 @@
   "id": "pompes-archer",
   "nom": "Pompes archer",
   "categorie": "Muscu",
-  "niveau": "Avancé",
+  "technique": "Technique",
+  "exigeant": true,
   "musclesPrincipaux": [
     "pectoraux"
   ],

@@ -2,7 +2,8 @@
   "id": "planche-laterale-dynamique",
   "nom": "Planche latérale, bassin qui monte",
   "categorie": "Gainage",
-  "niveau": "Avancé",
+  "technique": "À apprendre",
+  "exigeant": true,
   "musclesPrincipaux": [
     "obliques"
   ],

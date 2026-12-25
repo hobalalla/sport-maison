@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import fs from 'node:fs'
 import path from 'node:path'
 import { exercices, materielParId, muscleParId, exerciceParId } from '../src/data'
-import { CATEGORIES, CHARGES, NIVEAUX } from '../src/data/types'
+import { CATEGORIES, CHARGES, TECHNIQUES } from '../src/data/types'
 
 const dossier = path.resolve(__dirname, '../src/data/exercices')
 
@@ -25,7 +25,7 @@ describe('fichiers d\'exercices', () => {
     it(`${ex.id} est valide`, () => {
       expect(ex.nom.length).toBeGreaterThan(2)
       expect(CATEGORIES).toContain(ex.categorie)
-      expect(NIVEAUX).toContain(ex.niveau)
+      expect(TECHNIQUES).toContain(ex.technique)
       expect(ex.musclesPrincipaux.length).toBeGreaterThan(0)
       for (const m of [...ex.musclesPrincipaux, ...ex.musclesSecondaires]) expect(muscleParId.has(m), m).toBe(true)
       for (const m of ex.musclesSecondaires) expect(ex.musclesPrincipaux).not.toContain(m)

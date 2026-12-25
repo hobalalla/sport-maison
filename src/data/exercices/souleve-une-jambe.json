@@ -2,7 +2,7 @@
   "id": "souleve-une-jambe",
   "nom": "Soulevé de terre sur une jambe",
   "categorie": "Muscu",
-  "niveau": "Avancé",
+  "technique": "Technique",
   "musclesPrincipaux": [
     "ischios",
     "fessiers"

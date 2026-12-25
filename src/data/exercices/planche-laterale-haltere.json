@@ -2,7 +2,8 @@
   "id": "planche-laterale-haltere",
   "nom": "Planche latérale avec haltère",
   "categorie": "Gainage",
-  "niveau": "Avancé",
+  "technique": "À apprendre",
+  "exigeant": true,
   "musclesPrincipaux": [
     "obliques"
   ],

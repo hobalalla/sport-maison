@@ -2,7 +2,7 @@
   "id": "elevations-frontales",
   "nom": "Élévations frontales",
   "categorie": "Muscu",
-  "niveau": "Débutant",
+  "technique": "Simple",
   "musclesPrincipaux": [
     "epaules-avant"
   ],

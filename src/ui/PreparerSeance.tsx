@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useState, type ReactNode } from 'react'
 import { catalogue, exercices } from '../data'
-import { NIVEAUX, type Niveau } from '../data/types'
-import { DUREES, ENVIES, ZONES_SEANCE, generer, possible, type Parametres, type Seance } from '../logic/generateur'
+import { TECHNIQUES, type Technique } from '../data/types'
+import { INTENSITES, type Intensite } from '../logic/effort'
+import { DUREES, ENVIES, ZONES_SEANCE, possible, type Parametres, type Seance } from '../logic/generateur'
 import { chargerCourbatures, enregistrerCourbatures } from '../storage/courbaturesDuJour'
 import { chargerPreferences, enregistrerPreferences } from '../storage/preferencesSeance'
 import { chargerReglages, enregistrerMateriel } from '../storage/reglages'
@@ -10,10 +11,11 @@ import ChoixMateriel, { materielResume } from './ChoixMateriel'
 import CorpsCourbatures from './CorpsCourbatures'
 import Feuille from './Feuille'
 import Icone, { type NomIcone } from './Icone'
-import { nomCourt } from './textes'
+import { creerSeance } from './creerSeance'
+import { DETAIL_TECHNIQUE, nomCourt } from './textes'
 import { lien, oublierPosition } from './useRoute'
 
-type Reglage = 'duree' | 'envie' | 'zone' | 'niveaux' | 'materiel' | 'courbatures'
+type Reglage = 'duree' | 'envie' | 'zone' | 'intensite' | 'techniques' | 'materiel' | 'courbatures'
 
 const DETAIL_ENVIE: Record<Parametres['envie'], string> = {
   Muscu: 'Se renforcer, avec ou sans haltères',
@@ -21,18 +23,20 @@ const DETAIL_ENVIE: Record<Parametres['envie'], string> = {
   Mixte: 'Un peu des deux',
   Mobilité: 'S\'assouplir en douceur',
 }
-const DETAIL_NIVEAU: Record<Niveau, string> = {
-  Débutant: 'Mouvements simples',
-  Intermédiaire: 'Demande un peu d\'habitude',
-  Avancé: 'Difficile, pour se dépasser',
+const DETAIL_INTENSITE: Record<Intensite, string> = {
+  Tranquille: 'Moins de répétitions, plus de repos',
+  Normale: 'Ta dose habituelle, qui suit tes progrès',
+  Intense: 'Plus de répétitions, moins de repos',
 }
 
-/** Ajoute ou retire un niveau, en gardant toujours au moins un choix, du plus simple au plus dur. */
-const basculerNiveau = (niveaux: Niveau[], n: Niveau): Niveau[] => {
-  const suite = NIVEAUX.filter((x) => (x === n ? !niveaux.includes(x) : niveaux.includes(x)))
-  return suite.length ? suite : niveaux
+/** Ajoute ou retire une technique, en gardant toujours au moins un choix, de la plus simple à la plus exigeante. */
+const basculer = (techniques: Technique[], t: Technique): Technique[] => {
+  const suite = TECHNIQUES.filter((x) => (x === t ? !techniques.includes(x) : techniques.includes(x)))
+  return suite.length ? suite : techniques
 }
-const niveauxResume = (n: Niveau[]) => (n.length === NIVEAUX.length ? 'Tous' : n.length === 1 ? n[0] : n.map((x) => (x === 'Intermédiaire' ? 'Interm.' : x)).join(' + '))
+const NOMS: Record<Technique, string> = { Simple: 'simples', 'À apprendre': 'à apprendre', Technique: 'techniques' }
+const techniquesResume = (t: Technique[]) =>
+  t.length === TECHNIQUES.length ? 'Tous les mouvements' : `Mouvements ${t.map((x) => NOMS[x]).join(' et ')}`
 
 /** L'accueil : choisir sa séance sur un seul écran. */
 export default function PreparerSeance({ seance, setSeance }: { seance: Seance | null; setSeance: (s: Seance) => void }) {
@@ -49,12 +53,12 @@ export default function PreparerSeance({ seance, setSeance }: { seance: Seance |
   const maj = (x: Partial<Parametres>) => setPrefs({ ...prefs, parametres: { ...p, ...x } })
   const fermer = () => setOuvert(null)
   const [restants, total] = useMemo(() => {
-    const sans = exercices.filter((e) => possible(e, { niveaux: p.niveaux, monMateriel }, catalogue))
-    return [sans.filter((e) => possible(e, { niveaux: p.niveaux, monMateriel, courbatures }, catalogue)).length, sans.length]
-  }, [p.niveaux, monMateriel, courbatures])
+    const sans = exercices.filter((e) => possible(e, { techniques: p.techniques, monMateriel }, catalogue))
+    return [sans.filter((e) => possible(e, { techniques: p.techniques, monMateriel, courbatures }, catalogue)).length, sans.length]
+  }, [p.techniques, monMateriel, courbatures])
 
   const preparer = () => {
-    setSeance(generer({ ...p, monMateriel, courbatures }, catalogue))
+    setSeance(creerSeance({ ...p, monMateriel, courbatures }))
     oublierPosition('plan')
     window.location.hash = lien.plan
   }
@@ -99,10 +103,11 @@ export default function PreparerSeance({ seance, setSeance }: { seance: Seance |
           {tuile('duree', 'Durée', `${p.duree} min`)}
           {tuile('envie', 'Envie', p.envie)}
           {tuile('zone', 'Zone', p.zone)}
-          {tuile('niveaux', p.niveaux.length > 1 ? 'Niveaux' : 'Niveau', niveauxResume(p.niveaux))}
+          {tuile('intensite', 'Intensité', p.intensite ?? 'Normale')}
         </div>
         <div className="rangees">
           {rangee('haltere', materielResume(monMateriel), 'materiel')}
+          {rangee('cible', techniquesResume(p.techniques), 'techniques')}
           {rangee('corps', muscles.length ? `Courbatures : ${muscles.map(nomCourt).join(', ').toLowerCase()}` : 'Aucune courbature aujourd\'hui', 'courbatures')}
           {seance && !enCours && (
             <a className="rangee" href={lien.plan}><Icone nom="liste" /><span>Revoir la dernière séance préparée</span><Icone nom="suite" taille={18} /></a>
@@ -114,13 +119,14 @@ export default function PreparerSeance({ seance, setSeance }: { seance: Seance |
       {ouvert === 'duree' && <Feuille titre="Durée" fermer={fermer}>{options(DUREES, p.duree, (duree) => maj({ duree }), (v) => `${v} min`)}</Feuille>}
       {ouvert === 'envie' && <Feuille titre="Envie du jour" fermer={fermer}>{options(ENVIES, p.envie, (envie) => maj({ envie }), (v) => deux(v, DETAIL_ENVIE[v]))}</Feuille>}
       {ouvert === 'zone' && <Feuille titre="Zone à travailler" fermer={fermer}>{options(ZONES_SEANCE, p.zone, (zone) => maj({ zone }), (v) => v)}</Feuille>}
-      {ouvert === 'niveaux' && (
-        <Feuille titre="Niveaux des exercices" fermer={fermer} pied={terminer}>
-          <p className="discret">Choisis-en un ou plusieurs : la séance les mélange.</p>
+      {ouvert === 'intensite' && <Feuille titre="Intensité du jour" fermer={fermer}>{options(INTENSITES, p.intensite ?? 'Normale', (intensite) => maj({ intensite }), (v) => deux(v, DETAIL_INTENSITE[v]))}</Feuille>}
+      {ouvert === 'techniques' && (
+        <Feuille titre="Technique des mouvements" fermer={fermer} pied={terminer}>
+          <p className="discret">Ce qu'il faut savoir faire, pas la fatigue. Choisis-en un ou plusieurs : la séance les mélange.</p>
           <div className="options">
-            {NIVEAUX.map((n) => (
-              <button key={n} className="option" aria-pressed={p.niveaux.includes(n)} onClick={() => maj({ niveaux: basculerNiveau(p.niveaux, n) })}>
-                {deux(n, DETAIL_NIVEAU[n])}{p.niveaux.includes(n) && <Icone nom="coche" />}
+            {TECHNIQUES.map((t) => (
+              <button key={t} className="option" aria-pressed={p.techniques.includes(t)} onClick={() => maj({ techniques: basculer(p.techniques, t) })}>
+                {deux(t, DETAIL_TECHNIQUE[t])}{p.techniques.includes(t) && <Icone nom="coche" />}
               </button>
             ))}
           </div>

@@ -2,7 +2,7 @@
   "id": "releve-turc",
   "nom": "Relevé turc",
   "categorie": "Corps entier",
-  "niveau": "Avancé",
+  "technique": "Technique",
   "musclesPrincipaux": [
     "epaules-milieu",
     "abdos"

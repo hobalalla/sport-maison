@@ -2,7 +2,7 @@
   "id": "superman",
   "nom": "Superman",
   "categorie": "Muscu",
-  "niveau": "Débutant",
+  "technique": "Simple",
   "musclesPrincipaux": [
     "lombaires",
     "fessiers"

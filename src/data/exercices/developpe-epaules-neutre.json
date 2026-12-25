@@ -2,7 +2,7 @@
   "id": "developpe-epaules-neutre",
   "nom": "Développé épaules, prise neutre",
   "categorie": "Muscu",
-  "niveau": "Débutant",
+  "technique": "Simple",
   "musclesPrincipaux": [
     "epaules-avant"
   ],

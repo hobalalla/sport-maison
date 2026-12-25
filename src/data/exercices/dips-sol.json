@@ -2,7 +2,7 @@
   "id": "dips-sol",
   "nom": "Dips au sol",
   "categorie": "Muscu",
-  "niveau": "Débutant",
+  "technique": "Simple",
   "musclesPrincipaux": [
     "triceps"
   ],

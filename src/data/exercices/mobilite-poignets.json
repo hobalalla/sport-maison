@@ -2,7 +2,7 @@
   "id": "mobilite-poignets",
   "nom": "Poignets à quatre pattes",
   "categorie": "Mobilité",
-  "niveau": "Débutant",
+  "technique": "Simple",
   "musclesPrincipaux": [
     "avant-bras"
   ],

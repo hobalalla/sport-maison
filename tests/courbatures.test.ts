@@ -9,7 +9,7 @@ const cat = { exercices, materiels, muscles }
 const parId = new Map(exercices.map((e) => [e.id, e]))
 const tous = (s: Seance) => [...s.echauffement, ...s.corps].map((b) => parId.get(b.exerciceId)!)
 const p = (courbatures: Courbatures, plus: Partial<Parametres> = {}): Parametres => ({
-  duree: 30, envie: 'Muscu', zone: 'Corps entier', niveaux: ['Débutant', 'Intermédiaire', 'Avancé'], monMateriel: ['halteres', 'tapis', 'banc-inclinable'], courbatures, ...plus,
+  duree: 30, envie: 'Muscu', zone: 'Corps entier', techniques: ['Simple', 'À apprendre', 'Technique'], monMateriel: ['halteres', 'tapis', 'banc-inclinable'], courbatures, ...plus,
 })
 
 const CAS: Courbatures[] = [

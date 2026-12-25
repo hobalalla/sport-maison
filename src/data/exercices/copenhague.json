@@ -2,7 +2,8 @@
   "id": "copenhague",
   "nom": "Planche de Copenhague, jambe sur le banc",
   "categorie": "Gainage",
-  "niveau": "Avancé",
+  "technique": "Technique",
+  "exigeant": true,
   "musclesPrincipaux": [
     "adducteurs",
     "obliques"

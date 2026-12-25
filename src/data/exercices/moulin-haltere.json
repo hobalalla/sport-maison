@@ -2,7 +2,7 @@
   "id": "moulin-haltere",
   "nom": "Moulin avec haltère",
   "categorie": "Corps entier",
-  "niveau": "Avancé",
+  "technique": "Technique",
   "musclesPrincipaux": [
     "obliques"
   ],

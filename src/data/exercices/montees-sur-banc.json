@@ -2,7 +2,7 @@
   "id": "montees-sur-banc",
   "nom": "Montées sur banc",
   "categorie": "Muscu",
-  "niveau": "Intermédiaire",
+  "technique": "Simple",
   "musclesPrincipaux": [
     "quadriceps",
     "fessiers"

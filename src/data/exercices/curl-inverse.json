@@ -2,7 +2,7 @@
   "id": "curl-inverse",
   "nom": "Curl inversé",
   "categorie": "Muscu",
-  "niveau": "Intermédiaire",
+  "technique": "Simple",
   "musclesPrincipaux": [
     "avant-bras",
     "biceps"

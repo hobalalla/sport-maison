@@ -2,7 +2,7 @@
   "id": "fente-tenue",
   "nom": "Fente tenue",
   "categorie": "Muscu",
-  "niveau": "Débutant",
+  "technique": "Simple",
   "musclesPrincipaux": [
     "quadriceps",
     "fessiers"

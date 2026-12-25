@@ -1,10 +1,10 @@
-import type { Categorie, Exercice, Materiel, Muscle, Niveau, Zone } from '../data/types'
+import type { Categorie, Exercice, Materiel, Muscle, Technique, Zone } from '../data/types'
 
 export interface Filtres {
   recherche: string
   categorie: Categorie | null
-  /** un ou plusieurs niveaux ; vide : tous */
-  niveaux: Niveau[]
+  /** une ou plusieurs techniques ; vide : toutes */
+  techniques: Technique[]
   /** un muscle précis (id) ou une zone entière (« zone:haut ») */
   muscle: string | null
   /** ids du matériel coché dans « Mon matériel » */
@@ -14,7 +14,7 @@ export interface Filtres {
 export const FILTRES_VIDES: Filtres = {
   recherche: '',
   categorie: null,
-  niveaux: [],
+  techniques: [],
   muscle: null,
   monMateriel: ['halteres', 'tapis'],
 }
@@ -55,7 +55,7 @@ export function filtrer(
     (ex) =>
       estFaisable(ex, f.monMateriel, materiels) &&
       (!f.categorie || ex.categorie === f.categorie) &&
-      (f.niveaux.length === 0 || f.niveaux.includes(ex.niveau)) &&
+      (f.techniques.length === 0 || f.techniques.includes(ex.technique)) &&
       (!f.muscle || correspondAuMuscle(ex, f.muscle, muscles)) &&
       (!q || normaliser(ex.nom).includes(q)),
   )

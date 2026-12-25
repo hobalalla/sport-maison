@@ -1,5 +1,6 @@
 export const CATEGORIES = ['Muscu', 'Cardio', 'Gainage', 'Mobilité', 'Corps entier'] as const
-export const NIVEAUX = ['Débutant', 'Intermédiaire', 'Avancé'] as const
+/** Technique du mouvement : ce qu'il faut savoir faire, pas la fatigue. Ne change jamais (l'effort, lui, est personnel). */
+export const TECHNIQUES = ['Simple', 'À apprendre', 'Technique'] as const
 export const ZONES = { haut: 'Haut du corps', bas: 'Bas du corps', tronc: 'Tronc' } as const
 
 /** Poids des haltères, du plus lourd au plus léger : l'ordre dans lequel une séance les utilise. */
@@ -7,7 +8,7 @@ export const CHARGES = ['lourd', 'moyen', 'leger'] as const
 export type Charge = (typeof CHARGES)[number]
 
 export type Categorie = (typeof CATEGORIES)[number]
-export type Niveau = (typeof NIVEAUX)[number]
+export type Technique = (typeof TECHNIQUES)[number]
 export type Zone = keyof typeof ZONES
 
 export interface Materiel {
@@ -34,7 +35,9 @@ export interface Exercice {
   id: string
   nom: string
   categorie: Categorie
-  niveau: Niveau
+  technique: Technique
+  /** demande déjà de la force (au poids du corps, on ne peut pas l'alléger) : proposé quand la version plus facile est acquise */
+  exigeant?: boolean
   musclesPrincipaux: string[]
   musclesSecondaires: string[]
   /** matériel obligatoire (vide si aucun) */

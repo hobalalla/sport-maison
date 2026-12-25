@@ -2,7 +2,7 @@
   "id": "extension-hanche-banc",
   "nom": "Extension de hanche, appui sur le banc",
   "categorie": "Muscu",
-  "niveau": "Débutant",
+  "technique": "Simple",
   "musclesPrincipaux": [
     "fessiers"
   ],

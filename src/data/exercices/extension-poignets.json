@@ -2,7 +2,7 @@
   "id": "extension-poignets",
   "nom": "Extension des poignets",
   "categorie": "Muscu",
-  "niveau": "Débutant",
+  "technique": "Simple",
   "musclesPrincipaux": [
     "avant-bras"
   ],

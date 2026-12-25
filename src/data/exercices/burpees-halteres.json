@@ -2,7 +2,8 @@
   "id": "burpees-halteres",
   "nom": "Burpees avec haltères",
   "categorie": "Cardio",
-  "niveau": "Avancé",
+  "technique": "Technique",
+  "exigeant": true,
   "musclesPrincipaux": [
     "quadriceps",
     "pectoraux"

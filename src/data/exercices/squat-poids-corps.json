@@ -2,7 +2,7 @@
   "id": "squat-poids-corps",
   "nom": "Squat au poids du corps",
   "categorie": "Muscu",
-  "niveau": "Débutant",
+  "technique": "Simple",
   "musclesPrincipaux": [
     "quadriceps",
     "fessiers"

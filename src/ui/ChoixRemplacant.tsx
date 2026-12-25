@@ -4,7 +4,7 @@ import type { Exercice } from '../data/types'
 import { alternatives, remplacerPar, type Seance, type Section } from '../logic/generateur'
 import Feuille from './Feuille'
 import Mouvement from './Mouvement'
-import { bancTexte, dosageBloc, nomCourt } from './textes'
+import { bancTexte, dosageBloc, nomCourt, techniqueTexte } from './textes'
 import Vignette from './Vignette'
 
 /** Propositions visibles tout de suite. */
@@ -29,7 +29,7 @@ export default function ChoixRemplacant({ seance, section, index, choisir, ferme
         <Vignette id={e.id} />
         <span>
           <strong>{e.nom}</strong>
-          <span className="discret">{e.musclesPrincipaux.map(nomCourt).join(', ')}. {e.niveau}</span>
+          <span className="discret">{e.musclesPrincipaux.map(nomCourt).join(', ')}. {techniqueTexte(e)}</span>
           {bancTexte(e) && <span className="note">{bancTexte(e)}</span>}
         </span>
       </button>

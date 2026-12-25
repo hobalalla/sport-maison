@@ -2,7 +2,7 @@
   "id": "curl-assis",
   "nom": "Curl assis",
   "categorie": "Muscu",
-  "niveau": "Débutant",
+  "technique": "Simple",
   "musclesPrincipaux": [
     "biceps"
   ],

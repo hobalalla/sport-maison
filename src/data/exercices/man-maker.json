@@ -2,7 +2,8 @@
   "id": "man-maker",
   "nom": "Man maker",
   "categorie": "Corps entier",
-  "niveau": "Avancé",
+  "technique": "Technique",
+  "exigeant": true,
   "musclesPrincipaux": [
     "pectoraux",
     "dorsaux",

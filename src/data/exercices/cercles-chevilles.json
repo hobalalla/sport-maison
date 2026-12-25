@@ -2,7 +2,7 @@
   "id": "cercles-chevilles",
   "nom": "Cercles de chevilles",
   "categorie": "Mobilité",
-  "niveau": "Débutant",
+  "technique": "Simple",
   "musclesPrincipaux": [
     "mollets",
     "tibias"

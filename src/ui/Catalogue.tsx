@@ -1,12 +1,12 @@
 import { useEffect, useMemo, useState } from 'react'
 import { exercices, materiels, muscles } from '../data'
-import { CATEGORIES, NIVEAUX, ZONES, type Zone } from '../data/types'
+import { CATEGORIES, TECHNIQUES, ZONES, type Zone } from '../data/types'
 import { FILTRES_VIDES, filtrer, type Filtres } from '../logic/filtres'
 import { chargerReglages, enregistrerReglages } from '../storage/reglages'
 import ChoixMateriel, { materielResume } from './ChoixMateriel'
 import Feuille from './Feuille'
 import Icone from './Icone'
-import { nomMuscle } from './textes'
+import { nomMuscle, techniqueTexte } from './textes'
 import { lien } from './useRoute'
 import Vignette from './Vignette'
 
@@ -18,7 +18,7 @@ export default function Catalogue() {
 
   const liste = useMemo(() => filtrer(exercices, f, materiels, muscles), [f])
   const zones = Object.keys(ZONES) as Zone[]
-  const nbFiltres = f.niveaux.length + (f.muscle ? 1 : 0)
+  const nbFiltres = f.techniques.length + (f.muscle ? 1 : 0)
   const compte = `${liste.length} exercice${liste.length > 1 ? 's' : ''}`
   const effacer = () => setF({ ...FILTRES_VIDES, monMateriel: f.monMateriel })
 
@@ -56,7 +56,7 @@ export default function Catalogue() {
                 <span>
                   <strong>{ex.nom}</strong>
                   <span className="discret">{ex.musclesPrincipaux.map(nomMuscle).join(', ')}</span>
-                  <span className="note">{ex.niveau}</span>
+                  <span className="note">{techniqueTexte(ex)}</span>
                 </span>
               </a>
             </li>
@@ -72,11 +72,11 @@ export default function Catalogue() {
       )}
       {ouvert === 'filtres' && (
         <Feuille titre="Filtres" fermer={() => setOuvert(null)} pied={<button className="bouton" onClick={() => setOuvert(null)}>Voir les {compte}</button>}>
-          <h3>Niveaux (un ou plusieurs)</h3>
+          <h3>Technique du mouvement (une ou plusieurs)</h3>
           <div className="puces">
-            {NIVEAUX.map((n) => {
-              const on = f.niveaux.includes(n)
-              return <button key={n} className="puce" aria-pressed={on} onClick={() => maj({ niveaux: on ? f.niveaux.filter((x) => x !== n) : [...f.niveaux, n] })}>{n}</button>
+            {TECHNIQUES.map((n) => {
+              const on = f.techniques.includes(n)
+              return <button key={n} className="puce" aria-pressed={on} onClick={() => maj({ techniques: on ? f.techniques.filter((x) => x !== n) : [...f.techniques, n] })}>{n}</button>
             })}
           </div>
           <h3><label htmlFor="filtre-muscle">Muscles</label></h3>

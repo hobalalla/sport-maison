@@ -2,7 +2,7 @@
   "id": "rowing-prise-inversee-banc",
   "nom": "Rowing sur banc incliné, prise inversée",
   "categorie": "Muscu",
-  "niveau": "Débutant",
+  "technique": "Simple",
   "musclesPrincipaux": [
     "dorsaux",
     "biceps"

@@ -2,7 +2,7 @@
   "id": "jumping-jacks",
   "nom": "Jumping jacks",
   "categorie": "Cardio",
-  "niveau": "Intermédiaire",
+  "technique": "Simple",
   "musclesPrincipaux": [
     "mollets",
     "fessiers"

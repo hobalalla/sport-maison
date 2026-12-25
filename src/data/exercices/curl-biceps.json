@@ -2,7 +2,7 @@
   "id": "curl-biceps",
   "nom": "Curl biceps",
   "categorie": "Muscu",
-  "niveau": "Débutant",
+  "technique": "Simple",
   "musclesPrincipaux": [
     "biceps"
   ],

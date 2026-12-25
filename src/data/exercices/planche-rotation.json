@@ -2,7 +2,8 @@
   "id": "planche-rotation",
   "nom": "Planche avec rotation",
   "categorie": "Gainage",
-  "niveau": "Intermédiaire",
+  "technique": "À apprendre",
+  "exigeant": true,
   "musclesPrincipaux": [
     "obliques",
     "abdos"

@@ -2,7 +2,7 @@
   "id": "bascule-bassin",
   "nom": "Bascule du bassin, assis",
   "categorie": "Mobilité",
-  "niveau": "Débutant",
+  "technique": "Simple",
   "musclesPrincipaux": [
     "lombaires",
     "abdos"

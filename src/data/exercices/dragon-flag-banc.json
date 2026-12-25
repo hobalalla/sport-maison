@@ -2,7 +2,8 @@
   "id": "dragon-flag-banc",
   "nom": "Drapeau du dragon sur le banc",
   "categorie": "Gainage",
-  "niveau": "Avancé",
+  "technique": "Technique",
+  "exigeant": true,
   "musclesPrincipaux": [
     "abdos"
   ],

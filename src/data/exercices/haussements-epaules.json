@@ -2,7 +2,7 @@
   "id": "haussements-epaules",
   "nom": "Haussements d'épaules",
   "categorie": "Muscu",
-  "niveau": "Débutant",
+  "technique": "Simple",
   "musclesPrincipaux": [
     "haut-du-dos"
   ],

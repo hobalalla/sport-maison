@@ -2,7 +2,7 @@
   "id": "pont-marche",
   "nom": "Pont fessier marché",
   "categorie": "Muscu",
-  "niveau": "Intermédiaire",
+  "technique": "Simple",
   "musclesPrincipaux": [
     "fessiers"
   ],

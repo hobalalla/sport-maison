@@ -2,7 +2,7 @@
   "id": "pompes-inclinees-banc",
   "nom": "Pompes mains sur banc",
   "categorie": "Muscu",
-  "niveau": "Débutant",
+  "technique": "Simple",
   "musclesPrincipaux": [
     "pectoraux",
     "triceps"

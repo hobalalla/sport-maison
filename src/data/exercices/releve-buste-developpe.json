@@ -2,7 +2,8 @@
   "id": "releve-buste-developpe",
   "nom": "Relevé de buste et développé",
   "categorie": "Corps entier",
-  "niveau": "Avancé",
+  "technique": "Technique",
+  "exigeant": true,
   "musclesPrincipaux": [
     "abdos"
   ],

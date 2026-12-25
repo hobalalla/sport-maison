@@ -2,7 +2,7 @@
   "id": "nageur-battements",
   "nom": "Nageur, bras et jambes alternés",
   "categorie": "Muscu",
-  "niveau": "Débutant",
+  "technique": "Simple",
   "musclesPrincipaux": [
     "lombaires"
   ],

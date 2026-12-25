@@ -5,7 +5,8 @@ import type { Statut, Variante } from '../data/types'
 import { lien } from './useRoute'
 import Icone from './Icone'
 import Mouvement from './Mouvement'
-import { bancTexte, dosageTexte, materielTexte, NOM_CHARGE, nomMuscle } from './textes'
+import MaDose from './MaDose'
+import { bancTexte, dosageTexte, materielTexte, NOM_CHARGE, NOM_TECHNIQUE, nomMuscle } from './textes'
 
 function BlocVariante({ titre, v }: { titre: string; v: Variante | null }) {
   if (!v) return null
@@ -65,7 +66,7 @@ export default function Fiche({ id }: { id: string }) {
           <button className="rond" onClick={revenir} aria-label="Revenir"><Icone nom="retour" /></button>
         </div>
         <h1>{ex.nom}</h1>
-        <p className="sous-titre">{ex.categorie}, {ex.niveau.toLowerCase()}{ex.impact ? ', avec sauts' : ''}{ex.adapte ? ', version sans banc' : ''}</p>
+        <p className="sous-titre">{ex.categorie}, {NOM_TECHNIQUE[ex.technique].toLowerCase()}{ex.impact ? ', avec sauts' : ''}{ex.adapte ? ', version sans banc' : ''}</p>
         <Mouvement key={ex.id} id={ex.id} fautes={fautes} faute={faute} choisirFaute={setFaute} />
       </header>
       <div className="panneau">
@@ -85,6 +86,8 @@ export default function Fiche({ id }: { id: string }) {
           {ex.charge && <div><dt>Poids conseillé</dt><dd>Haltères {NOM_CHARGE[ex.charge]}</dd></div>}
           <div><dt>Conseillé pour débuter</dt><dd>{dosageTexte(ex.dosageDebutant)}</dd></div>
         </dl>
+
+        <MaDose ex={ex} />
 
         <h2>Position de départ</h2>
         <p>{ex.depart}</p>

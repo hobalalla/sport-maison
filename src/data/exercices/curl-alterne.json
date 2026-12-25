@@ -2,7 +2,7 @@
   "id": "curl-alterne",
   "nom": "Curl alterné",
   "categorie": "Muscu",
-  "niveau": "Débutant",
+  "technique": "Simple",
   "musclesPrincipaux": [
     "biceps"
   ],

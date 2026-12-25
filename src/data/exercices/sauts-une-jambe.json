@@ -2,7 +2,8 @@
   "id": "sauts-une-jambe",
   "nom": "Sauts sur une jambe",
   "categorie": "Cardio",
-  "niveau": "Avancé",
+  "technique": "À apprendre",
+  "exigeant": true,
   "musclesPrincipaux": [
     "mollets",
     "quadriceps"

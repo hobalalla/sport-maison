@@ -2,7 +2,8 @@
   "id": "pistol-assiste",
   "nom": "Squat sur une jambe avec appui",
   "categorie": "Muscu",
-  "niveau": "Intermédiaire",
+  "technique": "À apprendre",
+  "exigeant": true,
   "musclesPrincipaux": [
     "quadriceps",
     "fessiers"

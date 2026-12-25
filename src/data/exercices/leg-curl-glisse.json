@@ -2,7 +2,8 @@
   "id": "leg-curl-glisse",
   "nom": "Leg curl glissé (serviette)",
   "categorie": "Muscu",
-  "niveau": "Intermédiaire",
+  "technique": "Simple",
+  "exigeant": true,
   "musclesPrincipaux": [
     "ischios"
   ],

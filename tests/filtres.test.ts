@@ -35,19 +35,19 @@ describe('filtres du catalogue', () => {
   })
 
   it('les filtres se combinent', () => {
-    const liste = f({ categorie: 'Gainage', niveaux: ['Débutant'], monMateriel: ['tapis'] })
+    const liste = f({ categorie: 'Gainage', techniques: ['Simple'], monMateriel: ['tapis'] })
     expect(liste.length).toBeGreaterThan(0)
     for (const e of liste) {
       expect(e.categorie).toBe('Gainage')
-      expect(e.niveau).toBe('Débutant')
+      expect(e.technique).toBe('Simple')
     }
     expect(liste.map((e) => e.id)).not.toContain('hollow-hold')
   })
 
-  it('plusieurs niveaux à la fois', () => {
-    const deux = new Set(f({ niveaux: ['Débutant', 'Intermédiaire'] }).map((e) => e.niveau))
-    expect([...deux].sort()).toEqual(['Débutant', 'Intermédiaire'])
-    expect(f({ niveaux: [] })).toEqual(f({ niveaux: ['Débutant', 'Intermédiaire', 'Avancé'] }))
+  it('plusieurs techniques à la fois', () => {
+    const deux = new Set(f({ techniques: ['Simple', 'À apprendre'] }).map((e) => e.technique))
+    expect([...deux].sort()).toEqual(['Simple', 'À apprendre'])
+    expect(f({ techniques: [] })).toEqual(f({ techniques: ['Simple', 'À apprendre', 'Technique'] }))
   })
 
   it('filtre par muscle et par zone', () => {

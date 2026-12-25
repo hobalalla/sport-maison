@@ -2,7 +2,7 @@
   "id": "pont-grenouille",
   "nom": "Pont grenouille",
   "categorie": "Muscu",
-  "niveau": "Débutant",
+  "technique": "Simple",
   "musclesPrincipaux": [
     "fessiers"
   ],

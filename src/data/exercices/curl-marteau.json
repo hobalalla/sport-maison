@@ -2,7 +2,7 @@
   "id": "curl-marteau",
   "nom": "Curl marteau",
   "categorie": "Muscu",
-  "niveau": "Débutant",
+  "technique": "Simple",
   "musclesPrincipaux": [
     "biceps",
     "avant-bras"

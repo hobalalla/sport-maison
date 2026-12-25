@@ -1,8 +1,9 @@
-import type { Charge, Exercice, Materiel, Muscle, Niveau } from '../data/types'
-import { NIVEAUX } from '../data/types'
+import type { Charge, Exercice, Materiel, Muscle, Technique } from '../data/types'
+import { TECHNIQUES } from '../data/types'
 import { adapte, chargeEn, DUREE_REGLAGE, jouable, suitesDeCharges, type Changements } from './charges'
 import { muscleVise, qualiteCouverture, travailParMuscle } from './travail'
 import { epargne, type Courbatures } from './courbatures'
+import { aSaPortee, blocDe, doser, elan, type Crans, type Intensite } from './effort'
 import { estFaisable } from './filtres'
 
 export const DUREES = [10, 20, 30, 45] as const
@@ -13,8 +14,12 @@ export interface Parametres {
   duree: (typeof DUREES)[number]
   envie: (typeof ENVIES)[number]
   zone: (typeof ZONES_SEANCE)[number]
-  /** les niveaux voulus, un ou plusieurs */
-  niveaux: Niveau[]
+  /** techniques voulues, une ou plusieurs */
+  techniques: Technique[]
+  /** forme du jour : joue sur les répétitions et le repos (absent : normale) */
+  intensite?: Intensite
+  /** dose personnelle de chaque exercice déjà noté (voir effort.ts) */
+  crans?: Crans
   monMateriel: string[]
   /** muscles à laisser tranquilles aujourd'hui */
   courbatures?: Courbatures
@@ -38,9 +43,13 @@ export interface Bloc {
   charge?: Charge
   /** haltères plus légers que l'idéal : plus de répétitions, descente lente */
   adapte?: boolean
+  /** la personne maîtrise ce poids : un peu plus lourd que d'habitude */
+  plusLourd?: boolean
 }
 
 export interface Seance {
+  /** une séance préparée = un numéro (pour ne pas la compter deux fois) */
+  id?: string
   parametres: Parametres
   echauffement: Bloc[]
   corps: Bloc[]
@@ -129,9 +138,9 @@ function tirer<T>(liste: T[], poids: (x: T) => number, rnd: () => number): T | u
   return liste[liste.length - 1]
 }
 
-const rangNiveau = (n: Niveau) => NIVEAUX.indexOf(n)
-/** Le plus dur des niveaux choisis : on ne propose jamais plus dur. */
-const rangMax = (niveaux: Niveau[]) => Math.max(...niveaux.map(rangNiveau))
+const rang = (t: Technique) => TECHNIQUES.indexOf(t)
+/** La plus exigeante des techniques choisies : on ne propose jamais plus technique. */
+const rangMax = (techniques: Technique[]) => Math.max(...techniques.map(rang))
 
 const POUSSER = new Set(['pectoraux', 'triceps', 'epaules-avant'])
 const TIRER = new Set(['dorsaux', 'biceps', 'haut-du-dos', 'epaules-arriere'])
@@ -183,30 +192,14 @@ function correspondZone(ex: Exercice, zone: Parametres['zone'], zoneDe: Map<stri
   return ex.musclesPrincipaux.some((m) => zoneDe.get(m) === cible)
 }
 
-function ajusterDosage(ex: Exercice, niveaux: Niveau[], section: Section, reglage?: Charge): Bloc {
-  const d = ex.dosageDebutant
-  const b: Bloc = {
-    exerciceId: ex.id,
-    series: d.series,
-    repetitions: d.repetitions,
-    secondes: d.secondes,
-    repos: d.repos,
-    parCote: !!d.parCote,
-  }
-  if (d.tempo) b.tempo = d.tempo
+function ajusterDosage(ex: Exercice, p: Parametres, section: Section, reglage?: Charge): Bloc {
+  const b = blocDe(ex)
   if (section !== 'corps') {
     b.series = 1
     b.repos = 0
     if (b.secondes) b.secondes = ex.categorie === 'Cardio' ? 60 : 30
     if (b.repetitions) b.repetitions = Math.min(b.repetitions, 10)
     return b
-  }
-  // un exercice plus simple que ce que l'on sait faire : un peu plus de répétitions et moins de repos
-  const r = Math.max(0, rangMax(niveaux) - rangNiveau(ex.niveau))
-  if (r > 0 && ex.categorie !== 'Mobilité') {
-    if (b.repetitions) b.repetitions += b.tempo ? r : r === 1 ? 3 : 5
-    if (b.secondes) b.secondes += r === 1 ? 10 : 20
-    b.repos = Math.max(30, b.repos - (r === 1 ? 10 : 15))
   }
   if (ex.charge) {
     b.charge = reglage ?? ex.charge
@@ -216,7 +209,7 @@ function ajusterDosage(ex: Exercice, niveaux: Niveau[], section: Section, reglag
       if (b.secondes) b.secondes += 15
     }
   }
-  return b
+  return doser(b, ex, p.crans?.[ex.id], p.intensite)
 }
 
 function zonePrincipale(e: Exercice, zoneDe: Map<string, string>): string | undefined {
@@ -251,34 +244,34 @@ function admissible(ex: Exercice, c: Contexte): boolean {
   return true
 }
 
-/** Matériel disponible, jamais plus dur que les niveaux choisis, muscles courbaturés épargnés : vrai pour toute la séance. */
-export function possible(e: Exercice, p: Pick<Parametres, 'monMateriel' | 'niveaux' | 'courbatures'>, cat: Catalogue): boolean {
-  return estFaisable(e, p.monMateriel, cat.materiels) && rangNiveau(e.niveau) <= rangMax(p.niveaux) && epargne(e, p.courbatures)
+/** Matériel disponible, jamais plus technique que ce qui est choisi, muscles courbaturés épargnés : vrai pour toute la séance. */
+export function possible(e: Exercice, p: Pick<Parametres, 'monMateriel' | 'techniques' | 'courbatures'>, cat: Catalogue): boolean {
+  return estFaisable(e, p.monMateriel, cat.materiels) && rang(e.technique) <= rangMax(p.techniques) && epargne(e, p.courbatures)
 }
 
 /** Nombre d'exercices différents qu'il faut dans chaque catégorie pour ne pas tourner en rond. */
 const minimum = (duree: number, categorie: string) => (duree <= 10 ? 2 : duree <= 20 ? 3 : 4) * (categorie === 'Muscu' ? 1.5 : 1)
 
 /**
- * Les exercices du corps de séance, aux niveaux choisis. S'il y en a trop peu dans une catégorie,
- * on ajoute ceux du niveau juste en dessous (jamais plus dur).
+ * Les exercices du corps de séance, aux techniques choisies et à la portée de la personne. S'il y en a trop peu
+ * dans une catégorie, on ajoute ceux de la technique juste en dessous (jamais au-dessus).
  */
 export function candidatsCorps(p: Parametres, cat: Catalogue): Exercice[] {
   const categories = new Set(MOTIFS[p.envie])
   const zoneDe = new Map(cat.muscles.map((m) => [m.id, m.zone]))
   const tous = cat.exercices.filter(
     (e) =>
-      possible(e, p, cat) && categories.has(categorieSlot(e.categorie)) && correspondZone(e, p.zone, zoneDe) &&
+      possible(e, p, cat) && aSaPortee(e, p, cat) && categories.has(categorieSlot(e.categorie)) && correspondZone(e, p.zone, zoneDe) &&
       (p.envie === 'Mobilité' || !pourEtirer(e)),
   )
-  const gardes = new Set(tous.filter((e) => p.niveaux.includes(e.niveau)))
+  const gardes = new Set(tous.filter((e) => p.techniques.includes(e.technique)))
   for (const c of categories) {
     const deLaCategorie = tous.filter((e) => categorieSlot(e.categorie) === c)
-    for (let r = rangMax(p.niveaux); r >= 0; r--) {
+    for (let r = rangMax(p.techniques); r >= 0; r--) {
       const deja = deLaCategorie.filter((e) => gardes.has(e))
       // le premier cardio se fait sans saut : il en faut au moins un
       if (deja.length >= minimum(p.duree, c) && (c !== 'Cardio' || deja.some((e) => !e.impact))) break
-      for (const e of deLaCategorie) if (rangNiveau(e.niveau) === r) gardes.add(e)
+      for (const e of deLaCategorie) if (rang(e.technique) === r) gardes.add(e)
     }
   }
   return tous.filter((e) => gardes.has(e))
@@ -291,12 +284,12 @@ function choisir(
   p: Parametres,
   rnd: () => number,
   dejaPris: Set<string>,
-  poidsNiveau: (n: Niveau) => number,
+  envieDe: (e: Exercice) => number,
 ): { e: Exercice; stricte: boolean } | undefined {
   const tp = c.precedent && typeMouvement(c.precedent)
   const zp = p.zone === 'Corps entier' && c.precedent && c.zoneDe ? zonePrincipale(c.precedent, c.zoneDe) : undefined
   const poids = (e: Exercice) => {
-    let w = poidsNiveau(e.niveau)
+    let w = envieDe(e)
     const te = typeMouvement(e)
     if (adapte(e, c.reglage)) w *= 0.4 // on préfère un exercice fait pour ce poids
     if (tp && te && tp !== te) w *= 4 // pousser puis tirer
@@ -323,7 +316,7 @@ function budgetEchauffement(duree: number) {
 }
 
 const pourEchauffement = (e: Exercice) =>
-  !e.impact && e.niveau === 'Débutant' && (e.categorie === 'Cardio' || (e.categorie === 'Mobilité' && e.mode === 'repetitions'))
+  !e.impact && !e.exigeant && e.technique === 'Simple' && (e.categorie === 'Cardio' || (e.categorie === 'Mobilité' && e.mode === 'repetitions'))
 /** Étirement tenu : réservé aux séances de mobilité. */
 const pourEtirer = (e: Exercice) => e.categorie === 'Mobilité' && e.mode === 'duree'
 
@@ -338,7 +331,7 @@ function faireEchauffement(pool: Exercice[], budget: number, p: Parametres, rnd:
     if (restants.length === 0) break
     const preferes = restants.filter((e) => (e.categorie === 'Cardio') === veutCardio)
     const e = tirer(preferes.length ? preferes : restants, () => 1, rnd)!
-    const b = ajusterDosage(e, p.niveaux, 'echauffement')
+    const b = ajusterDosage(e, p, 'echauffement')
     const nouveau = total + dureeBloc(b, 'echauffement')
     pris.add(e.id)
     // on dépasse un peu plutôt que de faire un échauffement trop court
@@ -356,7 +349,8 @@ interface Preparation {
   echauffement: Exercice[]
   pool: Exercice[]
   secours: Exercice[]
-  poidsNiveau: (n: Niveau) => number
+  /** chances d'être tiré au sort */
+  envieDe: (e: Exercice) => number
   /** durée de l'exercice avec deux séries */
   dureeMini: (e: Exercice, reglage?: Charge) => number
 }
@@ -365,15 +359,16 @@ function preparer(p: Parametres, cat: Catalogue): Preparation {
   const zoneDe = new Map(cat.muscles.map((m) => [m.id, m.zone]))
   const faisables = cat.exercices.filter((e) => possible(e, p, cat))
   const pool = candidatsCorps(p, cat)
-  // autant de chances pour chaque niveau choisi, même s'il compte peu d'exercices
-  const nb = new Map(NIVEAUX.map((n) => [n, pool.filter((e) => e.niveau === n).length]))
+  // autant de chances pour chaque technique choisie, même si elle compte peu d'exercices
+  const nb = new Map(TECHNIQUES.map((t) => [t, pool.filter((e) => e.technique === t).length]))
+  const envies = new Map(cat.exercices.map((e) => [e.id, (p.techniques.includes(e.technique) ? 10 / Math.max(5, nb.get(e.technique)!) : 0.1) * elan(e, p, cat)]))
   const durees = new Map<string, number>()
   return {
     dureeMini: (e, reglage) => {
       const cle = e.id + (e.charge && reglage ? reglage : '')
       let d = durees.get(cle)
       if (d === undefined) {
-        const b = ajusterDosage(e, p.niveaux, 'corps', reglage)
+        const b = ajusterDosage(e, p, 'corps', reglage)
         durees.set(cle, (d = dureeBloc({ ...b, series: Math.min(2, b.series) })))
       }
       return d
@@ -383,8 +378,8 @@ function preparer(p: Parametres, cat: Catalogue): Preparation {
     echauffement: faisables.filter(pourEchauffement),
     pool,
     // en dernier recours (peu de matériel) : tout exercice faisable de la bonne zone
-    secours: faisables.filter((e) => (p.envie === 'Mobilité' || e.categorie !== 'Mobilité') && correspondZone(e, p.zone, zoneDe)),
-    poidsNiveau: (n) => (p.niveaux.includes(n) ? 10 / Math.max(5, nb.get(n)!) : 0.1),
+    secours: faisables.filter((e) => aSaPortee(e, p, cat) && (p.envie === 'Mobilité' || e.categorie !== 'Mobilité') && correspondZone(e, p.zone, zoneDe)),
+    envieDe: (e) => envies.get(e.id)!,
   }
 }
 
@@ -437,7 +432,7 @@ function noter(s: Seance, cat: Catalogue, { parId, zoneDe }: Pick<Preparation, '
 }
 
 function essai(p: Parametres, prep: Preparation, suite: Charge[], rnd: () => number): Seance {
-  const { parId, zoneDe, pool, secours, poidsNiveau } = prep
+  const { parId, zoneDe, pool, secours, envieDe } = prep
 
   const echauffement = faireEchauffement(prep.echauffement, budgetEchauffement(p.duree), p, rnd)
   const budget = p.duree * 60 - echauffement.reduce((t, b) => t + dureeBloc(b, 'echauffement'), 0)
@@ -468,17 +463,17 @@ function essai(p: Parametres, prep: Preparation, suite: Charge[], rnd: () => num
     // séance mixte : le premier cardio et la première muscu passent avant l'alternance des muscles
     const absent = p.envie === 'Mixte' && !corps.some((b) => categorieSlot(parId.get(b.exerciceId)!.categorie) === voulu)
     const trouve =
-      (absent ? choisir([deCategorie], ctx, p, rnd, pris, poidsNiveau) : undefined) ??
-      choisir([deCategorie, possibles], ctx, p, rnd, pris, poidsNiveau) ??
+      (absent ? choisir([deCategorie], ctx, p, rnd, pris, envieDe) : undefined) ??
+      choisir([deCategorie, possibles], ctx, p, rnd, pris, envieDe) ??
       // rien ne convient, même sans compter le temps : on élargit
-      (pool.some((x) => admissible(x, { ...ctx, stricte: false })) ? undefined : choisir([secours.filter(tient)], ctx, p, rnd, pris, poidsNiveau))
+      (pool.some((x) => admissible(x, { ...ctx, stricte: false })) ? undefined : choisir([secours.filter(tient)], ctx, p, rnd, pris, envieDe))
     if (!trouve) break
     // en muscu, mieux vaut une série de plus que deux exercices qui sollicitent les mêmes muscles
     // (tant que des séries en plus suffisent à remplir le temps)
     const enPlus = corps.reduce((t, b) => t + Math.max(0, SERIES_MAX - b.series) * (dureeEffort(b) + b.repos), 0)
     if (!trouve.stricte && !absent && enPlus >= budget - total - 60 && (p.envie === 'Muscu' || p.envie === 'Mixte')) break
     const e = trouve.e
-    const b = ajusterDosage(e, p.niveaux, 'corps', reglage)
+    const b = ajusterDosage(e, p, 'corps', reglage)
     // changer de poids prend du temps
     const reglageHalteres = surcoutDe(b.charge, reglage)
     const reste = budget - total - reglageHalteres
@@ -558,7 +553,7 @@ export function alternatives(s: Seance, section: Section, index: number, cat: Ca
   const note = (e: Exercice) => {
     const r = ressemblance(e, actuel)
     if (r === 0) return 0
-    return r + (p.niveaux.includes(e.niveau) ? 1 : 0) - (adapte(e, reglage) ? 0.5 : 0)
+    return r + (p.techniques.includes(e.technique) ? 1 : 0) - (adapte(e, reglage) ? 0.5 : 0) - (aSaPortee(e, p, cat) ? 0 : 2)
   }
   const notes = new Map(ok.map((e) => [e.id, note(e)]))
   const tries = [...ok].sort((a, b) => notes.get(b.id)! - notes.get(a.id)! || a.nom.localeCompare(b.nom, 'fr'))
@@ -571,7 +566,7 @@ export function alternatives(s: Seance, section: Section, index: number, cat: Ca
 /** Met l'exercice choisi à la place de l'exercice `index`, avec le même nombre de séries. */
 export function remplacerPar(s: Seance, section: Section, index: number, id: string, cat: Catalogue): Seance {
   const e = cat.exercices.find((x) => x.id === id)!
-  const nouveau = ajusterDosage(e, s.parametres.niveaux, section, section === 'corps' ? reglageEn(s, index) : undefined)
+  const nouveau = ajusterDosage(e, s.parametres, section, section === 'corps' ? reglageEn(s, index) : undefined)
   if (section === 'corps') nouveau.series = s.corps[index].series
   const copie = [...s[section]]
   copie[index] = nouveau
@@ -612,7 +607,7 @@ export function completer(s: Seance, cat: Catalogue, muscle?: string): Seance | 
       if (pris.has(e.id) || categorieSlot(e.categorie) !== categorieSlot(actuel.categorie)) continue
       if (![...e.musclesPrincipaux, ...e.musclesSecondaires].some((m) => (muscle ? m === muscle : oublies.includes(m)))) continue
       if (!admissible(e, { precedent: voisin(-1), suivant: voisin(1), premierCardio: false, stricte: false, reglage })) continue
-      const base = ajusterDosage(e, p.niveaux, 'corps', reglage)
+      const base = ajusterDosage(e, p, 'corps', reglage)
       // le nombre de séries qui garde la même durée
       const ecart = (n: number) => Math.abs(dureeBloc({ ...base, series: n }) - dureeBloc(bloc))
       const series = [2, 3, 4, 5].reduce((a, b) => (ecart(b) < ecart(a) ? b : a))
@@ -633,18 +628,18 @@ export function completer(s: Seance, cat: Catalogue, muscle?: string): Seance | 
  * Pourquoi aucun exercice possible ne travaille ce muscle : ce qui le permettrait.
  * Rien si un exercice est déjà possible.
  */
-export function pourDebloquer(muscle: string, p: Parametres, cat: Catalogue): { niveau?: Niveau; materiel?: string[]; courbatures?: boolean } | null {
+export function pourDebloquer(muscle: string, p: Parametres, cat: Catalogue): { technique?: Technique; materiel?: string[]; courbatures?: boolean } | null {
   const utiles = cat.exercices.filter((e) => e.categorie !== 'Mobilité' && [...e.musclesPrincipaux, ...e.musclesSecondaires].includes(muscle))
-  const permis = (e: Exercice, q: Parametres) => possible(e, q, cat) && q.niveaux.includes(e.niveau)
+  const permis = (e: Exercice, q: Parametres) => possible(e, q, cat) && q.techniques.includes(e.technique)
   if (utiles.some((e) => permis(e, p))) return null
   if (utiles.some((e) => permis(e, { ...p, courbatures: undefined }))) return { courbatures: true }
-  const niveau = NIVEAUX.find((n) => !p.niveaux.includes(n) && utiles.some((e) => permis(e, { ...p, niveaux: [...p.niveaux, n] })))
+  const technique = TECHNIQUES.find((t) => !p.techniques.includes(t) && utiles.some((e) => permis(e, { ...p, techniques: [...p.techniques, t] })))
   // le moins de matériel possible, et le plus simple (banc plat plutôt qu'inclinable)
   const simple = new Map(cat.materiels.map((m) => [m.id, !m.remplace]))
   const cout = (l: string[]) => l.reduce((t, m) => t + (simple.get(m) ? 1 : 1.5), 0)
   const parMateriel = utiles
-    .filter((e) => p.niveaux.includes(e.niveau) && epargne(e, p.courbatures))
+    .filter((e) => p.techniques.includes(e.technique) && epargne(e, p.courbatures))
     .map((e) => e.materiel.filter((m) => !estFaisable({ ...e, materiel: [m] }, p.monMateriel, cat.materiels)))
     .sort((a, b) => cout(a) - cout(b))
-  return { niveau, materiel: parMateriel[0] }
+  return { technique, materiel: parMateriel[0] }
 }

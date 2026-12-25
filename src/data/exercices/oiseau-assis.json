@@ -2,7 +2,7 @@
   "id": "oiseau-assis",
   "nom": "Oiseau assis",
   "categorie": "Muscu",
-  "niveau": "Débutant",
+  "technique": "Simple",
   "musclesPrincipaux": [
     "epaules-arriere"
   ],

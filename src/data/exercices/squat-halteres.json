@@ -2,7 +2,7 @@
   "id": "squat-halteres",
   "nom": "Squat haltères",
   "categorie": "Muscu",
-  "niveau": "Débutant",
+  "technique": "Simple",
   "musclesPrincipaux": [
     "quadriceps",
     "fessiers"

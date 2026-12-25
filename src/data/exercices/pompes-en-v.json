@@ -2,7 +2,8 @@
   "id": "pompes-en-v",
   "nom": "Pompes en V",
   "categorie": "Muscu",
-  "niveau": "Avancé",
+  "technique": "À apprendre",
+  "exigeant": true,
   "musclesPrincipaux": [
     "epaules-avant",
     "triceps"

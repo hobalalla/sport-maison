@@ -6,12 +6,16 @@ import type { Exercice } from '../data/types'
 import { cranBanc } from '../logic/banc'
 import { etapes, nombreExercices, type Etape, type Position } from '../logic/deroule'
 import { chargeDepart, dureeSeance, type Seance, type Section } from '../logic/generateur'
+import { annonce, apresAvis, seNote, type Avis } from '../logic/effort'
+import { chargerEfforts, enregistrerEffort } from '../storage/efforts'
+import AvisRapide from './AvisRapide'
+import { nouveauNumero } from './creerSeance'
 import { chargerPreferences, enregistrerPreferences } from '../storage/preferencesSeance'
 import { bip, debloquerSon, parler, taire } from './voix'
 import { lien } from './useRoute'
 import Icone, { type NomIcone } from './Icone'
 import Mouvement from './Mouvement'
-import { bancTexte, minutes, NOM_CHARGE, NOM_REGLAGE, poidsBloc } from './textes'
+import { freine, minutes, NOM_CHARGE, NOM_REGLAGE, notesBloc } from './textes'
 
 function dosageParle(p: Position): string {
   const b = p.bloc
@@ -85,6 +89,9 @@ export default function SeanceGuidee({ genre = 'libre', seance, changer, retour:
   const [faits, setFaits] = useState<Set<number>>(() => new Set(reprise?.fini ? reprise.faits : []))
   const [actif, setActif] = useState(reprise?.fini ? reprise.actif : 0) // secondes d'effort et de repos (hors pauses)
   const [remplace, setRemplace] = useState(false)
+  // chaque passage a son numéro : refaire la même séance un autre jour compte à nouveau
+  const [passage, setPassage] = useState(() => reprise?.passage ?? nouveauNumero())
+  const [efforts, setEfforts] = useState(chargerEfforts)
   const [consignes, setConsignes] = useState(false) // consignes ouvertes à la demande : le chrono attend
   const voixRef = useRef(voix)
   voixRef.current = voix
@@ -104,8 +111,8 @@ export default function SeanceGuidee({ genre = 'libre', seance, changer, retour:
     const principal = (seance as { numeroPrincipal?: number }).numeroPrincipal
     // fini : il ne reste à garder que la question de fin des séances de pompes
     if (fini && !(genre === 'pompes' && principal && faits.has(principal))) return effacerEnCours(genre)
-    enregistrerEnCours(genre, { seance, index: Math.max(0, index), faits: [...faits], actif: Math.round(actifRef.current), fini, date: Date.now() })
-  }, [seance, genre, index, faits, fini])
+    enregistrerEnCours(genre, { seance, index: Math.max(0, index), faits: [...faits], actif: Math.round(actifRef.current), fini, passage, date: Date.now() })
+  }, [seance, genre, index, faits, fini, passage])
 
   const dire = useCallback((t: string) => voixRef.current && parler(t), [])
   const etape: Etape | undefined = liste[index]
@@ -129,7 +136,7 @@ export default function SeanceGuidee({ genre = 'libre', seance, changer, retour:
         dire(`Prépare-toi. On commence par ${ex.nom}.`)
       } else if (e.type === 'effort') {
         const ex = exerciceParId.get(e.bloc.exerciceId)!
-        dire(`${ex.nom}. ${dosageParle(e)}${e.serie === 1 && e.bloc.adapte && e.bloc.repetitions ? ' Descendre lentement.' : ''}`)
+        dire(`${ex.nom}. ${dosageParle(e)}${e.serie > 1 ? '' : e.bloc.plusLourd ? ' Prends un peu plus lourd que d\'habitude.' : (e.bloc.adapte && e.bloc.repetitions) || freine(e.bloc, ex) ? ' Descends lentement.' : ''}`)
       } else if (e.type === 'reglage') {
         const ex = exerciceParId.get(e.prochain.bloc.exerciceId)!
         dire(`Changement de poids : haltères ${NOM_CHARGE[e.charge]}. Ensuite : ${ex.nom}.${bancParle(ex)}`)
@@ -146,6 +153,7 @@ export default function SeanceGuidee({ genre = 'libre', seance, changer, retour:
     debloquerSon()
     setFaits(new Set(e?.faits))
     setActif(e?.actif ?? 0)
+    if (!e) setPassage(nouveauNumero())
     allerA(e?.index ?? 0)
   }
 
@@ -161,6 +169,24 @@ export default function SeanceGuidee({ genre = 'libre', seance, changer, retour:
     setIndex(i)
     changer?.(s)
     dire(`${exerciceParId.get(place(e).bloc.exerciceId)!.nom}. ${dosageParle(place(e))}`)
+  }
+
+  /** La réponse règle la dose de la prochaine fois ; toucher la même l'enlève. Les doses des pompes suivent leur programme. */
+  const noter = (id: string, avis: Avis) => {
+    const s = efforts[id]
+    if (s?.seance === passage && s.avis === avis) {
+      setEfforts(enregistrerEffort(id, s.avant && (s.avant.cran || s.avant.biens) ? { ...s.avant } : null))
+    } else setEfforts(enregistrerEffort(id, apresAvis(s, avis, seance?.parametres.intensite ?? 'Normale', passage)))
+  }
+  const avisSur = (id: string) => {
+    const s = efforts[id]
+    const donne = s?.seance === passage ? s : undefined
+    const ex = exerciceParId.get(id)!
+    return {
+      avis: donne?.avis,
+      choisir: (a: Avis) => noter(id, a),
+      suite: donne && annonce(ex, donne.avant!.cran, donne.cran, (x) => exerciceParId.get(x)?.nom),
+    }
   }
 
   const terminerEtape = useCallback(() => {
@@ -250,6 +276,12 @@ export default function SeanceGuidee({ genre = 'libre', seance, changer, retour:
     }
   }
 
+  /** exercices dont la dose suit les réponses : le corps d'une séance libre, hors étirements */
+  const aNoter = (numero: number) => {
+    const { section, index: i } = placeDe(seance, numero)
+    return genre === 'libre' && section === 'corps' && seNote(exerciceParId.get(seance.corps[i].exerciceId)!)
+  }
+
   if (fini) {
     const exs = [...faits].sort((a, b) => a - b)
     const tous = [...seance.echauffement, ...seance.corps]
@@ -261,11 +293,13 @@ export default function SeanceGuidee({ genre = 'libre', seance, changer, retour:
         </header>
         <div className="panneau">
           {fin?.(faits)}
+          {genre === 'libre' && exs.some(aNoter) && <p className="discret">C'était comment ? Ta réponse règle la dose de la prochaine fois. Sans réponse, rien ne change.</p>}
           <ul className="faits">
             {tous.map((b, i) => (
               <li key={i} className={faits.has(i + 1) ? 'fait' : 'saute'}>
-                <Icone nom={faits.has(i + 1) ? 'coche' : 'passer'} taille={18} /> {exerciceParId.get(b.exerciceId)!.nom}
-                {!faits.has(i + 1) && <span className="discret">passé</span>}
+                <span><Icone nom={faits.has(i + 1) ? 'coche' : 'passer'} taille={18} /> {exerciceParId.get(b.exerciceId)!.nom}
+                {!faits.has(i + 1) && <span className="discret">passé</span>}</span>
+                {faits.has(i + 1) && aNoter(i + 1) && <AvisRapide {...avisSur(b.exerciceId)} />}
               </li>
             ))}
           </ul>
@@ -312,7 +346,7 @@ export default function SeanceGuidee({ genre = 'libre', seance, changer, retour:
   const ex = exerciceParId.get(bloc.exerciceId)!
   const total = etape.secondes
   const titre = etape.type === 'effort' ? ex.nom : etape.type === 'preparation' ? 'Prépare-toi' : etape.type === 'reglage' ? 'Change tes haltères' : 'Repos'
-  const notes = [poidsBloc(bloc), bancTexte(ex)].filter(Boolean)
+  const notes = notesBloc(bloc, ex)
   const dose = `${bloc.secondes ? `${bloc.secondes} s` : `${bloc.repetitions} rép.`}${bloc.parCote ? ' par côté' : ''}`
   const principal: { texte: string; icone: NomIcone; action: () => void } | null =
     consignes ? { texte: 'J\'ai compris', icone: 'coche', action: () => setConsignes(false) }
@@ -325,6 +359,9 @@ export default function SeanceGuidee({ genre = 'libre', seance, changer, retour:
   // avant un nouvel exercice, les consignes entières s'affichent toutes seules
   const nouveau = etape.type === 'preparation' || etape.type === 'reglage' || (etape.type === 'repos' && etape.nouvelExercice)
   const lecture = nouveau || consignes
+  // pendant le repos, un appui pour dire comment était l'exercice qu'on vient de faire
+  const finie = etape.type === 'repos' || etape.type === 'reglage' ? liste.slice(0, index).findLast((e) => e.type === 'effort') : undefined
+  const fait = finie?.type === 'effort' && faits.has(finie.numero) && aNoter(finie.numero) ? exerciceParId.get(finie.bloc.exerciceId) : undefined
 
   return (
     <section className={`guidee ${etape.type}${lecture ? ' lecture' : ''}`}>
@@ -366,6 +403,7 @@ export default function SeanceGuidee({ genre = 'libre', seance, changer, retour:
           </p>
         </div>
         {total !== undefined && <div className="jauge" aria-hidden="true"><i style={{ transform: `scaleX(${Math.max(0, Math.min(1, reste / Math.max(total, reste)))})` }} /></div>}
+        {fait && !consignes && <AvisRapide nom={fait.id === ex.id ? undefined : fait.nom} {...avisSur(fait.id)} />}
         {principal && (
           <div className="principal">
             {etape.type === 'repos' && !consignes && <button className="bouton second" onClick={() => setReste((r) => r + RALLONGE)}>+ {RALLONGE} s</button>}

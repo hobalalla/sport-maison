@@ -2,7 +2,7 @@
   "id": "etirement-quadriceps",
   "nom": "Étirement des quadriceps, allongé",
   "categorie": "Mobilité",
-  "niveau": "Débutant",
+  "technique": "Simple",
   "musclesPrincipaux": [
     "quadriceps"
   ],

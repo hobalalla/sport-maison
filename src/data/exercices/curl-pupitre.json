@@ -2,7 +2,7 @@
   "id": "curl-pupitre",
   "nom": "Curl au pupitre (dossier)",
   "categorie": "Muscu",
-  "niveau": "Intermédiaire",
+  "technique": "Simple",
   "musclesPrincipaux": [
     "biceps"
   ],

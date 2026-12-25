@@ -2,7 +2,7 @@
   "id": "curl-marteau-incline",
   "nom": "Curl marteau incliné",
   "categorie": "Muscu",
-  "niveau": "Intermédiaire",
+  "technique": "Simple",
   "musclesPrincipaux": [
     "biceps",
     "avant-bras"

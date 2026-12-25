@@ -2,7 +2,8 @@
   "id": "devil-press",
   "nom": "Devil press",
   "categorie": "Corps entier",
-  "niveau": "Avancé",
+  "technique": "Technique",
+  "exigeant": true,
   "musclesPrincipaux": [
     "pectoraux",
     "fessiers",

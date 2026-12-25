@@ -2,7 +2,7 @@
   "id": "developpe-epaules-debout",
   "nom": "Développé épaules debout",
   "categorie": "Muscu",
-  "niveau": "Débutant",
+  "technique": "Simple",
   "musclesPrincipaux": [
     "epaules-avant",
     "triceps"

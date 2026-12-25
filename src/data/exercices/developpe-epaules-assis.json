@@ -2,7 +2,7 @@
   "id": "developpe-epaules-assis",
   "nom": "Développé épaules assis",
   "categorie": "Muscu",
-  "niveau": "Débutant",
+  "technique": "Simple",
   "musclesPrincipaux": [
     "epaules-avant",
     "triceps"

@@ -2,7 +2,7 @@
   "id": "marche-valise",
   "nom": "Marche de la valise",
   "categorie": "Corps entier",
-  "niveau": "Débutant",
+  "technique": "Simple",
   "musclesPrincipaux": [
     "obliques",
     "avant-bras"

@@ -2,7 +2,7 @@
   "id": "planche",
   "nom": "Planche",
   "categorie": "Gainage",
-  "niveau": "Débutant",
+  "technique": "Simple",
   "musclesPrincipaux": [
     "abdos"
   ],

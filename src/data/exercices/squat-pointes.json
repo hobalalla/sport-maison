@@ -2,7 +2,7 @@
   "id": "squat-pointes",
   "nom": "Squat et montée sur pointes",
   "categorie": "Muscu",
-  "niveau": "Débutant",
+  "technique": "Simple",
   "musclesPrincipaux": [
     "quadriceps",
     "mollets"

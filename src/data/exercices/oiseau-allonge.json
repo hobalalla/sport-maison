@@ -2,7 +2,7 @@
   "id": "oiseau-allonge",
   "nom": "Oiseau allongé sur le côté",
   "categorie": "Muscu",
-  "niveau": "Débutant",
+  "technique": "Simple",
   "musclesPrincipaux": [
     "epaules-arriere"
   ],

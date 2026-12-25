@@ -2,7 +2,7 @@
   "id": "pompes-genoux",
   "nom": "Pompes sur genoux",
   "categorie": "Muscu",
-  "niveau": "Débutant",
+  "technique": "Simple",
   "musclesPrincipaux": [
     "pectoraux",
     "triceps"

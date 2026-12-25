@@ -1,14 +1,15 @@
 import { Fragment, useMemo, useState } from 'react'
-import { catalogue, exerciceParId, muscles } from '../data'
+import { exerciceParId, muscles } from '../data'
 import { DUREE_REGLAGE } from '../logic/charges'
 import { memes } from '../logic/courbatures'
 import { nombreExercices } from '../logic/deroule'
-import { changementsDePoids, chargeDepart, dureeBloc, dureeCorps, dureeSeance, generer, type Seance, type Section } from '../logic/generateur'
+import { changementsDePoids, chargeDepart, dureeBloc, dureeCorps, dureeSeance, type Seance, type Section } from '../logic/generateur'
 import { muscleVise, niveauTravail, travailParMuscle } from '../logic/travail'
 import { chargerCourbatures } from '../storage/courbaturesDuJour'
 import { chargerPreferences } from '../storage/preferencesSeance'
 import { chargerReglages } from '../storage/reglages'
 import Apercu from './Apercu'
+import { creerSeance } from './creerSeance'
 import CarteTravail, { COULEUR } from './CarteTravail'
 import ChoixRemplacant from './ChoixRemplacant'
 import DeuxCorps from './DeuxCorps'
@@ -42,20 +43,20 @@ export default function Plan({ seance, setSeance }: { seance: Seance | null; set
 
   const p = seance.parametres
   const autreTirage = () => {
-    setSeance(generer({ ...chargerPreferences().parametres, monMateriel: chargerReglages().monMateriel, courbatures }, catalogue))
+    setSeance(creerSeance({ ...chargerPreferences().parametres, monMateriel: chargerReglages().monMateriel, courbatures }))
     window.scrollTo({ top: 0, behavior: 'smooth' })
   }
   const vide = nombreExercices(seance) === 0
   const reglages = changementsDePoids(seance)
   const depart = chargeDepart(seance)
-  const complete = seance.corps.some((b) => !p.niveaux.includes(exerciceParId.get(b.exerciceId)!.niveau))
+  const complete = seance.corps.some((b) => !p.techniques.includes(exerciceParId.get(b.exerciceId)!.technique))
   const vises = muscles.filter((m) => muscleVise(m, p))
   const touches = vises.filter((m) => couleurs[m.id]).length
   const alertes = [
     !memes(p.courbatures, courbatures) && 'Tes courbatures ont changé : touche « Autre tirage » pour en tenir compte.',
     vide && 'Aucun exercice possible avec ces courbatures. Repose-toi aujourd\'hui, ou retire une zone.',
     !vide && dureeSeance(seance) < p.duree * 60 * 0.8 && 'Séance plus courte que demandé : peu d\'exercices épargnent ces muscles. Essaie une autre zone ou une autre envie.',
-    complete && `Pas assez d'exercices de niveau ${p.niveaux.join(' ou ').toLowerCase()} pour cette séance : elle est complétée avec des plus simples.`,
+    complete && `Pas assez de mouvements « ${p.techniques.join(' » ou « ').toLowerCase()} » pour cette séance : elle est complétée avec des plus simples.`,
   ].filter(Boolean)
 
   return (
@@ -67,7 +68,7 @@ export default function Plan({ seance, setSeance }: { seance: Seance | null; set
         </div>
         <div className="resume-texte">
           <h1>{minutes(dureeSeance(seance))}</h1>
-          <p>{p.envie}, {p.zone.toLowerCase()}<br />{nombreExercices(seance)} exercices</p>
+          <p>{p.envie}, {p.zone.toLowerCase()}<br />{nombreExercices(seance)} exercices{p.intensite && p.intensite !== 'Normale' ? `, séance ${p.intensite.toLowerCase()}` : ''}</p>
           <button className="bouton-leger" onClick={() => setDetail(true)}>{touches} muscles sur {vises.length}<Icone nom="suite" taille={16} /></button>
         </div>
         <button className="corps-resume" onClick={() => setDetail(true)} aria-label="Voir les muscles travaillés"><DeuxCorps mini couleurs={couleurs} /></button>

@@ -2,7 +2,8 @@
   "id": "burpees",
   "nom": "Burpees",
   "categorie": "Cardio",
-  "niveau": "Avancé",
+  "technique": "À apprendre",
+  "exigeant": true,
   "musclesPrincipaux": [
     "quadriceps",
     "pectoraux"

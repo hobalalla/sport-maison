@@ -1,5 +1,5 @@
 import { materielParId, muscleParId } from '../data'
-import type { Dosage, Exercice } from '../data/types'
+import type { Dosage, Exercice, Technique } from '../data/types'
 import { cranBanc } from '../logic/banc'
 import type { Bloc } from '../logic/generateur'
 
@@ -31,11 +31,27 @@ export function dosageBloc(b: { series: number; repetitions?: number; secondes?:
 export const NOM_REGLAGE = { lourd: 'lourd', moyen: 'moyen', leger: 'léger' } as const
 export const NOM_CHARGE = { lourd: 'lourds', moyen: 'moyens', leger: 'légers' } as const
 
-/** « haltères lourds », avec le conseil quand ils sont plus légers que l'idéal. */
+/** « haltères lourds », avec le conseil quand ils sont plus légers que l'idéal ou que la personne a progressé. */
 export function poidsBloc(b: Bloc): string | null {
   if (!b.charge) return null
-  return `Haltères ${NOM_CHARGE[b.charge]}${b.adapte && b.repetitions ? ' · descends lentement' : ''}`
+  return `Haltères ${NOM_CHARGE[b.charge]}${b.plusLourd ? ', un peu plus que d\'habitude' : b.adapte && b.repetitions ? ' · descends lentement' : ''}`
 }
+
+/** Descente freinée : seulement quand la personne a progressé sur un exercice qui se fait d'habitude à vitesse normale. */
+export const freine = (b: Bloc, ex: Exercice) => !!b.tempo && !ex.dosageDebutant.tempo
+
+/** Tout ce qu'il faut savoir avant de commencer l'exercice. */
+export const notesBloc = (b: Bloc, ex: Exercice): string[] =>
+  [poidsBloc(b), freine(b, ex) && `Descends en ${b.tempo! - 1} secondes`, bancTexte(ex)].filter((x): x is string => !!x)
+
+export const NOM_TECHNIQUE: Record<Technique, string> = { Simple: 'Mouvement simple', 'À apprendre': 'Mouvement à apprendre', Technique: 'Mouvement technique' }
+export const DETAIL_TECHNIQUE: Record<Technique, string> = {
+  Simple: 'On comprend le geste tout de suite',
+  'À apprendre': 'Lis bien les consignes, commence léger',
+  Technique: 'Plusieurs gestes à enchaîner, à maîtriser avant de forcer',
+}
+/** « Simple », « À apprendre, demande de la force »… */
+export const techniqueTexte = (ex: Exercice) => `${ex.technique}${ex.exigeant ? ', demande de la force' : ''}`
 
 /** « Banc : cran 5 » ou « Banc : cran 9 (à plat) » ; null si l'exercice se fait sans banc. */
 export function bancTexte(ex: Exercice): string | null {

@@ -2,7 +2,7 @@
   "id": "etirement-pectoraux-mur",
   "nom": "Étirement des pectoraux au mur",
   "categorie": "Mobilité",
-  "niveau": "Débutant",
+  "technique": "Simple",
   "musclesPrincipaux": [
     "pectoraux"
   ],

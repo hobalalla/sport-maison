@@ -2,7 +2,7 @@
   "id": "farmer-walk",
   "nom": "Farmer walk",
   "categorie": "Corps entier",
-  "niveau": "Débutant",
+  "technique": "Simple",
   "musclesPrincipaux": [
     "avant-bras",
     "abdos"

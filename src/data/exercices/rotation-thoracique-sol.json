@@ -2,7 +2,7 @@
   "id": "rotation-thoracique-sol",
   "nom": "Rotation thoracique au sol",
   "categorie": "Mobilité",
-  "niveau": "Débutant",
+  "technique": "Simple",
   "musclesPrincipaux": [
     "haut-du-dos"
   ],

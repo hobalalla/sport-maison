@@ -2,7 +2,7 @@
   "id": "pont-une-jambe",
   "nom": "Pont fessier sur une jambe",
   "categorie": "Muscu",
-  "niveau": "Intermédiaire",
+  "technique": "Simple",
   "musclesPrincipaux": [
     "fessiers",
     "ischios"

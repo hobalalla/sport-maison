@@ -2,7 +2,7 @@
   "id": "fente-statique-goblet",
   "nom": "Fente statique, haltère à la poitrine",
   "categorie": "Muscu",
-  "niveau": "Débutant",
+  "technique": "Simple",
   "musclesPrincipaux": [
     "quadriceps",
     "fessiers"

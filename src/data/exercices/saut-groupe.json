@@ -2,7 +2,8 @@
   "id": "saut-groupe",
   "nom": "Saut groupé",
   "categorie": "Cardio",
-  "niveau": "Avancé",
+  "technique": "À apprendre",
+  "exigeant": true,
   "musclesPrincipaux": [
     "quadriceps",
     "fessiers"

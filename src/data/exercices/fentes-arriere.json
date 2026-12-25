@@ -2,7 +2,7 @@
   "id": "fentes-arriere",
   "nom": "Fentes arrière",
   "categorie": "Muscu",
-  "niveau": "Débutant",
+  "technique": "Simple",
   "musclesPrincipaux": [
     "quadriceps",
     "fessiers"

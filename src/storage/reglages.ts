@@ -1,5 +1,5 @@
-import type { Niveau } from '../data/types'
 import { FILTRES_VIDES, type Filtres } from '../logic/filtres'
+import { convertirNiveaux } from './conversion'
 
 // Seuls les réglages (matériel coché, filtres) sont gardés, dans le navigateur de l'appareil.
 const CLE = 'sport-maison.reglages.v1'
@@ -8,9 +8,7 @@ export function chargerReglages(): Filtres {
   try {
     const brut = localStorage.getItem(CLE)
     if (!brut) return FILTRES_VIDES
-    // avant le choix de plusieurs niveaux, il n'y en avait qu'un seul : « niveau »
-    const { niveau, ...garde } = JSON.parse(brut) as Partial<Filtres> & { niveau?: Niveau | null }
-    return { ...FILTRES_VIDES, ...(niveau ? { niveaux: [niveau] } : {}), ...garde, recherche: '' }
+    return { ...FILTRES_VIDES, ...convertirNiveaux(JSON.parse(brut) as Partial<Filtres>), recherche: '' }
   } catch {
     return FILTRES_VIDES
   }

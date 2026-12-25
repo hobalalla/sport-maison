@@ -2,7 +2,8 @@
   "id": "pompes-serrees",
   "nom": "Pompes serrées",
   "categorie": "Muscu",
-  "niveau": "Avancé",
+  "technique": "À apprendre",
+  "exigeant": true,
   "musclesPrincipaux": [
     "triceps",
     "pectoraux"

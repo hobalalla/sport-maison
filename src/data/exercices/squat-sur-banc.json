@@ -2,7 +2,7 @@
   "id": "squat-sur-banc",
   "nom": "Assis-debout sur banc",
   "categorie": "Muscu",
-  "niveau": "Débutant",
+  "technique": "Simple",
   "musclesPrincipaux": [
     "quadriceps",
     "fessiers"

@@ -6,7 +6,7 @@ import { etapes, nombreExercices, PREPARATION } from '../src/logic/deroule'
 const cat = { exercices, materiels, muscles }
 
 describe('déroulé de la séance guidée', () => {
-  const s = generer({ duree: 20, envie: 'Mixte', zone: 'Corps entier', niveaux: ['Débutant'], monMateriel: ['halteres', 'tapis'] }, cat, 3)
+  const s = generer({ duree: 20, envie: 'Mixte', zone: 'Corps entier', techniques: ['Simple'], monMateriel: ['halteres', 'tapis'] }, cat, 3)
   const e = etapes(s)
 
   it('commence par une préparation et finit par un effort', () => {

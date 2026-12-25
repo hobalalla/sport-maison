@@ -2,7 +2,8 @@
   "id": "rowing-planche",
   "nom": "Rowing en planche",
   "categorie": "Gainage",
-  "niveau": "Avancé",
+  "technique": "Technique",
+  "exigeant": true,
   "musclesPrincipaux": [
     "dorsaux",
     "abdos"

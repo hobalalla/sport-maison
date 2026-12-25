@@ -2,7 +2,7 @@
   "id": "elevations-laterales",
   "nom": "Élévations latérales",
   "categorie": "Muscu",
-  "niveau": "Débutant",
+  "technique": "Simple",
   "musclesPrincipaux": [
     "epaules-milieu"
   ],

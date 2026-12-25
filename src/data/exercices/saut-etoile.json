@@ -2,7 +2,7 @@
   "id": "saut-etoile",
   "nom": "Saut en étoile",
   "categorie": "Cardio",
-  "niveau": "Intermédiaire",
+  "technique": "Simple",
   "musclesPrincipaux": [
     "quadriceps"
   ],

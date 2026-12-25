@@ -2,7 +2,7 @@
   "id": "rotation-quatre-pattes",
   "nom": "Rotation du dos à quatre pattes",
   "categorie": "Mobilité",
-  "niveau": "Débutant",
+  "technique": "Simple",
   "musclesPrincipaux": [
     "haut-du-dos"
   ],

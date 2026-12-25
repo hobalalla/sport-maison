@@ -2,7 +2,7 @@
   "id": "rotations-avant-bras",
   "nom": "Rotations des avant-bras",
   "categorie": "Muscu",
-  "niveau": "Débutant",
+  "technique": "Simple",
   "musclesPrincipaux": [
     "avant-bras"
   ],

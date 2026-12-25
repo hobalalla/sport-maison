@@ -2,7 +2,7 @@
   "id": "bird-dog",
   "nom": "Bird dog",
   "categorie": "Gainage",
-  "niveau": "Débutant",
+  "technique": "Simple",
   "musclesPrincipaux": [
     "lombaires",
     "abdos"

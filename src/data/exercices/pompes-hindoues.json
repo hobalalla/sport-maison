@@ -2,7 +2,8 @@
   "id": "pompes-hindoues",
   "nom": "Pompes hindoues",
   "categorie": "Corps entier",
-  "niveau": "Avancé",
+  "technique": "Technique",
+  "exigeant": true,
   "musclesPrincipaux": [
     "pectoraux",
     "epaules-avant"

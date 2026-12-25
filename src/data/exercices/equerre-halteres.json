@@ -2,7 +2,8 @@
   "id": "equerre-halteres",
   "nom": "Équerre sur haltères",
   "categorie": "Gainage",
-  "niveau": "Avancé",
+  "technique": "À apprendre",
+  "exigeant": true,
   "musclesPrincipaux": [
     "abdos",
     "flechisseurs-hanche"

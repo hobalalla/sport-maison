@@ -1,9 +1,9 @@
-import type { Niveau } from '../src/data/types'
+import type { Technique } from '../src/data/types'
 import { alternatives, remplacerPar, type Catalogue, type Section, type Seance } from '../src/logic/generateur'
 
-/** Les choix de niveaux essayés dans les tests : seuls, à deux, tous. */
-export const CHOIX_NIVEAUX: Niveau[][] = [
-  ['Débutant'], ['Intermédiaire'], ['Avancé'], ['Débutant', 'Intermédiaire'], ['Débutant', 'Intermédiaire', 'Avancé'],
+/** Les choix de techniques essayés dans les tests : seuls, à deux, tous. */
+export const CHOIX_TECHNIQUES: Technique[][] = [
+  ['Simple'], ['À apprendre'], ['Technique'], ['Simple', 'À apprendre'], ['Simple', 'À apprendre', 'Technique'],
 ]
 
 /** Prend la première proposition (ou la k-ième), s'il y en a une. */

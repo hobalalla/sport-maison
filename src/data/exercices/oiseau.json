@@ -2,7 +2,7 @@
   "id": "oiseau",
   "nom": "Oiseau (buste penché)",
   "categorie": "Muscu",
-  "niveau": "Débutant",
+  "technique": "Simple",
   "musclesPrincipaux": [
     "epaules-arriere",
     "haut-du-dos"

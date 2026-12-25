@@ -2,7 +2,8 @@
   "id": "saut-en-longueur",
   "nom": "Saut en longueur",
   "categorie": "Cardio",
-  "niveau": "Avancé",
+  "technique": "À apprendre",
+  "exigeant": true,
   "musclesPrincipaux": [
     "fessiers",
     "quadriceps"

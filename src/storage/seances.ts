@@ -1,5 +1,6 @@
 import { exerciceParId } from '../data'
 import type { Seance } from '../logic/generateur'
+import { convertirNiveaux } from './conversion'
 
 // La dernière séance préparée et la séance commencée, gardées sur l'appareil :
 // si le téléphone ferme la page, on reprend au même endroit.
@@ -20,16 +21,22 @@ export interface EnCours<S extends Seance = Seance> {
   actif: number
   /** toutes les étapes sont faites, il reste à dire comment ça s'est passé */
   fini: boolean
+  /** numéro de ce passage (absent : séance commencée avant la mise à jour) */
+  passage?: string
   date: number
 }
 
 /** Vrai si tous les exercices existent encore (une mise à jour a pu en changer). */
 function valide(s: Seance | undefined | null): s is Seance {
   return (
-    !!s && Array.isArray(s.parametres?.niveaux) && Array.isArray(s.echauffement) && Array.isArray(s.corps) &&
+    !!s && Array.isArray(s.parametres?.techniques) && Array.isArray(s.echauffement) && Array.isArray(s.corps) &&
     [...s.echauffement, ...s.corps].every((b) => exerciceParId.has(b.exerciceId))
   )
 }
+
+/** Une séance préparée avant une mise à jour garde ses réglages. */
+const actuelle = <S extends Seance>(s: S | null): S | null =>
+  s?.parametres ? { ...s, parametres: convertirNiveaux(s.parametres) as S['parametres'] } : s
 
 function lire<T>(cle: string): T | null {
   try {
@@ -48,13 +55,14 @@ function ecrire(cle: string, valeur: unknown) {
 }
 
 export function chargerDerniereSeance(): Seance | null {
-  const s = lire<Seance>(CLE_DERNIERE)
+  const s = actuelle(lire<Seance>(CLE_DERNIERE))
   return valide(s) ? s : null
 }
 export const enregistrerDerniereSeance = (s: Seance | null) => ecrire(CLE_DERNIERE, s)
 
 export function chargerEnCours<S extends Seance = Seance>(genre: Genre, maintenant = Date.now()): EnCours<S> | null {
   const e = lire<EnCours<S>>(cleEnCours(genre))
+  if (e) e.seance = actuelle(e.seance)!
   return e && valide(e.seance) && Array.isArray(e.faits) && e.index >= 0 && maintenant - e.date < VALABLE ? e : null
 }
 export const enregistrerEnCours = (genre: Genre, e: EnCours) => ecrire(cleEnCours(genre), e)

@@ -2,7 +2,8 @@
   "id": "pompes-explosives",
   "nom": "Pompes explosives",
   "categorie": "Muscu",
-  "niveau": "Avancé",
+  "technique": "Technique",
+  "exigeant": true,
   "musclesPrincipaux": [
     "pectoraux",
     "triceps"

@@ -1,12 +1,12 @@
 import { describe, expect, it } from 'vitest'
 import { exercices, materiels, muscles } from '../src/data'
-import { NIVEAUX, type Niveau } from '../src/data/types'
+import { TECHNIQUES, type Technique } from '../src/data/types'
 import { estFaisable } from '../src/logic/filtres'
 import {
   DUREES, ENVIES, ZONES_SEANCE, dureeBloc, dureeSeance, generer, partageMuscle, alternatives, remplacerPar, typeMouvement,
   type Parametres, type Seance,
 } from '../src/logic/generateur'
-import { CHOIX_NIVEAUX, remplacer } from './outils'
+import { CHOIX_TECHNIQUES, remplacer } from './outils'
 
 const cat = { exercices, materiels, muscles }
 const parId = new Map(exercices.map((e) => [e.id, e]))
@@ -16,12 +16,12 @@ function* combinaisons(): Generator<Parametres> {
   for (const duree of DUREES)
     for (const envie of ENVIES)
       for (const zone of ZONES_SEANCE)
-        for (const niveaux of CHOIX_NIVEAUX)
-          for (const monMateriel of MATERIELS) yield { duree, envie, zone, niveaux, monMateriel }
+        for (const techniques of CHOIX_TECHNIQUES)
+          for (const monMateriel of MATERIELS) yield { duree, envie, zone, techniques, monMateriel }
 }
 
 const sequence = (s: Seance) => [...s.echauffement, ...s.corps].map((b) => parId.get(b.exerciceId)!)
-const nom = (p: Parametres) => `${p.duree} min ${p.envie} ${p.zone} ${p.niveaux.join('+')} [${p.monMateriel.join(',')}]`
+const nom = (p: Parametres) => `${p.duree} min ${p.envie} ${p.zone} ${p.techniques.join('+')} [${p.monMateriel.join(',')}]`
 
 describe('générateur de séance', () => {
   const graines = [1, 2, 3]
@@ -70,7 +70,7 @@ describe('générateur de séance', () => {
     for (const duree of DUREES)
       for (const zone of ZONES_SEANCE)
         for (const g of [1, 2, 3, 4, 5]) {
-          const p: Parametres = { duree, envie: 'Muscu', zone, niveaux: ['Débutant', 'Intermédiaire'], monMateriel: ['halteres', 'tapis'] }
+          const p: Parametres = { duree, envie: 'Muscu', zone, techniques: ['Simple', 'À apprendre'], monMateriel: ['halteres', 'tapis'] }
           const corps = generer(p, cat, g).corps.map((b) => parId.get(b.exerciceId)!)
           for (let i = 1; i < corps.length; i++)
             expect(partageMuscle(corps[i], corps[i - 1]), `${nom(p)} : ${corps[i - 1].id} puis ${corps[i].id}`).toBe(false)
@@ -79,25 +79,25 @@ describe('générateur de séance', () => {
 
   it('pousse et tire dans une séance haut du corps avec haltères', () => {
     for (const g of [1, 2, 3, 4, 5]) {
-      const p: Parametres = { duree: 30, envie: 'Muscu', zone: 'Haut du corps', niveaux: ['Débutant'], monMateriel: ['halteres', 'tapis'] }
+      const p: Parametres = { duree: 30, envie: 'Muscu', zone: 'Haut du corps', techniques: ['Simple'], monMateriel: ['halteres', 'tapis'] }
       const types = generer(p, cat, g).corps.map((b) => typeMouvement(parId.get(b.exerciceId)!))
       expect(types).toContain('pousser')
       expect(types).toContain('tirer')
     }
   })
 
-  it('ne propose que des exercices faisables avec le matériel coché et jamais plus durs que les niveaux choisis', () => {
-    const rang = (n: string) => NIVEAUX.indexOf(n as (typeof NIVEAUX)[number])
+  it('ne propose que des exercices faisables avec le matériel coché et jamais plus techniques que ce qui est choisi', () => {
+    const rang = (n: string) => TECHNIQUES.indexOf(n as (typeof TECHNIQUES)[number])
     for (const p of combinaisons()) {
       for (const e of sequence(generer(p, cat, 3))) {
         expect(estFaisable(e, p.monMateriel, materiels), `${nom(p)} : ${e.id}`).toBe(true)
-        expect(rang(e.niveau)).toBeLessThanOrEqual(Math.max(...p.niveaux.map(rang)))
+        expect(rang(e.technique)).toBeLessThanOrEqual(Math.max(...p.techniques.map(rang)))
       }
     }
   })
 
   it('suit l\'envie choisie', () => {
-    const base = { duree: 30, zone: 'Corps entier', niveaux: ['Débutant', 'Intermédiaire', 'Avancé'] as Niveau[], monMateriel: ['halteres', 'tapis'] } satisfies Partial<Parametres>
+    const base = { duree: 30, zone: 'Corps entier', techniques: ['Simple', 'À apprendre', 'Technique'] as Technique[], monMateriel: ['halteres', 'tapis'] } satisfies Partial<Parametres>
     const cats = (envie: Parametres['envie']) => generer({ ...base, envie }, cat, 1).corps.map((b) => parId.get(b.exerciceId)!.categorie)
     expect(cats('Cardio').every((c) => c === 'Cardio' || c === 'Corps entier')).toBe(true)
     expect(cats('Mobilité').every((c) => c === 'Mobilité' || c === 'Gainage')).toBe(true)
@@ -120,14 +120,14 @@ describe('générateur de séance', () => {
     const zoneDe = new Map(muscles.map((m) => [m.id, m.zone]))
     for (const duree of [20, 30, 45] as const)
       for (const g of [1, 2, 3, 4, 5]) {
-        const p: Parametres = { duree, envie: 'Muscu', zone: 'Corps entier', niveaux: ['Débutant'], monMateriel: ['halteres', 'tapis'] }
+        const p: Parametres = { duree, envie: 'Muscu', zone: 'Corps entier', techniques: ['Simple'], monMateriel: ['halteres', 'tapis'] }
         const zones = new Set(generer(p, cat, g).corps.flatMap((b) => parId.get(b.exerciceId)!.musclesPrincipaux.map((m) => zoneDe.get(m))))
         expect(zones.has('haut') && zones.has('bas'), nom(p)).toBe(true)
       }
   })
 
   it('le même tirage donne la même séance, un autre tirage peut changer', () => {
-    const p: Parametres = { duree: 20, envie: 'Mixte', zone: 'Corps entier', niveaux: ['Débutant'], monMateriel: ['halteres', 'tapis'] }
+    const p: Parametres = { duree: 20, envie: 'Mixte', zone: 'Corps entier', techniques: ['Simple'], monMateriel: ['halteres', 'tapis'] }
     expect(generer(p, cat, 42)).toEqual(generer(p, cat, 42))
     const differentes = new Set([1, 2, 3, 4, 5].map((g) => JSON.stringify(generer(p, cat, g).corps)))
     expect(differentes.size).toBeGreaterThan(1)
@@ -147,23 +147,23 @@ describe('générateur de séance', () => {
     }
   })
 
-  it('avec tout le matériel, on n\'a que les niveaux choisis (même « Débutant et Avancé » sans intermédiaire)', () => {
-    for (const niveaux of [['Débutant'], ['Intermédiaire'], ['Débutant', 'Intermédiaire'], ['Débutant', 'Avancé']] as Niveau[][])
+  it('avec tout le matériel, on n\'a que les techniques choisies (même « Simple et Technique » sans « À apprendre »)', () => {
+    for (const techniques of [['Simple'], ['À apprendre'], ['Simple', 'À apprendre'], ['Simple', 'Technique']] as Technique[][])
       for (const zone of ZONES_SEANCE)
         for (const g of [1, 2, 3, 4]) {
-          const p: Parametres = { duree: 30, envie: 'Muscu', zone, niveaux, monMateriel: ['halteres', 'tapis', 'banc-inclinable'] }
-          for (const b of generer(p, cat, g).corps) expect(niveaux, `${nom(p)} : ${b.exerciceId}`).toContain(parId.get(b.exerciceId)!.niveau)
+          const p: Parametres = { duree: 30, envie: 'Muscu', zone, techniques, monMateriel: ['halteres', 'tapis', 'banc-inclinable'] }
+          for (const b of generer(p, cat, g).corps) expect(techniques, `${nom(p)} : ${b.exerciceId}`).toContain(parId.get(b.exerciceId)!.technique)
         }
   })
 
-  it('deux niveaux choisis : on trouve bien des exercices des deux', () => {
+  it('deux techniques choisies : on trouve bien des exercices des deux', () => {
     const vus: Record<string, number> = {}
     for (let g = 0; g < 20; g++)
-      for (const b of generer({ duree: 30, envie: 'Muscu', zone: 'Corps entier', niveaux: ['Débutant', 'Intermédiaire'], monMateriel: ['halteres', 'tapis'] }, cat, g).corps) {
-        const n = parId.get(b.exerciceId)!.niveau
+      for (const b of generer({ duree: 30, envie: 'Muscu', zone: 'Corps entier', techniques: ['Simple', 'À apprendre'], monMateriel: ['halteres', 'tapis'] }, cat, g).corps) {
+        const n = parId.get(b.exerciceId)!.technique
         vus[n] = (vus[n] ?? 0) + 1
       }
-    expect(Math.min(vus['Débutant'], vus['Intermédiaire'])).toBeGreaterThan(0.25 * (vus['Débutant'] + vus['Intermédiaire']))
+    expect(Math.min(vus['Simple'], vus['À apprendre'])).toBeGreaterThan(0.25 * (vus['Simple'] + vus['À apprendre']))
   })
 
   it('les remplaçants proposés d\'abord font travailler un même muscle, et on garde le nombre de séries', () => {

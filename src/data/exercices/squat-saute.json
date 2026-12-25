@@ -2,7 +2,8 @@
   "id": "squat-saute",
   "nom": "Squat sauté",
   "categorie": "Cardio",
-  "niveau": "Avancé",
+  "technique": "À apprendre",
+  "exigeant": true,
   "musclesPrincipaux": [
     "quadriceps",
     "fessiers"

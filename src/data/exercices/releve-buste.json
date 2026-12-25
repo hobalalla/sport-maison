@@ -2,7 +2,7 @@
   "id": "releve-buste",
   "nom": "Relevé de buste complet",
   "categorie": "Gainage",
-  "niveau": "Intermédiaire",
+  "technique": "Simple",
   "musclesPrincipaux": [
     "abdos"
   ],

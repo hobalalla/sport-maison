@@ -1,7 +1,7 @@
 import { exerciceParId } from '../data'
 import type { Bloc } from '../logic/generateur'
 import Icone from './Icone'
-import { bancTexte, dosageBloc, poidsBloc } from './textes'
+import { dosageBloc, notesBloc } from './textes'
 import Vignette from './Vignette'
 
 /** Un exercice de la séance : image, dose, réglages. Toucher l'image montre le mouvement. */
@@ -13,7 +13,7 @@ export default function LigneExercice({ bloc, ouvrir, remplacer, role }: {
   role?: string
 }) {
   const ex = exerciceParId.get(bloc.exerciceId)!
-  const notes = [poidsBloc(bloc), bancTexte(ex)].filter(Boolean)
+  const notes = notesBloc(bloc, ex)
   return (
     <li className="avec-bouton">
       <button className="ligne" onClick={() => ouvrir(ex.id)} aria-label={`Voir le mouvement : ${ex.nom}`}>

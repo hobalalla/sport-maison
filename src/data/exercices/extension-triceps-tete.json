@@ -2,7 +2,7 @@
   "id": "extension-triceps-tete",
   "nom": "Extension triceps au-dessus de la tête",
   "categorie": "Muscu",
-  "niveau": "Débutant",
+  "technique": "Simple",
   "musclesPrincipaux": [
     "triceps"
   ],

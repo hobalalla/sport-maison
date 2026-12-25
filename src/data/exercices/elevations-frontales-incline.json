@@ -2,7 +2,7 @@
   "id": "elevations-frontales-incline",
   "nom": "Élévations frontales, poitrine sur le banc",
   "categorie": "Muscu",
-  "niveau": "Intermédiaire",
+  "technique": "Simple",
   "musclesPrincipaux": [
     "epaules-avant"
   ],
