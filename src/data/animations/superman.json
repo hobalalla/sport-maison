@@ -4,11 +4,11 @@
   "bas": {
    "bassin": [
     0,
-    0.12,
+    0.178,
     0
    ],
    "tronc": {
-    "incl": 90
+    "incl": 85
    },
    "mainD": [
     1,
@@ -38,16 +38,17 @@
    "effort": {
     "lombaires": 0.2,
     "fessiers": 0.15
-   }
+   },
+   "tete": 8
   },
   "haut": {
    "bassin": [
     0,
-    0.12,
+    0.173,
     0
    ],
    "tronc": {
-    "incl": 80
+    "incl": 77
    },
    "mainD": [
     0.93,

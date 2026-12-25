@@ -457,14 +457,6 @@ const reposJambes = LETTRE.map((c, i) => {
   const axe = new Vector3(0, 0, -1)
   return { u, f, qU: base(u, axe).invert(), qF: base(f, axe).invert(), qE: piedRepos[i].clone().invert() }
 })
-const doigtsRepos = LETTRE.map((c, i) => {
-  const s = i === 0 ? 1 : -1
-  const d = v(mains[c].doigts as V3)
-  const p = v(mains[c].paume as V3)
-  const pouce = new Vector3().crossVectors(d, p).multiplyScalar(s)
-  return { d, p, pouce, fermer: new Vector3().crossVectors(d, p).normalize() }
-})
-
 /** Mélange deux rotations, puis réaligne l'os sur sa direction réelle : répartit la torsion sans l'effet « torchon ». */
 function repartir(a: Quaternion, b: Quaternion, part: number, reposDir: Vector3, dir: Vector3): Quaternion {
   const q = a.clone().slerp(b, part)
@@ -519,23 +511,6 @@ export function ecrireOs(s: Squelette, sortie: Float32Array, debut: number) {
     poser('avbras1' + c, b.milieu, repartir(qAvant, qMain, 0.12, r.f, f))
     poser('avbras2' + c, b.milieu, repartir(qAvant, qMain, 0.6, r.f, f))
     poser('main' + c, b.bout, qMain)
-    const g = doigtsRepos[i]
-    for (let doigt = 1; doigt <= 5; doigt++) {
-      let q = qMain
-      let p = b.bout
-      let parent = joint('main' + c)
-      for (let k = 1; k <= 3; k++) {
-        const j = joint(`doigt${doigt}${k}${c}`)
-        p = tourne(j.clone().sub(parent), q).add(p)
-        // au repos les doigts sont déjà un peu fléchis : « 0 » les redresse, « 1 » serre le poing
-        const pli = doigt === 1
-          ? rot(k === 1 ? g.d : g.fermer, (k === 1 ? -0.75 * (i === 0 ? 1 : -1) * (i === 0 ? 1 : 1) : 0.55) * b.poigne)
-          : rot(g.fermer, ([0, 1.35, 1.5, 1.0][k] * b.poigne - [0, 0.12, 0.22, 0.12][k] * (1 - Math.min(1, b.poigne * 2))))
-        q = q.clone().multiply(pli)
-        poser(`doigt${doigt}${k}${c}`, p, q)
-        parent = j
-      }
-    }
   })
 
   s.jambes.forEach((b, i) => {
@@ -575,6 +550,8 @@ export interface Clip {
   os: Float32Array
   /** images × muscles */
   effort: Float32Array
+  /** images × 2 mains (droite, gauche) : 0 ouverte, 1 fermée */
+  poigne: Float32Array
   phase: Uint8Array
   /** milieu et taille de l'ensemble du mouvement */
   min: V3
@@ -588,6 +565,7 @@ export function creerClip(anim: Animation): Clip {
   const images = Math.max(2, Math.round(lecteur.duree * IMAGES_PAR_SECONDE))
   const os = new Float32Array(images * NB_OS * 7)
   const effort = new Float32Array(images * MUSCLES.length)
+  const poigne = new Float32Array(images * 2)
   const phase = new Uint8Array(images)
   const min = new Vector3(Infinity, 0, Infinity)
   const max = new Vector3(-Infinity, 0, -Infinity)
@@ -597,8 +575,9 @@ export function creerClip(anim: Animation): Clip {
     MUSCLES.forEach((m, k) => (effort[i * MUSCLES.length + k] = e.squelette.effort[m] ?? 0))
     phase[i] = e.phase
     const s = e.squelette
+    s.bras.forEach((b, k) => (poigne[i * 2 + k] = Math.max(0, Math.min(1, b.poigne))))
     for (const p of [s.bassin, s.poitrine, s.tete]) { min.min(p); max.max(p) }
     for (const m of [...s.bras, ...s.jambes]) for (const p of [m.racine, m.milieu, m.bout]) { min.min(p); max.max(p) }
   }
-  return { duree: lecteur.duree, images, os, effort, phase, min: min.toArray() as V3, max: max.toArray() as V3 }
+  return { duree: lecteur.duree, images, os, effort, poigne, phase, min: min.toArray() as V3, max: max.toArray() as V3 }
 }

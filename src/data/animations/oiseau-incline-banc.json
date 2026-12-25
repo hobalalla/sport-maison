@@ -9,8 +9,8 @@
  "poses": {
   "bas": {
    "bassin": [
-    0.02,
-    0.594,
+    -0.033,
+    0.658,
     0
    ],
    "tronc": {
@@ -19,7 +19,7 @@
    "tete": -15,
    "piedD": [
     -0.55,
-    0.13,
+    0.19,
     0.33
    ],
    "poleGenou": [
@@ -49,8 +49,8 @@
   },
   "haut": {
    "bassin": [
-    0.02,
-    0.594,
+    -0.033,
+    0.658,
     0
    ],
    "tronc": {
@@ -59,7 +59,7 @@
    "tete": -15,
    "piedD": [
     -0.55,
-    0.13,
+    0.19,
     0.33
    ],
    "poleGenou": [
@@ -106,7 +106,7 @@
   {
    "de": "haut",
    "a": "bas",
-   "duree": 2.0,
+   "duree": 2,
    "nom": "descente",
    "legende": "On redescend lentement",
    "intensite": 0.7

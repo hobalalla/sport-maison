@@ -8,14 +8,14 @@
   "haut": {
    "mainD": {
     "tronc": [
-     0.1,
-     -0.44,
-     0.17
+     0.054,
+     -0.4,
+     0.283
     ]
    },
    "poleCoude": [
-    -0.4,
-    0.1,
+    -0.5,
+    0,
     1
    ],
    "piedD": [
@@ -35,7 +35,7 @@
    ],
    "piedG": [
     -0.63,
-    0.5,
+    0.53,
     -0.1
    ],
    "poleGenouG": [
@@ -65,14 +65,14 @@
   "bas": {
    "mainD": {
     "tronc": [
-     0.1,
-     -0.44,
-     0.17
+     0.051,
+     -0.421,
+     0.331
     ]
    },
    "poleCoude": [
-    -0.4,
-    0.1,
+    -0.5,
+    0,
     1
    ],
    "piedD": [
@@ -92,7 +92,7 @@
    ],
    "piedG": [
     -0.63,
-    0.5,
+    0.53,
     -0.1
    ],
    "poleGenouG": [
@@ -124,7 +124,7 @@
   {
    "de": "haut",
    "a": "bas",
-   "duree": 2.0,
+   "duree": 2,
    "nom": "descente",
    "legende": "On descend à la verticale, poids sur le pied avant",
    "intensite": 0.6

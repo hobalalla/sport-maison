@@ -1,6 +1,6 @@
 import {
-  Bone, BoxGeometry, BufferAttribute, BufferGeometry, Color, CylinderGeometry, EdgesGeometry, Group, LineBasicMaterial, LineSegments, Mesh, MeshStandardMaterial, PlaneGeometry, Quaternion,
-  Skeleton, SkinnedMesh, Vector3,
+  Bone, BoxGeometry, BufferAttribute, BufferGeometry, Color, CylinderGeometry, DoubleSide, EdgesGeometry, Group, LineBasicMaterial, LineSegments, Matrix4, Mesh, MeshDepthMaterial, MeshStandardMaterial,
+  PlaneGeometry, Quaternion, Skeleton, SkinnedMesh, Vector2, Vector3,
 } from 'three'
 import { GRIS, ORANGE, ROUGE } from './couleurs'
 import { JOINTS_REPOS, MUSCLES, NB_OS, NOMS_OS, type Clip } from './squelette'
@@ -9,6 +9,12 @@ import type { Animation } from './types'
 
 const couleur = (c: number[]) => new Color(`rgb(${c.join(',')})`)
 
+/** Le maillage est gardé dans sa position d'origine : une matrice fixe par os l'amène sur notre squelette au repos. */
+const REPOS_CORPS = NOMS_OS.map((nom) => {
+  const [a, b, c, d, e, f, g, h, i, j, k, l] = (corps.T as Record<string, number[]>)[nom]
+  return new Matrix4().set(a, b, c, d, e, f, g, h, i, j, k, l, 0, 0, 0, 1)
+})
+
 /** Corps en maillage souple, muscles colorés selon l'effort (calcul fait par la carte graphique). */
 export class Mannequin {
   readonly objet: SkinnedMesh
@@ -16,39 +22,57 @@ export class Mannequin {
   private readonly squelette: Skeleton
   /** position et rotation de chaque os à l'instant affiché */
   readonly os = new Float32Array(NB_OS * 7)
+  private readonly tmp = new Matrix4()
+
+  /** main droite, main gauche : 0 ouverte, 1 fermée */
+  private readonly poigne = new Vector2()
 
   constructor(geometrie: BufferGeometry) {
-    const mat = new MeshStandardMaterial({ roughness: 0.62, metalness: 0 })
+    // le maillage a de petits plis sculptés : on dessine les deux faces
+    const mat = new MeshStandardMaterial({ roughness: 0.62, metalness: 0, side: DoubleSide })
     const effort = { value: this.effort }
+    const poigne = { value: this.poigne }
+    /** la main se referme (calcul fait par la carte graphique, pour le corps et pour son ombre) */
+    const refermer = (vertex: string) =>
+      vertex
+        .replace('#include <common>', `#include <common>
+          uniform vec2 uPoigne; attribute vec3 aPoing, aNormalePoing;
+          float fermeture() { return position.z > 0. ? uPoigne.x : uPoigne.y; }`)
+        .replace('#include <beginnormal_vertex>', `#include <beginnormal_vertex>
+          objectNormal = mix(objectNormal, aNormalePoing, fermeture());`)
+        .replace('#include <begin_vertex>', `#include <begin_vertex>
+          transformed = mix(transformed, aPoing, fermeture());`)
     mat.onBeforeCompile = (s) => {
+      s.uniforms.uPoigne = poigne
       s.uniforms.uEffort = effort
       s.uniforms.uGris = { value: couleur(GRIS) }
       s.uniforms.uOrange = { value: couleur(ORANGE) }
       s.uniforms.uRouge = { value: couleur(ROUGE) }
-      s.uniforms.uShort = { value: new Color(0x434e5e) }
-      s.uniforms.uChaussures = { value: new Color(0x2a2f38) }
-      s.vertexShader = s.vertexShader
+      s.vertexShader = refermer(s.vertexShader)
         .replace('#include <common>', `#include <common>
           uniform float uEffort[${MUSCLES.length}];
-          attribute vec2 aMuscle; attribute vec2 aPoids; attribute vec2 aTissu;
-          varying vec2 vMuscle; varying vec2 vTissu;`)
+          attribute vec2 aMuscle; attribute vec2 aPoids; attribute float aTon;
+          varying vec2 vMuscle; varying float vTon;`)
         .replace('#include <begin_vertex>', `#include <begin_vertex>
           vMuscle = vec2(aPoids.x * uEffort[int(aMuscle.x + .5)] + aPoids.y * uEffort[int(aMuscle.y + .5)], aPoids.x + aPoids.y);
-          vTissu = aTissu;`)
+          vTon = aTon;`)
       s.fragmentShader = s.fragmentShader
         .replace('#include <common>', `#include <common>
-          uniform vec3 uGris, uOrange, uRouge, uShort, uChaussures;
-          varying vec2 vMuscle; varying vec2 vTissu;`)
+          uniform vec3 uGris, uOrange, uRouge;
+          varying vec2 vMuscle; varying float vTon;`)
         .replace('#include <color_fragment>', `
           float effort = clamp(vMuscle.x / max(vMuscle.y, .001), 0., 1.);
           float zone = smoothstep(.32, .58, vMuscle.y);
           float contour = smoothstep(.12, .4, vMuscle.y) * (1. - smoothstep(.45, .8, vMuscle.y));
           vec3 peau = uGris * (1. - .13 * contour);
           vec3 chaud = effort < .5 ? mix(uGris, uOrange, effort * 2.) : mix(uOrange, uRouge, effort * 2. - 1.);
-          float tissu = smoothstep(.42, .58, vTissu.x), semelle = smoothstep(.42, .58, vTissu.y);
-          vec3 c = mix(peau, uShort, tissu);
-          c = mix(c, uChaussures, semelle);
-          diffuseColor.rgb = mix(c, chaud, zone * smoothstep(.03, .2, effort) * mix(1., .82, tissu));`)
+          // relief peint : les creux entre les muscles sont plus sombres
+          diffuseColor.rgb = mix(peau, chaud, zone * smoothstep(.03, .2, effort)) * mix(.2, .84, smoothstep(.45, 1., vTon));`)
+    }
+    const ombre = new MeshDepthMaterial({ side: DoubleSide })
+    ombre.onBeforeCompile = (s) => {
+      s.uniforms.uPoigne = poigne
+      s.vertexShader = refermer(s.vertexShader)
     }
     this.squelette = new Skeleton(NOMS_OS.map(() => new Bone()))
     // les matrices des os sont écrites directement par « appliquer » : rien à recalculer
@@ -56,6 +80,7 @@ export class Mannequin {
       if (this.boneTexture) this.boneTexture.needsUpdate = true
     }
     this.objet = new SkinnedMesh(geometrie, mat)
+    this.objet.customDepthMaterial = ombre
     this.objet.bind(this.squelette)
     this.objet.frustumCulled = false
     this.objet.castShadow = true
@@ -67,6 +92,7 @@ export class Mannequin {
     const x = ((((t % clip.duree) + clip.duree) % clip.duree) / clip.duree) * clip.images
     const i = Math.min(clip.images - 1, Math.floor(x))
     const s = x - i
+    const r1 = 1 - s
     const a = i * NB_OS * 7
     const b = ((i + 1) % clip.images) * NB_OS * 7
     const src = clip.os
@@ -78,7 +104,7 @@ export class Mannequin {
       const ib = b + o
       const signe =
         src[ia + 3] * src[ib + 3] + src[ia + 4] * src[ib + 4] + src[ia + 5] * src[ib + 5] + src[ia + 6] * src[ib + 6] < 0 ? -s : s
-      const r = 1 - s
+      const r = r1
       const px = src[ia] * r + src[ib] * s
       const py = src[ia + 1] * r + src[ib + 1] * s
       const pz = src[ia + 2] * r + src[ib + 2] * s
@@ -102,7 +128,9 @@ export class Mannequin {
       m[e + 13] = py - (m10 * jx + m11 * jy + m12 * jz)
       m[e + 14] = pz - (m20 * jx + m21 * jy + m22 * jz)
       m[e + 15] = 1
+      this.tmp.fromArray(m, e).multiply(REPOS_CORPS[k]).toArray(m, e)
     }
+    for (const c of [0, 1]) this.poigne.setComponent(c, clip.poigne[i * 2 + c] * r1 + clip.poigne[((i + 1) % clip.images) * 2 + c] * s)
     const n = MUSCLES.length
     const j = ((i + 1) % clip.images) * n
     for (let k = 0; k < n; k++) this.effort[k] = clip.effort[i * n + k] * (1 - s) + clip.effort[j + k] * s
@@ -219,7 +247,7 @@ const main = (c: 'D' | 'G') => {
   const p = new Vector3(...(m.paume as [number, number, number]))
   return {
     i,
-    creux: d.clone().multiplyScalar(0.082).addScaledVector(p, 0.032),
+    creux: d.clone().multiplyScalar(0.09).addScaledVector(p, 0.015),
     versHaltere: new Quaternion().setFromUnitVectors(new Vector3(0, 1, 0), new Vector3().crossVectors(d, p).normalize()),
   }
 }
@@ -263,6 +291,7 @@ export class Decor {
     const nombre = this.mode === 'mains' ? 2 : this.mode === 'aucun' ? 0 : 1
     for (let i = 0; i < nombre; i++) {
       const h = haltere()
+      h.name = 'haltere'
       this.halteres.push(h)
       this.groupe.add(h)
     }

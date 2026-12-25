@@ -70,9 +70,9 @@
     0.15
    ],
    "mainD": [
-    -0.24,
-    0.76,
-    0.17
+    -0.228,
+    0.766,
+    0.196
    ],
    "effort": {
     "triceps": 1,
@@ -90,7 +90,7 @@
   {
    "de": "haut",
    "a": "bas",
-   "duree": 2.0,
+   "duree": 2,
    "nom": "descente",
    "legende": "Coudes serrés contre le corps, on descend lentement",
    "intensite": 0.6

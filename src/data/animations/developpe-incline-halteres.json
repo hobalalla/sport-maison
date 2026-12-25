@@ -9,7 +9,7 @@
   "haut": {
    "bassin": [
     0.02,
-    0.565,
+    0.585,
     0
    ],
    "tronc": {
@@ -50,7 +50,7 @@
   "bas": {
    "bassin": [
     0.02,
-    0.565,
+    0.585,
     0
    ],
    "tronc": {
@@ -93,7 +93,7 @@
   {
    "de": "haut",
    "a": "bas",
-   "duree": 2.0,
+   "duree": 2,
    "nom": "descente",
    "legende": "On descend de chaque côté du haut de la poitrine",
    "intensite": 0.6

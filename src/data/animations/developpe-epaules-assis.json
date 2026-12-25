@@ -9,7 +9,7 @@
   "bas": {
    "bassin": [
     0.078,
-    0.565,
+    0.588,
     0
    ],
    "tronc": {
@@ -53,7 +53,7 @@
   "haut": {
    "bassin": [
     0.078,
-    0.565,
+    0.588,
     0
    ],
    "tronc": {
@@ -113,7 +113,7 @@
   {
    "de": "haut",
    "a": "bas",
-   "duree": 2.0,
+   "duree": 2,
    "nom": "descente",
    "legende": "On redescend lentement à hauteur d'épaules",
    "intensite": 0.7

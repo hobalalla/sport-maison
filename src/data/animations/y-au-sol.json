@@ -19,15 +19,15 @@
    ],
    "bassin": [
     0,
-    0.12,
+    0.178,
     0
    ],
    "tronc": {
-    "incl": 90
+    "incl": 85
    },
    "mainD": [
     0.93,
-    0.06,
+    0.08,
     0.5
    ],
    "poleCoude": [
@@ -40,7 +40,8 @@
     "epaules-arriere": 0.2,
     "haut-du-dos": 0.2,
     "lombaires": 0.15
-   }
+   },
+   "tete": 8
   },
   "haut": {
    "piedD": [
@@ -60,11 +61,11 @@
    ],
    "bassin": [
     0,
-    0.12,
+    0.169,
     0
    ],
    "tronc": {
-    "incl": 86
+    "incl": 81
    },
    "mainD": [
     0.9,

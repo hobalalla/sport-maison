@@ -60,12 +60,12 @@
    "mainD": [
     0.2,
     0.73,
-    0.23
+    0.29
    ],
    "coudeD": [
     0.2,
     1,
-    0.24
+    0.28
    ],
    "effort": {
     "triceps": 0.5,
@@ -124,9 +124,9 @@
    ],
    "priseG": "sol",
    "mainD": [
-    -0.06,
-    0.99,
-    0.23
+    -0.08,
+    1,
+    0.31
    ],
    "poleCoude": [
     0.1,
@@ -143,7 +143,7 @@
   {
    "de": "bas",
    "a": "haut",
-   "duree": 1.0,
+   "duree": 1,
    "nom": "montée",
    "legende": "On tend l'avant-bras vers l'arrière"
   },

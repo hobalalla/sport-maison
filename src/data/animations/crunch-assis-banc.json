@@ -5,9 +5,9 @@
  "poses": {
   "long": {
    "mainD": [
-    -0.17,
+    -0.27,
     0.47,
-    0.17
+    0.16
    ],
    "poleCoude": [
     -1,
@@ -17,7 +17,7 @@
    "priseD": "sol",
    "bassin": [
     0,
-    0.565,
+    0.572,
     0
    ],
    "tronc": {
@@ -48,9 +48,9 @@
   },
   "court": {
    "mainD": [
-    -0.17,
+    -0.27,
     0.47,
-    0.17
+    0.16
    ],
    "poleCoude": [
     -1,
@@ -94,7 +94,7 @@
   {
    "de": "long",
    "a": "court",
-   "duree": 1.0,
+   "duree": 1,
    "nom": "montée",
    "legende": "On ramène les genoux vers la poitrine"
   },

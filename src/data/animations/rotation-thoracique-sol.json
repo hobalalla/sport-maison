@@ -4,7 +4,7 @@
   "ferme": {
    "bassin": [
     0,
-    0.24,
+    0.246,
     0
    ],
    "tronc": {
@@ -133,15 +133,90 @@
    },
    "torsion": 55,
    "regard": 25
+  },
+  "leve": {
+   "bassin": [
+    0,
+    0.24,
+    0
+   ],
+   "tronc": {
+    "incl": -90,
+    "rot": -90
+   },
+   "piedD": [
+    0.42,
+    0.08,
+    0.42
+   ],
+   "piedG": [
+    0.42,
+    0.2,
+    0.42
+   ],
+   "poleGenou": [
+    0,
+    0,
+    1
+   ],
+   "poleGenouG": [
+    0,
+    0,
+    1
+   ],
+   "orteils": [
+    1,
+    0,
+    0
+   ],
+   "orteilsG": [
+    1,
+    0,
+    0
+   ],
+   "mainD": [
+    -0.5,
+    0.06,
+    0.5
+   ],
+   "mainG": [
+    -0.47,
+    0.95,
+    0.03
+   ],
+   "poleCoude": [
+    0,
+    1,
+    0
+   ],
+   "poleCoudeG": [
+    0,
+    1,
+    0
+   ],
+   "effort": {
+    "haut-du-dos": 0.4,
+    "obliques": 0.25,
+    "pectoraux": 0.1
+   },
+   "torsion": 22,
+   "regard": 14
   }
  },
  "phases": [
   {
    "de": "ferme",
-   "a": "ouvert",
-   "duree": 2.5,
+   "a": "leve",
+   "duree": 1.4,
    "nom": "ouverture",
-   "legende": "Allongé sur le côté, genoux pliés : le bras du dessus s'ouvre vers l'arrière"
+   "legende": "Allongé sur le côté, genoux pliés : le bras du dessus monte vers le plafond"
+  },
+  {
+   "de": "leve",
+   "a": "ouvert",
+   "duree": 1.4,
+   "nom": "ouverture",
+   "legende": "Puis il s'ouvre vers l'arrière, la main près du sol"
   },
   {
    "de": "ouvert",
@@ -152,11 +227,41 @@
   },
   {
    "de": "ouvert",
-   "a": "ferme",
-   "duree": 2.5,
+   "a": "leve",
+   "duree": 1.4,
    "nom": "retour",
    "legende": "On referme doucement en expirant",
    "intensite": 0.4
+  },
+  {
+   "de": "leve",
+   "a": "ferme",
+   "duree": 1.4,
+   "nom": "retour",
+   "legende": "On referme doucement en expirant",
+   "intensite": 0.4
+  }
+ ],
+ "consignes": [
+  {
+   "texte": "Allongé sur le côté, genoux pliés : le bras du dessus monte vers le plafond puis s'ouvre vers l'arrière",
+   "phases": [
+    0,
+    1
+   ]
+  },
+  {
+   "texte": "Le regard suit la main, les genoux restent collés",
+   "phases": [
+    2
+   ]
+  },
+  {
+   "texte": "On referme doucement en expirant",
+   "phases": [
+    3,
+    4
+   ]
   }
  ]
 }

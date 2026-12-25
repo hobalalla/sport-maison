@@ -31,11 +31,27 @@ const DOSSIER = 'public/vignettes'
         const c = document.createElement('canvas'); c.width = 320; c.height = 240
         const x = c.getContext('2d'); x.imageSmoothingQuality = 'high'
         x.drawImage(grand, 0, 0, 320, 240)
-        return c.toDataURL('image/webp', 0.82)
+        return c.toDataURL('image/webp', 0.72)
       }, id)
       const octets = Buffer.from(url.split(',')[1], 'base64')
       total += octets.length
       fs.writeFileSync(`${DOSSIER}/${id}.webp`, octets)
+    }
+    // la grande image de l'accueil
+    if (!demandes.length) {
+      const url = await p.evaluate(() => {
+        const { moteur, animations } = window.atelier
+        const c = moteur.capturer(animations.get('developpe-incline-halteres'), 2.3, 'iso', 860, 640)
+        const d = document.createElement('canvas'); d.width = 860; d.height = 640
+        const x = d.getContext('2d')
+        x.drawImage(c, 0, 0)
+        // le sol s'efface vers les bords
+        const g = x.createLinearGradient(0, 0, 860, 0)
+        g.addColorStop(0, 'transparent'); g.addColorStop(0.2, '#000'); g.addColorStop(0.8, '#000'); g.addColorStop(1, 'transparent')
+        x.globalCompositeOperation = 'destination-in'; x.fillStyle = g; x.fillRect(0, 0, 860, 640)
+        return d.toDataURL('image/webp', 0.85)
+      })
+      fs.writeFileSync('public/heros-seance.webp', Buffer.from(url.split(',')[1], 'base64'))
     }
     // on retire les images d'exercices disparus
     if (!demandes.length) for (const f of fs.readdirSync(DOSSIER)) if (!ids.includes(f.replace('.webp', ''))) fs.unlinkSync(`${DOSSIER}/${f}`)
