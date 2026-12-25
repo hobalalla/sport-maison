@@ -1,0 +1,126 @@
+{
+ "halteres": "pieds",
+ "banc": {
+  "x": -0.2,
+  "angle": 180
+ },
+ "poses": {
+  "a": {
+   "bassin": [
+    0,
+    0.64,
+    0
+   ],
+   "tronc": {
+    "incl": 90
+   },
+   "tete": -14,
+   "mainD": {
+    "tronc": [
+     0.3,
+     0.22,
+     0.2
+    ]
+   },
+   "poleCoude": [
+    0.3,
+    -0.2,
+    1
+   ],
+   "piedD": [
+    -0.884,
+    0.806,
+    0.111
+   ],
+   "poleGenou": [
+    0.1,
+    -0.99,
+    0
+   ],
+   "orteils": [
+    0.11,
+    -0.99,
+    0.1
+   ],
+   "effort": {
+    "ischios": 0.35,
+    "mollets": 0.17,
+    "fessiers": 0.16
+   }
+  },
+  "b": {
+   "bassin": [
+    0,
+    0.64,
+    0
+   ],
+   "tronc": {
+    "incl": 90
+   },
+   "tete": -14,
+   "mainD": {
+    "tronc": [
+     0.3,
+     0.22,
+     0.2
+    ]
+   },
+   "poleCoude": [
+    0.3,
+    -0.2,
+    1
+   ],
+   "piedD": [
+    -0.486,
+    1.204,
+    0.1
+   ],
+   "poleGenou": [
+    -0.68,
+    -0.73,
+    0.02
+   ],
+   "orteils": [
+    -0.96,
+    -0.25,
+    0.13
+   ],
+   "effort": {
+    "ischios": 1,
+    "mollets": 0.5,
+    "fessiers": 0.45
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 1.05,
+   "nom": "aller",
+   "legende": "On plie les genoux, hanches collées au banc"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 0.46,
+   "nom": "tenue",
+   "legende": "En haut : on serre l'arrière des cuisses"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 1.24,
+   "nom": "retour",
+   "legende": "On redescend lentement, haltère bien serré",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.65,
+   "nom": "aller",
+   "legende": "On plie les genoux, hanches collées au banc"
+  }
+ ]
+}

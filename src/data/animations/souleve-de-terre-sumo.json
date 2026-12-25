@@ -1,0 +1,188 @@
+{
+ "halteres": "suspendu",
+ "poses": {
+  "a": {
+   "bassin": [
+    -0.064,
+    0.482,
+    0
+   ],
+   "tronc": {
+    "incl": 40
+   },
+   "tete": -20,
+   "mainD": {
+    "tronc": [
+     0.37,
+     -0.44,
+     0.075
+    ]
+   },
+   "poleCoude": [
+    -0.96,
+    0.05,
+    0.29
+   ],
+   "piedD": [
+    0.088,
+    0.08,
+    0.414
+   ],
+   "poleGenou": [
+    0.67,
+    0.65,
+    0.35
+   ],
+   "orteils": [
+    0.7,
+    0,
+    0.72
+   ],
+   "effort": {
+    "fessiers": 1.0,
+    "quadriceps": 0.92,
+    "adducteurs": 0.5,
+    "ischios": 0.45,
+    "lombaires": 0.4,
+    "avant-bras": 0.35
+   }
+  },
+  "b": {
+   "bassin": [
+    -0.091,
+    0.671,
+    0
+   ],
+   "tronc": {
+    "incl": 25
+   },
+   "tete": -13,
+   "mainD": {
+    "tronc": [
+     0.4,
+     -0.4,
+     0.075
+    ]
+   },
+   "poleCoude": [
+    -0.9,
+    -0.32,
+    0.3
+   ],
+   "piedD": [
+    0.088,
+    0.08,
+    0.414
+   ],
+   "poleGenou": [
+    0.67,
+    0.54,
+    0.5
+   ],
+   "orteils": [
+    0.7,
+    0,
+    0.72
+   ],
+   "effort": {
+    "fessiers": 0.74,
+    "quadriceps": 0.68,
+    "adducteurs": 0.37,
+    "ischios": 0.33,
+    "lombaires": 0.3,
+    "avant-bras": 0.26
+   }
+  },
+  "c": {
+   "bassin": [
+    0.09,
+    0.908,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "mainD": {
+    "tronc": [
+     0.31,
+     -0.46,
+     0.075
+    ]
+   },
+   "poleCoude": [
+    -0.94,
+    -0.2,
+    0.29
+   ],
+   "piedD": [
+    0.088,
+    0.08,
+    0.414
+   ],
+   "poleGenou": [
+    0.75,
+    0.37,
+    0.56
+   ],
+   "orteils": [
+    0.7,
+    0,
+    0.72
+   ],
+   "effort": {
+    "fessiers": 0.35,
+    "quadriceps": 0.32,
+    "adducteurs": 0.17,
+    "ischios": 0.16,
+    "lombaires": 0.14,
+    "avant-bras": 0.12
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 0.59,
+   "nom": "aller",
+   "legende": "On pousse le sol avec les pieds, dos plat"
+  },
+  {
+   "de": "b",
+   "a": "c",
+   "duree": 0.72,
+   "nom": "aller",
+   "legende": "On pousse le sol avec les pieds, dos plat"
+  },
+  {
+   "de": "c",
+   "a": "c",
+   "duree": 0.72,
+   "nom": "tenue",
+   "legende": "Debout : fessiers serrés, sans se pencher en arrière"
+  },
+  {
+   "de": "c",
+   "a": "b",
+   "duree": 0.72,
+   "nom": "retour",
+   "legende": "On redescend en poussant les fesses en arrière",
+   "intensite": 0.8
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 0.66,
+   "nom": "retour",
+   "legende": "On redescend en poussant les fesses en arrière",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.79,
+   "nom": "aller",
+   "legende": "On pousse le sol avec les pieds, dos plat"
+  }
+ ]
+}

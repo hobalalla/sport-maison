@@ -1,0 +1,120 @@
+{
+ "tapis": true,
+ "poses": {
+  "a": {
+   "piedD": [
+    0.47,
+    0.08,
+    0.14
+   ],
+   "poleGenou": [
+    0,
+    1,
+    0.1
+   ],
+   "orteils": [
+    1,
+    -0.1,
+    0.1
+   ],
+   "mainD": [
+    -0.36,
+    0.03,
+    0.24
+   ],
+   "poleCoude": [
+    -1,
+    0.25,
+    0.1
+   ],
+   "effort": {
+    "triceps": 0.35,
+    "epaules-avant": 0.17,
+    "epaules-arriere": 0.16,
+    "fessiers": 0.14
+   },
+   "bassin": [
+    0,
+    0.215,
+    0
+   ],
+   "tronc": {
+    "incl": -36
+   },
+   "tete": 12
+  },
+  "b": {
+   "piedD": [
+    0.47,
+    0.08,
+    0.14
+   ],
+   "poleGenou": [
+    0,
+    1,
+    0.1
+   ],
+   "orteils": [
+    1,
+    -0.1,
+    0.1
+   ],
+   "mainD": [
+    -0.36,
+    0.03,
+    0.24
+   ],
+   "poleCoude": [
+    -1,
+    0.25,
+    0.1
+   ],
+   "effort": {
+    "triceps": 1.0,
+    "epaules-avant": 0.5,
+    "epaules-arriere": 0.45,
+    "fessiers": 0.4
+   },
+   "bassin": [
+    -0.01,
+    0.135,
+    0
+   ],
+   "tronc": {
+    "incl": -44
+   },
+   "tete": 16
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 1.5,
+   "nom": "aller",
+   "legende": "On plie les coudes vers l'arrière"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 0.3,
+   "nom": "tenue",
+   "legende": "En bas : les fesses frôlent le sol"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 1.1,
+   "nom": "retour",
+   "legende": "On pousse pour tendre les bras",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.4,
+   "nom": "aller",
+   "legende": "On plie les coudes vers l'arrière"
+  }
+ ]
+}

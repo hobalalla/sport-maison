@@ -1,0 +1,47 @@
+{
+  "id": "saut-groupe",
+  "nom": "Saut groupé",
+  "categorie": "Cardio",
+  "niveau": "Avancé",
+  "musclesPrincipaux": [
+    "quadriceps",
+    "fessiers"
+  ],
+  "musclesSecondaires": [
+    "flechisseurs-hanche",
+    "mollets",
+    "abdos"
+  ],
+  "materiel": [],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "squat-saute"
+  },
+  "mode": "repetitions",
+  "impact": true,
+  "plusDur": {
+    "texte": "Enchaîner les sauts sans pause."
+  },
+  "essentiel": "Genoux vers la poitrine, atterris en douceur",
+  "depart": "Debout, pieds largeur de hanches, bras le long du corps.",
+  "execution": [
+    "Plie les genoux et envoie les bras en arrière.",
+    "Saute le plus haut possible.",
+    "Monte les genoux vers la poitrine.",
+    "Atterris sur l'avant du pied, genoux pliés, puis reprends ta position."
+  ],
+  "respiration": "Souffle en sautant, inspire en te replaçant.",
+  "erreurs": [
+    "Atterrir jambes tendues",
+    "Genoux qui rentrent à la réception",
+    "Pencher le buste vers les genoux",
+    "Enchaîner trop vite"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 5,
+    "repos": 90
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

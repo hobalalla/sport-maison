@@ -1,0 +1,125 @@
+{
+ "banc": {
+  "x": 0
+ },
+ "poses": {
+  "a": {
+   "bassin": [
+    -0.095,
+    0.929,
+    0
+   ],
+   "tronc": {
+    "incl": -141
+   },
+   "dos": 18,
+   "tete": 40,
+   "mainD": [
+    -0.599,
+    0.499,
+    0.204
+   ],
+   "poleCoude": [
+    0,
+    0.5,
+    1
+   ],
+   "piedD": [
+    0.366,
+    1.653,
+    0.104
+   ],
+   "poleGenou": [
+    -0.9,
+    0.43,
+    0
+   ],
+   "orteils": [
+    -0.43,
+    0.9,
+    0.09
+   ],
+   "effort": {
+    "abdos": 0.35,
+    "dorsaux": 0.17,
+    "fessiers": 0.16,
+    "flechisseurs-hanche": 0.14
+   },
+   "priseD": "poing"
+  },
+  "b": {
+   "bassin": [
+    0.096,
+    0.688,
+    0
+   ],
+   "tronc": {
+    "incl": -97
+   },
+   "tete": 16,
+   "mainD": [
+    -0.6,
+    0.5,
+    0.2
+   ],
+   "poleCoude": [
+    0,
+    0.5,
+    1
+   ],
+   "piedD": [
+    0.975,
+    0.79,
+    0.104
+   ],
+   "poleGenou": [
+    -0.22,
+    0.98,
+    0
+   ],
+   "orteils": [
+    0.44,
+    0.89,
+    0.09
+   ],
+   "effort": {
+    "abdos": 1,
+    "dorsaux": 0.5,
+    "fessiers": 0.45,
+    "flechisseurs-hanche": 0.4
+   },
+   "priseD": "poing"
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.85,
+   "nom": "aller",
+   "legende": "On descend le corps d'un seul bloc, lentement"
+  },
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 1.71,
+   "nom": "aller",
+   "legende": "On descend le corps d'un seul bloc, lentement"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 0.46,
+   "nom": "tenue",
+   "legende": "En bas : on tient, fessiers serrés"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 1.38,
+   "nom": "retour",
+   "legende": "On remonte sans plier aux hanches",
+   "intensite": 0.8
+  }
+ ]
+}

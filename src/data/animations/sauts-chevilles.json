@@ -1,0 +1,102 @@
+{
+ "poses": {
+  "a": {
+   "bassin": [
+    -0.017,
+    0.91,
+    0
+   ],
+   "tronc": {
+    "incl": 2
+   },
+   "mainD": {
+    "tronc": [
+     0.337,
+     -0.224,
+     0.192
+    ]
+   },
+   "poleCoude": [
+    -0.44,
+    -0.73,
+    0.53
+   ],
+   "piedD": [
+    -0.072,
+    0.082,
+    0.141
+   ],
+   "poleGenou": [
+    0.98,
+    -0.05,
+    0.2
+   ],
+   "orteils": [
+    0.96,
+    -0.1,
+    0.25
+   ],
+   "effort": {
+    "mollets": 0.35,
+    "quadriceps": 0.17
+   }
+  },
+  "b": {
+   "bassin": [
+    0.017,
+    1.15,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "mainD": {
+    "tronc": [
+     0.331,
+     -0.235,
+     0.192
+    ]
+   },
+   "poleCoude": [
+    -0.44,
+    -0.73,
+    0.53
+   ],
+   "piedD": [
+    -0.045,
+    0.279,
+    0.145
+   ],
+   "poleGenou": [
+    0.98,
+    -0.06,
+    0.2
+   ],
+   "orteils": [
+    0.79,
+    -0.57,
+    0.23
+   ],
+   "effort": {
+    "mollets": 1.0,
+    "quadriceps": 0.5
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 0.25,
+   "nom": "étape 1",
+   "legende": "On rebondit sur l'avant des pieds, genoux presque tendus"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 0.38,
+   "nom": "étape 2",
+   "legende": "On atterrit sans bruit et on repart aussitôt"
+  }
+ ]
+}

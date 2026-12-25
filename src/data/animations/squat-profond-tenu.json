@@ -40,7 +40,8 @@
    "effort": {
     "fessiers": 0.5,
     "mollets": 0.5,
-    "quadriceps": 0.3
+    "quadriceps": 0.3,
+    "adducteurs": 0.3
    }
   },
   "b": {
@@ -83,7 +84,8 @@
    "effort": {
     "fessiers": 0.7,
     "mollets": 0.7,
-    "quadriceps": 0.35
+    "quadriceps": 0.35,
+    "adducteurs": 0.42
    }
   }
  },

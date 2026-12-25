@@ -1,0 +1,49 @@
+{
+  "id": "pistol-assiste",
+  "nom": "Squat sur une jambe avec appui",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "quadriceps",
+    "fessiers"
+  ],
+  "musclesSecondaires": [
+    "ischios",
+    "abdos"
+  ],
+  "materiel": [
+    "mur"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "fentes-arriere"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "pistol-squat"
+  },
+  "essentiel": "L'appui aide, la jambe pousse",
+  "depart": "Debout sur une jambe, à côté d'un mur, une main posée dessus, l'autre jambe devant toi.",
+  "execution": [
+    "Garde la main sur le mur, juste pour l'équilibre.",
+    "Descends lentement sur la jambe d'appui, l'autre tendue devant.",
+    "Descends aussi bas que tu peux en gardant le talon posé.",
+    "Remonte en poussant dans le talon, la main aide le moins possible."
+  ],
+  "respiration": "Inspire en descendant, souffle en remontant.",
+  "erreurs": [
+    "Se pousser avec la main pour remonter",
+    "Genou qui rentre",
+    "Talon qui se décolle",
+    "Descendre trop vite"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 6,
+    "repos": 75,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

@@ -1,0 +1,271 @@
+{
+ "halteres": "mains",
+ "banc": {
+  "x": -0.24
+ },
+ "poses": {
+  "a": {
+   "bassin": [
+    0,
+    0.58,
+    0
+   ],
+   "tronc": {
+    "incl": 3
+   },
+   "mainD": {
+    "tronc": [
+     0.071,
+     -0.577,
+     0.287
+    ]
+   },
+   "poleCoude": [
+    -1,
+    -0.01,
+    0.05
+   ],
+   "piedD": [
+    0.341,
+    0.08,
+    0.176
+   ],
+   "poleGenou": [
+    0.77,
+    0.62,
+    0.15
+   ],
+   "orteils": [
+    0.96,
+    0,
+    0.27
+   ],
+   "effort": {
+    "biceps": 0.35,
+    "avant-bras": 0.17
+   },
+   "priseD": "devant"
+  },
+  "b": {
+   "bassin": [
+    0,
+    0.58,
+    0
+   ],
+   "tronc": {
+    "incl": 3
+   },
+   "mainD": {
+    "tronc": [
+     0.257,
+     -0.455,
+     0.392
+    ]
+   },
+   "poleCoude": [
+    -0.9,
+    -0.41,
+    0.17
+   ],
+   "piedD": [
+    0.341,
+    0.08,
+    0.176
+   ],
+   "poleGenou": [
+    0.77,
+    0.62,
+    0.15
+   ],
+   "orteils": [
+    0.96,
+    0,
+    0.27
+   ],
+   "effort": {
+    "biceps": 0.67,
+    "avant-bras": 0.34
+   },
+   "priseD": "haut"
+  },
+  "c": {
+   "bassin": [
+    0,
+    0.58,
+    0
+   ],
+   "tronc": {
+    "incl": 3
+   },
+   "mainD": {
+    "tronc": [
+     0.295,
+     -0.222,
+     0.351
+    ]
+   },
+   "poleCoude": [
+    -0.66,
+    -0.67,
+    0.34
+   ],
+   "piedD": [
+    0.341,
+    0.08,
+    0.176
+   ],
+   "poleGenou": [
+    0.77,
+    0.62,
+    0.15
+   ],
+   "orteils": [
+    0.96,
+    0,
+    0.27
+   ],
+   "effort": {
+    "biceps": 0.9,
+    "avant-bras": 0.45
+   },
+   "priseD": "supination"
+  },
+  "d": {
+   "bassin": [
+    0,
+    0.58,
+    0
+   ],
+   "tronc": {
+    "incl": 3
+   },
+   "mainD": {
+    "tronc": [
+     0.223,
+     -0.107,
+     0.227
+    ]
+   },
+   "poleCoude": [
+    -0.38,
+    -0.92,
+    0.07
+   ],
+   "piedD": [
+    0.341,
+    0.08,
+    0.176
+   ],
+   "poleGenou": [
+    0.77,
+    0.62,
+    0.15
+   ],
+   "orteils": [
+    0.96,
+    0,
+    0.27
+   ],
+   "effort": {
+    "biceps": 1,
+    "avant-bras": 0.5
+   },
+   "priseD": "supination"
+  },
+  "e": {
+   "bassin": [
+    0,
+    0.58,
+    0
+   ],
+   "tronc": {
+    "incl": 3
+   },
+   "mainD": {
+    "tronc": [
+     0.306,
+     -0.314,
+     0.366
+    ]
+   },
+   "poleCoude": [
+    -0.76,
+    -0.6,
+    0.25
+   ],
+   "piedD": [
+    0.341,
+    0.08,
+    0.176
+   ],
+   "poleGenou": [
+    0.77,
+    0.62,
+    0.15
+   ],
+   "orteils": [
+    0.96,
+    0,
+    0.27
+   ],
+   "effort": {
+    "biceps": 0.82,
+    "avant-bras": 0.41
+   },
+   "priseD": "supination"
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 0.46,
+   "nom": "aller",
+   "legende": "On monte les haltères, coudes près du corps"
+  },
+  {
+   "de": "b",
+   "a": "c",
+   "duree": 0.26,
+   "nom": "aller",
+   "legende": "On monte les haltères, coudes près du corps"
+  },
+  {
+   "de": "c",
+   "a": "d",
+   "duree": 0.39,
+   "nom": "aller",
+   "legende": "On monte les haltères, coudes près du corps"
+  },
+  {
+   "de": "d",
+   "a": "d",
+   "duree": 0.33,
+   "nom": "tenue",
+   "legende": "En haut : on serre les biceps"
+  },
+  {
+   "de": "d",
+   "a": "e",
+   "duree": 0.52,
+   "nom": "retour",
+   "legende": "On redescend lentement, bras tendus en bas",
+   "intensite": 0.8
+  },
+  {
+   "de": "e",
+   "a": "a",
+   "duree": 0.72,
+   "nom": "retour",
+   "legende": "On redescend lentement, bras tendus en bas",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.52,
+   "nom": "aller",
+   "legende": "On monte les haltères, coudes près du corps"
+  }
+ ]
+}

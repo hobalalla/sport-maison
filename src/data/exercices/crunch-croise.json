@@ -1,0 +1,47 @@
+{
+  "id": "crunch-croise",
+  "nom": "Crunch croisé",
+  "categorie": "Gainage",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "obliques",
+    "abdos"
+  ],
+  "musclesSecondaires": [
+    "flechisseurs-hanche"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "crunch"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "crunch-velo"
+  },
+  "essentiel": "L'épaule va vers le genou opposé",
+  "depart": "Sur le dos, une cheville posée sur le genou opposé, une main près de l'oreille, l'autre bras au sol.",
+  "execution": [
+    "Enroule une épaule vers le genou opposé.",
+    "Garde l'autre côté du dos au sol.",
+    "Marque un temps d'arrêt.",
+    "Redescends lentement. Change de côté à la série suivante."
+  ],
+  "respiration": "Souffle en montant, inspire en redescendant.",
+  "erreurs": [
+    "Tirer sur la nuque",
+    "Tourner seulement le coude",
+    "Aller trop vite"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 45,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "pistol-squat",
+  "nom": "Squat sur une jambe (pistol)",
+  "categorie": "Muscu",
+  "niveau": "Avancé",
+  "musclesPrincipaux": [
+    "quadriceps",
+    "fessiers"
+  ],
+  "musclesSecondaires": [
+    "abdos",
+    "ischios",
+    "flechisseurs-hanche"
+  ],
+  "materiel": [],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "pistol-assiste"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Un haltère léger tenu devant toi, bras tendus."
+  },
+  "essentiel": "Jambe tendue devant, talon au sol",
+  "depart": "Debout sur une jambe, l'autre jambe légèrement devant toi, bras le long du corps.",
+  "execution": [
+    "Tends les bras et la jambe libre devant toi.",
+    "Descends lentement sur la jambe d'appui en poussant les fesses en arrière.",
+    "Garde le talon posé et le genou dans l'axe du pied.",
+    "Remonte en poussant fort dans le talon."
+  ],
+  "respiration": "Inspire en descendant, souffle en remontant.",
+  "erreurs": [
+    "Genou qui rentre vers l'intérieur",
+    "Talon qui se décolle",
+    "Tomber sur la fin de la descente",
+    "Dos qui s'arrondit trop tôt"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 4,
+    "repos": 90,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "pont-marche",
+  "nom": "Pont fessier marché",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "fessiers"
+  ],
+  "musclesSecondaires": [
+    "ischios",
+    "abdos",
+    "lombaires",
+    "flechisseurs-hanche"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "pont-fessier"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "pont-une-jambe"
+  },
+  "essentiel": "Le bassin ne bouge pas",
+  "depart": "Sur le dos, genoux pliés, pieds à plat, bassin monté comme en haut du pont fessier.",
+  "execution": [
+    "Garde le bassin haut et immobile.",
+    "Lève un genou au-dessus de la hanche.",
+    "Repose le pied sans laisser tomber le bassin.",
+    "Change de jambe, comme si tu marchais."
+  ],
+  "respiration": "Respire régulièrement, souffle quand le genou monte.",
+  "erreurs": [
+    "Bassin qui tombe d'un côté",
+    "Bas du dos qui se creuse",
+    "Aller trop vite"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 60,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

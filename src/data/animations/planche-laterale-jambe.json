@@ -1,0 +1,176 @@
+{
+ "tapis": true,
+ "poses": {
+  "a": {
+   "bassin": [
+    0.834,
+    0.447,
+    0
+   ],
+   "tronc": {
+    "incl": 80,
+    "rot": 90
+   },
+   "piedD": [
+    0,
+    0.08,
+    0
+   ],
+   "piedG": [
+    0,
+    0.2,
+    0
+   ],
+   "poleGenou": [
+    0,
+    0,
+    -1
+   ],
+   "poleGenouG": [
+    0,
+    0,
+    -1
+   ],
+   "orteils": [
+    0.2,
+    0,
+    -1
+   ],
+   "orteilsG": [
+    0.2,
+    0,
+    -1
+   ],
+   "coudeD": [
+    1.33,
+    0.055,
+    0
+   ],
+   "mainD": [
+    1.33,
+    0.055,
+    -0.27
+   ],
+   "mainG": {
+    "tronc": [
+     0.053,
+     -0.426,
+     -0.252
+    ]
+   },
+   "coudeG": {
+    "tronc": [
+     -0.08,
+     -0.22,
+     -0.36
+    ]
+   },
+   "effort": {
+    "obliques": 0.35,
+    "fessiers": 0.32,
+    "abdos": 0.17
+   }
+  },
+  "b": {
+   "bassin": [
+    0.834,
+    0.447,
+    0
+   ],
+   "tronc": {
+    "incl": 80,
+    "rot": 90
+   },
+   "piedD": [
+    0,
+    0.08,
+    0
+   ],
+   "piedG": [
+    0.0,
+    0.63,
+    0.02
+   ],
+   "poleGenou": [
+    0,
+    0,
+    -1
+   ],
+   "poleGenouG": [
+    0,
+    0,
+    -1
+   ],
+   "orteils": [
+    0.2,
+    0,
+    -1
+   ],
+   "orteilsG": [
+    0.2,
+    0,
+    -1
+   ],
+   "coudeD": [
+    1.33,
+    0.055,
+    0
+   ],
+   "mainD": [
+    1.33,
+    0.055,
+    -0.27
+   ],
+   "mainG": {
+    "tronc": [
+     0.053,
+     -0.426,
+     -0.252
+    ]
+   },
+   "coudeG": {
+    "tronc": [
+     -0.08,
+     -0.22,
+     -0.36
+    ]
+   },
+   "effort": {
+    "obliques": 1.0,
+    "fessiers": 0.92,
+    "abdos": 0.5
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 1.0,
+   "nom": "aller",
+   "legende": "On lève la jambe du dessus, bassin haut"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 0.5,
+   "nom": "tenue",
+   "legende": "En haut : on tient une seconde"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 1.4,
+   "nom": "retour",
+   "legende": "On redescend la jambe, le bassin reste haut",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.4,
+   "nom": "aller",
+   "legende": "On lève la jambe du dessus, bassin haut"
+  }
+ ]
+}

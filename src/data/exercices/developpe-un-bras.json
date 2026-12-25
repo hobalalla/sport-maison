@@ -1,0 +1,52 @@
+{
+  "id": "developpe-un-bras",
+  "nom": "Développé couché à un bras",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "pectoraux"
+  ],
+  "musclesSecondaires": [
+    "epaules-avant",
+    "triceps",
+    "abdos",
+    "obliques"
+  ],
+  "materiel": [
+    "banc",
+    "halteres"
+  ],
+  "charge": "moyen",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "developpe-couche-halteres"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Descente en 4 secondes, avec un haltère plus lourd."
+  },
+  "essentiel": "Le corps reste droit, il ne tourne pas",
+  "depart": "Allongé sur le banc, un seul haltère au-dessus de l'épaule, bras tendu, l'autre main sur le ventre.",
+  "execution": [
+    "Serre les abdos et les fessiers, pieds bien à plat.",
+    "Descends l'haltère à côté de la poitrine, coude à 45 degrés.",
+    "Le buste ne bascule pas du côté de l'haltère.",
+    "Pousse vers le plafond."
+  ],
+  "respiration": "Inspire en descendant, souffle en poussant.",
+  "erreurs": [
+    "Buste qui bascule",
+    "Coude trop écarté",
+    "Fesses qui se décollent",
+    "Descendre trop vite"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 8,
+    "repos": 75,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

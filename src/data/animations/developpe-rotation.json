@@ -1,0 +1,121 @@
+{
+ "halteres": "mains",
+ "banc": {
+  "x": 0
+ },
+ "poses": {
+  "a": {
+   "bassin": [
+    0.12,
+    0.565,
+    0
+   ],
+   "tronc": {
+    "incl": -90
+   },
+   "piedD": [
+    0.6,
+    0.08,
+    0.2
+   ],
+   "poleGenou": [
+    1,
+    1,
+    0.15
+   ],
+   "orteils": [
+    1,
+    -0.1,
+    0.15
+   ],
+   "mainD": [
+    -0.33,
+    1.11,
+    0.17
+   ],
+   "poleCoude": [
+    0.4,
+    0,
+    1
+   ],
+   "effort": {
+    "pectoraux": 0.35,
+    "triceps": 0.17,
+    "epaules-avant": 0.16
+   },
+   "priseD": "dedans"
+  },
+  "b": {
+   "bassin": [
+    0.12,
+    0.565,
+    0
+   ],
+   "tronc": {
+    "incl": -90
+   },
+   "piedD": [
+    0.6,
+    0.08,
+    0.2
+   ],
+   "poleGenou": [
+    1,
+    1,
+    0.15
+   ],
+   "orteils": [
+    1,
+    -0.1,
+    0.15
+   ],
+   "mainD": [
+    -0.17,
+    0.76,
+    0.32
+   ],
+   "coudeD": [
+    -0.15,
+    0.49,
+    0.33
+   ],
+   "effort": {
+    "pectoraux": 1.0,
+    "triceps": 0.5,
+    "epaules-avant": 0.45
+   },
+   "priseD": "haut"
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 2.0,
+   "nom": "aller",
+   "legende": "On descend en ramenant les paumes face à face"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 0.4,
+   "nom": "tenue",
+   "legende": "En bas : coudes près du corps"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 1.3,
+   "nom": "retour",
+   "legende": "On pousse en tournant les paumes vers les pieds",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.4,
+   "nom": "aller",
+   "legende": "On descend en ramenant les paumes face à face"
+  }
+ ]
+}

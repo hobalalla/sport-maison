@@ -1,0 +1,171 @@
+{
+ "halteres": "mains",
+ "prise": "neutre",
+ "banc": {
+  "x": -0.44,
+  "z": -0.225,
+  "angle": 90
+ },
+ "poses": {
+  "a": {
+   "bassin": [
+    0.114,
+    0.911,
+    0
+   ],
+   "tronc": {
+    "incl": 8
+   },
+   "mainD": {
+    "tronc": [
+     0.128,
+     -0.57,
+     0.3
+    ]
+   },
+   "poleCoude": [
+    -0.96,
+    0,
+    0.29
+   ],
+   "mainG": {
+    "tronc": [
+     0.156,
+     -0.549,
+     -0.309
+    ]
+   },
+   "piedD": [
+    -0.33,
+    0.54,
+    0.11
+   ],
+   "piedG": [
+    0.369,
+    0.08,
+    -0.116
+   ],
+   "poleGenou": [
+    0.58,
+    -0.81,
+    0
+   ],
+   "poleGenouG": [
+    0.94,
+    0.31,
+    -0.09
+   ],
+   "orteils": [
+    -1,
+    -0.3,
+    0
+   ],
+   "orteilsG": [
+    0.98,
+    0,
+    -0.19
+   ],
+   "effort": {
+    "quadriceps": 0.35,
+    "fessiers": 0.32,
+    "ischios": 0.17,
+    "avant-bras": 0.16
+   },
+   "poleCoudeG": [
+    -0.96,
+    0,
+    -0.29
+   ]
+  },
+  "b": {
+   "bassin": [
+    0.118,
+    0.567,
+    0
+   ],
+   "tronc": {
+    "incl": 14
+   },
+   "tete": -5,
+   "mainD": {
+    "tronc": [
+     0.184,
+     -0.553,
+     0.3
+    ]
+   },
+   "poleCoude": [
+    -0.96,
+    0,
+    0.29
+   ],
+   "piedD": [
+    -0.33,
+    0.54,
+    0.11
+   ],
+   "piedG": [
+    0.369,
+    0.08,
+    -0.116
+   ],
+   "poleGenou": [
+    -0.18,
+    -0.98,
+    0.09
+   ],
+   "poleGenouG": [
+    0.86,
+    0.51,
+    -0.08
+   ],
+   "orteils": [
+    -1,
+    -0.3,
+    0
+   ],
+   "orteilsG": [
+    0.98,
+    0,
+    -0.19
+   ],
+   "effort": {
+    "quadriceps": 1.0,
+    "fessiers": 0.92,
+    "ischios": 0.5,
+    "avant-bras": 0.45
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 1.57,
+   "nom": "aller",
+   "legende": "On descend tout droit, haltères le long du corps"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 0.39,
+   "nom": "tenue",
+   "legende": "En bas : cuisse avant parallèle au sol, talon posé"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 1.24,
+   "nom": "retour",
+   "legende": "On remonte en poussant dans le talon avant",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.59,
+   "nom": "aller",
+   "legende": "On descend tout droit, haltères le long du corps"
+  }
+ ]
+}

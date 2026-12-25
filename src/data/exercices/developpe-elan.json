@@ -1,0 +1,51 @@
+{
+  "id": "developpe-elan",
+  "nom": "Développé avec élan des jambes",
+  "categorie": "Corps entier",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "epaules-avant",
+    "epaules-milieu"
+  ],
+  "musclesSecondaires": [
+    "triceps",
+    "quadriceps",
+    "fessiers",
+    "abdos"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "charge": "lourd",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "developpe-epaules-debout"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "epaule-developpe"
+  },
+  "essentiel": "Petit élan des jambes, puis pousse",
+  "depart": "Debout, un haltère dans chaque main à hauteur d'épaules, pieds largeur de hanches.",
+  "execution": [
+    "Plie un peu les genoux, buste droit.",
+    "Tends les jambes d'un coup et pousse les haltères dans l'élan.",
+    "Verrouille les bras au-dessus de la tête.",
+    "Redescends lentement aux épaules."
+  ],
+  "respiration": "Souffle en poussant, inspire en redescendant.",
+  "erreurs": [
+    "Descendre trop bas, comme un squat",
+    "Se pencher en avant dans l'élan",
+    "Pousser avec les bras trop tôt",
+    "Bas du dos qui se creuse"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 6,
+    "repos": 90
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

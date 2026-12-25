@@ -1,0 +1,47 @@
+{
+  "id": "pompes-scapulaires",
+  "nom": "Pompes scapulaires",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "epaules-avant"
+  ],
+  "musclesSecondaires": [
+    "haut-du-dos",
+    "pectoraux",
+    "abdos"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "planche-bras-tendus"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "pompes-plus"
+  },
+  "essentiel": "Bras tendus, seules les omoplates bougent",
+  "depart": "En planche, bras tendus, mains sous les épaules, corps droit.",
+  "execution": [
+    "Garde les bras tendus pendant tout l'exercice.",
+    "Rapproche les omoplates : la poitrine descend de quelques centimètres.",
+    "Écarte-les en repoussant le sol.",
+    "Le bassin ne bouge pas."
+  ],
+  "respiration": "Inspire en descendant, souffle en repoussant.",
+  "erreurs": [
+    "Plier les coudes",
+    "Bassin qui descend",
+    "Mouvement trop rapide"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 45
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

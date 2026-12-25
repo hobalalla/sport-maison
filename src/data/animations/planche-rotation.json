@@ -1,0 +1,424 @@
+{
+ "tapis": true,
+ "poses": {
+  "a": {
+   "bassin": [
+    0.885,
+    0.277,
+    0
+   ],
+   "tronc": {
+    "incl": 83.7
+   },
+   "coudeD": [
+    1.35,
+    0.052,
+    0.17
+   ],
+   "mainD": [
+    1.62,
+    0.052,
+    0.08
+   ],
+   "piedD": [
+    0,
+    0.18,
+    0.15
+   ],
+   "poleGenou": [
+    0,
+    -1,
+    0
+   ],
+   "orteils": [
+    0.25,
+    -1,
+    0
+   ],
+   "effort": {
+    "obliques": 0.35,
+    "abdos": 0.32,
+    "epaules-milieu": 0.17,
+    "fessiers": 0.16
+   }
+  },
+  "m": {
+   "bassin": [
+    0.875,
+    0.372,
+    0.06
+   ],
+   "tronc": {
+    "incl": 81,
+    "rot": 40
+   },
+   "coudeD": [
+    1.35,
+    0.052,
+    0.17
+   ],
+   "mainD": [
+    1.62,
+    0.052,
+    0.08
+   ],
+   "mainG": {
+    "tronc": [
+     0.386,
+     -0.071,
+     -0.193
+    ]
+   },
+   "poleCoudeG": [
+    -1,
+    -0.2,
+    -0.4
+   ],
+   "piedD": [
+    0,
+    0.181,
+    0.14
+   ],
+   "piedG": [
+    0,
+    0.227,
+    -0.12
+   ],
+   "poleGenou": [
+    0,
+    -1,
+    -0.6
+   ],
+   "poleGenouG": [
+    0,
+    -1,
+    -0.6
+   ],
+   "orteils": [
+    0.25,
+    -0.9,
+    -0.5
+   ],
+   "orteilsG": [
+    0.25,
+    -0.9,
+    -0.5
+   ],
+   "regard": 20,
+   "priseD": "sol",
+   "priseG": "libre",
+   "effort": {
+    "obliques": 0.81,
+    "abdos": 0.75,
+    "epaules-milieu": 0.41,
+    "fessiers": 0.37
+   }
+  },
+  "b": {
+   "bassin": [
+    0.86,
+    0.445,
+    0.12
+   ],
+   "tronc": {
+    "incl": 78,
+    "rot": 90
+   },
+   "coudeD": [
+    1.35,
+    0.052,
+    0.17
+   ],
+   "mainD": [
+    1.62,
+    0.052,
+    0.08
+   ],
+   "mainG": {
+    "tronc": [
+     0.02,
+     0.04,
+     -0.75
+    ]
+   },
+   "poleCoudeG": [
+    -0.3,
+    -1,
+    0
+   ],
+   "piedD": [
+    0,
+    0.09,
+    0.1
+   ],
+   "piedG": [
+    0,
+    0.12,
+    -0.08
+   ],
+   "poleGenou": [
+    0,
+    0,
+    -1
+   ],
+   "poleGenouG": [
+    0,
+    0,
+    -1
+   ],
+   "orteils": [
+    0.2,
+    -0.1,
+    -1
+   ],
+   "orteilsG": [
+    0.2,
+    -0.1,
+    -1
+   ],
+   "regard": 45,
+   "priseD": "sol",
+   "priseG": "libre",
+   "effort": {
+    "obliques": 1,
+    "abdos": 0.92,
+    "epaules-milieu": 0.5,
+    "fessiers": 0.45
+   }
+  },
+  "n": {
+   "bassin": [
+    0.875,
+    0.372,
+    -0.06
+   ],
+   "tronc": {
+    "incl": 81,
+    "rot": -40
+   },
+   "coudeD": [
+    1.35,
+    0.052,
+    0.17
+   ],
+   "mainD": {
+    "tronc": [
+     0.378,
+     -0.08,
+     0.192
+    ]
+   },
+   "mainG": [
+    1.62,
+    0.052,
+    -0.08
+   ],
+   "piedD": [
+    0,
+    0.228,
+    0.12
+   ],
+   "piedG": [
+    0,
+    0.182,
+    -0.14
+   ],
+   "poleGenou": [
+    0,
+    -1,
+    0.6
+   ],
+   "poleGenouG": [
+    0,
+    -1,
+    0.6
+   ],
+   "orteils": [
+    0.25,
+    -0.9,
+    0.5
+   ],
+   "orteilsG": [
+    0.25,
+    -0.9,
+    0.5
+   ],
+   "regard": -20,
+   "effort": {
+    "obliques": 0.81,
+    "abdos": 0.75,
+    "epaules-milieu": 0.41,
+    "fessiers": 0.37
+   },
+   "poleCoude": [
+    -1,
+    -0.2,
+    0.4
+   ],
+   "priseD": "libre",
+   "priseG": "sol"
+  },
+  "c": {
+   "bassin": [
+    0.86,
+    0.445,
+    -0.12
+   ],
+   "tronc": {
+    "incl": 78,
+    "rot": -90
+   },
+   "coudeD": [
+    1.35,
+    0.052,
+    0.17
+   ],
+   "mainD": {
+    "tronc": [
+     0.02,
+     0.04,
+     0.75
+    ]
+   },
+   "mainG": [
+    1.62,
+    0.052,
+    -0.08
+   ],
+   "piedD": [
+    0,
+    0.12,
+    0.08
+   ],
+   "piedG": [
+    0,
+    0.09,
+    -0.1
+   ],
+   "poleGenou": [
+    0,
+    0,
+    1
+   ],
+   "poleGenouG": [
+    0,
+    0,
+    1
+   ],
+   "orteils": [
+    0.2,
+    -0.1,
+    1
+   ],
+   "orteilsG": [
+    0.2,
+    -0.1,
+    1
+   ],
+   "regard": -45,
+   "effort": {
+    "obliques": 1,
+    "abdos": 0.92,
+    "epaules-milieu": 0.5,
+    "fessiers": 0.45
+   },
+   "poleCoude": [
+    -0.3,
+    -1,
+    0
+   ],
+   "priseD": "libre",
+   "priseG": "sol"
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "m",
+   "duree": 0.7,
+   "nom": "aller",
+   "legende": "On tourne le corps d'un bloc, un bras vers le plafond"
+  },
+  {
+   "de": "m",
+   "a": "b",
+   "duree": 0.7,
+   "nom": "aller",
+   "legende": "On tourne le corps d'un bloc, un bras vers le plafond"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 0.6,
+   "nom": "tenue",
+   "legende": "On tient la planche latérale, bassin haut"
+  },
+  {
+   "de": "b",
+   "a": "m",
+   "duree": 0.7,
+   "nom": "retour",
+   "legende": "On revient, puis on change de côté",
+   "intensite": 0.8
+  },
+  {
+   "de": "m",
+   "a": "a",
+   "duree": 0.7,
+   "nom": "retour",
+   "legende": "On revient, puis on change de côté",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.3,
+   "nom": "aller",
+   "legende": "On tourne le corps d'un bloc, un bras vers le plafond"
+  },
+  {
+   "de": "a",
+   "a": "n",
+   "duree": 0.7,
+   "nom": "aller",
+   "legende": "On tourne le corps d'un bloc, un bras vers le plafond"
+  },
+  {
+   "de": "n",
+   "a": "c",
+   "duree": 0.7,
+   "nom": "aller",
+   "legende": "On tourne le corps d'un bloc, un bras vers le plafond"
+  },
+  {
+   "de": "c",
+   "a": "c",
+   "duree": 0.6,
+   "nom": "tenue",
+   "legende": "On tient la planche latérale, bassin haut"
+  },
+  {
+   "de": "c",
+   "a": "n",
+   "duree": 0.7,
+   "nom": "retour",
+   "legende": "On revient, puis on change de côté",
+   "intensite": 0.8
+  },
+  {
+   "de": "n",
+   "a": "a",
+   "duree": 0.7,
+   "nom": "retour",
+   "legende": "On revient, puis on change de côté",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.3,
+   "nom": "aller",
+   "legende": "On tourne le corps d'un bloc, un bras vers le plafond"
+  }
+ ]
+}

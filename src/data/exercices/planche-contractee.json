@@ -1,0 +1,48 @@
+{
+  "id": "planche-contractee",
+  "nom": "Planche contractée",
+  "categorie": "Gainage",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "abdos"
+  ],
+  "musclesSecondaires": [
+    "fessiers",
+    "quadriceps",
+    "epaules-avant"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "planche"
+  },
+  "mode": "duree",
+  "impact": false,
+  "plusDur": {
+    "texte": "Tenir la contraction 30 secondes."
+  },
+  "essentiel": "Serre tout, très fort, peu de temps",
+  "depart": "En planche sur les avant-bras, coudes un peu devant les épaules, corps droit.",
+  "execution": [
+    "Serre les poings, les fessiers et les cuisses.",
+    "Tire les coudes vers les pieds sans qu'ils bougent.",
+    "Rentre légèrement le bassin.",
+    "Tiens peu de temps, mais à fond."
+  ],
+  "respiration": "Petites respirations courtes, sans bloquer.",
+  "erreurs": [
+    "Bassin qui s'affaisse",
+    "Fesses trop hautes",
+    "Bloquer sa respiration",
+    "Tenir longtemps mais sans serrer"
+  ],
+  "dosageDebutant": {
+    "series": 4,
+    "secondes": 15,
+    "repos": 45
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

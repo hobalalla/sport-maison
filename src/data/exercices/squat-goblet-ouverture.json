@@ -1,0 +1,48 @@
+{
+  "id": "squat-goblet-ouverture",
+  "nom": "Squat goblet tenu, ouverture de hanches",
+  "categorie": "Mobilité",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "adducteurs",
+    "fessiers"
+  ],
+  "musclesSecondaires": [
+    "quadriceps",
+    "abdos"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "charge": "leger",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "squat-profond-tenu"
+  },
+  "mode": "duree",
+  "impact": false,
+  "plusDur": {
+    "id": "squat-cosaque"
+  },
+  "essentiel": "Coudes qui poussent les genoux, dos long",
+  "depart": "Debout, pieds plus écartés que les hanches, un haltère léger contre la poitrine, puis descends en bas du squat.",
+  "execution": [
+    "Reste en bas du squat, talons posés.",
+    "Place les coudes à l'intérieur des genoux et pousse-les vers l'extérieur.",
+    "Balance doucement ton poids d'un côté à l'autre.",
+    "Garde la poitrine haute."
+  ],
+  "respiration": "Respire lentement, relâche un peu plus à chaque souffle.",
+  "erreurs": [
+    "Talons qui se décollent",
+    "Dos complètement rond",
+    "Forcer sur les genoux au lieu des hanches"
+  ],
+  "dosageDebutant": {
+    "series": 2,
+    "secondes": 40,
+    "repos": 45
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

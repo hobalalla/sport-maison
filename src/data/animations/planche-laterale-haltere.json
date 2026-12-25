@@ -1,0 +1,165 @@
+{
+ "halteres": "droite",
+ "prise": "neutre",
+ "tapis": true,
+ "poses": {
+  "a": {
+   "bassin": [
+    0,
+    0.417,
+    -0.074
+   ],
+   "tronc": {
+    "incl": 75,
+    "rot": -90
+   },
+   "mainD": {
+    "tronc": [
+     0.016,
+     0.151,
+     0.727
+    ]
+   },
+   "poleCoude": [
+    -0.98,
+    0.02,
+    -0.2
+   ],
+   "mainG": [
+    0.45,
+    0.055,
+    0.125
+   ],
+   "coudeG": [
+    0.45,
+    0.055,
+    -0.145
+   ],
+   "piedD": [
+    -0.878,
+    0.26,
+    -0.097
+   ],
+   "piedG": [
+    -0.834,
+    0.092,
+    -0.097
+   ],
+   "poleGenou": [
+    0.07,
+    0.02,
+    1
+   ],
+   "poleGenouG": [
+    0.07,
+    0.02,
+    1
+   ],
+   "orteils": [
+    -0.17,
+    0.05,
+    0.98
+   ],
+   "orteilsG": [
+    -0.12,
+    -0.13,
+    0.98
+   ],
+   "effort": {
+    "obliques": 1,
+    "abdos": 0.5,
+    "epaules-milieu": 0.45,
+    "fessiers": 0.4
+   },
+   "priseG": "sol",
+   "priseD": "neutre"
+  },
+  "b": {
+   "bassin": [
+    0,
+    0.423,
+    -0.074
+   ],
+   "tronc": {
+    "incl": 75,
+    "rot": -90
+   },
+   "mainD": {
+    "tronc": [
+     0.016,
+     0.151,
+     0.727
+    ]
+   },
+   "poleCoude": [
+    -0.98,
+    0.02,
+    -0.2
+   ],
+   "mainG": [
+    0.45,
+    0.055,
+    0.125
+   ],
+   "coudeG": [
+    0.45,
+    0.055,
+    -0.145
+   ],
+   "piedD": [
+    -0.878,
+    0.26,
+    -0.097
+   ],
+   "piedG": [
+    -0.834,
+    0.092,
+    -0.097
+   ],
+   "poleGenou": [
+    0.07,
+    0.02,
+    1
+   ],
+   "poleGenouG": [
+    0.07,
+    0.02,
+    1
+   ],
+   "orteils": [
+    -0.17,
+    0.05,
+    0.98
+   ],
+   "orteilsG": [
+    -0.12,
+    -0.13,
+    0.98
+   ],
+   "effort": {
+    "obliques": 1,
+    "abdos": 0.5,
+    "epaules-milieu": 0.45,
+    "fessiers": 0.4
+   },
+   "priseG": "sol",
+   "priseD": "neutre"
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 2.0,
+   "nom": "étape 1",
+   "legende": "On tient, bassin haut, haltère au-dessus de l'épaule"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 2.0,
+   "nom": "étape 2",
+   "legende": "Corps droit, on respire calmement"
+  }
+ ]
+}

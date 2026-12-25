@@ -1,0 +1,198 @@
+{
+ "banc": {
+  "x": 0,
+  "angle": 180,
+  "dossier": 40
+ },
+ "poses": {
+  "a": {
+   "bassin": [
+    -0.033,
+    0.658,
+    0
+   ],
+   "tronc": {
+    "incl": 50
+   },
+   "tete": -15,
+   "mainD": {
+    "tronc": [
+     0.558,
+     0.002,
+     0.184
+    ]
+   },
+   "poleCoude": [
+    -0.01,
+    0.02,
+    1
+   ],
+   "piedD": [
+    -0.55,
+    0.19,
+    0.33
+   ],
+   "poleGenou": [
+    0.6,
+    -0.3,
+    1
+   ],
+   "orteils": [
+    0.55,
+    -0.8,
+    0.15
+   ],
+   "effort": {
+    "haut-du-dos": 0.35,
+    "epaules-arriere": 0.32,
+    "epaules-milieu": 0.17
+   }
+  },
+  "b": {
+   "bassin": [
+    -0.033,
+    0.658,
+    0
+   ],
+   "tronc": {
+    "incl": 50
+   },
+   "tete": -15,
+   "mainD": {
+    "tronc": [
+     -0.035,
+     0.536,
+     0.378
+    ]
+   },
+   "poleCoude": [
+    -0.5,
+    -0.02,
+    0.87
+   ],
+   "piedD": [
+    -0.55,
+    0.19,
+    0.33
+   ],
+   "poleGenou": [
+    0.6,
+    -0.3,
+    1
+   ],
+   "orteils": [
+    0.55,
+    -0.8,
+    0.15
+   ],
+   "effort": {
+    "haut-du-dos": 1.0,
+    "epaules-arriere": 0.92,
+    "epaules-milieu": 0.5
+   }
+  },
+  "c": {
+   "bassin": [
+    -0.033,
+    0.658,
+    0
+   ],
+   "tronc": {
+    "incl": 50
+   },
+   "tete": -15,
+   "mainD": {
+    "tronc": [
+     -0.027,
+     0.007,
+     0.755
+    ]
+   },
+   "poleCoude": [
+    -0.82,
+    0.56,
+    -0.08
+   ],
+   "piedD": [
+    -0.55,
+    0.19,
+    0.33
+   ],
+   "poleGenou": [
+    0.6,
+    -0.3,
+    1
+   ],
+   "orteils": [
+    0.55,
+    -0.8,
+    0.15
+   ],
+   "effort": {
+    "haut-du-dos": 1.0,
+    "epaules-arriere": 0.92,
+    "epaules-milieu": 0.5
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 0.79,
+   "nom": "aller",
+   "legende": "On lève les bras, pouces vers le plafond"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 0.46,
+   "nom": "tenue",
+   "legende": "En haut : on serre les omoplates"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 0.86,
+   "nom": "retour",
+   "legende": "On redescend lentement, puis on alterne Y et T",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.39,
+   "nom": "aller",
+   "legende": "On lève les bras, pouces vers le plafond"
+  },
+  {
+   "de": "a",
+   "a": "c",
+   "duree": 0.86,
+   "nom": "aller",
+   "legende": "On lève les bras, pouces vers le plafond"
+  },
+  {
+   "de": "c",
+   "a": "c",
+   "duree": 0.46,
+   "nom": "tenue",
+   "legende": "En haut : on serre les omoplates"
+  },
+  {
+   "de": "c",
+   "a": "a",
+   "duree": 0.86,
+   "nom": "retour",
+   "legende": "On redescend lentement, puis on alterne Y et T",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.53,
+   "nom": "aller",
+   "legende": "On lève les bras, pouces vers le plafond"
+  }
+ ]
+}

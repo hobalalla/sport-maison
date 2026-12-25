@@ -1,0 +1,449 @@
+{
+ "halteres": "mains",
+ "prise": "neutre",
+ "poses": {
+  "a": {
+   "bassin": [
+    0.001,
+    0.604,
+    0
+   ],
+   "tronc": {
+    "incl": 5
+   },
+   "mainD": {
+    "tronc": [
+     0.117,
+     -0.564,
+     0.356
+    ]
+   },
+   "poleCoude": [
+    -0.96,
+    -0.01,
+    0.29
+   ],
+   "mainG": {
+    "tronc": [
+     0.095,
+     -0.573,
+     -0.286
+    ]
+   },
+   "piedD": [
+    -0.305,
+    0.219,
+    0.107
+   ],
+   "piedG": [
+    0.258,
+    0.08,
+    -0.102
+   ],
+   "poleGenou": [
+    0.74,
+    -0.66,
+    0.08
+   ],
+   "poleGenouG": [
+    0.87,
+    0.48,
+    -0.1
+   ],
+   "orteils": [
+    0.63,
+    -0.76,
+    0.16
+   ],
+   "orteilsG": [
+    0.98,
+    0,
+    -0.19
+   ],
+   "effort": {
+    "quadriceps": 0.35,
+    "fessiers": 0.32,
+    "ischios": 0.17,
+    "mollets": 0.16,
+    "avant-bras": 0.14
+   },
+   "poleCoudeG": [
+    -0.96,
+    -0.01,
+    -0.29
+   ]
+  },
+  "b": {
+   "bassin": [
+    -0.001,
+    0.934,
+    0
+   ],
+   "tronc": {
+    "incl": 2
+   },
+   "mainD": {
+    "tronc": [
+     0.076,
+     -0.565,
+     0.378
+    ]
+   },
+   "poleCoude": [
+    -0.96,
+    0.06,
+    0.27
+   ],
+   "piedD": [
+    -0.029,
+    0.353,
+    0.103
+   ],
+   "piedG": [
+    -0.041,
+    0.08,
+    -0.102
+   ],
+   "poleGenou": [
+    0.99,
+    -0.05,
+    0.09
+   ],
+   "orteils": [
+    0.92,
+    -0.35,
+    0.18
+   ],
+   "orteilsG": [
+    0.98,
+    0.01,
+    -0.19
+   ],
+   "effort": {
+    "quadriceps": 0.78,
+    "fessiers": 0.71,
+    "ischios": 0.39,
+    "mollets": 0.35,
+    "avant-bras": 0.31
+   }
+  },
+  "c": {
+   "bassin": [
+    0,
+    0.816,
+    0
+   ],
+   "tronc": {
+    "incl": 4
+   },
+   "mainD": {
+    "tronc": [
+     0.075,
+     -0.572,
+     0.358
+    ]
+   },
+   "poleCoude": [
+    -0.96,
+    0.05,
+    0.28
+   ],
+   "mainG": {
+    "tronc": [
+     0.114,
+     -0.568,
+     -0.298
+    ]
+   },
+   "piedD": [
+    0.259,
+    0.156,
+    0.102
+   ],
+   "piedG": [
+    -0.268,
+    0.144,
+    -0.103
+   ],
+   "poleGenou": [
+    0.92,
+    0.39,
+    0.1
+   ],
+   "poleGenouG": [
+    0.92,
+    -0.39,
+    -0.11
+   ],
+   "orteils": [
+    0.97,
+    0.17,
+    0.18
+   ],
+   "orteilsG": [
+    0.93,
+    -0.33,
+    -0.18
+   ],
+   "effort": {
+    "quadriceps": 0.99,
+    "fessiers": 0.91,
+    "ischios": 0.49,
+    "mollets": 0.44,
+    "avant-bras": 0.4
+   },
+   "poleCoudeG": [
+    -0.96,
+    0.05,
+    -0.28
+   ]
+  },
+  "d": {
+   "bassin": [
+    0.001,
+    0.613,
+    0
+   ],
+   "tronc": {
+    "incl": 5
+   },
+   "mainD": {
+    "tronc": [
+     0.09,
+     -0.575,
+     0.323
+    ]
+   },
+   "poleCoude": [
+    -0.96,
+    0.02,
+    0.28
+   ],
+   "mainG": {
+    "tronc": [
+     0.133,
+     -0.56,
+     -0.303
+    ]
+   },
+   "piedD": [
+    0.242,
+    0.081,
+    0.102
+   ],
+   "piedG": [
+    -0.301,
+    0.225,
+    -0.107
+   ],
+   "poleGenou": [
+    0.89,
+    0.45,
+    0.1
+   ],
+   "poleGenouG": [
+    0.75,
+    -0.66,
+    -0.07
+   ],
+   "orteils": [
+    0.98,
+    -0.01,
+    0.19
+   ],
+   "orteilsG": [
+    0.6,
+    -0.78,
+    -0.15
+   ],
+   "effort": {
+    "quadriceps": 1.0,
+    "fessiers": 0.92,
+    "ischios": 0.5,
+    "mollets": 0.45,
+    "avant-bras": 0.4
+   },
+   "poleCoudeG": [
+    -0.96,
+    0.02,
+    -0.28
+   ]
+  },
+  "e": {
+   "bassin": [
+    -0.001,
+    0.934,
+    0
+   ],
+   "tronc": {
+    "incl": 2
+   },
+   "mainD": {
+    "tronc": [
+     0.097,
+     -0.568,
+     0.356
+    ]
+   },
+   "poleCoude": [
+    -0.96,
+    -0.02,
+    0.29
+   ],
+   "mainG": {
+    "tronc": [
+     0.061,
+     -0.57,
+     -0.326
+    ]
+   },
+   "piedD": [
+    -0.041,
+    0.08,
+    0.102
+   ],
+   "piedG": [
+    -0.029,
+    0.353,
+    -0.103
+   ],
+   "poleGenou": [
+    0.99,
+    -0.05,
+    0.1
+   ],
+   "orteils": [
+    0.98,
+    0.01,
+    0.19
+   ],
+   "orteilsG": [
+    0.92,
+    -0.35,
+    -0.18
+   ],
+   "effort": {
+    "quadriceps": 0.83,
+    "fessiers": 0.77,
+    "ischios": 0.42,
+    "mollets": 0.38,
+    "avant-bras": 0.33
+   },
+   "poleCoudeG": [
+    -0.96,
+    -0.02,
+    -0.29
+   ]
+  },
+  "f": {
+   "bassin": [
+    -0.001,
+    0.935,
+    0
+   ],
+   "tronc": {
+    "incl": 2
+   },
+   "mainD": {
+    "tronc": [
+     0.088,
+     -0.573,
+     0.338
+    ]
+   },
+   "poleCoude": [
+    -0.96,
+    -0.01,
+    0.29
+   ],
+   "mainG": {
+    "tronc": [
+     0.058,
+     -0.572,
+     -0.321
+    ]
+   },
+   "piedD": [
+    -0.159,
+    0.091,
+    0.102
+   ],
+   "piedG": [
+    0.135,
+    0.253,
+    -0.102
+   ],
+   "poleGenou": [
+    0.98,
+    -0.19,
+    0.11
+   ],
+   "poleGenouG": [
+    0.97,
+    0.21,
+    -0.09
+   ],
+   "orteils": [
+    0.98,
+    -0.06,
+    0.19
+   ],
+   "effort": {
+    "quadriceps": 0.76,
+    "fessiers": 0.7,
+    "ischios": 0.38,
+    "mollets": 0.34,
+    "avant-bras": 0.3
+   },
+   "poleCoudeG": [
+    -0.96,
+    -0.01,
+    -0.29
+   ]
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 1.18,
+   "nom": "étape 1",
+   "legende": "On pousse sur la jambe avant et on avance l'autre pied"
+  },
+  {
+   "de": "b",
+   "a": "c",
+   "duree": 0.86,
+   "nom": "étape 1",
+   "legende": "On pousse sur la jambe avant et on avance l'autre pied"
+  },
+  {
+   "de": "c",
+   "a": "d",
+   "duree": 0.66,
+   "nom": "étape 2",
+   "legende": "On descend en fente, le genou arrière frôle le sol"
+  },
+  {
+   "de": "d",
+   "a": "e",
+   "duree": 1.05,
+   "nom": "étape 1",
+   "legende": "On pousse sur la jambe avant et on avance l'autre pied"
+  },
+  {
+   "de": "e",
+   "a": "f",
+   "duree": 0.39,
+   "nom": "étape 1",
+   "legende": "On pousse sur la jambe avant et on avance l'autre pied"
+  },
+  {
+   "de": "f",
+   "a": "a",
+   "duree": 1.06,
+   "nom": "étape 2",
+   "legende": "On descend en fente, le genou arrière frôle le sol"
+  }
+ ]
+}

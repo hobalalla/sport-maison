@@ -1,0 +1,50 @@
+{
+  "id": "halteres-tenus-haut",
+  "nom": "Haltères tenus au-dessus de la tête",
+  "categorie": "Gainage",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "epaules-milieu",
+    "epaules-avant"
+  ],
+  "musclesSecondaires": [
+    "triceps",
+    "haut-du-dos",
+    "abdos"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "charge": "moyen",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "developpe-epaules-debout"
+  },
+  "mode": "duree",
+  "impact": false,
+  "plusDur": {
+    "id": "squat-bras-leves"
+  },
+  "essentiel": "Bras tendus, ventre serré",
+  "depart": "Debout, un haltère dans chaque main, bras tendus au-dessus de la tête.",
+  "execution": [
+    "Tends les bras, haltères au-dessus des épaules.",
+    "Serre les abdos et les fessiers.",
+    "Garde les côtes basses, sans te cambrer.",
+    "Tiens le temps indiqué."
+  ],
+  "respiration": "Respire calmement, sans bloquer.",
+  "erreurs": [
+    "Bas du dos qui se creuse",
+    "Bras qui partent vers l'avant",
+    "Bloquer sa respiration",
+    "Plier les coudes"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "secondes": 25,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

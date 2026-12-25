@@ -1,0 +1,48 @@
+{
+  "id": "mollet-une-jambe-haltere",
+  "nom": "Mollet sur une jambe, haltère",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "mollets"
+  ],
+  "musclesSecondaires": [
+    "avant-bras"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "charge": "lourd",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "mollets-une-jambe"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Descente en 4 secondes, avec un haltère plus lourd."
+  },
+  "essentiel": "Monte haut, redescends lentement",
+  "depart": "Debout sur une jambe, un haltère du même côté, l'autre main sur un mur ou un dossier pour l'équilibre.",
+  "execution": [
+    "Garde la jambe d'appui presque tendue.",
+    "Monte le plus haut possible sur la pointe du pied.",
+    "Tiens une seconde.",
+    "Redescends lentement jusqu'au sol."
+  ],
+  "respiration": "Souffle en montant, inspire en descendant.",
+  "erreurs": [
+    "Rebondir en bas",
+    "Cheville qui part vers l'extérieur",
+    "Mouvement trop court",
+    "Plier le genou pour s'aider"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 60,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

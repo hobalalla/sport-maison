@@ -1,0 +1,47 @@
+{
+  "id": "curl-deux-mains",
+  "nom": "Curl à deux mains, un haltère",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "biceps"
+  ],
+  "musclesSecondaires": [
+    "avant-bras",
+    "epaules-avant"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "charge": "lourd",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "curl-biceps"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "curl-alterne"
+  },
+  "essentiel": "Un seul haltère, coudes près du corps",
+  "depart": "Debout, un haltère à la verticale tenu à deux mains sous le disque du haut, bras tendus devant les cuisses.",
+  "execution": [
+    "Garde les coudes près du corps.",
+    "Plie les bras pour monter l'haltère vers la poitrine.",
+    "Serre les biceps.",
+    "Redescends lentement."
+  ],
+  "respiration": "Souffle en montant, inspire en redescendant.",
+  "erreurs": [
+    "Balancer le buste",
+    "Coudes qui avancent",
+    "Hausser les épaules"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 12,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

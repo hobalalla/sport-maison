@@ -1,0 +1,46 @@
+{
+  "id": "position-en-v",
+  "nom": "Position en V tenue",
+  "categorie": "Gainage",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "abdos",
+    "flechisseurs-hanche"
+  ],
+  "musclesSecondaires": [
+    "quadriceps"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "crunch-assis-banc"
+  },
+  "mode": "duree",
+  "impact": false,
+  "plusDur": {
+    "id": "portefeuille"
+  },
+  "essentiel": "Dos long, poitrine ouverte",
+  "depart": "Assis au sol, genoux pliés, mains derrière les cuisses, puis bascule un peu en arrière.",
+  "execution": [
+    "Décolle les pieds et trouve ton équilibre sur les fesses.",
+    "Tends les jambes si tu peux garder le dos droit.",
+    "Tends les bras vers l'avant.",
+    "Tiens le temps indiqué."
+  ],
+  "respiration": "Respire calmement, sans bloquer.",
+  "erreurs": [
+    "Dos qui s'arrondit",
+    "Bloquer sa respiration",
+    "Épaules vers les oreilles"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "secondes": 20,
+    "repos": 45
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

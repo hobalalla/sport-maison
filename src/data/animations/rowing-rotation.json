@@ -1,0 +1,168 @@
+{
+ "halteres": "mains",
+ "poses": {
+  "a": {
+   "bassin": [
+    -0.12,
+    0.88,
+    0
+   ],
+   "tronc": {
+    "incl": 50
+   },
+   "tete": -25,
+   "mainD": [
+    0.27,
+    0.64,
+    0.2
+   ],
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "poleCoude": [
+    -0.3,
+    0.2,
+    1
+   ],
+   "poleGenou": [
+    1,
+    0,
+    0.15
+   ],
+   "effort": {
+    "dorsaux": 0.35,
+    "haut-du-dos": 0.17,
+    "biceps": 0.16,
+    "lombaires": 0.14,
+    "epaules-arriere": 0.12
+   },
+   "priseD": "dedans"
+  },
+  "m": {
+   "bassin": [
+    -0.12,
+    0.88,
+    0
+   ],
+   "tronc": {
+    "incl": 50
+   },
+   "tete": -25,
+   "mainD": [
+    0.26,
+    0.72,
+    0.33
+   ],
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "poleCoude": [
+    -0.6,
+    0.8,
+    0.5
+   ],
+   "poleGenou": [
+    1,
+    0,
+    0.15
+   ],
+   "effort": {
+    "dorsaux": 0.68,
+    "haut-du-dos": 0.34,
+    "biceps": 0.3,
+    "lombaires": 0.27,
+    "epaules-arriere": 0.24
+   },
+   "priseD": "haut"
+  },
+  "b": {
+   "bassin": [
+    -0.12,
+    0.88,
+    0
+   ],
+   "tronc": {
+    "incl": 50
+   },
+   "tete": -25,
+   "mainD": [
+    0.069,
+    0.848,
+    0.271
+   ],
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "poleCoude": [
+    -0.4,
+    1,
+    0.15
+   ],
+   "poleGenou": [
+    1,
+    0,
+    0.15
+   ],
+   "effort": {
+    "dorsaux": 1,
+    "haut-du-dos": 0.5,
+    "biceps": 0.45,
+    "lombaires": 0.4,
+    "epaules-arriere": 0.35
+   },
+   "priseD": "dehors"
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "m",
+   "duree": 0.6,
+   "nom": "aller",
+   "legende": "On tire les coudes en tournant les paumes vers l'avant"
+  },
+  {
+   "de": "m",
+   "a": "b",
+   "duree": 0.7,
+   "nom": "aller",
+   "legende": "On tire les coudes en tournant les paumes vers l'avant"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 0.5,
+   "nom": "tenue",
+   "legende": "En haut : on serre le dos, buste toujours penché"
+  },
+  {
+   "de": "b",
+   "a": "m",
+   "duree": 1,
+   "nom": "retour",
+   "legende": "On redescend en tournant dans l'autre sens",
+   "intensite": 0.8
+  },
+  {
+   "de": "m",
+   "a": "a",
+   "duree": 0.9,
+   "nom": "retour",
+   "legende": "On redescend en tournant dans l'autre sens",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.4,
+   "nom": "aller",
+   "legende": "On tire les coudes en tournant les paumes vers l'avant"
+  }
+ ]
+}

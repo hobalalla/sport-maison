@@ -1,0 +1,127 @@
+{
+ "halteres": "traverse",
+ "banc": {
+  "x": -0.56,
+  "z": -0.225,
+  "angle": 90
+ },
+ "poses": {
+  "a": {
+   "piedD": [
+    0.47,
+    0.08,
+    0.15
+   ],
+   "poleGenou": [
+    0,
+    1,
+    0.15
+   ],
+   "orteils": [
+    1,
+    -0.1,
+    0.15
+   ],
+   "mainD": {
+    "tronc": [
+     0.24,
+     -0.38,
+     0.19
+    ]
+   },
+   "poleCoude": [
+    -0.4,
+    -0.2,
+    1
+   ],
+   "bassin": [
+    -0.09,
+    0.302,
+    0
+   ],
+   "tronc": {
+    "incl": -54
+   },
+   "tete": 12,
+   "effort": {
+    "fessiers": 0.35,
+    "ischios": 0.17,
+    "quadriceps": 0.16
+   }
+  },
+  "b": {
+   "piedD": [
+    0.47,
+    0.08,
+    0.15
+   ],
+   "poleGenou": [
+    0,
+    1,
+    0.15
+   ],
+   "orteils": [
+    1,
+    -0.1,
+    0.15
+   ],
+   "mainD": {
+    "tronc": [
+     0.21,
+     -0.42,
+     0.19
+    ]
+   },
+   "poleCoude": [
+    -0.4,
+    -0.2,
+    1
+   ],
+   "bassin": [
+    0,
+    0.545,
+    0
+   ],
+   "tronc": {
+    "incl": -89
+   },
+   "tete": 32,
+   "effort": {
+    "fessiers": 1.0,
+    "ischios": 0.5,
+    "quadriceps": 0.45
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 1.2,
+   "nom": "aller",
+   "legende": "On pousse dans les talons et on monte le bassin"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 0.7,
+   "nom": "tenue",
+   "legende": "En haut : fessiers serrés, menton rentré"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 1.8,
+   "nom": "retour",
+   "legende": "On redescend lentement en tenant l'haltère",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.3,
+   "nom": "aller",
+   "legende": "On pousse dans les talons et on monte le bassin"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "arrache-un-bras",
+  "nom": "Arraché à un bras",
+  "categorie": "Corps entier",
+  "niveau": "Avancé",
+  "musclesPrincipaux": [
+    "fessiers",
+    "epaules-milieu"
+  ],
+  "musclesSecondaires": [
+    "quadriceps",
+    "ischios",
+    "haut-du-dos",
+    "triceps",
+    "lombaires"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "charge": "moyen",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "swing-haltere"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Un haltère un peu plus lourd, toujours aussi rapide."
+  },
+  "essentiel": "Les hanches lancent, le bras guide",
+  "depart": "Pieds largeur d'épaules, dos plat, un haltère au sol entre les pieds, tenu d'une main, bras tendu.",
+  "execution": [
+    "Redresse-toi d'un coup en poussant les hanches vers l'avant.",
+    "Tire le coude vers le haut, haltère près du corps.",
+    "Passe l'haltère au-dessus de la tête, bras tendu.",
+    "Redescends en passant par l'épaule."
+  ],
+  "respiration": "Souffle en tirant, inspire en redescendant.",
+  "erreurs": [
+    "Tirer seulement avec le bras",
+    "Dos qui s'arrondit",
+    "Haltère qui passe loin du corps",
+    "Laisser retomber l'haltère"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 5,
+    "repos": 90,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

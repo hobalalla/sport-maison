@@ -6,7 +6,9 @@ const f = (p: Partial<Filtres>) => filtrer(exercices, { ...FILTRES_VIDES, ...p }
 
 describe('filtres du catalogue', () => {
   it('avec haltères et tapis, tous les exercices sans banc sont visibles', () => {
-    expect(f({ monMateriel: ['halteres', 'tapis'] })).toHaveLength(107)
+    const sansBanc = exercices.filter((e) => !e.materiel.some((m) => m.startsWith('banc')))
+    expect(sansBanc.length).toBeGreaterThan(200)
+    expect(f({ monMateriel: ['halteres', 'tapis'] })).toEqual(sansBanc)
   })
 
   it('le banc plat ajoute ses exercices, le banc inclinable les a tous', () => {
@@ -56,7 +58,9 @@ describe('filtres du catalogue', () => {
   })
 
   it('la recherche ignore les accents et les majuscules', () => {
-    expect(f({ recherche: 'elevation' }).map((e) => e.id).sort()).toEqual(['elevations-en-y', 'elevations-frontales', 'elevations-laterales'])
-    expect(f({ recherche: 'POMPES' })).toHaveLength(7)
+    const elevations = f({ recherche: 'elevation' })
+    expect(elevations.map((e) => e.id)).toContain('elevations-laterales')
+    for (const e of elevations) expect(e.nom).toMatch(/élévation/i)
+    expect(f({ recherche: 'POMPES' }).length).toBeGreaterThan(10)
   })
 })

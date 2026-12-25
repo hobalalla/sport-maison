@@ -1,0 +1,45 @@
+{
+  "id": "cercles-de-hanche",
+  "nom": "Cercles de hanche",
+  "categorie": "Mobilité",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "flechisseurs-hanche",
+    "fessiers"
+  ],
+  "musclesSecondaires": [
+    "abdos"
+  ],
+  "materiel": [],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "balancements-de-jambe"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Cercles plus grands et plus lents, sans toucher le mur."
+  },
+  "essentiel": "Grands cercles lents, buste immobile",
+  "depart": "Debout sur une jambe, mains sur les hanches ou une main au mur pour l'équilibre.",
+  "execution": [
+    "Monte le genou devant toi.",
+    "Ouvre-le sur le côté.",
+    "Emmène-le derrière toi puis ramène le pied vers le sol.",
+    "Fais des cercles lents, puis change de sens et de jambe."
+  ],
+  "respiration": "Respire normalement.",
+  "erreurs": [
+    "Buste qui se balance",
+    "Cercles trop rapides",
+    "Se cambrer quand la jambe passe derrière"
+  ],
+  "dosageDebutant": {
+    "series": 2,
+    "repetitions": 8,
+    "repos": 30,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "haussements-epaules",
+  "nom": "Haussements d'épaules",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "haut-du-dos"
+  ],
+  "musclesSecondaires": [
+    "avant-bras"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "charge": "lourd",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "haussements-assis"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "farmer-walk"
+  },
+  "essentiel": "Épaules vers les oreilles, bras tendus",
+  "depart": "Debout, un haltère lourd dans chaque main, bras tendus le long du corps.",
+  "execution": [
+    "Garde les bras tendus et la nuque longue.",
+    "Monte les épaules vers les oreilles, tout droit.",
+    "Tiens une seconde.",
+    "Redescends lentement."
+  ],
+  "respiration": "Souffle en montant, inspire en redescendant.",
+  "erreurs": [
+    "Faire rouler les épaules",
+    "Plier les coudes",
+    "Avancer la tête",
+    "Aller trop vite"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 12,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

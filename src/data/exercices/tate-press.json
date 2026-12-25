@@ -1,0 +1,47 @@
+{
+  "id": "tate-press",
+  "nom": "Extension triceps, coudes ouverts",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "triceps"
+  ],
+  "musclesSecondaires": [
+    "pectoraux"
+  ],
+  "materiel": [
+    "banc",
+    "halteres"
+  ],
+  "charge": "leger",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "extension-triceps-couche"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "developpe-serre-banc"
+  },
+  "essentiel": "Les coudes s'ouvrent, les haltères descendent",
+  "depart": "Allongé sur le banc, un haltère dans chaque main au-dessus de la poitrine, bras tendus, paumes vers les pieds.",
+  "execution": [
+    "Ouvre les coudes sur les côtés.",
+    "Plie les bras pour descendre les haltères vers la poitrine.",
+    "Garde les bras immobiles, seuls les avant-bras bougent.",
+    "Tends les bras en serrant les triceps."
+  ],
+  "respiration": "Inspire en descendant, souffle en tendant.",
+  "erreurs": [
+    "Haltères trop lourds",
+    "Laisser tomber les haltères sur la poitrine",
+    "Transformer en développé"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

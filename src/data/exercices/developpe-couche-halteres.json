@@ -22,7 +22,7 @@
   "mode": "repetitions",
   "impact": false,
   "plusDur": {
-    "texte": "Descente en 4 secondes, ou un bras à la fois."
+    "id": "developpe-un-bras"
   },
   "essentiel": "Coudes à 45°, descente lente",
   "depart": "Allongé sur le banc, pieds à plat au sol. Un haltère dans chaque main, bras tendus au-dessus de la poitrine, paumes vers les pieds.",

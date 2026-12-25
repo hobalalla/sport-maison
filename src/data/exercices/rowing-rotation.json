@@ -1,0 +1,50 @@
+{
+  "id": "rowing-rotation",
+  "nom": "Rowing avec rotation des mains",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "dorsaux"
+  ],
+  "musclesSecondaires": [
+    "haut-du-dos",
+    "biceps",
+    "lombaires",
+    "epaules-arriere"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "charge": "moyen",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "rowing-alterne"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "rowing-buste-penche"
+  },
+  "essentiel": "Tourne les mains en tirant",
+  "depart": "Buste penché, dos plat, genoux un peu pliés, un haltère dans chaque main, paumes vers les cuisses.",
+  "execution": [
+    "Garde le buste penché et le dos plat.",
+    "Tire les coudes en arrière en tournant les paumes vers l'avant.",
+    "Serre le dos une seconde.",
+    "Redescends en tournant dans l'autre sens."
+  ],
+  "respiration": "Souffle en tirant, inspire en redescendant.",
+  "erreurs": [
+    "Se redresser à chaque répétition",
+    "Dos qui s'arrondit",
+    "Tourner sans tirer les coudes",
+    "Hausser les épaules"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 75
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

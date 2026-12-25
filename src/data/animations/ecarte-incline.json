@@ -1,0 +1,172 @@
+{
+ "halteres": "mains",
+ "prise": "supination",
+ "banc": {
+  "x": 0,
+  "dossier": 30
+ },
+ "poses": {
+  "a": {
+   "bassin": [
+    0,
+    0.585,
+    0
+   ],
+   "tronc": {
+    "incl": -60
+   },
+   "tete": 22,
+   "mainD": {
+    "tronc": [
+     0.553,
+     -0.022,
+     0.154
+    ]
+   },
+   "poleCoude": [
+    0.11,
+    -0.1,
+    0.99
+   ],
+   "piedD": [
+    0.392,
+    0.08,
+    0.238
+   ],
+   "poleGenou": [
+    0.71,
+    0.63,
+    0.31
+   ],
+   "orteils": [
+    0.92,
+    0,
+    0.4
+   ],
+   "effort": {
+    "pectoraux": 0.35,
+    "epaules-avant": 0.17,
+    "biceps": 0.16
+   }
+  },
+  "b": {
+   "bassin": [
+    0,
+    0.585,
+    0
+   ],
+   "tronc": {
+    "incl": -60
+   },
+   "tete": 22,
+   "mainD": {
+    "tronc": [
+     0.122,
+     -0.065,
+     0.723
+    ]
+   },
+   "poleCoude": [
+    -0.2,
+    -0.96,
+    0.2
+   ],
+   "piedD": [
+    0.392,
+    0.08,
+    0.238
+   ],
+   "poleGenou": [
+    0.71,
+    0.63,
+    0.31
+   ],
+   "orteils": [
+    0.92,
+    0,
+    0.4
+   ],
+   "effort": {
+    "pectoraux": 1.0,
+    "epaules-avant": 0.5,
+    "biceps": 0.45
+   }
+  },
+  "c": {
+   "bassin": [
+    0,
+    0.585,
+    0
+   ],
+   "tronc": {
+    "incl": -60
+   },
+   "dos": -3,
+   "tete": 24,
+   "mainD": {
+    "tronc": [
+     0.553,
+     -0.042,
+     0.158
+    ]
+   },
+   "poleCoude": [
+    0.11,
+    -0.11,
+    0.99
+   ],
+   "piedD": [
+    0.392,
+    0.08,
+    0.238
+   ],
+   "poleGenou": [
+    0.71,
+    0.63,
+    0.31
+   ],
+   "orteils": [
+    0.92,
+    0,
+    0.4
+   ],
+   "effort": {
+    "pectoraux": 0.39,
+    "epaules-avant": 0.19,
+    "biceps": 0.17
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 1.38,
+   "nom": "aller",
+   "legende": "On ouvre les bras sur les côtés, coudes un peu pliés"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 0.39,
+   "nom": "tenue",
+   "legende": "En bas : on sent la poitrine s'étirer"
+  },
+  {
+   "de": "b",
+   "a": "c",
+   "duree": 1.31,
+   "nom": "retour",
+   "legende": "On referme les bras en serrant la poitrine",
+   "intensite": 0.8
+  },
+  {
+   "de": "c",
+   "a": "a",
+   "duree": 0.72,
+   "nom": "retour",
+   "legende": "On referme les bras en serrant la poitrine",
+   "intensite": 0.8
+  }
+ ]
+}

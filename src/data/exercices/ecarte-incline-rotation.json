@@ -1,0 +1,49 @@
+{
+  "id": "ecarte-incline-rotation",
+  "nom": "Écarté incliné avec rotation",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "pectoraux"
+  ],
+  "musclesSecondaires": [
+    "epaules-avant",
+    "biceps"
+  ],
+  "materiel": [
+    "banc-inclinable",
+    "halteres"
+  ],
+  "charge": "leger",
+  "dossier": 30,
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "ecarte-incline"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Descente en 4 secondes, avec une pause en bas."
+  },
+  "essentiel": "Tourne les mains en refermant",
+  "depart": "Dossier à 30 degrés, un haltère dans chaque main au-dessus de la poitrine, coudes légèrement pliés.",
+  "execution": [
+    "Ouvre les bras sur les côtés, paumes vers le plafond.",
+    "Marque un temps d'arrêt quand la poitrine s'étire.",
+    "Referme les bras en tournant les petits doigts l'un vers l'autre.",
+    "Serre la poitrine en haut."
+  ],
+  "respiration": "Inspire en ouvrant, souffle en refermant.",
+  "erreurs": [
+    "Haltères trop lourds",
+    "Descendre trop bas",
+    "Tourner seulement les poignets d'un coup sec"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

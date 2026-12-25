@@ -1,0 +1,50 @@
+{
+  "id": "cuban-press",
+  "nom": "Cuban press",
+  "categorie": "Muscu",
+  "niveau": "Avancé",
+  "musclesPrincipaux": [
+    "epaules-milieu",
+    "epaules-arriere"
+  ],
+  "musclesSecondaires": [
+    "haut-du-dos",
+    "triceps",
+    "epaules-avant"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "charge": "leger",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "developpe-arnold"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Descente en 4 secondes à chaque étape."
+  },
+  "essentiel": "Trois temps : tire, tourne, pousse",
+  "depart": "Debout, un haltère très léger dans chaque main devant les cuisses.",
+  "execution": [
+    "Tire les coudes sur les côtés, à hauteur d'épaules.",
+    "Tourne les avant-bras vers le plafond sans bouger les coudes.",
+    "Pousse les haltères au-dessus de la tête.",
+    "Refais les trois étapes dans l'autre sens."
+  ],
+  "respiration": "Souffle en montant, inspire en redescendant.",
+  "erreurs": [
+    "Haltères trop lourds",
+    "Coudes qui tombent pendant la rotation",
+    "Aller trop vite",
+    "Bas du dos qui se creuse"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 6,
+    "repos": 75
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

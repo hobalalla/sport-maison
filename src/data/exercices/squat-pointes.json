@@ -1,0 +1,48 @@
+{
+  "id": "squat-pointes",
+  "nom": "Squat et montée sur pointes",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "quadriceps",
+    "mollets"
+  ],
+  "musclesSecondaires": [
+    "fessiers",
+    "ischios"
+  ],
+  "materiel": [],
+  "materielOptionnel": [
+    "halteres"
+  ],
+  "plusFacile": {
+    "id": "squat-poids-corps"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "squat-saute"
+  },
+  "essentiel": "Descends, remonte, puis grandis-toi",
+  "depart": "Debout, pieds largeur de hanches, bras le long du corps.",
+  "execution": [
+    "Descends en squat en tendant les bras devant toi.",
+    "Remonte en poussant dans tout le pied.",
+    "Enchaîne en montant sur la pointe des pieds, le plus haut possible.",
+    "Repose doucement les talons."
+  ],
+  "respiration": "Inspire en descendant, souffle en remontant et en montant sur les pointes.",
+  "erreurs": [
+    "Perdre l'équilibre en allant trop vite",
+    "Genoux qui rentrent",
+    "Talons qui retombent d'un coup"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 12,
+    "repos": 60,
+    "tempo": 5.0
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

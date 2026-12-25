@@ -16,7 +16,7 @@
   "mode": "repetitions",
   "impact": false,
   "plusDur": {
-    "texte": "Extension triceps à un bras, ou haltère plus lourd."
+    "id": "extension-triceps-un-bras"
   },
   "essentiel": "Coudes serrés, ventre gainé",
   "depart": "Debout ou assis sur une chaise, dos droit. Tiens un haltère à deux mains au-dessus de la tête, bras tendus, mains sous le disque du haut.",

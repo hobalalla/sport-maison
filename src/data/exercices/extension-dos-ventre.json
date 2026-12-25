@@ -1,0 +1,46 @@
+{
+  "id": "extension-dos-ventre",
+  "nom": "Extension du dos, à plat ventre",
+  "categorie": "Mobilité",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "lombaires"
+  ],
+  "musclesSecondaires": [
+    "abdos",
+    "pectoraux"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "chat-vache"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Tendre complètement les bras, bassin au sol."
+  },
+  "essentiel": "Le bassin reste au sol",
+  "depart": "À plat ventre, mains à plat sous les épaules, jambes relâchées.",
+  "execution": [
+    "Pousse doucement dans les mains pour redresser la poitrine.",
+    "Garde le bassin au sol et les fessiers relâchés.",
+    "Reste une ou deux secondes.",
+    "Redescends lentement."
+  ],
+  "respiration": "Inspire en montant, souffle en redescendant.",
+  "erreurs": [
+    "Bassin qui se décolle",
+    "Hausser les épaules",
+    "Forcer si le bas du dos fait mal"
+  ],
+  "dosageDebutant": {
+    "series": 2,
+    "repetitions": 8,
+    "repos": 30
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

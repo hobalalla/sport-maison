@@ -1,0 +1,116 @@
+{
+ "tapis": true,
+ "poses": {
+  "a": {
+   "bassin": [
+    0.1,
+    0.354,
+    0
+   ],
+   "tronc": {
+    "incl": 88
+   },
+   "tete": -14,
+   "mainD": [
+    0.535,
+    0.03,
+    0.155
+   ],
+   "poleCoude": [
+    -0.89,
+    -0.11,
+    0.44
+   ],
+   "piedD": [
+    -0.343,
+    0.095,
+    0.312
+   ],
+   "poleGenou": [
+    0.63,
+    -0.52,
+    0.58
+   ],
+   "orteils": [
+    -0.94,
+    -0.22,
+    0.25
+   ],
+   "effort": {
+    "adducteurs": 0.35,
+    "fessiers": 0.17
+   }
+  },
+  "b": {
+   "bassin": [
+    -0.1,
+    0.27,
+    0
+   ],
+   "tronc": {
+    "incl": 81
+   },
+   "tete": -19,
+   "mainD": [
+    0.535,
+    0.05,
+    0.155
+   ],
+   "coudeD": [
+    0.29,
+    0.05,
+    0.269
+   ],
+   "piedD": [
+    -0.258,
+    0.095,
+    0.119
+   ],
+   "poleGenou": [
+    0.64,
+    -0.3,
+    0.71
+   ],
+   "orteils": [
+    -0.86,
+    -0.42,
+    -0.31
+   ],
+   "effort": {
+    "adducteurs": 1,
+    "fessiers": 0.5
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.72,
+   "nom": "aller",
+   "legende": "On recule les fesses vers les talons, dos plat"
+  },
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 1.18,
+   "nom": "aller",
+   "legende": "On recule les fesses vers les talons, dos plat"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 1.58,
+   "nom": "tenue",
+   "legende": "On reste, on sent l'intérieur des cuisses"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 1.12,
+   "nom": "retour",
+   "legende": "On revient doucement vers l'avant",
+   "intensite": 0.8
+  }
+ ]
+}

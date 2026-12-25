@@ -1,0 +1,177 @@
+{
+ "halteres": "droite",
+ "prise": "neutre",
+ "poses": {
+  "a": {
+   "bassin": [
+    -0.002,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "tete": 6,
+   "mainD": {
+    "tronc": [
+     -0.217,
+     0.164,
+     0.174
+    ]
+   },
+   "poleCoude": [
+    0.56,
+    0.82,
+    0.13
+   ],
+   "mainG": {
+    "tronc": [
+     0.017,
+     -0.401,
+     -0.317
+    ]
+   },
+   "poleCoudeG": [
+    -0.47,
+    0.25,
+    -0.85
+   ],
+   "piedD": [
+    -0.308,
+    0.165,
+    0.135
+   ],
+   "piedG": [
+    0.121,
+    0.08,
+    -0.132
+   ],
+   "poleGenou": [
+    0.92,
+    -0.37,
+    0.15
+   ],
+   "poleGenouG": [
+    0.98,
+    0.15,
+    -0.11
+   ],
+   "orteils": [
+    0.87,
+    -0.44,
+    0.24
+   ],
+   "orteilsG": [
+    0.97,
+    0,
+    -0.25
+   ],
+   "effort": {
+    "triceps": 0.35,
+    "epaules-milieu": 0.17,
+    "abdos": 0.16
+   }
+  },
+  "b": {
+   "bassin": [
+    -0.003,
+    0.957,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "tete": 6,
+   "mainD": {
+    "tronc": [
+     -0.017,
+     0.571,
+     0.232
+    ]
+   },
+   "poleCoude": [
+    1,
+    -0.03,
+    0.09
+   ],
+   "mainG": {
+    "tronc": [
+     0.017,
+     -0.401,
+     -0.317
+    ]
+   },
+   "poleCoudeG": [
+    -0.47,
+    0.25,
+    -0.85
+   ],
+   "piedD": [
+    -0.308,
+    0.165,
+    0.135
+   ],
+   "piedG": [
+    0.121,
+    0.08,
+    -0.132
+   ],
+   "poleGenou": [
+    0.92,
+    -0.37,
+    0.15
+   ],
+   "poleGenouG": [
+    0.96,
+    0.28,
+    -0.11
+   ],
+   "orteils": [
+    0.87,
+    -0.44,
+    0.24
+   ],
+   "orteilsG": [
+    0.97,
+    0,
+    -0.25
+   ],
+   "effort": {
+    "triceps": 1.0,
+    "epaules-milieu": 0.5,
+    "abdos": 0.45
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.59,
+   "nom": "aller",
+   "legende": "On tend le bras vers le plafond, coude immobile"
+  },
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 0.98,
+   "nom": "aller",
+   "legende": "On tend le bras vers le plafond, coude immobile"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 0.39,
+   "nom": "tenue",
+   "legende": "En haut : on serre le triceps"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 1.24,
+   "nom": "retour",
+   "legende": "On descend l'haltère derrière la tête",
+   "intensite": 0.8
+  }
+ ]
+}

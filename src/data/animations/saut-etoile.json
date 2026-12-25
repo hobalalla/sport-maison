@@ -1,0 +1,147 @@
+{
+ "poses": {
+  "n": {
+   "bassin": [
+    0,
+    0.94,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "piedD": [
+    0.02,
+    0.08,
+    0.1
+   ],
+   "mainD": {
+    "tronc": [
+     0.06,
+     -0.54,
+     0.36
+    ]
+   },
+   "poleCoude": [
+    -0.5,
+    0,
+    1
+   ],
+   "effort": {
+    "quadriceps": 0.35,
+    "fessiers": 0.17,
+    "mollets": 0.16,
+    "epaules-milieu": 0.14,
+    "adducteurs": 0.12
+   }
+  },
+  "b": {
+   "piedD": [
+    0.02,
+    0.08,
+    0.1
+   ],
+   "bassin": [
+    -0.18,
+    0.68,
+    0
+   ],
+   "tronc": {
+    "incl": 28
+   },
+   "tete": -16,
+   "poleGenou": [
+    1,
+    0.2,
+    0.35
+   ],
+   "mainD": {
+    "tronc": [
+     0.36,
+     -0.3,
+     0.36
+    ]
+   },
+   "poleCoude": [
+    0,
+    -1,
+    0.4
+   ],
+   "effort": {
+    "quadriceps": 0.7,
+    "fessiers": 0.35,
+    "mollets": 0.31,
+    "epaules-milieu": 0.28,
+    "adducteurs": 0.24
+   }
+  },
+  "e": {
+   "bassin": [
+    0,
+    1.16,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "piedD": [
+    0.0,
+    0.36,
+    0.44
+   ],
+   "mainD": {
+    "tronc": [
+     0.03,
+     0.3,
+     0.68
+    ]
+   },
+   "poleCoude": [
+    -0.2,
+    -1,
+    0.2
+   ],
+   "orteils": [
+    0.5,
+    -0.8,
+    0.5
+   ],
+   "effort": {
+    "quadriceps": 1.0,
+    "fessiers": 0.5,
+    "mollets": 0.45,
+    "epaules-milieu": 0.4,
+    "adducteurs": 0.35
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "n",
+   "a": "b",
+   "duree": 0.6,
+   "nom": "étape 1",
+   "legende": "On descend en petit squat"
+  },
+  {
+   "de": "b",
+   "a": "e",
+   "duree": 0.42,
+   "nom": "étape 2",
+   "legende": "On saute en ouvrant bras et jambes"
+  },
+  {
+   "de": "e",
+   "a": "b",
+   "duree": 0.42,
+   "nom": "étape 3",
+   "legende": "On atterrit pieds joints, genoux pliés"
+  },
+  {
+   "de": "b",
+   "a": "n",
+   "duree": 0.6,
+   "nom": "étape 3",
+   "legende": "On atterrit pieds joints, genoux pliés"
+  }
+ ]
+}

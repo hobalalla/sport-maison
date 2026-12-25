@@ -1,0 +1,193 @@
+{
+ "halteres": "mains",
+ "prise": "supination",
+ "poses": {
+  "a": {
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "coudeD": {
+    "tronc": [
+     0,
+     -0.32,
+     0.21
+    ]
+   },
+   "mainD": {
+    "tronc": [
+     0.051,
+     -0.579,
+     0.279
+    ]
+   },
+   "effort": {
+    "biceps": 0.35,
+    "avant-bras": 0.17
+   }
+  },
+  "b": {
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "coudeD": {
+    "tronc": [
+     0,
+     -0.32,
+     0.21
+    ]
+   },
+   "mainD": {
+    "tronc": [
+     0.184,
+     -0.124,
+     0.252
+    ]
+   },
+   "effort": {
+    "biceps": 1.0,
+    "avant-bras": 0.5
+   },
+   "coudeG": {
+    "tronc": [
+     0,
+     -0.32,
+     -0.21
+    ]
+   },
+   "mainG": {
+    "tronc": [
+     0.051,
+     -0.579,
+     -0.279
+    ]
+   }
+  },
+  "c": {
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "coudeD": {
+    "tronc": [
+     0,
+     -0.32,
+     0.21
+    ]
+   },
+   "mainD": {
+    "tronc": [
+     0.051,
+     -0.579,
+     0.279
+    ]
+   },
+   "effort": {
+    "biceps": 1.0,
+    "avant-bras": 0.5
+   },
+   "coudeG": {
+    "tronc": [
+     0,
+     -0.32,
+     -0.21
+    ]
+   },
+   "mainG": {
+    "tronc": [
+     0.184,
+     -0.124,
+     -0.252
+    ]
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 1.1,
+   "nom": "aller",
+   "legende": "On monte un haltère, coude immobile"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 0.35,
+   "nom": "tenue",
+   "legende": "En haut : on serre le biceps"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 1.5,
+   "nom": "retour",
+   "legende": "On redescend lentement, puis on change de bras",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.3,
+   "nom": "aller",
+   "legende": "On monte un haltère, coude immobile"
+  },
+  {
+   "de": "a",
+   "a": "c",
+   "duree": 1.1,
+   "nom": "aller",
+   "legende": "On monte un haltère, coude immobile"
+  },
+  {
+   "de": "c",
+   "a": "c",
+   "duree": 0.35,
+   "nom": "tenue",
+   "legende": "En haut : on serre le biceps"
+  },
+  {
+   "de": "c",
+   "a": "a",
+   "duree": 1.5,
+   "nom": "retour",
+   "legende": "On redescend lentement, puis on change de bras",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.3,
+   "nom": "aller",
+   "legende": "On monte un haltère, coude immobile"
+  }
+ ]
+}

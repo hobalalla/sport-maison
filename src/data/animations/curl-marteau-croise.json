@@ -1,0 +1,273 @@
+{
+ "halteres": "mains",
+ "prise": "neutre",
+ "poses": {
+  "a": {
+   "bassin": [
+    0.004,
+    0.96,
+    0
+   ],
+   "tronc": {
+    "incl": 2
+   },
+   "mainD": {
+    "tronc": [
+     0.083,
+     -0.57,
+     0.313
+    ]
+   },
+   "poleCoude": [
+    -1,
+    -0.04,
+    0.06
+   ],
+   "piedD": [
+    -0.083,
+    0.08,
+    0.132
+   ],
+   "poleGenou": [
+    0.99,
+    0.09,
+    0.11
+   ],
+   "orteils": [
+    0.97,
+    0,
+    0.25
+   ],
+   "effort": {
+    "biceps": 0.35,
+    "avant-bras": 0.32
+   }
+  },
+  "b": {
+   "bassin": [
+    -0.003,
+    0.96,
+    0
+   ],
+   "tronc": {
+    "incl": 2
+   },
+   "mainD": {
+    "tronc": [
+     0.304,
+     -0.489,
+     0.248
+    ]
+   },
+   "poleCoude": [
+    -0.89,
+    -0.35,
+    0.3
+   ],
+   "mainG": {
+    "tronc": [
+     0.077,
+     -0.575,
+     -0.296
+    ]
+   },
+   "piedD": [
+    -0.083,
+    0.08,
+    0.132
+   ],
+   "poleGenou": [
+    0.99,
+    0.1,
+    0.11
+   ],
+   "orteils": [
+    0.97,
+    0,
+    0.25
+   ],
+   "effort": {
+    "biceps": 0.65,
+    "avant-bras": 0.6
+   },
+   "poleCoudeG": [
+    -0.89,
+    -0.35,
+    -0.3
+   ]
+  },
+  "c": {
+   "bassin": [
+    -0.005,
+    0.96,
+    0
+   ],
+   "tronc": {
+    "incl": 2
+   },
+   "mainD": {
+    "tronc": [
+     0.283,
+     -0.134,
+     0.094
+    ]
+   },
+   "poleCoude": [
+    -0.08,
+    -0.78,
+    0.62
+   ],
+   "mainG": {
+    "tronc": [
+     0.077,
+     -0.574,
+     -0.298
+    ]
+   },
+   "poleCoudeG": [
+    -1,
+    -0.04,
+    -0.06
+   ],
+   "piedD": [
+    -0.083,
+    0.08,
+    0.132
+   ],
+   "poleGenou": [
+    0.99,
+    0.1,
+    0.11
+   ],
+   "orteils": [
+    0.97,
+    0,
+    0.25
+   ],
+   "effort": {
+    "biceps": 1.0,
+    "avant-bras": 0.92
+   }
+  },
+  "d": {
+   "bassin": [
+    -0.001,
+    0.96,
+    0
+   ],
+   "tronc": {
+    "incl": 2
+   },
+   "mainD": {
+    "tronc": [
+     0.076,
+     -0.576,
+     0.29
+    ]
+   },
+   "poleCoude": [
+    -1,
+    -0.04,
+    0.06
+   ],
+   "mainG": {
+    "tronc": [
+     0.281,
+     -0.133,
+     -0.094
+    ]
+   },
+   "poleCoudeG": [
+    -0.08,
+    -0.78,
+    -0.62
+   ],
+   "piedD": [
+    -0.083,
+    0.08,
+    0.132
+   ],
+   "poleGenou": [
+    0.99,
+    0.09,
+    0.11
+   ],
+   "orteils": [
+    0.97,
+    0,
+    0.25
+   ],
+   "effort": {
+    "biceps": 1.0,
+    "avant-bras": 0.92
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 0.33,
+   "nom": "aller",
+   "legende": "On monte un haltère vers l'épaule opposée"
+  },
+  {
+   "de": "b",
+   "a": "c",
+   "duree": 0.59,
+   "nom": "aller",
+   "legende": "On monte un haltère vers l'épaule opposée"
+  },
+  {
+   "de": "c",
+   "a": "c",
+   "duree": 0.33,
+   "nom": "tenue",
+   "legende": "En haut : pouce vers le haut, coude près du corps"
+  },
+  {
+   "de": "c",
+   "a": "a",
+   "duree": 0.86,
+   "nom": "retour",
+   "legende": "On redescend lentement, puis on change de bras",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.46,
+   "nom": "aller",
+   "legende": "On monte un haltère vers l'épaule opposée"
+  },
+  {
+   "de": "a",
+   "a": "d",
+   "duree": 0.92,
+   "nom": "aller",
+   "legende": "On monte un haltère vers l'épaule opposée"
+  },
+  {
+   "de": "d",
+   "a": "d",
+   "duree": 0.33,
+   "nom": "tenue",
+   "legende": "En haut : pouce vers le haut, coude près du corps"
+  },
+  {
+   "de": "d",
+   "a": "a",
+   "duree": 0.86,
+   "nom": "retour",
+   "legende": "On redescend lentement, puis on change de bras",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.53,
+   "nom": "aller",
+   "legende": "On monte un haltère vers l'épaule opposée"
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "tapis": true,
+ "poses": {
+  "a": {
+   "bassin": [
+    0.003,
+    0.315,
+    0
+   ],
+   "tronc": {
+    "incl": 90
+   },
+   "dos": 5,
+   "tete": -7,
+   "mainD": [
+    0.695,
+    0.06,
+    0.186
+   ],
+   "coudeD": [
+    0.425,
+    0.06,
+    0.185
+   ],
+   "piedD": [
+    -0.88,
+    0.325,
+    0.126
+   ],
+   "poleGenou": [
+    0.07,
+    -1,
+    0
+   ],
+   "orteils": [
+    0.35,
+    -0.93,
+    0.1
+   ],
+   "effort": {
+    "abdos": 1,
+    "fessiers": 0.5,
+    "quadriceps": 0.45,
+    "epaules-avant": 0.4
+   }
+  },
+  "b": {
+   "bassin": [
+    0.003,
+    0.321,
+    0
+   ],
+   "tronc": {
+    "incl": 90
+   },
+   "dos": 5,
+   "tete": -7,
+   "mainD": [
+    0.695,
+    0.06,
+    0.186
+   ],
+   "coudeD": [
+    0.425,
+    0.06,
+    0.185
+   ],
+   "piedD": [
+    -0.88,
+    0.325,
+    0.126
+   ],
+   "poleGenou": [
+    0.07,
+    -1,
+    0
+   ],
+   "orteils": [
+    0.35,
+    -0.93,
+    0.1
+   ],
+   "effort": {
+    "abdos": 1,
+    "fessiers": 0.5,
+    "quadriceps": 0.45,
+    "epaules-avant": 0.4
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 2.0,
+   "nom": "étape 1",
+   "legende": "On serre tout : poings, ventre, fessiers, cuisses"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 2.0,
+   "nom": "étape 2",
+   "legende": "On tire les coudes vers les pieds, petites respirations"
+  }
+ ]
+}

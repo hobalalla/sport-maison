@@ -1,0 +1,49 @@
+{
+  "id": "oiseau-allonge",
+  "nom": "Oiseau allongé sur le côté",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "epaules-arriere"
+  ],
+  "musclesSecondaires": [
+    "haut-du-dos",
+    "epaules-milieu"
+  ],
+  "materiel": [
+    "banc",
+    "halteres"
+  ],
+  "charge": "leger",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "oiseau-incline-banc"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "oiseau-assis"
+  },
+  "essentiel": "Le bras s'ouvre comme une porte",
+  "depart": "Allongé sur le côté sur le banc, un haltère léger dans la main du dessus, bras tendu devant toi.",
+  "execution": [
+    "Garde le bras presque tendu.",
+    "Ouvre-le vers le plafond.",
+    "Serre l'omoplate en haut.",
+    "Redescends lentement devant toi."
+  ],
+  "respiration": "Souffle en ouvrant, inspire en redescendant.",
+  "erreurs": [
+    "Rouler le buste en arrière",
+    "Haltère trop lourd",
+    "Plier le coude"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 60,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

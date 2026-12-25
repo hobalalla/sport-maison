@@ -1,0 +1,46 @@
+{
+  "id": "etirement-adducteurs",
+  "nom": "Étirement de l'intérieur des cuisses",
+  "categorie": "Mobilité",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "adducteurs"
+  ],
+  "musclesSecondaires": [
+    "ischios",
+    "fessiers"
+  ],
+  "materiel": [],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "grenouille"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "squat-cosaque"
+  },
+  "essentiel": "Une jambe pliée, l'autre tendue",
+  "depart": "Debout, pieds très écartés, mains sur les hanches ou sur les cuisses.",
+  "execution": [
+    "Plie une jambe et déplace le bassin de ce côté.",
+    "Garde l'autre jambe tendue, pied à plat.",
+    "Reste quelques secondes.",
+    "Reviens doucement et change de côté à la série suivante."
+  ],
+  "respiration": "Souffle lentement pendant l'étirement.",
+  "erreurs": [
+    "Donner des à-coups",
+    "Pied tendu qui se décolle",
+    "Genou plié qui rentre"
+  ],
+  "dosageDebutant": {
+    "series": 2,
+    "repetitions": 5,
+    "repos": 30,
+    "tempo": 8.0,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

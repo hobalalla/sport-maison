@@ -1,0 +1,46 @@
+{
+  "id": "releve-bassin",
+  "nom": "Relevé de bassin, jambes en l'air",
+  "categorie": "Gainage",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "abdos"
+  ],
+  "musclesSecondaires": [
+    "flechisseurs-hanche",
+    "obliques"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "crunch-inverse"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "dragon-flag-banc"
+  },
+  "essentiel": "Les pieds montent vers le plafond",
+  "depart": "Sur le dos, jambes tendues à la verticale, bras le long du corps.",
+  "execution": [
+    "Garde les jambes à la verticale.",
+    "Décolle le bassin en poussant les pieds vers le plafond.",
+    "Marque un temps d'arrêt.",
+    "Redescends le bassin doucement."
+  ],
+  "respiration": "Souffle en montant, inspire en redescendant.",
+  "erreurs": [
+    "Balancer les jambes",
+    "Pousser avec les bras",
+    "Retomber d'un coup"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "releve-buste",
+  "nom": "Relevé de buste complet",
+  "categorie": "Gainage",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "abdos"
+  ],
+  "musclesSecondaires": [
+    "flechisseurs-hanche",
+    "obliques"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "crunch"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "releve-buste-haltere"
+  },
+  "essentiel": "Enroule le dos, sans tirer sur la nuque",
+  "depart": "Sur le dos, genoux pliés, pieds à plat, mains près des oreilles.",
+  "execution": [
+    "Enroule d'abord la tête et les épaules.",
+    "Continue jusqu'à être assis.",
+    "Garde les pieds au sol.",
+    "Redescends en déroulant le dos lentement."
+  ],
+  "respiration": "Souffle en montant, inspire en redescendant.",
+  "erreurs": [
+    "Tirer sur la nuque",
+    "Se lancer avec les bras",
+    "Pieds qui décollent",
+    "Retomber d'un coup"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

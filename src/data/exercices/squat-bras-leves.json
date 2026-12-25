@@ -1,0 +1,51 @@
+{
+  "id": "squat-bras-leves",
+  "nom": "Squat haltères au-dessus de la tête",
+  "categorie": "Corps entier",
+  "niveau": "Avancé",
+  "musclesPrincipaux": [
+    "quadriceps",
+    "epaules-milieu"
+  ],
+  "musclesSecondaires": [
+    "fessiers",
+    "abdos",
+    "haut-du-dos",
+    "triceps"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "charge": "leger",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "squat-avant-halteres"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Descente en 4 secondes, avec une pause de 2 secondes en bas."
+  },
+  "essentiel": "Bras tendus au-dessus de la tête",
+  "depart": "Debout, pieds un peu plus écartés que les hanches, un haltère léger dans chaque main, bras tendus au-dessus de la tête.",
+  "execution": [
+    "Serre les abdos et garde les bras tendus, haltères au-dessus des pieds.",
+    "Descends lentement en squat.",
+    "Arrête-toi dès que les bras partent vers l'avant.",
+    "Remonte sans changer la position des bras."
+  ],
+  "respiration": "Inspire en descendant, souffle en remontant.",
+  "erreurs": [
+    "Bras qui tombent vers l'avant",
+    "Bas du dos qui se creuse",
+    "Talons qui se décollent",
+    "Prendre trop lourd"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 6,
+    "repos": 90
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

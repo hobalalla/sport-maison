@@ -1,0 +1,50 @@
+{
+  "id": "superman-halteres",
+  "nom": "Superman avec haltères",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "lombaires"
+  ],
+  "musclesSecondaires": [
+    "haut-du-dos",
+    "fessiers",
+    "epaules-milieu"
+  ],
+  "materiel": [
+    "tapis",
+    "halteres"
+  ],
+  "charge": "leger",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "superman"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Tenir 3 secondes en haut à chaque répétition."
+  },
+  "essentiel": "Bras et jambes montent ensemble",
+  "depart": "À plat ventre, bras tendus devant toi, un haltère très léger dans chaque main.",
+  "execution": [
+    "Serre les fessiers avant de monter.",
+    "Décolle les bras, la poitrine et les jambes en même temps.",
+    "Tiens une seconde, nuque longue.",
+    "Redescends lentement."
+  ],
+  "respiration": "Souffle en montant, inspire en redescendant.",
+  "erreurs": [
+    "Lever la tête",
+    "Donner de l'élan",
+    "Haltères trop lourds",
+    "Monter trop haut avec le bas du dos"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

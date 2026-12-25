@@ -1,0 +1,48 @@
+{
+  "id": "pompes-serrees-banc",
+  "nom": "Pompes serrées, mains sur le banc",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "triceps",
+    "pectoraux"
+  ],
+  "musclesSecondaires": [
+    "epaules-avant",
+    "abdos"
+  ],
+  "materiel": [
+    "banc"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "pompes-inclinees-banc"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "pompes-serrees"
+  },
+  "essentiel": "Coudes le long du corps",
+  "depart": "Mains rapprochées sur le bord du banc, bras tendus, corps droit de la tête aux talons.",
+  "execution": [
+    "Serre les abdos et les fessiers.",
+    "Descends la poitrine vers le banc, coudes contre le corps.",
+    "Marque un temps d'arrêt.",
+    "Pousse en serrant l'arrière des bras."
+  ],
+  "respiration": "Inspire en descendant, souffle en poussant.",
+  "erreurs": [
+    "Coudes qui s'écartent",
+    "Bassin qui s'affaisse",
+    "Banc qui glisse : bien le caler",
+    "Descendre à moitié"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 8,
+    "repos": 75
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

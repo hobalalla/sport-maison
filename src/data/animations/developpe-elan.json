@@ -1,0 +1,293 @@
+{
+ "halteres": "mains",
+ "prise": "dedans",
+ "poses": {
+  "a": {
+   "bassin": [
+    0.012,
+    0.96,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "mainD": {
+    "tronc": [
+     0.056,
+     -0.005,
+     0.352
+    ]
+   },
+   "poleCoude": [
+    0.03,
+    -0.99,
+    0.15
+   ],
+   "piedD": [
+    -0.071,
+    0.08,
+    0.15
+   ],
+   "poleGenou": [
+    0.99,
+    0.08,
+    0.11
+   ],
+   "orteils": [
+    0.96,
+    0,
+    0.27
+   ],
+   "effort": {
+    "epaules-avant": 0.35,
+    "epaules-milieu": 0.32,
+    "triceps": 0.17,
+    "quadriceps": 0.16,
+    "fessiers": 0.14,
+    "abdos": 0.12
+   }
+  },
+  "b": {
+   "bassin": [
+    -0.032,
+    0.838,
+    0
+   ],
+   "tronc": {
+    "incl": 4
+   },
+   "mainD": {
+    "tronc": [
+     0.054,
+     -0.001,
+     0.352
+    ]
+   },
+   "poleCoude": [
+    0.03,
+    -0.99,
+    0.15
+   ],
+   "piedD": [
+    -0.071,
+    0.08,
+    0.15
+   ],
+   "poleGenou": [
+    0.99,
+    -0.04,
+    0.12
+   ],
+   "orteils": [
+    0.96,
+    0,
+    0.27
+   ],
+   "effort": {
+    "epaules-avant": 0.46,
+    "epaules-milieu": 0.42,
+    "triceps": 0.23,
+    "quadriceps": 0.21,
+    "fessiers": 0.18,
+    "abdos": 0.16
+   }
+  },
+  "c": {
+   "bassin": [
+    -0.01,
+    0.896,
+    0
+   ],
+   "tronc": {
+    "incl": 2
+   },
+   "mainD": {
+    "tronc": [
+     0.029,
+     0.289,
+     0.27
+    ]
+   },
+   "poleCoude": [
+    0.32,
+    -0.24,
+    0.92
+   ],
+   "piedD": [
+    -0.071,
+    0.08,
+    0.15
+   ],
+   "poleGenou": [
+    0.99,
+    -0.07,
+    0.12
+   ],
+   "orteils": [
+    0.96,
+    0,
+    0.27
+   ],
+   "effort": {
+    "epaules-avant": 0.68,
+    "epaules-milieu": 0.63,
+    "triceps": 0.34,
+    "quadriceps": 0.31,
+    "fessiers": 0.27,
+    "abdos": 0.24
+   }
+  },
+  "d": {
+   "bassin": [
+    0.031,
+    0.96,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "epaules": [
+    0,
+    0.025
+   ],
+   "mainD": {
+    "tronc": [
+     -0.016,
+     0.576,
+     0.165
+    ]
+   },
+   "poleCoude": [
+    0.28,
+    0.03,
+    0.96
+   ],
+   "piedD": [
+    -0.071,
+    0.08,
+    0.15
+   ],
+   "poleGenou": [
+    0.99,
+    0.03,
+    0.12
+   ],
+   "orteils": [
+    0.96,
+    0,
+    0.27
+   ],
+   "effort": {
+    "epaules-avant": 1,
+    "epaules-milieu": 0.92,
+    "triceps": 0.5,
+    "quadriceps": 0.45,
+    "fessiers": 0.4,
+    "abdos": 0.35
+   }
+  },
+  "e": {
+   "bassin": [
+    0.021,
+    0.96,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "mainD": {
+    "tronc": [
+     0.052,
+     0.275,
+     0.275
+    ]
+   },
+   "poleCoude": [
+    0.32,
+    -0.26,
+    0.91
+   ],
+   "piedD": [
+    -0.071,
+    0.08,
+    0.15
+   ],
+   "poleGenou": [
+    0.99,
+    0.05,
+    0.11
+   ],
+   "orteils": [
+    0.96,
+    0,
+    0.27
+   ],
+   "effort": {
+    "epaules-avant": 0.66,
+    "epaules-milieu": 0.61,
+    "triceps": 0.33,
+    "quadriceps": 0.3,
+    "fessiers": 0.26,
+    "abdos": 0.23
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 0.39,
+   "nom": "étape 1",
+   "legende": "On plie un peu les genoux, buste droit"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 0.2,
+   "nom": "étape 1",
+   "legende": "On plie un peu les genoux, buste droit"
+  },
+  {
+   "de": "b",
+   "a": "c",
+   "duree": 0.26,
+   "nom": "étape 2",
+   "legende": "On pousse avec les jambes, puis avec les bras"
+  },
+  {
+   "de": "c",
+   "a": "d",
+   "duree": 0.26,
+   "nom": "étape 2",
+   "legende": "On pousse avec les jambes, puis avec les bras"
+  },
+  {
+   "de": "d",
+   "a": "d",
+   "duree": 0.92,
+   "nom": "étape 3",
+   "legende": "En haut : bras tendus, ventre serré"
+  },
+  {
+   "de": "d",
+   "a": "e",
+   "duree": 0.26,
+   "nom": "étape 4",
+   "legende": "On redescend lentement aux épaules"
+  },
+  {
+   "de": "e",
+   "a": "a",
+   "duree": 0.39,
+   "nom": "étape 4",
+   "legende": "On redescend lentement aux épaules"
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.72,
+   "nom": "étape 4",
+   "legende": "On redescend lentement aux épaules"
+  }
+ ]
+}

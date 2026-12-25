@@ -1,0 +1,192 @@
+{
+ "halteres": "mains",
+ "prise": "dedans",
+ "poses": {
+  "a": {
+   "bassin": [
+    0,
+    0.142,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "mainD": {
+    "tronc": [
+     0.128,
+     -0.038,
+     0.289
+    ]
+   },
+   "poleCoude": [
+    -0.06,
+    -1,
+    0
+   ],
+   "piedD": [
+    0.818,
+    0.062,
+    0.293
+   ],
+   "poleGenou": [
+    -0.07,
+    1,
+    -0.02
+   ],
+   "orteils": [
+    -0.12,
+    0.99,
+    0.08
+   ],
+   "effort": {
+    "epaules-avant": 0.35,
+    "epaules-milieu": 0.17,
+    "triceps": 0.16,
+    "abdos": 0.14,
+    "lombaires": 0.12
+   }
+  },
+  "b": {
+   "bassin": [
+    0,
+    0.142,
+    0
+   ],
+   "tronc": {
+    "incl": 1
+   },
+   "epaules": [
+    0,
+    0.026
+   ],
+   "mainD": {
+    "tronc": [
+     0.161,
+     0.255,
+     0.289
+    ]
+   },
+   "poleCoude": [
+    0.45,
+    -0.55,
+    0.71
+   ],
+   "piedD": [
+    0.818,
+    0.062,
+    0.293
+   ],
+   "poleGenou": [
+    -0.07,
+    1,
+    -0.02
+   ],
+   "orteils": [
+    -0.12,
+    0.99,
+    0.08
+   ],
+   "effort": {
+    "epaules-avant": 0.68,
+    "epaules-milieu": 0.34,
+    "triceps": 0.31,
+    "abdos": 0.27,
+    "lombaires": 0.24
+   }
+  },
+  "c": {
+   "bassin": [
+    0,
+    0.142,
+    0
+   ],
+   "tronc": {
+    "incl": 1
+   },
+   "epaules": [
+    0,
+    0.026
+   ],
+   "mainD": {
+    "tronc": [
+     0.071,
+     0.547,
+     0.291
+    ]
+   },
+   "poleCoude": [
+    0.29,
+    -0.25,
+    0.92
+   ],
+   "piedD": [
+    0.818,
+    0.062,
+    0.293
+   ],
+   "poleGenou": [
+    -0.07,
+    1,
+    -0.02
+   ],
+   "orteils": [
+    -0.12,
+    0.99,
+    0.08
+   ],
+   "effort": {
+    "epaules-avant": 1.0,
+    "epaules-milieu": 0.5,
+    "triceps": 0.45,
+    "abdos": 0.4,
+    "lombaires": 0.35
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 0.52,
+   "nom": "aller",
+   "legende": "On pousse vers le plafond, dos bien droit"
+  },
+  {
+   "de": "b",
+   "a": "c",
+   "duree": 0.52,
+   "nom": "aller",
+   "legende": "On pousse vers le plafond, dos bien droit"
+  },
+  {
+   "de": "c",
+   "a": "c",
+   "duree": 0.39,
+   "nom": "tenue",
+   "legende": "En haut : bras tendus, on se grandit"
+  },
+  {
+   "de": "c",
+   "a": "b",
+   "duree": 0.65,
+   "nom": "retour",
+   "legende": "On redescend lentement aux épaules",
+   "intensite": 0.8
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 0.72,
+   "nom": "retour",
+   "legende": "On redescend lentement aux épaules",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.59,
+   "nom": "aller",
+   "legende": "On pousse vers le plafond, dos bien droit"
+  }
+ ]
+}

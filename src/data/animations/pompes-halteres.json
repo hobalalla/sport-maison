@@ -1,0 +1,177 @@
+{
+ "halteres": "mains",
+ "poses": {
+  "a": {
+   "bassin": [
+    -0.014,
+    0.474,
+    0
+   ],
+   "tronc": {
+    "incl": 74
+   },
+   "tete": -20,
+   "mainD": [
+    0.531,
+    0.14,
+    0.23
+   ],
+   "poleCoude": [
+    -1,
+    0.2,
+    0.5
+   ],
+   "piedD": [
+    -0.869,
+    0.242,
+    0.126
+   ],
+   "poleGenou": [
+    0.35,
+    -0.94,
+    0
+   ],
+   "orteils": [
+    0.4,
+    -0.91,
+    0.1
+   ],
+   "effort": {
+    "triceps": 0.35,
+    "pectoraux": 0.32,
+    "epaules-avant": 0.17,
+    "abdos": 0.16
+   },
+   "priseD": "haut"
+  },
+  "b": {
+   "bassin": [
+    0.014,
+    0.268,
+    0
+   ],
+   "tronc": {
+    "incl": 87
+   },
+   "tete": -9,
+   "mainD": [
+    0.539,
+    0.134,
+    0.233
+   ],
+   "piedD": [
+    -0.869,
+    0.242,
+    0.126
+   ],
+   "poleGenou": [
+    0.12,
+    -0.99,
+    0
+   ],
+   "orteils": [
+    0.4,
+    -0.91,
+    0.1
+   ],
+   "effort": {
+    "triceps": 1,
+    "pectoraux": 0.92,
+    "epaules-avant": 0.5,
+    "abdos": 0.45
+   },
+   "priseD": "haut",
+   "poleCoude": [
+    -1,
+    0.2,
+    0.5
+   ]
+  },
+  "c": {
+   "bassin": [
+    -0.014,
+    0.474,
+    0
+   ],
+   "tronc": {
+    "incl": 74
+   },
+   "tete": -21,
+   "epaules": [
+    0.018,
+    0
+   ],
+   "mainD": [
+    0.531,
+    0.14,
+    0.23
+   ],
+   "poleCoude": [
+    -1,
+    0.2,
+    0.5
+   ],
+   "piedD": [
+    -0.869,
+    0.242,
+    0.126
+   ],
+   "poleGenou": [
+    0.35,
+    -0.94,
+    0
+   ],
+   "orteils": [
+    0.4,
+    -0.91,
+    0.1
+   ],
+   "effort": {
+    "triceps": 0.43,
+    "pectoraux": 0.39,
+    "epaules-avant": 0.21,
+    "abdos": 0.19
+   },
+   "priseD": "haut"
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.33,
+   "nom": "aller",
+   "legende": "On descend, coudes près du corps"
+  },
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 1.04,
+   "nom": "aller",
+   "legende": "On descend, coudes près du corps"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 0.33,
+   "nom": "tenue",
+   "legende": "En bas : poignets droits, corps gainé"
+  },
+  {
+   "de": "b",
+   "a": "c",
+   "duree": 1.17,
+   "nom": "retour",
+   "legende": "On repousse les haltères",
+   "intensite": 0.8
+  },
+  {
+   "de": "c",
+   "a": "a",
+   "duree": 0.13,
+   "nom": "retour",
+   "legende": "On repousse les haltères",
+   "intensite": 0.8
+  }
+ ]
+}

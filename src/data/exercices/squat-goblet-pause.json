@@ -1,0 +1,49 @@
+{
+  "id": "squat-goblet-pause",
+  "nom": "Squat goblet avec pause",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "quadriceps",
+    "fessiers"
+  ],
+  "musclesSecondaires": [
+    "ischios",
+    "abdos"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "charge": "moyen",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "squat-goblet"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "squat-avant-halteres"
+  },
+  "essentiel": "Pause en bas sans se relâcher",
+  "depart": "Debout, pieds un peu plus écartés que les hanches, un haltère à la verticale contre la poitrine.",
+  "execution": [
+    "Descends comme pour un squat goblet, haltère collé à la poitrine.",
+    "En bas, reste immobile deux secondes sans te relâcher.",
+    "Remonte en poussant dans tout le pied, sans élan."
+  ],
+  "respiration": "Inspire en descendant, garde un peu d'air en bas, souffle en remontant.",
+  "erreurs": [
+    "Se laisser tomber en bas",
+    "Dos qui s'arrondit pendant la pause",
+    "Genoux qui rentrent",
+    "Rebondir pour remonter"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 8,
+    "repos": 90,
+    "tempo": 6.0
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

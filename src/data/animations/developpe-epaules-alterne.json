@@ -1,0 +1,289 @@
+{
+ "halteres": "mains",
+ "prise": "dedans",
+ "poses": {
+  "a": {
+   "bassin": [
+    -0.005,
+    0.96,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "mainD": {
+    "tronc": [
+     0.056,
+     -0.005,
+     0.352
+    ]
+   },
+   "poleCoude": [
+    0.03,
+    -0.99,
+    0.15
+   ],
+   "piedD": [
+    -0.091,
+    0.08,
+    0.15
+   ],
+   "poleGenou": [
+    0.99,
+    0.07,
+    0.11
+   ],
+   "orteils": [
+    0.96,
+    0,
+    0.27
+   ],
+   "effort": {
+    "epaules-avant": 0.35,
+    "epaules-milieu": 0.32,
+    "triceps": 0.17,
+    "abdos": 0.16,
+    "obliques": 0.14
+   }
+  },
+  "b": {
+   "bassin": [
+    0.001,
+    0.96,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "epaules": [
+    0,
+    0.012
+   ],
+   "mainD": {
+    "tronc": [
+     -0.014,
+     0.576,
+     0.169
+    ]
+   },
+   "poleCoude": [
+    0.28,
+    0.03,
+    0.96
+   ],
+   "mainG": {
+    "tronc": [
+     0.056,
+     -0.005,
+     -0.352
+    ]
+   },
+   "poleCoudeG": [
+    0.03,
+    -0.99,
+    -0.15
+   ],
+   "piedD": [
+    -0.091,
+    0.08,
+    0.15
+   ],
+   "poleGenou": [
+    0.99,
+    0.05,
+    0.11
+   ],
+   "orteils": [
+    0.96,
+    0,
+    0.27
+   ],
+   "effort": {
+    "epaules-avant": 1,
+    "epaules-milieu": 0.92,
+    "triceps": 0.5,
+    "abdos": 0.45,
+    "obliques": 0.4
+   }
+  },
+  "c": {
+   "bassin": [
+    -0.001,
+    0.96,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "mainD": {
+    "tronc": [
+     0.056,
+     -0.005,
+     0.352
+    ]
+   },
+   "poleCoude": [
+    0.03,
+    -0.99,
+    0.15
+   ],
+   "mainG": {
+    "tronc": [
+     0.053,
+     0.256,
+     -0.281
+    ]
+   },
+   "poleCoudeG": [
+    0.32,
+    -0.28,
+    -0.91
+   ],
+   "piedD": [
+    -0.091,
+    0.08,
+    0.15
+   ],
+   "poleGenou": [
+    0.99,
+    0.06,
+    0.11
+   ],
+   "orteils": [
+    0.96,
+    0,
+    0.27
+   ],
+   "effort": {
+    "epaules-avant": 0.65,
+    "epaules-milieu": 0.6,
+    "triceps": 0.33,
+    "abdos": 0.29,
+    "obliques": 0.26
+   }
+  },
+  "d": {
+   "bassin": [
+    0.005,
+    0.96,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "mainD": {
+    "tronc": [
+     0.056,
+     -0.005,
+     0.352
+    ]
+   },
+   "poleCoude": [
+    0.03,
+    -0.99,
+    0.15
+   ],
+   "mainG": {
+    "tronc": [
+     -0.013,
+     0.575,
+     -0.171
+    ]
+   },
+   "poleCoudeG": [
+    0.28,
+    0.02,
+    -0.96
+   ],
+   "piedD": [
+    -0.091,
+    0.08,
+    0.15
+   ],
+   "poleGenou": [
+    0.99,
+    0.04,
+    0.12
+   ],
+   "orteils": [
+    0.96,
+    0,
+    0.27
+   ],
+   "effort": {
+    "epaules-avant": 1,
+    "epaules-milieu": 0.92,
+    "triceps": 0.5,
+    "abdos": 0.45,
+    "obliques": 0.4
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 0.92,
+   "nom": "aller",
+   "legende": "On pousse un seul haltère vers le plafond"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 0.53,
+   "nom": "tenue",
+   "legende": "En haut : bras tendu, l'autre haltère reste à l'épaule"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 0.86,
+   "nom": "retour",
+   "legende": "On redescend lentement, puis on change de bras",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.4,
+   "nom": "aller",
+   "legende": "On pousse un seul haltère vers le plafond"
+  },
+  {
+   "de": "a",
+   "a": "c",
+   "duree": 0.46,
+   "nom": "aller",
+   "legende": "On pousse un seul haltère vers le plafond"
+  },
+  {
+   "de": "c",
+   "a": "d",
+   "duree": 0.4,
+   "nom": "aller",
+   "legende": "On pousse un seul haltère vers le plafond"
+  },
+  {
+   "de": "d",
+   "a": "d",
+   "duree": 0.59,
+   "nom": "tenue",
+   "legende": "En haut : bras tendu, l'autre haltère reste à l'épaule"
+  },
+  {
+   "de": "d",
+   "a": "a",
+   "duree": 0.79,
+   "nom": "retour",
+   "legende": "On redescend lentement, puis on change de bras",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.46,
+   "nom": "aller",
+   "legende": "On pousse un seul haltère vers le plafond"
+  }
+ ]
+}

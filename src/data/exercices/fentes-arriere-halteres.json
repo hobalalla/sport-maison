@@ -1,0 +1,50 @@
+{
+  "id": "fentes-arriere-halteres",
+  "nom": "Fentes arrière haltères",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "quadriceps",
+    "fessiers"
+  ],
+  "musclesSecondaires": [
+    "ischios",
+    "avant-bras"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "charge": "moyen",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "fentes-arriere"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "fentes-avant-halteres"
+  },
+  "essentiel": "Pas en arrière, poids sur la jambe avant",
+  "depart": "Debout, un haltère dans chaque main, bras le long du corps.",
+  "execution": [
+    "Fais un grand pas en arrière et pose la pointe du pied.",
+    "Descends jusqu'à ce que le genou arrière frôle le sol.",
+    "Garde le poids sur la jambe avant.",
+    "Pousse dans le talon avant pour revenir, puis change de jambe."
+  ],
+  "respiration": "Inspire en descendant, souffle en revenant.",
+  "erreurs": [
+    "Pas trop court",
+    "Se pousser avec la jambe arrière",
+    "Buste qui bascule",
+    "Pieds alignés comme sur une corde"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 8,
+    "repos": 75,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "pompes-hindoues",
+  "nom": "Pompes hindoues",
+  "categorie": "Corps entier",
+  "niveau": "Avancé",
+  "musclesPrincipaux": [
+    "pectoraux",
+    "epaules-avant"
+  ],
+  "musclesSecondaires": [
+    "triceps",
+    "lombaires",
+    "abdos"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "pompes-en-v"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Mouvement plus lent, avec une pause en bas."
+  },
+  "essentiel": "Plonge vers l'avant, puis remonte la poitrine",
+  "depart": "Fesses en l'air en V inversé, mains et pieds au sol, bras tendus.",
+  "execution": [
+    "Plie les bras et fais passer la poitrine entre les mains.",
+    "Avance en rasant le sol.",
+    "Remonte la poitrine, bras tendus, hanches basses.",
+    "Repousse les fesses vers le haut pour revenir."
+  ],
+  "respiration": "Inspire en plongeant, souffle en repoussant.",
+  "erreurs": [
+    "Coudes qui s'écartent",
+    "S'écraser au sol",
+    "Forcer sur le bas du dos en haut"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 5,
+    "repos": 90
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

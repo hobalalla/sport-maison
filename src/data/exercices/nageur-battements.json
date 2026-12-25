@@ -1,0 +1,47 @@
+{
+  "id": "nageur-battements",
+  "nom": "Nageur, bras et jambes alternés",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "lombaires"
+  ],
+  "musclesSecondaires": [
+    "fessiers",
+    "haut-du-dos",
+    "epaules-arriere"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "superman-alterne"
+  },
+  "mode": "duree",
+  "impact": false,
+  "plusDur": {
+    "id": "nageur-au-sol"
+  },
+  "essentiel": "Bras et jambe opposés, sans creuser fort",
+  "depart": "À plat ventre, bras tendus devant toi, jambes tendues, front vers le sol.",
+  "execution": [
+    "Décolle un peu les bras et les jambes.",
+    "Lève un bras et la jambe opposée.",
+    "Change de côté en continu, comme pour nager.",
+    "Garde la nuque longue et le ventre serré."
+  ],
+  "respiration": "Respire régulièrement pendant tout l'exercice.",
+  "erreurs": [
+    "Lever la tête",
+    "Creuser trop le bas du dos",
+    "Mouvements trop grands ou saccadés"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "secondes": 30,
+    "repos": 45
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "ecarte-incline",
+  "nom": "Écarté incliné",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "pectoraux"
+  ],
+  "musclesSecondaires": [
+    "epaules-avant",
+    "biceps"
+  ],
+  "materiel": [
+    "banc-inclinable",
+    "halteres"
+  ],
+  "charge": "leger",
+  "dossier": 30,
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "ecarte-couche-halteres"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "ecarte-incline-rotation"
+  },
+  "essentiel": "Bras arrondis, comme pour faire un câlin",
+  "depart": "Dossier à 30 degrés, un haltère dans chaque main au-dessus de la poitrine, coudes légèrement pliés.",
+  "execution": [
+    "Garde toujours le même petit pli aux coudes.",
+    "Ouvre les bras sur les côtés jusqu'à sentir la poitrine s'étirer.",
+    "Marque un temps d'arrêt.",
+    "Referme les bras en serrant la poitrine."
+  ],
+  "respiration": "Inspire en ouvrant, souffle en refermant.",
+  "erreurs": [
+    "Bras complètement tendus",
+    "Descendre trop bas",
+    "Transformer le geste en développé",
+    "Haltères trop lourds"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 12,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

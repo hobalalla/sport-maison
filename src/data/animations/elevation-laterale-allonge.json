@@ -1,0 +1,179 @@
+{
+ "halteres": "droite",
+ "prise": "neutre",
+ "banc": {
+  "x": 0,
+  "angle": 180
+ },
+ "poses": {
+  "a": {
+   "bassin": [
+    -0.12,
+    0.677,
+    0
+   ],
+   "tronc": {
+    "incl": 90,
+    "rot": -90
+   },
+   "mainD": {
+    "tronc": [
+     0.163,
+     -0.544,
+     0.275
+    ]
+   },
+   "poleCoude": [
+    -0.28,
+    0.13,
+    -0.95
+   ],
+   "mainG": {
+    "tronc": [
+     0.06,
+     0.34,
+     -0.17
+    ]
+   },
+   "poleCoudeG": [
+    0.4,
+    0.1,
+    1
+   ],
+   "piedD": [
+    -0.55,
+    0.69,
+    -0.26
+   ],
+   "piedG": [
+    -0.55,
+    0.53,
+    -0.26
+   ],
+   "poleGenou": [
+    -0.2,
+    0,
+    1
+   ],
+   "poleGenouG": [
+    -0.2,
+    0,
+    1
+   ],
+   "orteils": [
+    -1,
+    -0.1,
+    0.1
+   ],
+   "orteilsG": [
+    -1,
+    -0.1,
+    0.1
+   ],
+   "effort": {
+    "epaules-milieu": 0.35,
+    "epaules-arriere": 0.17
+   }
+  },
+  "b": {
+   "bassin": [
+    -0.12,
+    0.677,
+    0
+   ],
+   "tronc": {
+    "incl": 90,
+    "rot": -90
+   },
+   "mainD": {
+    "tronc": [
+     0.116,
+     -0.202,
+     0.717
+    ]
+   },
+   "poleCoude": [
+    -0.21,
+    0.06,
+    -0.98
+   ],
+   "mainG": {
+    "tronc": [
+     0.06,
+     0.34,
+     -0.17
+    ]
+   },
+   "poleCoudeG": [
+    0.4,
+    0.1,
+    1
+   ],
+   "piedD": [
+    -0.55,
+    0.69,
+    -0.26
+   ],
+   "piedG": [
+    -0.55,
+    0.53,
+    -0.26
+   ],
+   "poleGenou": [
+    -0.2,
+    0,
+    1
+   ],
+   "poleGenouG": [
+    -0.2,
+    0,
+    1
+   ],
+   "orteils": [
+    -1,
+    -0.1,
+    0.1
+   ],
+   "orteilsG": [
+    -1,
+    -0.1,
+    0.1
+   ],
+   "effort": {
+    "epaules-milieu": 1,
+    "epaules-arriere": 0.5
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 1.04,
+   "nom": "aller",
+   "legende": "On lève l'haltère vers le plafond, bras presque tendu"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 0.39,
+   "nom": "tenue",
+   "legende": "En haut : on s'arrête avant la verticale"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 1.24,
+   "nom": "retour",
+   "legende": "On redescend très lentement",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.52,
+   "nom": "aller",
+   "legende": "On lève l'haltère vers le plafond, bras presque tendu"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "roumain-pied-arriere",
+  "nom": "Roumain, pied arrière en appui",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "ischios",
+    "fessiers"
+  ],
+  "musclesSecondaires": [
+    "lombaires",
+    "avant-bras"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "charge": "moyen",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "souleve-de-terre-roumain"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "souleve-une-jambe"
+  },
+  "essentiel": "Fesses en arrière, dos plat",
+  "depart": "Debout, un pied légèrement en arrière sur la pointe, un haltère dans chaque main devant les cuisses.",
+  "execution": [
+    "Garde presque tout ton poids sur la jambe avant.",
+    "Pousse les fesses en arrière et laisse descendre les haltères le long de la jambe.",
+    "Descends jusqu'à sentir un étirement derrière la cuisse, dos plat.",
+    "Remonte en serrant les fessiers."
+  ],
+  "respiration": "Inspire en descendant, souffle en remontant.",
+  "erreurs": [
+    "Dos qui s'arrondit",
+    "Mettre du poids sur le pied arrière",
+    "Haltères loin de la jambe",
+    "Plier trop le genou"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 8,
+    "repos": 75,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

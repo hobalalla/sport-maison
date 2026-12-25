@@ -1,0 +1,431 @@
+{
+ "halteres": "goblet",
+ "poses": {
+  "a": {
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "effort": {
+    "epaules-milieu": 0.35,
+    "epaules-arriere": 0.17,
+    "triceps": 0.16,
+    "abdos": 0.14
+   },
+   "mainD": {
+    "tronc": [
+     0.27,
+     -0.1,
+     0.068
+    ]
+   },
+   "mainG": {
+    "tronc": [
+     0.27,
+     -0.1,
+     -0.068
+    ]
+   },
+   "poleCoude": [
+    -0.1,
+    -1,
+    0.6
+   ],
+   "poleCoudeG": [
+    -0.1,
+    -1,
+    -0.6
+   ],
+   "tete": 0
+  },
+  "b": {
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "effort": {
+    "epaules-milieu": 0.75,
+    "epaules-arriere": 0.38,
+    "triceps": 0.34,
+    "abdos": 0.3
+   },
+   "mainD": {
+    "tronc": [
+     0.25,
+     0.29,
+     0.248
+    ]
+   },
+   "mainG": {
+    "tronc": [
+     0.25,
+     0.29,
+     0.112
+    ]
+   },
+   "poleCoude": [
+    0.1,
+    -0.8,
+    1
+   ],
+   "poleCoudeG": [
+    1,
+    -0.3,
+    -0.7
+   ],
+   "tete": 0
+  },
+  "c": {
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "effort": {
+    "epaules-milieu": 0.92,
+    "epaules-arriere": 0.46,
+    "triceps": 0.41,
+    "abdos": 0.37
+   },
+   "mainD": {
+    "tronc": [
+     0.02,
+     0.42,
+     0.258
+    ]
+   },
+   "mainG": {
+    "tronc": [
+     0.02,
+     0.42,
+     0.122
+    ]
+   },
+   "poleCoude": [
+    0.2,
+    -0.1,
+    1
+   ],
+   "poleCoudeG": [
+    1,
+    0.3,
+    -0.5
+   ],
+   "tete": 0
+  },
+  "d": {
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "effort": {
+    "epaules-milieu": 1.0,
+    "epaules-arriere": 0.5,
+    "triceps": 0.45,
+    "abdos": 0.4
+   },
+   "mainD": {
+    "tronc": [
+     -0.19,
+     0.4,
+     0.228
+    ]
+   },
+   "mainG": {
+    "tronc": [
+     -0.19,
+     0.4,
+     0.092
+    ]
+   },
+   "poleCoude": [
+    0.4,
+    0.4,
+    1
+   ],
+   "poleCoudeG": [
+    0.8,
+    0.8,
+    -0.6
+   ],
+   "tete": 0
+  },
+  "e": {
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "effort": {
+    "epaules-milieu": 0.93,
+    "epaules-arriere": 0.46,
+    "triceps": 0.42,
+    "abdos": 0.37
+   },
+   "mainD": {
+    "tronc": [
+     -0.27,
+     0.21,
+     0.068
+    ]
+   },
+   "mainG": {
+    "tronc": [
+     -0.27,
+     0.21,
+     -0.068
+    ]
+   },
+   "poleCoude": [
+    0.6,
+    0.6,
+    1
+   ],
+   "poleCoudeG": [
+    0.6,
+    0.6,
+    -1
+   ],
+   "tete": 0
+  },
+  "f": {
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "effort": {
+    "epaules-milieu": 1.0,
+    "epaules-arriere": 0.5,
+    "triceps": 0.45,
+    "abdos": 0.4
+   },
+   "mainD": {
+    "tronc": [
+     -0.19,
+     0.4,
+     -0.092
+    ]
+   },
+   "mainG": {
+    "tronc": [
+     -0.19,
+     0.4,
+     -0.228
+    ]
+   },
+   "poleCoude": [
+    0.8,
+    0.8,
+    0.6
+   ],
+   "poleCoudeG": [
+    0.4,
+    0.4,
+    -1
+   ],
+   "tete": 0
+  },
+  "g": {
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "effort": {
+    "epaules-milieu": 0.92,
+    "epaules-arriere": 0.46,
+    "triceps": 0.41,
+    "abdos": 0.37
+   },
+   "mainD": {
+    "tronc": [
+     0.02,
+     0.42,
+     -0.122
+    ]
+   },
+   "mainG": {
+    "tronc": [
+     0.02,
+     0.42,
+     -0.258
+    ]
+   },
+   "poleCoude": [
+    1,
+    0.3,
+    0.5
+   ],
+   "poleCoudeG": [
+    0.2,
+    -0.1,
+    -1
+   ],
+   "tete": 0
+  },
+  "h": {
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "effort": {
+    "epaules-milieu": 0.75,
+    "epaules-arriere": 0.38,
+    "triceps": 0.34,
+    "abdos": 0.3
+   },
+   "mainD": {
+    "tronc": [
+     0.25,
+     0.29,
+     -0.112
+    ]
+   },
+   "mainG": {
+    "tronc": [
+     0.25,
+     0.29,
+     -0.248
+    ]
+   },
+   "poleCoude": [
+    1,
+    -0.3,
+    0.7
+   ],
+   "poleCoudeG": [
+    0.1,
+    -0.8,
+    -1
+   ],
+   "tete": 0
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 0.6,
+   "nom": "étape 1",
+   "legende": "On fait passer l'haltère sur le côté de la tête"
+  },
+  {
+   "de": "b",
+   "a": "c",
+   "duree": 0.45,
+   "nom": "étape 1",
+   "legende": "On fait passer l'haltère sur le côté de la tête"
+  },
+  {
+   "de": "c",
+   "a": "d",
+   "duree": 0.45,
+   "nom": "étape 1",
+   "legende": "On fait passer l'haltère sur le côté de la tête"
+  },
+  {
+   "de": "d",
+   "a": "e",
+   "duree": 0.5,
+   "nom": "étape 2",
+   "legende": "Il passe derrière la nuque, coudes près du visage"
+  },
+  {
+   "de": "e",
+   "a": "f",
+   "duree": 0.5,
+   "nom": "étape 2",
+   "legende": "Il passe derrière la nuque, coudes près du visage"
+  },
+  {
+   "de": "f",
+   "a": "g",
+   "duree": 0.45,
+   "nom": "étape 3",
+   "legende": "Il revient devant par l'autre côté"
+  },
+  {
+   "de": "g",
+   "a": "h",
+   "duree": 0.45,
+   "nom": "étape 3",
+   "legende": "Il revient devant par l'autre côté"
+  },
+  {
+   "de": "h",
+   "a": "a",
+   "duree": 0.6,
+   "nom": "étape 3",
+   "legende": "Il revient devant par l'autre côté"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "fente-rotation",
+  "nom": "Fente avec rotation",
+  "categorie": "Corps entier",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "quadriceps",
+    "obliques"
+  ],
+  "musclesSecondaires": [
+    "fessiers",
+    "abdos",
+    "ischios"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "charge": "leger",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "fentes-avant"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "fentes-marchees"
+  },
+  "essentiel": "Le buste tourne, les hanches restent face",
+  "depart": "Debout, un haltère léger tenu à deux mains contre la poitrine.",
+  "execution": [
+    "Fais un grand pas en avant et descends en fente.",
+    "En bas, tourne le buste du côté de la jambe avant.",
+    "Reviens de face avant de remonter.",
+    "Avance l'autre pied et tourne de l'autre côté."
+  ],
+  "respiration": "Souffle pendant la rotation, inspire en revenant.",
+  "erreurs": [
+    "Genou avant qui suit la rotation",
+    "Tourner seulement les bras",
+    "Buste qui se penche",
+    "Aller trop vite"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 75
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

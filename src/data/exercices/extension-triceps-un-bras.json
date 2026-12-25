@@ -1,0 +1,49 @@
+{
+  "id": "extension-triceps-un-bras",
+  "nom": "Extension triceps à un bras",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "triceps"
+  ],
+  "musclesSecondaires": [
+    "epaules-milieu",
+    "abdos"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "charge": "leger",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "extension-triceps-tete"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Descente en 4 secondes."
+  },
+  "essentiel": "Coude vers le plafond, immobile",
+  "depart": "Debout, un haltère dans une main, bras tendu au-dessus de la tête, l'autre main sur la hanche.",
+  "execution": [
+    "Garde le coude pointé vers le plafond.",
+    "Plie le bras pour descendre l'haltère derrière la tête.",
+    "Arrête-toi quand l'avant-bras passe l'horizontale.",
+    "Tends le bras en serrant le triceps."
+  ],
+  "respiration": "Inspire en descendant, souffle en tendant.",
+  "erreurs": [
+    "Coude qui s'ouvre sur le côté",
+    "Bas du dos qui se creuse",
+    "Haltère trop lourd",
+    "Frôler la tête"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 60,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

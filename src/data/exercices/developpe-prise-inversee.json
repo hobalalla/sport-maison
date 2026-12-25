@@ -1,0 +1,50 @@
+{
+  "id": "developpe-prise-inversee",
+  "nom": "Développé couché, prise inversée",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "pectoraux"
+  ],
+  "musclesSecondaires": [
+    "biceps",
+    "triceps",
+    "epaules-avant"
+  ],
+  "materiel": [
+    "banc",
+    "halteres"
+  ],
+  "charge": "moyen",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "developpe-couche-halteres"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Descente en 4 secondes."
+  },
+  "essentiel": "Paumes vers le visage, coudes près du corps",
+  "depart": "Allongé sur le banc, un haltère dans chaque main, bras tendus, paumes tournées vers ton visage.",
+  "execution": [
+    "Garde les paumes tournées vers toi.",
+    "Descends les haltères vers le bas de la poitrine, coudes près du corps.",
+    "Garde les poignets droits.",
+    "Pousse vers le plafond."
+  ],
+  "respiration": "Inspire en descendant, souffle en poussant.",
+  "erreurs": [
+    "Poignets qui cassent en arrière",
+    "Coudes qui s'écartent",
+    "Prendre trop lourd",
+    "Haltères qui dérivent vers le visage"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 8,
+    "repos": 75
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

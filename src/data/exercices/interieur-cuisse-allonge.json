@@ -1,0 +1,46 @@
+{
+  "id": "interieur-cuisse-allonge",
+  "nom": "Intérieur de cuisse, allongé",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "adducteurs"
+  ],
+  "musclesSecondaires": [
+    "abdos"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "levees-jambe-cote"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "copenhague"
+  },
+  "essentiel": "C'est la jambe du bas qui monte",
+  "depart": "Allongé sur le côté, jambe du dessus pliée avec le pied posé devant l'autre, jambe du bas tendue.",
+  "execution": [
+    "Garde la jambe du bas bien tendue.",
+    "Lève-la vers le plafond en serrant l'intérieur de la cuisse.",
+    "Marque un temps d'arrêt en haut.",
+    "Redescends sans la poser."
+  ],
+  "respiration": "Souffle en montant, inspire en descendant.",
+  "erreurs": [
+    "Plier la jambe du bas",
+    "Rouler en arrière",
+    "Lancer la jambe"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 12,
+    "repos": 45,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

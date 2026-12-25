@@ -1,0 +1,49 @@
+{
+  "id": "releve-buste-haltere",
+  "nom": "Relevé de buste avec haltère",
+  "categorie": "Gainage",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "abdos"
+  ],
+  "musclesSecondaires": [
+    "flechisseurs-hanche",
+    "obliques"
+  ],
+  "materiel": [
+    "tapis",
+    "halteres"
+  ],
+  "charge": "leger",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "releve-buste"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "releve-buste-developpe"
+  },
+  "essentiel": "Haltère contre la poitrine",
+  "depart": "Sur le dos, genoux pliés, pieds à plat, un haltère léger tenu à deux mains contre la poitrine.",
+  "execution": [
+    "Garde l'haltère collé à la poitrine.",
+    "Enroule le dos et monte jusqu'à être assis.",
+    "Garde les pieds au sol.",
+    "Redescends lentement."
+  ],
+  "respiration": "Souffle en montant, inspire en redescendant.",
+  "erreurs": [
+    "Se lancer",
+    "Haltère qui s'éloigne",
+    "Pieds qui décollent",
+    "Retomber d'un coup"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 8,
+    "repos": 75
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

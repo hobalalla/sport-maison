@@ -1,0 +1,47 @@
+{
+  "id": "curl-alterne",
+  "nom": "Curl alterné",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "biceps"
+  ],
+  "musclesSecondaires": [
+    "avant-bras"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "charge": "moyen",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "curl-biceps"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "curl-et-developpe"
+  },
+  "essentiel": "Un bras après l'autre, sans balancer",
+  "depart": "Debout, un haltère dans chaque main, bras le long du corps, paumes vers l'avant.",
+  "execution": [
+    "Monte un haltère vers l'épaule, coude immobile.",
+    "L'autre bras reste tendu.",
+    "Redescends lentement.",
+    "Change de bras."
+  ],
+  "respiration": "Souffle en montant, inspire en redescendant.",
+  "erreurs": [
+    "Balancer le buste",
+    "Coude qui avance",
+    "Commencer un bras avant la fin de l'autre"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 60,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

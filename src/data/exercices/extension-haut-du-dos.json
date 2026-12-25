@@ -1,0 +1,45 @@
+{
+  "id": "extension-haut-du-dos",
+  "nom": "Extension du haut du dos, assis",
+  "categorie": "Mobilité",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "haut-du-dos"
+  ],
+  "musclesSecondaires": [
+    "pectoraux"
+  ],
+  "materiel": [
+    "banc"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "chat-vache"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "extension-dos-ventre"
+  },
+  "essentiel": "Poitrine vers le plafond, ventre serré",
+  "depart": "Assis au bord du banc, mains derrière la tête, coudes ouverts.",
+  "execution": [
+    "Serre un peu le ventre.",
+    "Lève la poitrine et les coudes vers le plafond.",
+    "Reste deux secondes.",
+    "Reviens en fermant légèrement les coudes."
+  ],
+  "respiration": "Inspire en ouvrant, souffle en revenant.",
+  "erreurs": [
+    "Creuser le bas du dos",
+    "Tirer sur la nuque",
+    "Pencher la tête en arrière"
+  ],
+  "dosageDebutant": {
+    "series": 2,
+    "repetitions": 8,
+    "repos": 30
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

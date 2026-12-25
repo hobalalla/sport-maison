@@ -1,0 +1,50 @@
+{
+  "id": "elevation-laterale-penchee",
+  "nom": "Élévation latérale penchée",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "epaules-milieu"
+  ],
+  "musclesSecondaires": [
+    "haut-du-dos",
+    "avant-bras"
+  ],
+  "materiel": [
+    "halteres",
+    "mur"
+  ],
+  "charge": "leger",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "elevations-laterales"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Deux secondes de pause en haut."
+  },
+  "essentiel": "Corps penché, le bras monte à l'horizontale",
+  "depart": "Debout de côté près d'un montant de porte ou d'un poteau solide, tiens-le d'une main et penche-toi, un haltère dans l'autre main.",
+  "execution": [
+    "Garde le corps droit et penché, bras d'appui tendu.",
+    "Lève l'haltère sur le côté jusqu'à hauteur d'épaule.",
+    "Marque un temps d'arrêt.",
+    "Redescends lentement."
+  ],
+  "respiration": "Souffle en levant, inspire en redescendant.",
+  "erreurs": [
+    "Appui pas assez solide",
+    "Donner de l'élan",
+    "Monter trop haut",
+    "Hausser l'épaule"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 60,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

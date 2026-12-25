@@ -1,0 +1,51 @@
+{
+  "id": "fentes-avant-halteres",
+  "nom": "Fentes avant haltères",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "quadriceps",
+    "fessiers"
+  ],
+  "musclesSecondaires": [
+    "ischios",
+    "mollets",
+    "avant-bras"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "charge": "moyen",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "fentes-avant"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "fentes-marchees"
+  },
+  "essentiel": "Grand pas, buste droit, haltères immobiles",
+  "depart": "Debout, un haltère dans chaque main, bras le long du corps.",
+  "execution": [
+    "Fais un grand pas en avant et pose d'abord le talon.",
+    "Descends tout droit jusqu'à ce que le genou arrière frôle le sol.",
+    "Garde les haltères le long du corps, sans les balancer.",
+    "Pousse sur la jambe avant pour revenir, puis change de jambe."
+  ],
+  "respiration": "Inspire en descendant, souffle en revenant.",
+  "erreurs": [
+    "Pas trop court",
+    "Buste qui bascule vers l'avant",
+    "Genou avant qui rentre",
+    "Haltères qui se balancent"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 8,
+    "repos": 75,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

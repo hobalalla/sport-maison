@@ -1,0 +1,136 @@
+{
+ "tapis": true,
+ "poses": {
+  "a": {
+   "bassin": [
+    0,
+    0.485,
+    0
+   ],
+   "tronc": {
+    "incl": 84
+   },
+   "tete": -10,
+   "mainD": [
+    0.44,
+    0.03,
+    0.19
+   ],
+   "poleCoude": [
+    -0.89,
+    0.11,
+    0.45
+   ],
+   "piedD": [
+    -0.42,
+    0.07,
+    0.1
+   ],
+   "poleGenou": [
+    1,
+    -1,
+    0
+   ],
+   "orteils": [
+    -1,
+    -0.1,
+    0
+   ],
+   "effort": {
+    "fessiers": 0.35,
+    "obliques": 0.17,
+    "abdos": 0.16
+   },
+   "priseD": "sol"
+  },
+  "b": {
+   "bassin": [
+    0,
+    0.485,
+    0
+   ],
+   "tronc": {
+    "incl": 84,
+    "rot": 4
+   },
+   "tete": -10,
+   "mainD": [
+    0.44,
+    0.03,
+    0.19
+   ],
+   "poleCoude": [
+    -0.89,
+    0.09,
+    0.45
+   ],
+   "piedD": [
+    -0.42,
+    0.07,
+    0.1
+   ],
+   "piedG": [
+    -0.42,
+    0.34,
+    -0.45
+   ],
+   "poleGenou": [
+    1,
+    -1,
+    0
+   ],
+   "poleGenouG": [
+    0.69,
+    -0.38,
+    -0.61
+   ],
+   "orteils": [
+    -1,
+    -0.1,
+    0
+   ],
+   "orteilsG": [
+    -1,
+    -0.1,
+    -0.3
+   ],
+   "effort": {
+    "fessiers": 1.0,
+    "obliques": 0.5,
+    "abdos": 0.45
+   },
+   "priseD": "sol"
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.53,
+   "nom": "aller",
+   "legende": "On ouvre le genou sur le côté, bassin droit"
+  },
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 0.91,
+   "nom": "aller",
+   "legende": "On ouvre le genou sur le côté, bassin droit"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 0.33,
+   "nom": "tenue",
+   "legende": "En haut : on serre le côté de la fesse"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 1.04,
+   "nom": "retour",
+   "legende": "On redescend lentement",
+   "intensite": 0.8
+  }
+ ]
+}

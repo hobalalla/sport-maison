@@ -1,0 +1,122 @@
+{
+ "halteres": "mains",
+ "prise": "supination",
+ "banc": {
+  "x": -0.24
+ },
+ "poses": {
+  "a": {
+   "bassin": [
+    0,
+    0.572,
+    0
+   ],
+   "tronc": {
+    "incl": 32
+   },
+   "dos": 14,
+   "tete": 8,
+   "piedD": [
+    0.42,
+    0.08,
+    0.17
+   ],
+   "poleGenou": [
+    1,
+    0.4,
+    0.2
+   ],
+   "orteils": [
+    1,
+    -0.1,
+    0.15
+   ],
+   "coudeD": [
+    0.24,
+    0.68,
+    0.16
+   ],
+   "mainD": [
+    0.5,
+    0.61,
+    0.15
+   ],
+   "effort": {
+    "avant-bras": 0.35
+   },
+   "poignet": -50
+  },
+  "b": {
+   "bassin": [
+    0,
+    0.572,
+    0
+   ],
+   "tronc": {
+    "incl": 32
+   },
+   "dos": 14,
+   "tete": 8,
+   "piedD": [
+    0.42,
+    0.08,
+    0.17
+   ],
+   "poleGenou": [
+    1,
+    0.4,
+    0.2
+   ],
+   "orteils": [
+    1,
+    -0.1,
+    0.15
+   ],
+   "coudeD": [
+    0.24,
+    0.68,
+    0.16
+   ],
+   "mainD": [
+    0.5,
+    0.61,
+    0.15
+   ],
+   "effort": {
+    "avant-bras": 1.0
+   },
+   "poignet": 45
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 0.9,
+   "nom": "aller",
+   "legende": "On monte les mains vers soi, avant-bras posés"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 0.4,
+   "nom": "tenue",
+   "legende": "En haut : on serre les avant-bras"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 1.2,
+   "nom": "retour",
+   "legende": "On laisse redescendre les mains lentement",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.3,
+   "nom": "aller",
+   "legende": "On monte les mains vers soi, avant-bras posés"
+  }
+ ]
+}

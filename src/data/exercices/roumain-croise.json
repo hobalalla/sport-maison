@@ -1,0 +1,51 @@
+{
+  "id": "roumain-croise",
+  "nom": "Roumain croisé",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "ischios",
+    "fessiers"
+  ],
+  "musclesSecondaires": [
+    "obliques",
+    "lombaires",
+    "avant-bras"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "charge": "moyen",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "souleve-de-terre-roumain"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "souleve-une-jambe"
+  },
+  "essentiel": "L'haltère va vers le pied opposé",
+  "depart": "Debout, pieds largeur de hanches, un seul haltère dans une main, devant la cuisse.",
+  "execution": [
+    "Pousse les fesses en arrière, genoux légèrement pliés.",
+    "Laisse descendre l'haltère vers le pied opposé.",
+    "Garde le dos plat, c'est la hanche qui plie.",
+    "Remonte en serrant les fessiers."
+  ],
+  "respiration": "Inspire en descendant, souffle en remontant.",
+  "erreurs": [
+    "Dos qui s'arrondit",
+    "Descendre avec le bras au lieu de la hanche",
+    "Épaules qui se tordent trop",
+    "Prendre trop lourd"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 8,
+    "repos": 75,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

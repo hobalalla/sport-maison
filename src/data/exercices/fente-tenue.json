@@ -1,0 +1,47 @@
+{
+  "id": "fente-tenue",
+  "nom": "Fente tenue",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "quadriceps",
+    "fessiers"
+  ],
+  "musclesSecondaires": [
+    "ischios",
+    "abdos"
+  ],
+  "materiel": [],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "chaise-contre-le-mur"
+  },
+  "mode": "duree",
+  "impact": false,
+  "plusDur": {
+    "id": "fente-statique-goblet"
+  },
+  "essentiel": "Genou arrière près du sol, buste droit",
+  "depart": "En position de fente, un pied devant, un pied derrière sur la pointe, mains sur les hanches.",
+  "execution": [
+    "Descends jusqu'à ce que le genou arrière soit à quelques centimètres du sol.",
+    "Reste immobile, le poids sur le pied avant.",
+    "Garde le buste droit et le genou avant dans l'axe du pied.",
+    "Tiens le temps indiqué puis change de jambe."
+  ],
+  "respiration": "Respire calmement, sans bloquer.",
+  "erreurs": [
+    "Genou avant qui rentre",
+    "Buste qui s'écroule",
+    "Poser le genou arrière",
+    "Bloquer sa respiration"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "secondes": 20,
+    "repos": 60,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

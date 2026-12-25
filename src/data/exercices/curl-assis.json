@@ -1,0 +1,48 @@
+{
+  "id": "curl-assis",
+  "nom": "Curl assis",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "biceps"
+  ],
+  "musclesSecondaires": [
+    "avant-bras"
+  ],
+  "materiel": [
+    "banc",
+    "halteres"
+  ],
+  "charge": "moyen",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "curl-biceps"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "curl-incline"
+  },
+  "essentiel": "Assis, dos droit, coudes immobiles",
+  "depart": "Assis au bord du banc, dos droit, un haltère dans chaque main, bras le long du corps.",
+  "execution": [
+    "Garde les coudes près du corps.",
+    "Plie les bras pour monter les haltères vers les épaules.",
+    "Serre les biceps en haut.",
+    "Redescends lentement jusqu'à tendre les bras."
+  ],
+  "respiration": "Souffle en montant, inspire en redescendant.",
+  "erreurs": [
+    "Balancer le buste",
+    "Coudes qui avancent",
+    "Redescendre trop vite",
+    "Ne pas tendre les bras en bas"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 12,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

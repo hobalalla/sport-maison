@@ -1,0 +1,54 @@
+{
+  "id": "man-maker",
+  "nom": "Man maker",
+  "categorie": "Corps entier",
+  "niveau": "Avancé",
+  "musclesPrincipaux": [
+    "pectoraux",
+    "dorsaux",
+    "quadriceps"
+  ],
+  "musclesSecondaires": [
+    "epaules-avant",
+    "triceps",
+    "fessiers",
+    "abdos",
+    "biceps"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "charge": "leger",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "thruster-halteres"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Deux pompes au lieu d'une."
+  },
+  "essentiel": "Une étape après l'autre, sans se presser",
+  "depart": "Accroupi, mains sur deux haltères posés au sol, écartés de la largeur des épaules.",
+  "execution": [
+    "Lance les pieds en arrière et fais une pompe.",
+    "Tire un haltère, puis l'autre, bassin droit.",
+    "Ramène les pieds entre les haltères.",
+    "Lève-toi et pousse les haltères au-dessus de la tête."
+  ],
+  "respiration": "Souffle à chaque effort, reprends ton souffle debout.",
+  "erreurs": [
+    "Bassin qui tourne pendant les tirages",
+    "Dos qui s'arrondit",
+    "Haltères trop lourds",
+    "Se presser"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 4,
+    "repos": 120,
+    "tempo": 12.0
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

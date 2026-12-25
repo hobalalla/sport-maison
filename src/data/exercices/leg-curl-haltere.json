@@ -1,0 +1,50 @@
+{
+  "id": "leg-curl-haltere",
+  "nom": "Leg curl allongé avec haltère",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "ischios"
+  ],
+  "musclesSecondaires": [
+    "mollets",
+    "fessiers"
+  ],
+  "materiel": [
+    "banc",
+    "halteres"
+  ],
+  "charge": "leger",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "leg-curl-glisse"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Descente en 5 secondes, avec un haltère un peu plus lourd."
+  },
+  "essentiel": "Hanches collées au banc",
+  "depart": "À plat ventre sur le banc, genoux au bord, un haltère léger coincé entre les pieds, mains qui tiennent le banc.",
+  "execution": [
+    "Serre bien l'haltère entre les pieds avant de commencer.",
+    "Plie les genoux et amène les talons vers les fesses.",
+    "Arrête-toi quand les tibias sont presque à la verticale.",
+    "Redescends lentement sans poser les pieds."
+  ],
+  "respiration": "Souffle en pliant, inspire en redescendant.",
+  "erreurs": [
+    "Hanches qui se décollent du banc",
+    "Élan avec le bas du dos",
+    "Haltère mal serré, qui peut tomber",
+    "Redescendre trop vite"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 75,
+    "tempo": 4.0
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

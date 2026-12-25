@@ -1,0 +1,51 @@
+{
+  "id": "fentes-laterales-haltere",
+  "nom": "Fentes latérales haltère",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "quadriceps",
+    "fessiers"
+  ],
+  "musclesSecondaires": [
+    "adducteurs",
+    "ischios",
+    "abdos"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "charge": "moyen",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "fentes-laterales"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "squat-cosaque"
+  },
+  "essentiel": "Fesses en arrière, jambe opposée tendue",
+  "depart": "Debout, pieds joints, un haltère tenu à deux mains contre la poitrine.",
+  "execution": [
+    "Fais un grand pas sur le côté.",
+    "Pousse les fesses en arrière et plie seulement cette jambe.",
+    "L'autre jambe reste tendue, les deux pieds à plat.",
+    "Pousse fort pour revenir, puis change de côté."
+  ],
+  "respiration": "Inspire en descendant, souffle en revenant.",
+  "erreurs": [
+    "Genou qui dépasse ou qui rentre",
+    "Talon qui se décolle",
+    "Dos qui s'arrondit",
+    "Pas trop court"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 8,
+    "repos": 75,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

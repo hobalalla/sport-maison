@@ -1,0 +1,50 @@
+{
+  "id": "fentes-marchees",
+  "nom": "Fentes marchées",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "quadriceps",
+    "fessiers"
+  ],
+  "musclesSecondaires": [
+    "ischios",
+    "mollets",
+    "avant-bras"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "charge": "moyen",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "fentes-avant-halteres"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "fentes-sautees"
+  },
+  "essentiel": "Grands pas, buste droit",
+  "depart": "Debout au bout d'un couloir ou d'une pièce, un haltère dans chaque main. Sans place, fais des fentes avant sur place.",
+  "execution": [
+    "Fais un grand pas en avant et descends jusqu'à ce que le genou arrière frôle le sol.",
+    "Pousse sur la jambe avant et ramène l'autre pied devant.",
+    "Enchaîne directement avec la fente suivante.",
+    "Garde le buste droit et le regard loin devant."
+  ],
+  "respiration": "Inspire en descendant, souffle en avançant.",
+  "erreurs": [
+    "Pas trop court",
+    "Buste qui bascule",
+    "Genou avant qui rentre",
+    "Perdre l'équilibre en allant trop vite"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 75
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

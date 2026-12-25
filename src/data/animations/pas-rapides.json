@@ -1,0 +1,118 @@
+{
+ "poses": {
+  "d": {
+   "bassin": [
+    -0.2,
+    0.665,
+    -0.03
+   ],
+   "tronc": {
+    "incl": 38
+   },
+   "tete": -16,
+   "mainD": {
+    "tronc": [
+     0.3,
+     -0.22,
+     0.14
+    ]
+   },
+   "poleCoude": [
+    -0.3,
+    -1,
+    0.5
+   ],
+   "poleGenou": [
+    1,
+    0.2,
+    0.35
+   ],
+   "orteils": [
+    1,
+    -0.3,
+    0.15
+   ],
+   "effort": {
+    "quadriceps": 0.35,
+    "mollets": 0.17,
+    "fessiers": 0.16,
+    "abdos": 0.14
+   },
+   "piedD": [
+    0.02,
+    0.2,
+    0.3
+   ],
+   "piedG": [
+    0.02,
+    0.085,
+    -0.3
+   ]
+  },
+  "g": {
+   "bassin": [
+    -0.2,
+    0.665,
+    0.03
+   ],
+   "tronc": {
+    "incl": 38
+   },
+   "tete": -16,
+   "mainD": {
+    "tronc": [
+     0.3,
+     -0.22,
+     0.14
+    ]
+   },
+   "poleCoude": [
+    -0.3,
+    -1,
+    0.5
+   ],
+   "poleGenou": [
+    1,
+    0.2,
+    0.35
+   ],
+   "orteils": [
+    1,
+    -0.3,
+    0.15
+   ],
+   "effort": {
+    "quadriceps": 1.0,
+    "mollets": 0.5,
+    "fessiers": 0.45,
+    "abdos": 0.4
+   },
+   "piedD": [
+    0.02,
+    0.085,
+    0.3
+   ],
+   "piedG": [
+    0.02,
+    0.2,
+    -0.3
+   ]
+  }
+ },
+ "phases": [
+  {
+   "de": "d",
+   "a": "g",
+   "duree": 0.24,
+   "nom": "étape 1",
+   "legende": "On fait de petits pas très rapides, hanches basses"
+  },
+  {
+   "de": "g",
+   "a": "d",
+   "duree": 0.24,
+   "nom": "étape 2",
+   "legende": "On reste sur l'avant des pieds, buste stable"
+  }
+ ]
+}

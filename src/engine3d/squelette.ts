@@ -292,6 +292,15 @@ function resoudreCle(pose: Pose, anim?: Animation): Cle {
   }
 }
 
+/**
+ * Hauteur minimale de la cheville ou du poignet pour que le bout du membre ne passe pas sous le sol : elle dépend de
+ * l'inclinaison du pied ou de la main (« extremite »), et de l'haltère tenu.
+ */
+function hauteurMini(extremite: Quaternion, bras: boolean, haltere: boolean): number {
+  const versLeBas = Math.max(0, -tourne(X, extremite).y)
+  return bras ? Math.max(haltere ? 0.13 : 0, 0.03 + 0.12 * versLeBas) : 0.08 + 0.1 * versLeBas
+}
+
 /** Calcule toutes les articulations d'une position clé. */
 export function resoudrePose(pose: Pose, anim?: Animation): Squelette {
   return resoudreCle(pose, anim)
@@ -336,6 +345,7 @@ export function creerLecteur(anim: Animation): Lecteur {
   const debuts: number[] = []
   durees.reduce((t, d) => (debuts.push(t), t + d), 0)
 
+  const lest = (k: number) => anim.halteres === 'mains' || (anim.halteres === 'droite' && k === 0)
   // un membre est « en appui » pendant une phase si son extrémité est au même endroit au début et à la fin,
   // ou si elle glisse ou fait un pas près du sol
   const appui = (a: CleMembre, b: CleMembre, pied: boolean) => {
@@ -350,7 +360,12 @@ export function creerLecteur(anim: Animation): Lecteur {
       const d = Math.hypot(x.bout.x - y.bout.x, x.bout.z - y.bout.z)
       return d > 0.1 && x.bout.y < 0.17 && y.bout.y < 0.17 ? Math.min(0.09, d * 0.16) : 0
     }
+    // entre deux positions, un membre ne descend pas sous le sol (sauf s'il y est déjà dans l'une des deux)
+    const sol = (x: CleMembre, y: CleMembre, bras: boolean, k: number) =>
+      Math.min(0, ...[x, y].map((m) => m.bout.y - hauteurMini(m.extremite, bras, lest(k))))
     return {
+      solBras: [0, 1].map((k) => sol(a.bras[k], b.bras[k], true, k)),
+      solJambes: [0, 1].map((k) => sol(a.jambes[k], b.jambes[k], false, k)),
       bras: [0, 1].map((k) => appui(a.bras[k], b.bras[k], false)),
       jambes: [0, 1].map((k) => appui(a.jambes[k], b.jambes[k], true)),
       pas: [0, 1].map((k) => pas(a.jambes[k], b.jambes[k])),
@@ -401,9 +416,11 @@ export function creerLecteur(anim: Animation): Lecteur {
       const racine = bras ? epaule(tr.poitrine, tr.qThorax, s, montee(u, hautBuste), epaules) : hanche(bassin, tr.qBassin, s)
       const enAppui = bras ? phases[i].bras[cote] : phases[i].jambes[cote]
       const poigne = nombre((c) => g(c).poigne)
+      const plancher = (e: Quaternion) => hauteurMini(e, bras, bras && lest(cote)) + (bras ? phases[i].solBras : phases[i].solJambes)[cote]
       if (enAppui) {
         let bout = vec((c) => g(c).bout)
         if (!bras) bout.y += phases[i].pas[cote] * Math.sin(Math.PI * x) ** 2
+        bout.y = Math.max(bout.y, plancher(quat((c) => g(c).extremite)))
         bout = aPortee(racine, bout, l1, l2)
         const dir = bout.clone().sub(racine).normalize()
         const milieu = ik(racine, bout, l1, l2, new Vector3().crossVectors(dir, axe))
@@ -414,7 +431,14 @@ export function creerLecteur(anim: Animation): Lecteur {
       const f = tourne(u, rot(axe, angle))
       const milieu = racine.clone().addScaledVector(u, l1)
       const bout = milieu.clone().addScaledVector(f, l2)
-      return { racine, milieu, bout, axe, extremite: base(f, axe).multiply(quat((c) => g(c).extRel)), poigne }
+      const extremite = base(f, axe).multiply(quat((c) => g(c).extRel))
+      const sol = plancher(extremite)
+      if (bout.y >= sol) return { racine, milieu, bout, axe, extremite, poigne }
+      // le membre frôle le sol : on plie un peu plus le coude ou le genou
+      const pose = aPortee(racine, new Vector3(bout.x, sol, bout.z), l1, l2)
+      const dir = pose.clone().sub(racine).normalize()
+      const pli = ik(racine, pose, l1, l2, new Vector3().crossVectors(dir, axe))
+      return { racine, milieu: pli, bout: pose, axe: orthogonal(axe, pli.clone().sub(racine).normalize()).normalize(), extremite, poigne }
     }
 
     // l'intensité d'une phase s'installe en douceur (pas de saut de couleur)

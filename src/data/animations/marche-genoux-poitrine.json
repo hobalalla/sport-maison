@@ -1,0 +1,317 @@
+{
+ "poses": {
+  "a": {
+   "bassin": [
+    0.001,
+    0.96,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "mainD": {
+    "tronc": [
+     0.141,
+     -0.546,
+     0.338
+    ]
+   },
+   "poleCoude": [
+    -0.75,
+    0.11,
+    0.66
+   ],
+   "mainG": {
+    "tronc": [
+     0.181,
+     -0.52,
+     -0.334
+    ]
+   },
+   "piedD": [
+    -0.049,
+    0.08,
+    0.088
+   ],
+   "poleGenou": [
+    0.99,
+    -0.06,
+    0.12
+   ],
+   "orteils": [
+    0.98,
+    0,
+    0.19
+   ],
+   "effort": {
+    "flechisseurs-hanche": 0.35,
+    "fessiers": 0.32,
+    "mollets": 0.17,
+    "abdos": 0.16
+   },
+   "poleCoudeG": [
+    -0.75,
+    0.11,
+    -0.66
+   ]
+  },
+  "b": {
+   "bassin": [
+    -0.001,
+    0.978,
+    -0.053
+   ],
+   "tronc": {
+    "incl": -2
+   },
+   "mainD": {
+    "tronc": [
+     0.431,
+     -0.376,
+     0.229
+    ]
+   },
+   "poleCoude": [
+    -0.56,
+    -0.47,
+    0.68
+   ],
+   "mainG": {
+    "tronc": [
+     0.44,
+     -0.264,
+     0.023
+    ]
+   },
+   "poleCoudeG": [
+    -0.1,
+    -0.8,
+    -0.59
+   ],
+   "piedD": [
+    0.241,
+    0.797,
+    0.106
+   ],
+   "piedG": [
+    -0.047,
+    0.107,
+    -0.036
+   ],
+   "poleGenou": [
+    0.51,
+    0.86,
+    -0.01
+   ],
+   "poleGenouG": [
+    0.99,
+    -0.07,
+    -0.11
+   ],
+   "orteils": [
+    0.98,
+    -0.1,
+    0.19
+   ],
+   "effort": {
+    "flechisseurs-hanche": 1.0,
+    "fessiers": 0.92,
+    "mollets": 0.5,
+    "abdos": 0.45
+   }
+  },
+  "c": {
+   "bassin": [
+    -0.001,
+    0.978,
+    0.053
+   ],
+   "tronc": {
+    "incl": -2
+   },
+   "mainD": {
+    "tronc": [
+     0.407,
+     -0.324,
+     -0.007
+    ]
+   },
+   "poleCoude": [
+    -0.2,
+    -0.76,
+    0.62
+   ],
+   "mainG": {
+    "tronc": [
+     0.471,
+     -0.314,
+     -0.214
+    ]
+   },
+   "piedD": [
+    -0.047,
+    0.107,
+    0.035
+   ],
+   "piedG": [
+    0.242,
+    0.799,
+    -0.106
+   ],
+   "poleGenou": [
+    0.99,
+    -0.07,
+    0.11
+   ],
+   "poleGenouG": [
+    0.5,
+    0.86,
+    0.01
+   ],
+   "orteils": [
+    0.97,
+    -0.14,
+    0.19
+   ],
+   "effort": {
+    "flechisseurs-hanche": 1.0,
+    "fessiers": 0.92,
+    "mollets": 0.5,
+    "abdos": 0.45
+   },
+   "poleCoudeG": [
+    -0.2,
+    -0.76,
+    -0.62
+   ]
+  },
+  "d": {
+   "bassin": [
+    0,
+    0.967,
+    0.022
+   ],
+   "tronc": {
+    "incl": -1
+   },
+   "mainD": {
+    "tronc": [
+     0.273,
+     -0.492,
+     0.188
+    ]
+   },
+   "poleCoude": [
+    -0.57,
+    -0.37,
+    0.73
+   ],
+   "mainG": {
+    "tronc": [
+     0.303,
+     -0.445,
+     -0.283
+    ]
+   },
+   "piedD": [
+    -0.048,
+    0.117,
+    0.066
+   ],
+   "piedG": [
+    0.073,
+    0.447,
+    -0.095
+   ],
+   "poleGenou": [
+    0.99,
+    -0.07,
+    0.12
+   ],
+   "orteils": [
+    0.98,
+    -0.06,
+    0.19
+   ],
+   "effort": {
+    "flechisseurs-hanche": 0.66,
+    "fessiers": 0.6,
+    "mollets": 0.33,
+    "abdos": 0.29
+   },
+   "poleCoudeG": [
+    -0.57,
+    -0.37,
+    -0.73
+   ]
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 0.99,
+   "nom": "aller",
+   "legende": "On monte un genou et on le tire vers la poitrine"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 0.4,
+   "nom": "tenue",
+   "legende": "On se grandit sur la jambe d'appui"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 0.92,
+   "nom": "retour",
+   "legende": "On repose le pied, puis on change de jambe",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.33,
+   "nom": "aller",
+   "legende": "On monte un genou et on le tire vers la poitrine"
+  },
+  {
+   "de": "a",
+   "a": "c",
+   "duree": 1.05,
+   "nom": "aller",
+   "legende": "On monte un genou et on le tire vers la poitrine"
+  },
+  {
+   "de": "c",
+   "a": "c",
+   "duree": 0.33,
+   "nom": "tenue",
+   "legende": "On se grandit sur la jambe d'appui"
+  },
+  {
+   "de": "c",
+   "a": "d",
+   "duree": 0.53,
+   "nom": "retour",
+   "legende": "On repose le pied, puis on change de jambe",
+   "intensite": 0.8
+  },
+  {
+   "de": "d",
+   "a": "a",
+   "duree": 0.46,
+   "nom": "retour",
+   "legende": "On repose le pied, puis on change de jambe",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.4,
+   "nom": "aller",
+   "legende": "On monte un genou et on le tire vers la poitrine"
+  }
+ ]
+}

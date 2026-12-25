@@ -1,0 +1,124 @@
+{
+ "halteres": "mains",
+ "prise": "neutre",
+ "banc": {
+  "x": -0.24
+ },
+ "poses": {
+  "a": {
+   "bassin": [
+    0,
+    0.58,
+    0
+   ],
+   "tronc": {
+    "incl": 3
+   },
+   "mainD": {
+    "tronc": [
+     0.111,
+     -0.571,
+     0.289
+    ]
+   },
+   "poleCoude": [
+    -0.98,
+    -0.03,
+    0.2
+   ],
+   "piedD": [
+    0.341,
+    0.08,
+    0.176
+   ],
+   "poleGenou": [
+    0.77,
+    0.62,
+    0.15
+   ],
+   "orteils": [
+    0.96,
+    0,
+    0.27
+   ],
+   "effort": {
+    "epaules-milieu": 0.35,
+    "epaules-avant": 0.17,
+    "haut-du-dos": 0.16
+   }
+  },
+  "b": {
+   "bassin": [
+    0,
+    0.58,
+    0
+   ],
+   "tronc": {
+    "incl": 3
+   },
+   "mainD": {
+    "tronc": [
+     0.151,
+     -0.045,
+     0.734
+    ]
+   },
+   "poleCoude": [
+    -0.95,
+    -0.26,
+    0.15
+   ],
+   "piedD": [
+    0.341,
+    0.08,
+    0.176
+   ],
+   "poleGenou": [
+    0.77,
+    0.62,
+    0.15
+   ],
+   "orteils": [
+    0.96,
+    0,
+    0.27
+   ],
+   "effort": {
+    "epaules-milieu": 1,
+    "epaules-avant": 0.5,
+    "haut-du-dos": 0.45
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 0.98,
+   "nom": "aller",
+   "legende": "On lève les bras sur les côtés, sans élan"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 0.39,
+   "nom": "tenue",
+   "legende": "En haut : bras à hauteur d'épaules"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 1.24,
+   "nom": "retour",
+   "legende": "On redescend lentement",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.59,
+   "nom": "aller",
+   "legende": "On lève les bras sur les côtés, sans élan"
+  }
+ ]
+}

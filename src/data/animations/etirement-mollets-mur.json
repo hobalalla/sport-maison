@@ -1,0 +1,134 @@
+{
+ "mur": {
+  "axe": "x",
+  "position": 0.77
+ },
+ "poses": {
+  "a": {
+   "bassin": [
+    -0.06,
+    0.87,
+    0
+   ],
+   "tronc": {
+    "incl": 12
+   },
+   "tete": -4,
+   "mainD": [
+    0.73,
+    1.3,
+    0.2
+   ],
+   "poleCoude": [
+    -0.4,
+    -1,
+    0.4
+   ],
+   "piedD": [
+    -0.62,
+    0.08,
+    0.1
+   ],
+   "poleGenou": [
+    1,
+    0,
+    0
+   ],
+   "orteils": [
+    1,
+    -0.05,
+    0
+   ],
+   "piedG": [
+    0.12,
+    0.08,
+    -0.1
+   ],
+   "poleGenouG": [
+    1,
+    0,
+    0
+   ],
+   "orteilsG": [
+    1,
+    -0.1,
+    0
+   ],
+   "effort": {
+    "mollets": 1,
+    "ischios": 0.5
+   }
+  },
+  "b": {
+   "bassin": [
+    -0.02,
+    0.855,
+    0
+   ],
+   "tronc": {
+    "incl": 14
+   },
+   "tete": -4,
+   "mainD": [
+    0.73,
+    1.3,
+    0.2
+   ],
+   "poleCoude": [
+    -0.4,
+    -1,
+    0.4
+   ],
+   "piedD": [
+    -0.62,
+    0.08,
+    0.1
+   ],
+   "poleGenou": [
+    1,
+    0,
+    0
+   ],
+   "orteils": [
+    1,
+    -0.05,
+    0
+   ],
+   "piedG": [
+    0.12,
+    0.08,
+    -0.1
+   ],
+   "poleGenouG": [
+    1,
+    0,
+    0
+   ],
+   "orteilsG": [
+    1,
+    -0.1,
+    0
+   ],
+   "effort": {
+    "mollets": 1,
+    "ischios": 0.5
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 2.0,
+   "nom": "aller",
+   "legende": "On avance le bassin vers le mur, talon arrière au sol"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 2.0,
+   "nom": "tenue",
+   "legende": "Jambe arrière tendue, on respire lentement"
+  }
+ ]
+}

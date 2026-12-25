@@ -1,0 +1,182 @@
+{
+ "tapis": true,
+ "poses": {
+  "a": {
+   "bassin": [
+    -0.012,
+    0.147,
+    0
+   ],
+   "tronc": {
+    "incl": -90
+   },
+   "tete": 4,
+   "mainD": {
+    "tronc": [
+     0.032,
+     0.178,
+     0.149
+    ]
+   },
+   "poleCoude": [
+    -0.02,
+    0.55,
+    0.84
+   ],
+   "piedD": [
+    0.545,
+    0.08,
+    0.109
+   ],
+   "poleGenou": [
+    0.12,
+    0.99,
+    0.07
+   ],
+   "orteils": [
+    0.98,
+    0,
+    0.19
+   ],
+   "effort": {
+    "abdos": 0.35,
+    "flechisseurs-hanche": 0.17,
+    "obliques": 0.16
+   }
+  },
+  "b": {
+   "bassin": [
+    -0.011,
+    0.12,
+    0
+   ],
+   "tronc": {
+    "incl": -57
+   },
+   "dos": 34,
+   "tete": 28,
+   "mainD": {
+    "tronc": [
+     0.056,
+     0.171,
+     0.173
+    ]
+   },
+   "poleCoude": [
+    0.47,
+    0.3,
+    0.83
+   ],
+   "piedD": [
+    0.545,
+    0.08,
+    0.109
+   ],
+   "poleGenou": [
+    0.05,
+    1,
+    0.06
+   ],
+   "orteils": [
+    0.98,
+    0,
+    0.19
+   ],
+   "effort": {
+    "abdos": 0.75,
+    "flechisseurs-hanche": 0.38,
+    "obliques": 0.34
+   }
+  },
+  "c": {
+   "bassin": [
+    0.012,
+    0.093,
+    0
+   ],
+   "tronc": {
+    "incl": -15
+   },
+   "dos": 16,
+   "tete": 7,
+   "mainD": {
+    "tronc": [
+     0.036,
+     0.179,
+     0.151
+    ]
+   },
+   "poleCoude": [
+    0.54,
+    0.07,
+    0.84
+   ],
+   "piedD": [
+    0.545,
+    0.08,
+    0.109
+   ],
+   "poleGenou": [
+    -0.05,
+    1,
+    0.06
+   ],
+   "orteils": [
+    0.98,
+    0,
+    0.19
+   ],
+   "effort": {
+    "abdos": 1,
+    "flechisseurs-hanche": 0.5,
+    "obliques": 0.45
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 0.52,
+   "nom": "aller",
+   "legende": "On enroule le dos et on monte jusqu'à être assis"
+  },
+  {
+   "de": "b",
+   "a": "c",
+   "duree": 0.72,
+   "nom": "aller",
+   "legende": "On enroule le dos et on monte jusqu'à être assis"
+  },
+  {
+   "de": "c",
+   "a": "c",
+   "duree": 0.46,
+   "nom": "tenue",
+   "legende": "En haut : dos long, ventre serré"
+  },
+  {
+   "de": "c",
+   "a": "b",
+   "duree": 0.59,
+   "nom": "retour",
+   "legende": "On redescend en déroulant le dos",
+   "intensite": 0.8
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 0.59,
+   "nom": "retour",
+   "legende": "On redescend en déroulant le dos",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.52,
+   "nom": "aller",
+   "legende": "On enroule le dos et on monte jusqu'à être assis"
+  }
+ ]
+}

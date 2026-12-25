@@ -1,0 +1,142 @@
+{
+ "tapis": true,
+ "poses": {
+  "d": {
+   "orteils": [
+    -1,
+    -0.3,
+    0
+   ],
+   "poleGenou": [
+    0,
+    1,
+    0
+   ],
+   "poleCoude": [
+    0,
+    1,
+    0
+   ],
+   "bassin": [
+    0,
+    0.169,
+    0
+   ],
+   "tronc": {
+    "incl": 80
+   },
+   "mainD": [
+    0.95,
+    0.36,
+    0.2
+   ],
+   "mainG": [
+    1,
+    0.055,
+    -0.2
+   ],
+   "piedD": [
+    -0.87,
+    0.08,
+    0.12
+   ],
+   "piedG": [
+    -0.83,
+    0.3,
+    -0.12
+   ],
+   "dos": -14,
+   "tete": -6,
+   "effort": {
+    "lombaires": 0.35,
+    "fessiers": 0.17,
+    "haut-du-dos": 0.16,
+    "epaules-arriere": 0.14
+   }
+  },
+  "g": {
+   "orteils": [
+    -1,
+    -0.3,
+    0
+   ],
+   "poleGenou": [
+    0,
+    1,
+    0
+   ],
+   "poleCoude": [
+    0,
+    1,
+    0
+   ],
+   "bassin": [
+    0,
+    0.169,
+    0
+   ],
+   "tronc": {
+    "incl": 80
+   },
+   "mainD": [
+    1,
+    0.055,
+    0.2
+   ],
+   "mainG": [
+    0.95,
+    0.36,
+    -0.2
+   ],
+   "piedD": [
+    -0.83,
+    0.3,
+    0.12
+   ],
+   "piedG": [
+    -0.87,
+    0.08,
+    -0.12
+   ],
+   "dos": -14,
+   "tete": -6,
+   "effort": {
+    "lombaires": 1.0,
+    "fessiers": 0.5,
+    "haut-du-dos": 0.45,
+    "epaules-arriere": 0.4
+   },
+   "poleCoudeG": [
+    0,
+    1,
+    0
+   ],
+   "poleGenouG": [
+    0,
+    1,
+    0
+   ],
+   "orteilsG": [
+    -1,
+    -0.3,
+    0
+   ]
+  }
+ },
+ "phases": [
+  {
+   "de": "d",
+   "a": "g",
+   "duree": 0.65,
+   "nom": "étape 1",
+   "legende": "On lève un bras et la jambe opposée"
+  },
+  {
+   "de": "g",
+   "a": "d",
+   "duree": 0.65,
+   "nom": "étape 2",
+   "legende": "On change de côté, nuque longue, ventre serré"
+  }
+ ]
+}

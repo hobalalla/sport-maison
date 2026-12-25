@@ -1,0 +1,45 @@
+{
+  "id": "pas-rapides",
+  "nom": "Pas rapides sur place",
+  "categorie": "Cardio",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "quadriceps"
+  ],
+  "musclesSecondaires": [
+    "mollets",
+    "fessiers",
+    "abdos"
+  ],
+  "materiel": [],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "squat-coups-de-poing"
+  },
+  "mode": "duree",
+  "impact": false,
+  "plusDur": {
+    "id": "montees-de-genoux"
+  },
+  "essentiel": "Hanches basses, pieds très rapides",
+  "depart": "Pieds plus larges que les épaules, genoux pliés, buste un peu penché, mains devant toi.",
+  "execution": [
+    "Descends les hanches et reste bas.",
+    "Fais de tout petits pas sur place, le plus vite possible.",
+    "Reste sur l'avant des pieds.",
+    "Le haut du corps ne bouge presque pas."
+  ],
+  "respiration": "Respire régulièrement.",
+  "erreurs": [
+    "Se relever au fil des secondes",
+    "Lever trop les pieds",
+    "Dos qui s'arrondit"
+  ],
+  "dosageDebutant": {
+    "series": 4,
+    "secondes": 20,
+    "repos": 40
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

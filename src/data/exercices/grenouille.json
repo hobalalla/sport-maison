@@ -1,0 +1,45 @@
+{
+  "id": "grenouille",
+  "nom": "Grenouille, d'avant en arrière",
+  "categorie": "Mobilité",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "adducteurs"
+  ],
+  "musclesSecondaires": [
+    "fessiers"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Genoux moins écartés."
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "squat-goblet-ouverture"
+  },
+  "essentiel": "Genoux larges, dos plat",
+  "depart": "À quatre pattes sur les avant-bras, genoux très écartés, pieds dans l'alignement des genoux.",
+  "execution": [
+    "Recule doucement les fesses vers les talons.",
+    "Garde le dos plat.",
+    "Reste deux secondes en sentant l'intérieur des cuisses.",
+    "Reviens vers l'avant."
+  ],
+  "respiration": "Souffle en reculant, inspire en revenant.",
+  "erreurs": [
+    "Dos qui s'arrondit",
+    "Forcer d'un coup",
+    "Genoux qui font mal : mettre un coussin"
+  ],
+  "dosageDebutant": {
+    "series": 2,
+    "repetitions": 10,
+    "repos": 30
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "curl-marteau-croise",
+  "nom": "Curl marteau croisé",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "biceps",
+    "avant-bras"
+  ],
+  "musclesSecondaires": [],
+  "materiel": [
+    "halteres"
+  ],
+  "charge": "moyen",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "curl-marteau-alterne"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "curl-zottman"
+  },
+  "essentiel": "Monte vers l'épaule opposée",
+  "depart": "Debout, un haltère dans chaque main, bras le long du corps, paumes face aux cuisses.",
+  "execution": [
+    "Monte un haltère en diagonale vers l'épaule opposée.",
+    "Garde le coude près du corps et le pouce vers le haut.",
+    "Redescends lentement par le même chemin.",
+    "Change de bras."
+  ],
+  "respiration": "Souffle en montant, inspire en redescendant.",
+  "erreurs": [
+    "Tourner le buste",
+    "Coude qui s'écarte",
+    "Donner de l'élan"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 60,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

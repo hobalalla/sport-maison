@@ -1,0 +1,104 @@
+{
+ "halteres": "mains",
+ "prise": "devant",
+ "poses": {
+  "a": {
+   "bassin": [
+    0,
+    0.215,
+    0
+   ],
+   "tronc": {
+    "incl": 1
+   },
+   "mainD": [
+    0.05,
+    0.14,
+    0.3
+   ],
+   "poleCoude": [
+    -0.9,
+    0.02,
+    0.43
+   ],
+   "piedD": [
+    0.83,
+    0.16,
+    0.1
+   ],
+   "poleGenou": [
+    -0.05,
+    1,
+    0
+   ],
+   "orteils": [
+    0.47,
+    0.88,
+    0.09
+   ],
+   "effort": {
+    "abdos": 1,
+    "flechisseurs-hanche": 0.92,
+    "triceps": 0.5,
+    "quadriceps": 0.45
+   }
+  },
+  "b": {
+   "bassin": [
+    0,
+    0.221,
+    0
+   ],
+   "tronc": {
+    "incl": 1
+   },
+   "mainD": [
+    0.05,
+    0.14,
+    0.3
+   ],
+   "poleCoude": [
+    -0.9,
+    0.02,
+    0.43
+   ],
+   "piedD": [
+    0.83,
+    0.16,
+    0.1
+   ],
+   "poleGenou": [
+    -0.05,
+    1,
+    0
+   ],
+   "orteils": [
+    0.47,
+    0.88,
+    0.09
+   ],
+   "effort": {
+    "abdos": 1,
+    "flechisseurs-hanche": 0.92,
+    "triceps": 0.5,
+    "quadriceps": 0.45
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 2.0,
+   "nom": "étape 1",
+   "legende": "On tient, bras tendus, fesses décollées"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 2.0,
+   "nom": "étape 2",
+   "legende": "Jambes tendues, épaules loin des oreilles"
+  }
+ ]
+}

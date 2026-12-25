@@ -1,0 +1,50 @@
+{
+  "id": "grand-etirement",
+  "nom": "Grand étirement en fente",
+  "categorie": "Mobilité",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "flechisseurs-hanche",
+    "haut-du-dos"
+  ],
+  "musclesSecondaires": [
+    "fessiers",
+    "ischios",
+    "obliques"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "fente-basse-etiree"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Tendre la jambe avant après la rotation."
+  },
+  "essentiel": "Fente basse, puis bras vers le plafond",
+  "depart": "En planche, bras tendus, mains sous les épaules.",
+  "execution": [
+    "Avance un pied à côté de la main.",
+    "Laisse descendre les hanches.",
+    "Tourne le buste et lève le bras vers le plafond.",
+    "Repose la main, reviens en planche et change de côté."
+  ],
+  "respiration": "Souffle en ouvrant le bras, inspire en revenant.",
+  "erreurs": [
+    "Genou arrière qui tombe",
+    "Tourner sans suivre du regard",
+    "Se presser"
+  ],
+  "dosageDebutant": {
+    "series": 2,
+    "repetitions": 4,
+    "repos": 30,
+    "tempo": 10.0,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

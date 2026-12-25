@@ -1,0 +1,126 @@
+{
+ "halteres": "mains",
+ "prise": "haut",
+ "banc": {
+  "x": -0.24
+ },
+ "poses": {
+  "a": {
+   "bassin": [
+    0,
+    0.572,
+    0
+   ],
+   "tronc": {
+    "incl": 69
+   },
+   "dos": 6,
+   "tete": -11,
+   "mainD": {
+    "tronc": [
+     0.549,
+     -0.111,
+     0.224
+    ]
+   },
+   "poleCoude": [
+    -0.22,
+    0.11,
+    0.97
+   ],
+   "piedD": [
+    0.48,
+    0.08,
+    0.097
+   ],
+   "poleGenou": [
+    0.63,
+    0.75,
+    0.2
+   ],
+   "orteils": [
+    0.96,
+    0,
+    0.27
+   ],
+   "effort": {
+    "epaules-arriere": 0.35,
+    "haut-du-dos": 0.17
+   }
+  },
+  "b": {
+   "bassin": [
+    0,
+    0.572,
+    0
+   ],
+   "tronc": {
+    "incl": 69
+   },
+   "dos": 6,
+   "tete": -10,
+   "mainD": {
+    "tronc": [
+     0.111,
+     -0.035,
+     0.741
+    ]
+   },
+   "poleCoude": [
+    -0.49,
+    0.87,
+    0.06
+   ],
+   "piedD": [
+    0.48,
+    0.08,
+    0.097
+   ],
+   "poleGenou": [
+    0.63,
+    0.75,
+    0.2
+   ],
+   "orteils": [
+    0.96,
+    0,
+    0.27
+   ],
+   "effort": {
+    "epaules-arriere": 1.0,
+    "haut-du-dos": 0.5
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 0.98,
+   "nom": "aller",
+   "legende": "On ouvre les bras sur les côtés, buste penché"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 0.39,
+   "nom": "tenue",
+   "legende": "En haut : on serre les omoplates"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 1.24,
+   "nom": "retour",
+   "legende": "On redescend lentement",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.59,
+   "nom": "aller",
+   "legende": "On ouvre les bras sur les côtés, buste penché"
+  }
+ ]
+}

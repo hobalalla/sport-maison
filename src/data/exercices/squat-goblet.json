@@ -22,7 +22,7 @@
   "mode": "repetitions",
   "impact": false,
   "plusDur": {
-    "texte": "Squat goblet avec pause de 2 secondes en bas, ou haltère plus lourd."
+    "id": "squat-goblet-pause"
   },
   "essentiel": "Dos droit, haltère contre la poitrine",
   "depart": "Debout, pieds un peu plus écartés que les hanches. Tiens un haltère à la verticale contre la poitrine, les deux mains sous le disque du haut, coudes vers le bas.",

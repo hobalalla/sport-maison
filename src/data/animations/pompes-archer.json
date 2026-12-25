@@ -1,0 +1,206 @@
+{
+ "tapis": true,
+ "poses": {
+  "a": {
+   "bassin": [
+    -0.005,
+    0.381,
+    0
+   ],
+   "tronc": {
+    "incl": 80
+   },
+   "tete": -17,
+   "mainD": [
+    0.433,
+    0.03,
+    0.373
+   ],
+   "poleCoude": [
+    -0.67,
+    0.24,
+    0.7
+   ],
+   "piedD": [
+    -0.876,
+    0.242,
+    0.163
+   ],
+   "poleGenou": [
+    0.25,
+    -0.97,
+    -0.01
+   ],
+   "orteils": [
+    0.4,
+    -0.91,
+    0.09
+   ],
+   "effort": {
+    "pectoraux": 0.35,
+    "triceps": 0.17,
+    "epaules-avant": 0.16,
+    "abdos": 0.14
+   }
+  },
+  "b": {
+   "bassin": [
+    0.005,
+    0.217,
+    0.226
+   ],
+   "tronc": {
+    "incl": 91
+   },
+   "tete": -10,
+   "mainD": [
+    0.433,
+    0.05,
+    0.373
+   ],
+   "coudeD": [
+    0.254,
+    0.05,
+    0.575
+   ],
+   "piedD": [
+    -0.876,
+    0.242,
+    0.389
+   ],
+   "piedG": [
+    -0.876,
+    0.242,
+    0.064
+   ],
+   "poleGenou": [
+    0.07,
+    -1,
+    -0.01
+   ],
+   "orteils": [
+    0.4,
+    -0.91,
+    0.08
+   ],
+   "effort": {
+    "pectoraux": 1.0,
+    "triceps": 0.5,
+    "epaules-avant": 0.45,
+    "abdos": 0.4
+   }
+  },
+  "c": {
+   "bassin": [
+    0.005,
+    0.217,
+    -0.227
+   ],
+   "tronc": {
+    "incl": 90
+   },
+   "tete": -10,
+   "mainD": [
+    0.433,
+    0.03,
+    0.373
+   ],
+   "poleCoude": [
+    -0.86,
+    0.45,
+    0.25
+   ],
+   "coudeG": [
+    0.191,
+    0.05,
+    -0.493
+   ],
+   "piedD": [
+    -0.876,
+    0.242,
+    -0.065
+   ],
+   "piedG": [
+    -0.876,
+    0.242,
+    -0.39
+   ],
+   "poleGenou": [
+    0.06,
+    -1,
+    -0.01
+   ],
+   "orteils": [
+    0.4,
+    -0.91,
+    0.08
+   ],
+   "effort": {
+    "pectoraux": 0.99,
+    "triceps": 0.5,
+    "epaules-avant": 0.45,
+    "abdos": 0.4
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.52,
+   "nom": "aller",
+   "legende": "On descend vers une main, l'autre bras reste tendu"
+  },
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 1.05,
+   "nom": "aller",
+   "legende": "On descend vers une main, l'autre bras reste tendu"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 0.4,
+   "nom": "tenue",
+   "legende": "En bas : poitrine près de la main, bassin droit"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 1.05,
+   "nom": "retour",
+   "legende": "On repousse vers le centre, puis on change de côté",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.46,
+   "nom": "aller",
+   "legende": "On descend vers une main, l'autre bras reste tendu"
+  },
+  {
+   "de": "a",
+   "a": "c",
+   "duree": 1.12,
+   "nom": "aller",
+   "legende": "On descend vers une main, l'autre bras reste tendu"
+  },
+  {
+   "de": "c",
+   "a": "c",
+   "duree": 0.33,
+   "nom": "tenue",
+   "legende": "En bas : poitrine près de la main, bassin droit"
+  },
+  {
+   "de": "c",
+   "a": "a",
+   "duree": 1.05,
+   "nom": "retour",
+   "legende": "On repousse vers le centre, puis on change de côté",
+   "intensite": 0.8
+  }
+ ]
+}

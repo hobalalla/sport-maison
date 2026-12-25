@@ -1,0 +1,51 @@
+{
+  "id": "rowing-un-bras-fente",
+  "nom": "Rowing à un bras, en fente",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "dorsaux"
+  ],
+  "musclesSecondaires": [
+    "haut-du-dos",
+    "biceps",
+    "epaules-arriere",
+    "avant-bras"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "charge": "lourd",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "rowing-alterne"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "rowing-buste-penche"
+  },
+  "essentiel": "Tire le coude vers la hanche",
+  "depart": "En fente, buste penché, l'avant-bras libre posé sur la cuisse avant, un haltère dans l'autre main.",
+  "execution": [
+    "Garde le dos plat et la nuque longue.",
+    "Tire le coude vers la hanche, près du corps.",
+    "Marque un temps d'arrêt en haut.",
+    "Redescends jusqu'à tendre le bras."
+  ],
+  "respiration": "Souffle en tirant, inspire en redescendant.",
+  "erreurs": [
+    "Tourner le buste pour tirer",
+    "Dos qui s'arrondit",
+    "Tirer avec le biceps",
+    "Hausser l'épaule"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 75,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "releves-de-pointes",
+  "nom": "Relevés de pointes contre un mur",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "tibias"
+  ],
+  "musclesSecondaires": [],
+  "materiel": [
+    "mur"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Pieds plus près du mur, l'exercice devient plus facile."
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Pieds plus loin du mur, ou descente en 4 secondes."
+  },
+  "essentiel": "Talons au sol, pointes vers toi",
+  "depart": "Dos et fesses contre un mur, pieds un pas devant toi, jambes tendues.",
+  "execution": [
+    "Garde les talons au sol et les jambes tendues.",
+    "Lève la pointe des pieds vers toi, le plus haut possible.",
+    "Tiens une seconde.",
+    "Redescends lentement."
+  ],
+  "respiration": "Respire normalement.",
+  "erreurs": [
+    "Plier les genoux",
+    "Décoller les fesses du mur",
+    "Laisser retomber les pieds"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 15,
+    "repos": 45
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

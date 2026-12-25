@@ -1,0 +1,314 @@
+{
+ "halteres": "mains",
+ "prise": "neutre",
+ "poses": {
+  "a": {
+   "bassin": [
+    0.135,
+    0.96,
+    0
+   ],
+   "tronc": {
+    "incl": 2
+   },
+   "mainD": {
+    "tronc": [
+     0.089,
+     -0.573,
+     0.337
+    ]
+   },
+   "poleCoude": [
+    -0.96,
+    -0.01,
+    0.29
+   ],
+   "piedD": [
+    0.084,
+    0.08,
+    0.102
+   ],
+   "poleGenou": [
+    0.99,
+    -0.06,
+    0.1
+   ],
+   "orteils": [
+    0.98,
+    0,
+    0.19
+   ],
+   "effort": {
+    "quadriceps": 0.35,
+    "fessiers": 0.32,
+    "ischios": 0.17,
+    "avant-bras": 0.16
+   }
+  },
+  "b": {
+   "bassin": [
+    -0.135,
+    0.588,
+    0
+   ],
+   "tronc": {
+    "incl": 9
+   },
+   "mainD": {
+    "tronc": [
+     0.152,
+     -0.558,
+     0.324
+    ]
+   },
+   "poleCoude": [
+    -0.96,
+    0.04,
+    0.28
+   ],
+   "mainG": {
+    "tronc": [
+     0.119,
+     -0.569,
+     -0.284
+    ]
+   },
+   "piedD": [
+    -0.46,
+    0.219,
+    0.107
+   ],
+   "piedG": [
+    0.084,
+    0.08,
+    -0.102
+   ],
+   "poleGenou": [
+    0.71,
+    -0.7,
+    0.08
+   ],
+   "poleGenouG": [
+    0.89,
+    0.44,
+    -0.1
+   ],
+   "orteils": [
+    0.63,
+    -0.76,
+    0.16
+   ],
+   "orteilsG": [
+    0.98,
+    0,
+    -0.19
+   ],
+   "effort": {
+    "quadriceps": 1.0,
+    "fessiers": 0.92,
+    "ischios": 0.5,
+    "avant-bras": 0.45
+   },
+   "poleCoudeG": [
+    -0.96,
+    0.04,
+    -0.28
+   ]
+  },
+  "c": {
+   "bassin": [
+    0.108,
+    0.922,
+    0
+   ],
+   "tronc": {
+    "incl": 3
+   },
+   "mainD": {
+    "tronc": [
+     0.114,
+     -0.554,
+     0.357
+    ]
+   },
+   "poleCoude": [
+    -0.95,
+    -0.09,
+    0.31
+   ],
+   "mainG": {
+    "tronc": [
+     0.097,
+     -0.573,
+     -0.287
+    ]
+   },
+   "piedD": [
+    0.084,
+    0.08,
+    0.102
+   ],
+   "piedG": [
+    -0.291,
+    0.256,
+    -0.104
+   ],
+   "poleGenou": [
+    0.99,
+    -0.03,
+    0.1
+   ],
+   "poleGenouG": [
+    0.84,
+    -0.54,
+    -0.12
+   ],
+   "orteils": [
+    0.98,
+    0,
+    0.19
+   ],
+   "orteilsG": [
+    0.82,
+    -0.55,
+    -0.17
+   ],
+   "effort": {
+    "quadriceps": 0.74,
+    "fessiers": 0.68,
+    "ischios": 0.37,
+    "avant-bras": 0.33
+   },
+   "poleCoudeG": [
+    -0.95,
+    -0.09,
+    -0.31
+   ]
+  },
+  "d": {
+   "bassin": [
+    -0.135,
+    0.588,
+    0
+   ],
+   "tronc": {
+    "incl": 9
+   },
+   "mainD": {
+    "tronc": [
+     0.136,
+     -0.564,
+     0.334
+    ]
+   },
+   "poleCoude": [
+    -0.96,
+    0.02,
+    0.29
+   ],
+   "piedD": [
+    0.084,
+    0.08,
+    0.102
+   ],
+   "piedG": [
+    -0.46,
+    0.219,
+    -0.107
+   ],
+   "poleGenou": [
+    0.89,
+    0.44,
+    0.1
+   ],
+   "poleGenouG": [
+    0.71,
+    -0.7,
+    -0.08
+   ],
+   "orteils": [
+    0.98,
+    0,
+    0.19
+   ],
+   "orteilsG": [
+    0.63,
+    -0.76,
+    -0.16
+   ],
+   "effort": {
+    "quadriceps": 0.98,
+    "fessiers": 0.9,
+    "ischios": 0.49,
+    "avant-bras": 0.44
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 1.05,
+   "nom": "aller",
+   "legende": "On recule un pied et on descend tout droit"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 0.4,
+   "nom": "tenue",
+   "legende": "En bas : le poids reste sur la jambe avant"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 0.99,
+   "nom": "retour",
+   "legende": "On pousse dans le talon avant pour revenir",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.33,
+   "nom": "aller",
+   "legende": "On recule un pied et on descend tout droit"
+  },
+  {
+   "de": "a",
+   "a": "c",
+   "duree": 0.4,
+   "nom": "aller",
+   "legende": "On recule un pied et on descend tout droit"
+  },
+  {
+   "de": "c",
+   "a": "d",
+   "duree": 0.66,
+   "nom": "aller",
+   "legende": "On recule un pied et on descend tout droit"
+  },
+  {
+   "de": "d",
+   "a": "d",
+   "duree": 0.4,
+   "nom": "tenue",
+   "legende": "En bas : le poids reste sur la jambe avant"
+  },
+  {
+   "de": "d",
+   "a": "a",
+   "duree": 0.99,
+   "nom": "retour",
+   "legende": "On pousse dans le talon avant pour revenir",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.4,
+   "nom": "aller",
+   "legende": "On recule un pied et on descend tout droit"
+  }
+ ]
+}

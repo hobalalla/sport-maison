@@ -1,0 +1,41 @@
+{
+  "id": "poignets-debout",
+  "nom": "Poignets, de bas en haut",
+  "categorie": "Mobilité",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "avant-bras"
+  ],
+  "musclesSecondaires": [],
+  "materiel": [],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "mobilite-poignets"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "rotations-avant-bras"
+  },
+  "essentiel": "Avant-bras immobiles, mains relâchées",
+  "depart": "Debout, coudes pliés contre le corps, avant-bras à l'horizontale, mains relâchées.",
+  "execution": [
+    "Laisse tomber les mains vers le sol.",
+    "Remonte-les, paumes vers l'avant.",
+    "Fais des mouvements lents et amples.",
+    "Les avant-bras restent immobiles."
+  ],
+  "respiration": "Respire normalement.",
+  "erreurs": [
+    "Bouger les coudes",
+    "Aller trop vite",
+    "Se crisper"
+  ],
+  "dosageDebutant": {
+    "series": 2,
+    "repetitions": 10,
+    "repos": 20
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

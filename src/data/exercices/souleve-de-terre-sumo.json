@@ -1,0 +1,51 @@
+{
+  "id": "souleve-de-terre-sumo",
+  "nom": "Soulevé de terre sumo",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "fessiers",
+    "quadriceps"
+  ],
+  "musclesSecondaires": [
+    "adducteurs",
+    "ischios",
+    "lombaires",
+    "avant-bras"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "charge": "lourd",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "squat-sumo"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "souleve-de-terre"
+  },
+  "essentiel": "Dos plat, pousse le sol avec les pieds",
+  "depart": "Pieds très écartés, orteils vers l'extérieur, un haltère à la verticale posé entre les pieds, tenu à deux mains par le disque du haut.",
+  "execution": [
+    "Descends les hanches, poitrine haute, dos plat.",
+    "Tends les bras avant de tirer.",
+    "Pousse le sol avec les pieds et redresse-toi.",
+    "Repose l'haltère en suivant le même chemin."
+  ],
+  "respiration": "Inspire avant de tirer, souffle en te redressant.",
+  "erreurs": [
+    "Dos qui s'arrondit",
+    "Hanches qui montent avant les épaules",
+    "Genoux qui rentrent",
+    "Tirer avec les bras"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 8,
+    "repos": 90
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

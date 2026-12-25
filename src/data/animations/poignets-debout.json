@@ -1,0 +1,102 @@
+{
+ "poses": {
+  "a": {
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "coudeD": {
+    "tronc": [
+     0,
+     -0.3,
+     0.22
+    ]
+   },
+   "mainD": {
+    "tronc": [
+     0.26,
+     -0.27,
+     0.22
+    ]
+   },
+   "priseD": "libre",
+   "effort": {
+    "avant-bras": 0.35
+   },
+   "poignet": 55
+  },
+  "b": {
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "coudeD": {
+    "tronc": [
+     0,
+     -0.3,
+     0.22
+    ]
+   },
+   "mainD": {
+    "tronc": [
+     0.26,
+     -0.27,
+     0.22
+    ]
+   },
+   "priseD": "libre",
+   "effort": {
+    "avant-bras": 1.0
+   },
+   "poignet": -50
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 1.2,
+   "nom": "étape 1",
+   "legende": "On monte les mains, paumes vers l'avant"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 0.3,
+   "nom": "étape 1",
+   "legende": "On monte les mains, paumes vers l'avant"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 1.2,
+   "nom": "étape 2",
+   "legende": "On laisse tomber les mains vers le sol"
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.3,
+   "nom": "étape 2",
+   "legende": "On laisse tomber les mains vers le sol"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "pompes-plus",
+  "nom": "Pompes plus (omoplates)",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "pectoraux",
+    "epaules-avant"
+  ],
+  "musclesSecondaires": [
+    "triceps",
+    "abdos"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "pompes-scapulaires"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "pompes-classiques"
+  },
+  "essentiel": "Repousse le sol encore un peu",
+  "depart": "En haut d'une pompe, bras tendus, mains sous les épaules, corps droit.",
+  "execution": [
+    "Laisse la poitrine descendre un peu entre les épaules.",
+    "Repousse le sol le plus loin possible, le haut du dos s'arrondit.",
+    "Tiens une seconde.",
+    "Reviens doucement, bras toujours tendus."
+  ],
+  "respiration": "Souffle en repoussant, inspire en revenant.",
+  "erreurs": [
+    "Plier les coudes",
+    "Bassin qui bouge",
+    "Hausser les épaules vers les oreilles"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

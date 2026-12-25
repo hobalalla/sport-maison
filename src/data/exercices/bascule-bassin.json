@@ -1,0 +1,46 @@
+{
+  "id": "bascule-bassin",
+  "nom": "Bascule du bassin, assis",
+  "categorie": "Mobilité",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "lombaires",
+    "abdos"
+  ],
+  "musclesSecondaires": [
+    "flechisseurs-hanche"
+  ],
+  "materiel": [
+    "banc"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Mouvement plus petit."
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "chat-vache"
+  },
+  "essentiel": "Seul le bassin bouge",
+  "depart": "Assis au bord du banc, pieds à plat, mains sur les cuisses.",
+  "execution": [
+    "Bascule le bassin vers l'avant : le bas du dos se creuse un peu.",
+    "Bascule-le vers l'arrière : le bas du dos s'arrondit.",
+    "Bouge lentement.",
+    "Les épaules restent presque immobiles."
+  ],
+  "respiration": "Inspire vers l'avant, souffle vers l'arrière.",
+  "erreurs": [
+    "Bouger tout le buste",
+    "Aller trop vite",
+    "Forcer aux extrêmes"
+  ],
+  "dosageDebutant": {
+    "series": 2,
+    "repetitions": 10,
+    "repos": 30
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

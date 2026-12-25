@@ -1,0 +1,298 @@
+{
+ "poses": {
+  "a": {
+   "bassin": [
+    -0.027,
+    0.951,
+    -0.054
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "mainD": {
+    "tronc": [
+     0.059,
+     -0.303,
+     0.319
+    ]
+   },
+   "poleCoude": [
+    -0.32,
+    0.32,
+    0.89
+   ],
+   "mainG": {
+    "tronc": [
+     0.08,
+     -0.273,
+     -0.304
+    ]
+   },
+   "piedD": [
+    0.261,
+    0.364,
+    0.051
+   ],
+   "piedG": [
+    -0.08,
+    0.08,
+    -0.039
+   ],
+   "poleGenou": [
+    0.88,
+    0.47,
+    0.02
+   ],
+   "poleGenouG": [
+    1,
+    -0.07,
+    -0.04
+   ],
+   "orteils": [
+    0.97,
+    -0.2,
+    0.13
+   ],
+   "orteilsG": [
+    0.98,
+    0,
+    -0.19
+   ],
+   "effort": {
+    "flechisseurs-hanche": 0.35,
+    "fessiers": 0.32,
+    "abdos": 0.17
+   },
+   "poleCoudeG": [
+    -0.32,
+    0.32,
+    -0.89
+   ]
+  },
+  "b": {
+   "bassin": [
+    -0.011,
+    0.951,
+    -0.085
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "mainD": {
+    "tronc": [
+     0.1,
+     -0.299,
+     0.302
+    ]
+   },
+   "poleCoude": [
+    -0.25,
+    0.15,
+    0.96
+   ],
+   "piedD": [
+    0.076,
+    0.38,
+    0.31
+   ],
+   "piedG": [
+    -0.08,
+    0.08,
+    -0.039
+   ],
+   "poleGenou": [
+    0.78,
+    0.4,
+    0.48
+   ],
+   "poleGenouG": [
+    1,
+    0.07,
+    -0.06
+   ],
+   "orteils": [
+    0.63,
+    -0.2,
+    0.75
+   ],
+   "orteilsG": [
+    0.98,
+    0,
+    -0.19
+   ],
+   "effort": {
+    "flechisseurs-hanche": 0.69,
+    "fessiers": 0.63,
+    "abdos": 0.34
+   }
+  },
+  "c": {
+   "bassin": [
+    0.027,
+    0.95,
+    -0.08
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "mainD": {
+    "tronc": [
+     0.059,
+     -0.295,
+     0.327
+    ]
+   },
+   "poleCoude": [
+    -0.32,
+    0.35,
+    0.88
+   ],
+   "mainG": {
+    "tronc": [
+     0.078,
+     -0.273,
+     -0.303
+    ]
+   },
+   "piedD": [
+    -0.356,
+    0.497,
+    0.266
+   ],
+   "piedG": [
+    -0.08,
+    0.08,
+    -0.039
+   ],
+   "poleGenou": [
+    0.78,
+    -0.48,
+    0.4
+   ],
+   "poleGenouG": [
+    1,
+    0,
+    -0.05
+   ],
+   "orteils": [
+    0.2,
+    -0.73,
+    0.65
+   ],
+   "orteilsG": [
+    0.98,
+    0,
+    -0.19
+   ],
+   "effort": {
+    "flechisseurs-hanche": 1,
+    "fessiers": 0.92,
+    "abdos": 0.5
+   },
+   "poleCoudeG": [
+    -0.32,
+    0.35,
+    -0.88
+   ]
+  },
+  "d": {
+   "bassin": [
+    0.02,
+    0.951,
+    -0.052
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "mainD": {
+    "tronc": [
+     0.072,
+     -0.301,
+     0.312
+    ]
+   },
+   "poleCoude": [
+    -0.29,
+    0.3,
+    0.91
+   ],
+   "mainG": {
+    "tronc": [
+     0.081,
+     -0.272,
+     -0.304
+    ]
+   },
+   "piedD": [
+    -0.302,
+    0.383,
+    0.037
+   ],
+   "piedG": [
+    -0.08,
+    0.08,
+    -0.039
+   ],
+   "poleGenou": [
+    0.85,
+    -0.52,
+    0
+   ],
+   "poleGenouG": [
+    1,
+    0.06,
+    -0.06
+   ],
+   "orteils": [
+    0.33,
+    -0.94,
+    0.1
+   ],
+   "orteilsG": [
+    0.98,
+    0,
+    -0.19
+   ],
+   "effort": {
+    "flechisseurs-hanche": 0.91,
+    "fessiers": 0.83,
+    "abdos": 0.45
+   },
+   "poleCoudeG": [
+    -0.29,
+    0.3,
+    -0.91
+   ]
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 0.72,
+   "nom": "étape 2",
+   "legende": "On l'emmène derrière soi et on ramène le pied"
+  },
+  {
+   "de": "b",
+   "a": "c",
+   "duree": 1.11,
+   "nom": "étape 2",
+   "legende": "On l'emmène derrière soi et on ramène le pied"
+  },
+  {
+   "de": "c",
+   "a": "d",
+   "duree": 0.72,
+   "nom": "étape 1",
+   "legende": "On monte le genou, puis on l'ouvre sur le côté"
+  },
+  {
+   "de": "d",
+   "a": "a",
+   "duree": 0.85,
+   "nom": "étape 1",
+   "legende": "On monte le genou, puis on l'ouvre sur le côté"
+  }
+ ]
+}

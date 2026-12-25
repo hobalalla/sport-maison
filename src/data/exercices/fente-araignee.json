@@ -1,0 +1,49 @@
+{
+  "id": "fente-araignee",
+  "nom": "Fente araignée",
+  "categorie": "Mobilité",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "flechisseurs-hanche"
+  ],
+  "musclesSecondaires": [
+    "adducteurs",
+    "fessiers",
+    "epaules-avant"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "fente-basse-etiree"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "grand-etirement"
+  },
+  "essentiel": "Pied près de la main, hanches basses",
+  "depart": "En planche, bras tendus, mains sous les épaules.",
+  "execution": [
+    "Avance un pied à l'extérieur de la main.",
+    "Laisse descendre les hanches et reste une seconde.",
+    "Reviens en planche.",
+    "Change de côté."
+  ],
+  "respiration": "Souffle en descendant les hanches, inspire en revenant.",
+  "erreurs": [
+    "Dos qui s'arrondit",
+    "Pied trop loin de la main",
+    "Bassin qui tombe en planche"
+  ],
+  "dosageDebutant": {
+    "series": 2,
+    "repetitions": 5,
+    "repos": 30,
+    "tempo": 6.0,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

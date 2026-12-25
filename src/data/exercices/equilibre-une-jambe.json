@@ -1,0 +1,45 @@
+{
+  "id": "equilibre-une-jambe",
+  "nom": "Équilibre sur une jambe",
+  "categorie": "Mobilité",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "fessiers"
+  ],
+  "musclesSecondaires": [
+    "mollets",
+    "abdos"
+  ],
+  "materiel": [],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Une main sur le mur."
+  },
+  "mode": "duree",
+  "impact": false,
+  "plusDur": {
+    "id": "equilibre-et-toucher"
+  },
+  "essentiel": "Regard fixe, pied solide",
+  "depart": "Debout sur une jambe, genou légèrement plié, bras écartés.",
+  "execution": [
+    "Fixe un point devant toi.",
+    "Appuie le gros orteil, le petit orteil et le talon dans le sol.",
+    "Garde le bassin droit.",
+    "Tiens le temps indiqué puis change de jambe."
+  ],
+  "respiration": "Respire calmement.",
+  "erreurs": [
+    "Genou qui rentre",
+    "Bassin qui tombe d'un côté",
+    "Se crisper des orteils"
+  ],
+  "dosageDebutant": {
+    "series": 2,
+    "secondes": 30,
+    "repos": 30,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

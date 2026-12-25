@@ -1,0 +1,120 @@
+{
+ "tapis": true,
+ "poses": {
+  "a": {
+   "bassin": [
+    -0.005,
+    0.393,
+    0
+   ],
+   "tronc": {
+    "incl": 79
+   },
+   "tete": -17,
+   "mainD": [
+    0.422,
+    0.03,
+    0.373
+   ],
+   "poleCoude": [
+    -0.43,
+    0.32,
+    0.85
+   ],
+   "piedD": [
+    -0.878,
+    0.242,
+    0.126
+   ],
+   "poleGenou": [
+    0.26,
+    -0.97,
+    0
+   ],
+   "orteils": [
+    0.4,
+    -0.91,
+    0.1
+   ],
+   "effort": {
+    "pectoraux": 0.35,
+    "epaules-avant": 0.17,
+    "triceps": 0.16,
+    "abdos": 0.14
+   }
+  },
+  "b": {
+   "bassin": [
+    0.005,
+    0.225,
+    0
+   ],
+   "tronc": {
+    "incl": 91
+   },
+   "tete": -10,
+   "mainD": [
+    0.422,
+    0.03,
+    0.373
+   ],
+   "poleCoude": [
+    -0.5,
+    0.59,
+    0.63
+   ],
+   "piedD": [
+    -0.878,
+    0.242,
+    0.126
+   ],
+   "poleGenou": [
+    0.05,
+    -1,
+    0
+   ],
+   "orteils": [
+    0.4,
+    -0.91,
+    0.1
+   ],
+   "effort": {
+    "pectoraux": 1.0,
+    "epaules-avant": 0.5,
+    "triceps": 0.45,
+    "abdos": 0.4
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.53,
+   "nom": "aller",
+   "legende": "On descend la poitrine vers le sol, corps droit"
+  },
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 1.04,
+   "nom": "aller",
+   "legende": "On descend la poitrine vers le sol, corps droit"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 0.33,
+   "nom": "tenue",
+   "legende": "En bas : la poitrine frôle le sol"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 1.11,
+   "nom": "retour",
+   "legende": "On repousse le sol",
+   "intensite": 0.8
+  }
+ ]
+}

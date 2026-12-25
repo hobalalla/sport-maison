@@ -1,0 +1,47 @@
+{
+  "id": "planche-laterale-jambe",
+  "nom": "Planche latérale, jambe levée",
+  "categorie": "Gainage",
+  "niveau": "Avancé",
+  "musclesPrincipaux": [
+    "obliques",
+    "fessiers"
+  ],
+  "musclesSecondaires": [
+    "abdos"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "planche-laterale"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "copenhague"
+  },
+  "essentiel": "Bassin haut, la jambe monte sans rouler",
+  "depart": "En planche latérale sur un avant-bras, corps droit, bassin haut.",
+  "execution": [
+    "Garde le bassin haut.",
+    "Lève la jambe du dessus, bien tendue.",
+    "Marque un temps d'arrêt.",
+    "Redescends sans laisser tomber le bassin."
+  ],
+  "respiration": "Souffle en levant, inspire en redescendant.",
+  "erreurs": [
+    "Bassin qui tombe",
+    "Rouler en arrière",
+    "Lever trop haut en pliant la hanche"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 6,
+    "repos": 60,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

@@ -1,0 +1,116 @@
+{
+ "halteres": "mains",
+ "prise": "neutre",
+ "banc": {
+  "x": 0
+ },
+ "poses": {
+  "a": {
+   "bassin": [
+    0.12,
+    0.565,
+    0
+   ],
+   "tronc": {
+    "incl": -90
+   },
+   "tete": 4,
+   "mainD": {
+    "tronc": [
+     0.557,
+     -0.054,
+     0.209
+    ]
+   },
+   "poleCoude": [
+    0.28,
+    -0.09,
+    0.95
+   ],
+   "piedD": [
+    0.621,
+    0.08,
+    0.238
+   ],
+   "poleGenou": [
+    0.67,
+    0.68,
+    0.29
+   ],
+   "orteils": [
+    0.92,
+    0,
+    0.4
+   ],
+   "effort": {
+    "triceps": 0.35,
+    "pectoraux": 0.17
+   }
+  },
+  "b": {
+   "bassin": [
+    0.12,
+    0.565,
+    0
+   ],
+   "tronc": {
+    "incl": -90
+   },
+   "tete": 4,
+   "mainD": {
+    "tronc": [
+     0.283,
+     0.049,
+     0.049
+    ]
+   },
+   "poleCoude": [
+    0.02,
+    0.48,
+    0.88
+   ],
+   "piedD": [
+    0.621,
+    0.08,
+    0.238
+   ],
+   "poleGenou": [
+    0.67,
+    0.68,
+    0.29
+   ],
+   "orteils": [
+    0.92,
+    0,
+    0.4
+   ],
+   "effort": {
+    "triceps": 1,
+    "pectoraux": 0.5
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 1.37,
+   "nom": "étape 1",
+   "legende": "On descend les haltères vers la poitrine, coudes ouverts"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 1.37,
+   "nom": "étape 2",
+   "legende": "On tend les bras en serrant les triceps"
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.65,
+   "nom": "étape 1",
+   "legende": "On descend les haltères vers la poitrine, coudes ouverts"
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "tapis": true,
+ "poses": {
+  "a": {
+   "mainD": [
+    0.073,
+    0.036,
+    0.273
+   ],
+   "poleCoude": [
+    0,
+    1,
+    0.3
+   ],
+   "poleGenou": [
+    -1,
+    0.2,
+    0
+   ],
+   "bassin": [
+    0,
+    0.125,
+    0
+   ],
+   "tronc": {
+    "incl": -90
+   },
+   "piedD": [
+    0.06,
+    0.95,
+    0.08
+   ],
+   "orteils": [
+    0.4,
+    1,
+    0
+   ],
+   "effort": {
+    "abdos": 0.35,
+    "flechisseurs-hanche": 0.17,
+    "obliques": 0.16
+   }
+  },
+  "b": {
+   "mainD": [
+    0.079,
+    0.037,
+    0.274
+   ],
+   "poleCoude": [
+    0,
+    1,
+    0.3
+   ],
+   "poleGenou": [
+    -1,
+    0.2,
+    0
+   ],
+   "bassin": [
+    -0.03,
+    0.255,
+    0
+   ],
+   "tronc": {
+    "incl": -108
+   },
+   "dos": 26,
+   "tete": 12,
+   "piedD": [
+    0.03,
+    1.09,
+    0.08
+   ],
+   "orteils": [
+    0.4,
+    1,
+    0
+   ],
+   "effort": {
+    "abdos": 1.0,
+    "flechisseurs-hanche": 0.5,
+    "obliques": 0.45
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 0.9,
+   "nom": "aller",
+   "legende": "On décolle le bassin, pieds vers le plafond"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 0.35,
+   "nom": "tenue",
+   "legende": "En haut : on serre le bas du ventre"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 1.5,
+   "nom": "retour",
+   "legende": "On redescend le bassin doucement",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.3,
+   "nom": "aller",
+   "legende": "On décolle le bassin, pieds vers le plafond"
+  }
+ ]
+}

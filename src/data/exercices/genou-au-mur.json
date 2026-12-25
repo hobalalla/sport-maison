@@ -1,0 +1,47 @@
+{
+  "id": "genou-au-mur",
+  "nom": "Genou au mur, mobilité de cheville",
+  "categorie": "Mobilité",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "mollets"
+  ],
+  "musclesSecondaires": [
+    "tibias"
+  ],
+  "materiel": [
+    "tapis",
+    "mur"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Pied plus près du mur."
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Pied un peu plus loin du mur."
+  },
+  "essentiel": "Le genou touche le mur, le talon reste au sol",
+  "depart": "Un genou au sol face à un mur, l'autre pied à quelques centimètres du mur.",
+  "execution": [
+    "Garde le talon avant bien posé.",
+    "Avance le genou jusqu'à toucher le mur.",
+    "Reste une seconde.",
+    "Reviens doucement."
+  ],
+  "respiration": "Souffle en avançant le genou.",
+  "erreurs": [
+    "Talon qui se décolle",
+    "Genou qui rentre",
+    "Voûte du pied qui s'écrase"
+  ],
+  "dosageDebutant": {
+    "series": 2,
+    "repetitions": 10,
+    "repos": 30,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

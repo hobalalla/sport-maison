@@ -1,0 +1,51 @@
+{
+  "id": "planche-laterale-haltere",
+  "nom": "Planche latérale avec haltère",
+  "categorie": "Gainage",
+  "niveau": "Avancé",
+  "musclesPrincipaux": [
+    "obliques"
+  ],
+  "musclesSecondaires": [
+    "abdos",
+    "epaules-milieu",
+    "fessiers"
+  ],
+  "materiel": [
+    "tapis",
+    "halteres"
+  ],
+  "charge": "leger",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "planche-laterale"
+  },
+  "mode": "duree",
+  "impact": false,
+  "plusDur": {
+    "id": "planche-laterale-jambe"
+  },
+  "essentiel": "Haltère à la verticale de l'épaule",
+  "depart": "En planche latérale sur un avant-bras, un haltère léger dans la main du dessus, bras tendu vers le plafond.",
+  "execution": [
+    "Place le coude juste sous l'épaule.",
+    "Monte le bassin, corps droit.",
+    "Tends le bras avec l'haltère vers le plafond.",
+    "Tiens le temps indiqué puis change de côté."
+  ],
+  "respiration": "Respire calmement, sans bloquer.",
+  "erreurs": [
+    "Bassin qui s'affaisse",
+    "Rouler vers l'avant",
+    "Haltère trop lourd",
+    "Coude mal placé"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "secondes": 20,
+    "repos": 60,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

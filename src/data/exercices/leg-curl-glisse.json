@@ -1,0 +1,49 @@
+{
+  "id": "leg-curl-glisse",
+  "nom": "Leg curl glissé (serviette)",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "ischios"
+  ],
+  "musclesSecondaires": [
+    "fessiers",
+    "lombaires",
+    "mollets"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "pont-fessier"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "leg-curl-haltere"
+  },
+  "essentiel": "Bassin haut pendant tout le mouvement",
+  "depart": "Sur le dos, talons sur une serviette posée sur un sol qui glisse, bras le long du corps.",
+  "execution": [
+    "Décolle le bassin du sol.",
+    "Laisse glisser les talons loin de toi, lentement.",
+    "Garde le bassin haut le plus longtemps possible.",
+    "Ramène les talons vers les fesses en serrant l'arrière des cuisses."
+  ],
+  "respiration": "Inspire en allongeant les jambes, souffle en ramenant.",
+  "erreurs": [
+    "Bassin qui tombe",
+    "Glisser trop vite",
+    "Crampes : faire moins loin",
+    "Pousser avec les bras"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 8,
+    "repos": 75,
+    "tempo": 5.0
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

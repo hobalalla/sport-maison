@@ -1,0 +1,182 @@
+{
+ "halteres": "goblet",
+ "poses": {
+  "a": {
+   "bassin": [
+    0.118,
+    0.952,
+    0
+   ],
+   "tronc": {
+    "incl": 2
+   },
+   "mainD": {
+    "tronc": [
+     0.236,
+     -0.15,
+     0.068
+    ]
+   },
+   "poleCoude": [
+    0.2,
+    -1,
+    0.4
+   ],
+   "piedD": [
+    -0.029,
+    0.08,
+    0.173
+   ],
+   "poleGenou": [
+    0.95,
+    0,
+    0.3
+   ],
+   "orteils": [
+    0.92,
+    0,
+    0.39
+   ],
+   "effort": {
+    "quadriceps": 0.35,
+    "fessiers": 0.32,
+    "ischios": 0.17,
+    "abdos": 0.16
+   }
+  },
+  "b": {
+   "bassin": [
+    -0.001,
+    0.769,
+    0
+   ],
+   "tronc": {
+    "incl": 19
+   },
+   "tete": -7,
+   "mainD": {
+    "tronc": [
+     0.236,
+     -0.15,
+     0.068
+    ]
+   },
+   "poleCoude": [
+    0.2,
+    -1,
+    0.4
+   ],
+   "piedD": [
+    -0.029,
+    0.08,
+    0.173
+   ],
+   "poleGenou": [
+    0.95,
+    0.02,
+    0.3
+   ],
+   "orteils": [
+    0.92,
+    0,
+    0.39
+   ],
+   "effort": {
+    "quadriceps": 0.65,
+    "fessiers": 0.6,
+    "ischios": 0.33,
+    "abdos": 0.29
+   }
+  },
+  "c": {
+   "bassin": [
+    -0.122,
+    0.537,
+    0
+   ],
+   "tronc": {
+    "incl": 38
+   },
+   "tete": -13,
+   "mainD": {
+    "tronc": [
+     0.236,
+     -0.15,
+     0.068
+    ]
+   },
+   "poleCoude": [
+    0.2,
+    -1,
+    0.4
+   ],
+   "piedD": [
+    -0.029,
+    0.08,
+    0.173
+   ],
+   "poleGenou": [
+    0.92,
+    0.31,
+    0.26
+   ],
+   "orteils": [
+    0.92,
+    0,
+    0.39
+   ],
+   "effort": {
+    "quadriceps": 1.0,
+    "fessiers": 0.92,
+    "ischios": 0.5,
+    "abdos": 0.45
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 0.59,
+   "nom": "aller",
+   "legende": "On descend, haltère collé à la poitrine"
+  },
+  {
+   "de": "b",
+   "a": "c",
+   "duree": 0.72,
+   "nom": "aller",
+   "legende": "On descend, haltère collé à la poitrine"
+  },
+  {
+   "de": "c",
+   "a": "c",
+   "duree": 1.78,
+   "nom": "tenue",
+   "legende": "Pause de deux secondes : on reste solide, dos droit"
+  },
+  {
+   "de": "c",
+   "a": "b",
+   "duree": 0.66,
+   "nom": "retour",
+   "legende": "On remonte sans élan",
+   "intensite": 0.8
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 0.59,
+   "nom": "retour",
+   "legende": "On remonte sans élan",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.86,
+   "nom": "aller",
+   "legende": "On descend, haltère collé à la poitrine"
+  }
+ ]
+}

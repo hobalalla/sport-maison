@@ -17,7 +17,7 @@
   "mode": "repetitions",
   "impact": false,
   "plusDur": {
-    "texte": "Curl marteau alterné avec haltères plus lourds."
+    "id": "curl-marteau-alterne"
   },
   "essentiel": "Coudes contre le corps, descente lente",
   "depart": "Debout, un haltère dans chaque main le long du corps, paumes face à face, comme pour tenir un marteau.",

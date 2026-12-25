@@ -1,0 +1,185 @@
+{
+ "poses": {
+  "a": {
+   "bassin": [
+    0.106,
+    0.961,
+    0
+   ],
+   "tronc": {
+    "incl": 2
+   },
+   "mainD": {
+    "tronc": [
+     0.108,
+     -0.564,
+     0.31
+    ]
+   },
+   "poleCoude": [
+    -0.96,
+    0,
+    0.29
+   ],
+   "piedD": [
+    0.021,
+    0.08,
+    0.173
+   ],
+   "poleGenou": [
+    0.95,
+    0.07,
+    0.29
+   ],
+   "orteils": [
+    0.92,
+    0,
+    0.39
+   ],
+   "effort": {
+    "quadriceps": 0.35,
+    "mollets": 0.32,
+    "fessiers": 0.17,
+    "ischios": 0.16
+   }
+  },
+  "b": {
+   "bassin": [
+    -0.112,
+    0.529,
+    0
+   ],
+   "tronc": {
+    "incl": 36
+   },
+   "tete": -12,
+   "mainD": {
+    "tronc": [
+     0.443,
+     0.344,
+     0.186
+    ]
+   },
+   "poleCoude": [
+    -0.04,
+    -0.49,
+    0.87
+   ],
+   "piedD": [
+    0.021,
+    0.08,
+    0.173
+   ],
+   "poleGenou": [
+    0.89,
+    0.39,
+    0.25
+   ],
+   "orteils": [
+    0.92,
+    0,
+    0.39
+   ],
+   "effort": {
+    "quadriceps": 1.0,
+    "mollets": 0.92,
+    "fessiers": 0.5,
+    "ischios": 0.45
+   }
+  },
+  "c": {
+   "bassin": [
+    0.112,
+    1.042,
+    0
+   ],
+   "tronc": {
+    "incl": 1
+   },
+   "mainD": {
+    "tronc": [
+     0.099,
+     -0.566,
+     0.31
+    ]
+   },
+   "poleCoude": [
+    -0.96,
+    0,
+    0.29
+   ],
+   "piedD": [
+    0.046,
+    0.17,
+    0.18
+   ],
+   "poleGenou": [
+    0.95,
+    -0.04,
+    0.31
+   ],
+   "orteils": [
+    0.8,
+    -0.45,
+    0.34
+   ],
+   "effort": {
+    "quadriceps": 0.43,
+    "mollets": 0.4,
+    "fessiers": 0.22,
+    "ischios": 0.19
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 1.18,
+   "nom": "étape 1",
+   "legende": "On descend en squat, bras devant soi"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 0.33,
+   "nom": "étape 1",
+   "legende": "On descend en squat, bras devant soi"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 0.99,
+   "nom": "étape 2",
+   "legende": "On remonte en poussant dans tout le pied"
+  },
+  {
+   "de": "a",
+   "a": "c",
+   "duree": 0.53,
+   "nom": "étape 3",
+   "legende": "On monte sur la pointe des pieds, puis on repose doucement"
+  },
+  {
+   "de": "c",
+   "a": "c",
+   "duree": 0.53,
+   "nom": "étape 3",
+   "legende": "On monte sur la pointe des pieds, puis on repose doucement"
+  },
+  {
+   "de": "c",
+   "a": "a",
+   "duree": 0.39,
+   "nom": "étape 3",
+   "legende": "On monte sur la pointe des pieds, puis on repose doucement"
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.46,
+   "nom": "étape 3",
+   "legende": "On monte sur la pointe des pieds, puis on repose doucement"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "releve-turc",
+  "nom": "Relevé turc",
+  "categorie": "Corps entier",
+  "niveau": "Avancé",
+  "musclesPrincipaux": [
+    "epaules-milieu",
+    "abdos"
+  ],
+  "musclesSecondaires": [
+    "fessiers",
+    "quadriceps",
+    "obliques",
+    "triceps"
+  ],
+  "materiel": [
+    "tapis",
+    "halteres"
+  ],
+  "charge": "leger",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "fentes-arriere-halteres"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Avec un haltère un peu plus lourd, toujours lentement."
+  },
+  "essentiel": "Regarde l'haltère, bras toujours tendu",
+  "depart": "Sur le dos, un haltère léger tenu bras tendu vers le plafond, genou plié du même côté, l'autre bras au sol.",
+  "execution": [
+    "Appuie-toi sur le coude puis sur la main libre pour t'asseoir.",
+    "Monte le bassin et passe la jambe tendue dessous, genou au sol.",
+    "Redresse le buste, puis lève-toi.",
+    "Refais tout le chemin dans l'autre sens, lentement."
+  ],
+  "respiration": "Respire à chaque étape, sans bloquer.",
+  "erreurs": [
+    "Aller trop vite",
+    "Bras qui plie",
+    "Quitter l'haltère des yeux",
+    "Commencer avec trop lourd"
+  ],
+  "dosageDebutant": {
+    "series": 2,
+    "repetitions": 2,
+    "repos": 90,
+    "tempo": 20.0,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

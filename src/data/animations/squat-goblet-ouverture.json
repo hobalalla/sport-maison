@@ -1,0 +1,124 @@
+{
+ "halteres": "goblet",
+ "poses": {
+  "a": {
+   "bassin": [
+    -0.001,
+    0.482,
+    0.033
+   ],
+   "tronc": {
+    "incl": 22
+   },
+   "tete": -8,
+   "mainD": {
+    "tronc": [
+     0.268,
+     -0.176,
+     0.068
+    ]
+   },
+   "poleCoude": [
+    -0.56,
+    -0.58,
+    0.59
+   ],
+   "piedD": [
+    0.095,
+    0.08,
+    0.22
+   ],
+   "poleGenou": [
+    0.83,
+    0.37,
+    0.42
+   ],
+   "orteils": [
+    0.86,
+    0,
+    0.51
+   ],
+   "effort": {
+    "adducteurs": 0.35,
+    "fessiers": 0.32,
+    "quadriceps": 0.17,
+    "abdos": 0.16
+   }
+  },
+  "b": {
+   "bassin": [
+    -0.001,
+    0.482,
+    -0.033
+   ],
+   "tronc": {
+    "incl": 22
+   },
+   "tete": -8,
+   "mainD": {
+    "tronc": [
+     0.295,
+     -0.186,
+     0.068
+    ]
+   },
+   "poleCoude": [
+    -0.58,
+    -0.63,
+    0.52
+   ],
+   "piedD": [
+    0.095,
+    0.08,
+    0.22
+   ],
+   "poleGenou": [
+    0.84,
+    0.41,
+    0.35
+   ],
+   "orteils": [
+    0.86,
+    0,
+    0.51
+   ],
+   "effort": {
+    "adducteurs": 1,
+    "fessiers": 0.92,
+    "quadriceps": 0.5,
+    "abdos": 0.45
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 1.44,
+   "nom": "aller",
+   "legende": "On bascule doucement le poids d'un côté, coudes contre les genoux"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 0.52,
+   "nom": "tenue",
+   "legende": "On garde la poitrine haute et les talons posés"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 1.44,
+   "nom": "retour",
+   "legende": "On revient, et on ouvre un peu plus les hanches",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.59,
+   "nom": "aller",
+   "legende": "On bascule doucement le poids d'un côté, coudes contre les genoux"
+  }
+ ]
+}

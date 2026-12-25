@@ -1,0 +1,46 @@
+{
+  "id": "sissy-squat",
+  "nom": "Sissy squat",
+  "categorie": "Muscu",
+  "niveau": "Avancé",
+  "musclesPrincipaux": [
+    "quadriceps"
+  ],
+  "musclesSecondaires": [
+    "abdos",
+    "mollets"
+  ],
+  "materiel": [],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "chaise-contre-le-mur"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Descente en 5 secondes, ou bras tendus au-dessus de la tête."
+  },
+  "essentiel": "Corps droit des genoux aux épaules",
+  "depart": "Debout sur la pointe des pieds, près d'un mur pour t'aider si besoin, mains sur la poitrine.",
+  "execution": [
+    "Avance les genoux et penche le corps en arrière en même temps.",
+    "Garde une ligne droite des genoux aux épaules.",
+    "Descends seulement jusqu'où tu contrôles.",
+    "Remonte en serrant les cuisses."
+  ],
+  "respiration": "Inspire en descendant, souffle en remontant.",
+  "erreurs": [
+    "Plier aux hanches et s'asseoir",
+    "Descendre trop bas trop vite",
+    "Douleur dans les genoux (arrêter)",
+    "Perdre l'équilibre sans appui"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 6,
+    "repos": 75,
+    "tempo": 5.0
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

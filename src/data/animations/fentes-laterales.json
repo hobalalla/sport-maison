@@ -36,7 +36,8 @@
    ],
    "effort": {
     "quadriceps": 0.15,
-    "fessiers": 0.15
+    "fessiers": 0.15,
+    "adducteurs": 0.09
    }
   },
   "d": {
@@ -98,7 +99,8 @@
     "quadriceps": 1,
     "fessiers": 0.95,
     "ischios": 0.45,
-    "mollets": 0.3
+    "mollets": 0.3,
+    "adducteurs": 0.6
    }
   },
   "g": {
@@ -160,7 +162,8 @@
     "quadriceps": 1,
     "fessiers": 0.95,
     "ischios": 0.45,
-    "mollets": 0.3
+    "mollets": 0.3,
+    "adducteurs": 0.6
    },
    "poleCoudeG": [
     0,

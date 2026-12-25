@@ -1,0 +1,239 @@
+{
+ "halteres": "mains",
+ "prise": "neutre",
+ "tapis": true,
+ "poses": {
+  "a": {
+   "bassin": [
+    0,
+    0.147,
+    0
+   ],
+   "tronc": {
+    "incl": -90
+   },
+   "tete": 4,
+   "mainD": {
+    "tronc": [
+     0.557,
+     -0.037,
+     0.162
+    ]
+   },
+   "poleCoude": [
+    0.1,
+    0.02,
+    0.99
+   ],
+   "piedD": [
+    0.475,
+    0.561,
+    0.104
+   ],
+   "poleGenou": [
+    -0.69,
+    0.72,
+    0.03
+   ],
+   "orteils": [
+    0.16,
+    0.98,
+    0.13
+   ],
+   "effort": {
+    "abdos": 0.35,
+    "flechisseurs-hanche": 0.17,
+    "epaules-avant": 0.16
+   }
+  },
+  "b": {
+   "bassin": [
+    0,
+    0.145,
+    0
+   ],
+   "tronc": {
+    "incl": -90
+   },
+   "tete": 4,
+   "mainD": {
+    "tronc": [
+     0.557,
+     -0.041,
+     0.162
+    ]
+   },
+   "poleCoude": [
+    0.1,
+    0.02,
+    0.99
+   ],
+   "mainG": {
+    "tronc": [
+     0.136,
+     0.556,
+     -0.207
+    ]
+   },
+   "piedD": [
+    0.876,
+    0.241,
+    0.118
+   ],
+   "piedG": [
+    0.472,
+    0.559,
+    -0.103
+   ],
+   "poleGenou": [
+    -0.26,
+    0.96,
+    0
+   ],
+   "poleGenouG": [
+    -0.69,
+    0.72,
+    -0.03
+   ],
+   "orteils": [
+    0.11,
+    0.99,
+    0.1
+   ],
+   "effort": {
+    "abdos": 1.0,
+    "flechisseurs-hanche": 0.5,
+    "epaules-avant": 0.45
+   },
+   "poleCoudeG": [
+    0.1,
+    0.02,
+    -0.99
+   ]
+  },
+  "c": {
+   "bassin": [
+    0,
+    0.151,
+    0
+   ],
+   "tronc": {
+    "incl": -90
+   },
+   "mainD": {
+    "tronc": [
+     0.127,
+     0.558,
+     0.207
+    ]
+   },
+   "poleCoude": [
+    0.1,
+    0,
+    1
+   ],
+   "mainG": {
+    "tronc": [
+     0.557,
+     -0.031,
+     -0.162
+    ]
+   },
+   "piedD": [
+    0.472,
+    0.564,
+    0.103
+   ],
+   "piedG": [
+    0.876,
+    0.246,
+    -0.118
+   ],
+   "poleGenou": [
+    -0.69,
+    0.72,
+    0.03
+   ],
+   "poleGenouG": [
+    -0.26,
+    0.96,
+    0
+   ],
+   "orteils": [
+    0.16,
+    0.98,
+    0.13
+   ],
+   "effort": {
+    "abdos": 1.0,
+    "flechisseurs-hanche": 0.5,
+    "epaules-avant": 0.45
+   },
+   "poleCoudeG": [
+    0.1,
+    0,
+    -1
+   ]
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 0.99,
+   "nom": "aller",
+   "legende": "On allonge une jambe et le bras opposé"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 0.4,
+   "nom": "tenue",
+   "legende": "Le bas du dos reste collé au sol"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 0.92,
+   "nom": "retour",
+   "legende": "On revient lentement, puis on change de côté",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.46,
+   "nom": "aller",
+   "legende": "On allonge une jambe et le bras opposé"
+  },
+  {
+   "de": "a",
+   "a": "c",
+   "duree": 0.99,
+   "nom": "aller",
+   "legende": "On allonge une jambe et le bras opposé"
+  },
+  {
+   "de": "c",
+   "a": "c",
+   "duree": 0.4,
+   "nom": "tenue",
+   "legende": "Le bas du dos reste collé au sol"
+  },
+  {
+   "de": "c",
+   "a": "a",
+   "duree": 0.92,
+   "nom": "retour",
+   "legende": "On revient lentement, puis on change de côté",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.53,
+   "nom": "aller",
+   "legende": "On allonge une jambe et le bras opposé"
+  }
+ ]
+}

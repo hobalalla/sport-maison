@@ -145,7 +145,8 @@ for co,L in(('D','L'),('G','R')):   # le poing est rangé dans le repère de la 
 dif=np.where(np.abs(Pg-P).max(1)>2e-4)[0]
 # --- muscles
 A=MU.areas(R);carte={'pectoraux':['Chest'],'epaules-avant':['Front Delts'],'epaules-milieu':['Side Delts'],'epaules-arriere':['Rear Delts'],'triceps':['Triceps'],'biceps':['Biceps'],'avant-bras':['Forearms'],
- 'haut-du-dos':['Upper Back','Traps'],'dorsaux':['Lats'],'lombaires':['Lower Back'],'abdos':['Core'],'obliques':['Obliques'],'fessiers':['Glutes'],'quadriceps':['Quads'],'ischios':['Hamstrings'],'mollets':['Calves'],'flechisseurs-hanche':['Hip Flexors']}
+ 'haut-du-dos':['Upper Back','Traps'],'dorsaux':['Lats'],'lombaires':['Lower Back'],'abdos':['Core'],'obliques':['Obliques'],'fessiers':['Glutes'],'quadriceps':['Quads'],'ischios':['Hamstrings'],'mollets':['Calves'],'flechisseurs-hanche':['Hip Flexors'],'adducteurs':['Adductors'],'tibias':['Tibialis']}
+c['muscles']=[*c['muscles'],*(k for k in carte if k not in c['muscles'])]
 MM=np.zeros((N,len(c['muscles'])));deg=np.zeros(N);np.add.at(deg,tri.ravel(),1);pris=np.zeros(len(tri),bool)
 for k in carte:
     m=np.logical_or.reduce([A[a] for a in carte[k]])&~pris;pris|=m;v=np.zeros(N);np.add.at(v,tri[m].ravel(),1);MM[:,c['muscles'].index(k)]=v/np.maximum(deg,1)

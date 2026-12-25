@@ -1,0 +1,343 @@
+{
+ "halteres": "droite",
+ "prise": "dedans",
+ "banc": {
+  "x": 0
+ },
+ "poses": {
+  "a": {
+   "bassin": [
+    0.12,
+    0.565,
+    0
+   ],
+   "tronc": {
+    "incl": -90
+   },
+   "tete": 4,
+   "mainD": {
+    "tronc": [
+     0.536,
+     -0.029,
+     0.219
+    ]
+   },
+   "poleCoude": [
+    0.52,
+    -0.02,
+    0.86
+   ],
+   "mainG": {
+    "tronc": [
+     0.211,
+     -0.308,
+     -0.109
+    ]
+   },
+   "piedD": [
+    0.621,
+    0.08,
+    0.238
+   ],
+   "poleGenou": [
+    0.67,
+    0.68,
+    0.29
+   ],
+   "orteils": [
+    0.92,
+    0,
+    0.4
+   ],
+   "effort": {
+    "pectoraux": 0.35,
+    "epaules-avant": 0.17,
+    "triceps": 0.16,
+    "abdos": 0.14,
+    "obliques": 0.12
+   },
+   "poleCoudeG": [
+    0.52,
+    -0.02,
+    -0.86
+   ]
+  },
+  "b": {
+   "bassin": [
+    0.12,
+    0.565,
+    0
+   ],
+   "tronc": {
+    "incl": -90
+   },
+   "tete": 4,
+   "mainD": {
+    "tronc": [
+     0.277,
+     -0.111,
+     0.343
+    ]
+   },
+   "poleCoude": [
+    0.5,
+    -0.5,
+    0.71
+   ],
+   "mainG": {
+    "tronc": [
+     0.263,
+     -0.271,
+     -0.149
+    ]
+   },
+   "piedD": [
+    0.621,
+    0.08,
+    0.238
+   ],
+   "poleGenou": [
+    0.67,
+    0.68,
+    0.29
+   ],
+   "orteils": [
+    0.92,
+    0,
+    0.4
+   ],
+   "effort": {
+    "pectoraux": 0.69,
+    "epaules-avant": 0.34,
+    "triceps": 0.31,
+    "abdos": 0.28,
+    "obliques": 0.24
+   },
+   "poleCoudeG": [
+    0.5,
+    -0.5,
+    -0.71
+   ]
+  },
+  "c": {
+   "bassin": [
+    0.12,
+    0.565,
+    0
+   ],
+   "tronc": {
+    "incl": -90
+   },
+   "tete": 4,
+   "mainD": {
+    "tronc": [
+     0.02,
+     -0.147,
+     0.447
+    ]
+   },
+   "poleCoude": [
+    0.35,
+    -0.94,
+    -0.01
+   ],
+   "mainG": {
+    "tronc": [
+     0.289,
+     -0.245,
+     -0.181
+    ]
+   },
+   "poleCoudeG": [
+    0.61,
+    -0.4,
+    -0.68
+   ],
+   "piedD": [
+    0.621,
+    0.08,
+    0.238
+   ],
+   "poleGenou": [
+    0.67,
+    0.68,
+    0.29
+   ],
+   "orteils": [
+    0.92,
+    0,
+    0.4
+   ],
+   "effort": {
+    "pectoraux": 1.0,
+    "epaules-avant": 0.5,
+    "triceps": 0.45,
+    "abdos": 0.4,
+    "obliques": 0.35
+   }
+  },
+  "d": {
+   "bassin": [
+    0.12,
+    0.565,
+    0
+   ],
+   "tronc": {
+    "incl": -90
+   },
+   "dos": -3,
+   "tete": 6,
+   "mainD": {
+    "tronc": [
+     0.312,
+     -0.112,
+     0.327
+    ]
+   },
+   "poleCoude": [
+    0.53,
+    -0.4,
+    0.75
+   ],
+   "mainG": {
+    "tronc": [
+     0.251,
+     -0.282,
+     -0.144
+    ]
+   },
+   "piedD": [
+    0.621,
+    0.08,
+    0.238
+   ],
+   "poleGenou": [
+    0.67,
+    0.68,
+    0.29
+   ],
+   "orteils": [
+    0.92,
+    0,
+    0.4
+   ],
+   "effort": {
+    "pectoraux": 0.65,
+    "epaules-avant": 0.33,
+    "triceps": 0.29,
+    "abdos": 0.26,
+    "obliques": 0.23
+   },
+   "poleCoudeG": [
+    0.53,
+    -0.4,
+    -0.75
+   ]
+  },
+  "e": {
+   "bassin": [
+    0.12,
+    0.565,
+    0
+   ],
+   "tronc": {
+    "incl": -90
+   },
+   "dos": -3,
+   "tete": 6,
+   "mainD": {
+    "tronc": [
+     0.536,
+     -0.047,
+     0.219
+    ]
+   },
+   "poleCoude": [
+    0.52,
+    -0.01,
+    0.86
+   ],
+   "mainG": {
+    "tronc": [
+     0.202,
+     -0.314,
+     -0.109
+    ]
+   },
+   "piedD": [
+    0.621,
+    0.08,
+    0.238
+   ],
+   "poleGenou": [
+    0.67,
+    0.68,
+    0.29
+   ],
+   "orteils": [
+    0.92,
+    0,
+    0.4
+   ],
+   "effort": {
+    "pectoraux": 0.41,
+    "epaules-avant": 0.2,
+    "triceps": 0.18,
+    "abdos": 0.16,
+    "obliques": 0.14
+   },
+   "poleCoudeG": [
+    0.52,
+    -0.01,
+    -0.86
+   ]
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 0.59,
+   "nom": "aller",
+   "legende": "On descend l'haltère à côté de la poitrine"
+  },
+  {
+   "de": "b",
+   "a": "c",
+   "duree": 0.59,
+   "nom": "aller",
+   "legende": "On descend l'haltère à côté de la poitrine"
+  },
+  {
+   "de": "c",
+   "a": "c",
+   "duree": 0.33,
+   "nom": "tenue",
+   "legende": "En bas : le buste reste droit, abdos serrés"
+  },
+  {
+   "de": "c",
+   "a": "d",
+   "duree": 0.59,
+   "nom": "retour",
+   "legende": "On pousse vers le plafond",
+   "intensite": 0.8
+  },
+  {
+   "de": "d",
+   "a": "e",
+   "duree": 0.52,
+   "nom": "retour",
+   "legende": "On pousse vers le plafond",
+   "intensite": 0.8
+  },
+  {
+   "de": "e",
+   "a": "a",
+   "duree": 0.78,
+   "nom": "retour",
+   "legende": "On pousse vers le plafond",
+   "intensite": 0.8
+  }
+ ]
+}

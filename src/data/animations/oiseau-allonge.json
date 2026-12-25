@@ -1,0 +1,181 @@
+{
+ "halteres": "droite",
+ "prise": "haut",
+ "banc": {
+  "x": 0,
+  "angle": 180
+ },
+ "poses": {
+  "a": {
+   "bassin": [
+    -0.12,
+    0.677,
+    -0.06
+   ],
+   "tronc": {
+    "incl": 90,
+    "rot": -90
+   },
+   "mainD": {
+    "tronc": [
+     0.532,
+     -0.086,
+     0.041
+    ]
+   },
+   "poleCoude": [
+    -0.02,
+    0.97,
+    0.22
+   ],
+   "mainG": {
+    "tronc": [
+     0.06,
+     0.34,
+     -0.17
+    ]
+   },
+   "poleCoudeG": [
+    0.4,
+    0.1,
+    1
+   ],
+   "piedD": [
+    -0.55,
+    0.69,
+    -0.32
+   ],
+   "piedG": [
+    -0.55,
+    0.53,
+    -0.32
+   ],
+   "poleGenou": [
+    -0.2,
+    0,
+    1
+   ],
+   "poleGenouG": [
+    -0.2,
+    0,
+    1
+   ],
+   "orteils": [
+    -1,
+    -0.1,
+    0.1
+   ],
+   "orteilsG": [
+    -1,
+    -0.1,
+    0.1
+   ],
+   "effort": {
+    "epaules-arriere": 0.35,
+    "haut-du-dos": 0.17,
+    "epaules-milieu": 0.16
+   }
+  },
+  "b": {
+   "bassin": [
+    -0.12,
+    0.677,
+    -0.06
+   ],
+   "tronc": {
+    "incl": 90,
+    "rot": -90
+   },
+   "mainD": {
+    "tronc": [
+     0.129,
+     -0.07,
+     0.738
+    ]
+   },
+   "poleCoude": [
+    -0.2,
+    0.1,
+    -0.97
+   ],
+   "mainG": {
+    "tronc": [
+     0.06,
+     0.34,
+     -0.17
+    ]
+   },
+   "poleCoudeG": [
+    0.4,
+    0.1,
+    1
+   ],
+   "piedD": [
+    -0.55,
+    0.69,
+    -0.32
+   ],
+   "piedG": [
+    -0.55,
+    0.53,
+    -0.32
+   ],
+   "poleGenou": [
+    -0.2,
+    0,
+    1
+   ],
+   "poleGenouG": [
+    -0.2,
+    0,
+    1
+   ],
+   "orteils": [
+    -1,
+    -0.1,
+    0.1
+   ],
+   "orteilsG": [
+    -1,
+    -0.1,
+    0.1
+   ],
+   "effort": {
+    "epaules-arriere": 1,
+    "haut-du-dos": 0.5,
+    "epaules-milieu": 0.45
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 0.98,
+   "nom": "aller",
+   "legende": "On ouvre le bras vers le plafond"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 0.39,
+   "nom": "tenue",
+   "legende": "En haut : on serre l'omoplate"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 1.24,
+   "nom": "retour",
+   "legende": "On redescend lentement devant soi",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.59,
+   "nom": "aller",
+   "legende": "On ouvre le bras vers le plafond"
+  }
+ ]
+}

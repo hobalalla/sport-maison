@@ -1,0 +1,128 @@
+{
+ "halteres": "mains",
+ "prise": "pronation",
+ "poses": {
+  "a": {
+   "bassin": [
+    0.068,
+    0.961,
+    0
+   ],
+   "tronc": {
+    "incl": 2
+   },
+   "mainD": {
+    "tronc": [
+     0.003,
+     0.566,
+     0.274
+    ]
+   },
+   "poleCoude": [
+    -0.38,
+    -0.17,
+    0.91
+   ],
+   "piedD": [
+    -0.017,
+    0.08,
+    0.173
+   ],
+   "poleGenou": [
+    0.95,
+    0.08,
+    0.29
+   ],
+   "orteils": [
+    0.92,
+    0,
+    0.39
+   ],
+   "effort": {
+    "quadriceps": 0.35,
+    "epaules-milieu": 0.32,
+    "fessiers": 0.17,
+    "abdos": 0.16,
+    "haut-du-dos": 0.14,
+    "triceps": 0.12
+   }
+  },
+  "b": {
+   "bassin": [
+    -0.07,
+    0.532,
+    0
+   ],
+   "tronc": {
+    "incl": 24
+   },
+   "tete": -8,
+   "mainD": {
+    "tronc": [
+     -0.24,
+     0.501,
+     0.315
+    ]
+   },
+   "poleCoude": [
+    -0.37,
+    -0.27,
+    0.89
+   ],
+   "piedD": [
+    -0.017,
+    0.08,
+    0.173
+   ],
+   "poleGenou": [
+    0.94,
+    0.21,
+    0.27
+   ],
+   "orteils": [
+    0.92,
+    0,
+    0.39
+   ],
+   "effort": {
+    "quadriceps": 1.0,
+    "epaules-milieu": 0.92,
+    "fessiers": 0.5,
+    "abdos": 0.45,
+    "haut-du-dos": 0.4,
+    "triceps": 0.35
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 1.77,
+   "nom": "aller",
+   "legende": "On descend lentement, bras tendus vers le plafond"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 0.46,
+   "nom": "tenue",
+   "legende": "En bas : haltères au-dessus des pieds, ventre serré"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 1.44,
+   "nom": "retour",
+   "legende": "On remonte sans bouger les bras",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.72,
+   "nom": "aller",
+   "legende": "On descend lentement, bras tendus vers le plafond"
+  }
+ ]
+}

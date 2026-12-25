@@ -15,7 +15,7 @@
   "mode": "duree",
   "impact": true,
   "plusDur": {
-    "texte": "Talons-fesses plus rapides, ou en avançant sur quelques mètres."
+    "id": "sauts-chevilles"
   },
   "essentiel": "Buste droit, genoux vers le bas",
   "depart": "Debout, pieds largeur de hanches.",

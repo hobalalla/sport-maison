@@ -1,0 +1,50 @@
+{
+  "id": "rowing-prise-inversee-banc",
+  "nom": "Rowing sur banc incliné, prise inversée",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "dorsaux",
+    "biceps"
+  ],
+  "musclesSecondaires": [
+    "haut-du-dos",
+    "avant-bras"
+  ],
+  "materiel": [
+    "banc-inclinable",
+    "halteres"
+  ],
+  "charge": "moyen",
+  "dossier": 40,
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "rowing-incline-coudes-serres"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "rowing-paumes-avant"
+  },
+  "essentiel": "Paumes vers l'avant, coudes près du corps",
+  "depart": "À plat ventre sur le dossier incliné, un haltère dans chaque main, paumes tournées vers l'avant.",
+  "execution": [
+    "Garde la poitrine collée au dossier.",
+    "Tire les coudes vers les hanches, paumes vers l'avant.",
+    "Serre le dos une seconde.",
+    "Redescends jusqu'à tendre les bras."
+  ],
+  "respiration": "Souffle en tirant, inspire en redescendant.",
+  "erreurs": [
+    "Décoller la poitrine",
+    "Poignets qui cassent",
+    "Coudes qui s'écartent"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 75
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

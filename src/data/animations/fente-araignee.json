@@ -1,0 +1,776 @@
+{
+ "tapis": true,
+ "poses": {
+  "a": {
+   "bassin": [
+    0.02,
+    0.4,
+    0
+   ],
+   "tronc": {
+    "incl": 78
+   },
+   "tete": -20,
+   "mainD": [
+    0.377,
+    0.03,
+    0.184
+   ],
+   "poleCoude": [
+    -0.8,
+    0.06,
+    0.6
+   ],
+   "piedD": [
+    -0.848,
+    0.234,
+    0.141
+   ],
+   "poleGenou": [
+    0.31,
+    -0.87,
+    0.38
+   ],
+   "orteils": [
+    0.45,
+    -0.88,
+    0.15
+   ],
+   "effort": {
+    "flechisseurs-hanche": 0.35,
+    "adducteurs": 0.17,
+    "fessiers": 0.16,
+    "epaules-avant": 0.14
+   }
+  },
+  "b": {
+   "bassin": [
+    0.018,
+    0.419,
+    0
+   ],
+   "tronc": {
+    "incl": 80
+   },
+   "tete": -18,
+   "mainD": [
+    0.377,
+    0.03,
+    0.184
+   ],
+   "poleCoude": [
+    -0.8,
+    0.06,
+    0.6
+   ],
+   "piedD": [
+    -0.198,
+    0.303,
+    0.223
+   ],
+   "piedG": [
+    -0.847,
+    0.234,
+    -0.141
+   ],
+   "poleGenou": [
+    0.67,
+    -0.2,
+    0.72
+   ],
+   "poleGenouG": [
+    0.31,
+    -0.89,
+    -0.34
+   ],
+   "orteils": [
+    0.74,
+    -0.65,
+    0.18
+   ],
+   "orteilsG": [
+    0.45,
+    -0.88,
+    -0.15
+   ],
+   "effort": {
+    "flechisseurs-hanche": 0.7,
+    "adducteurs": 0.35,
+    "fessiers": 0.32,
+    "epaules-avant": 0.28
+   }
+  },
+  "c": {
+   "bassin": [
+    0.006,
+    0.35,
+    0
+   ],
+   "tronc": {
+    "incl": 80
+   },
+   "tete": -18,
+   "mainD": [
+    0.377,
+    0.03,
+    0.184
+   ],
+   "poleCoude": [
+    -0.8,
+    0.04,
+    0.6
+   ],
+   "piedD": [
+    0.297,
+    0.098,
+    0.285
+   ],
+   "piedG": [
+    -0.848,
+    0.239,
+    -0.141
+   ],
+   "poleGenou": [
+    0.49,
+    0.85,
+    0.18
+   ],
+   "poleGenouG": [
+    0.12,
+    -0.97,
+    -0.19
+   ],
+   "orteils": [
+    0.94,
+    -0.06,
+    0.33
+   ],
+   "orteilsG": [
+    0.45,
+    -0.88,
+    -0.15
+   ],
+   "effort": {
+    "flechisseurs-hanche": 0.95,
+    "adducteurs": 0.47,
+    "fessiers": 0.43,
+    "epaules-avant": 0.38
+   }
+  },
+  "d": {
+   "bassin": [
+    0.003,
+    0.333,
+    0
+   ],
+   "tronc": {
+    "incl": 80
+   },
+   "tete": -18,
+   "mainD": [
+    0.377,
+    0.03,
+    0.184
+   ],
+   "poleCoude": [
+    -0.8,
+    0.03,
+    0.6
+   ],
+   "piedD": [
+    0.395,
+    0.082,
+    0.297
+   ],
+   "piedG": [
+    -0.848,
+    0.239,
+    -0.141
+   ],
+   "poleGenou": [
+    0.38,
+    0.9,
+    0.21
+   ],
+   "poleGenouG": [
+    0.1,
+    -0.98,
+    -0.17
+   ],
+   "orteils": [
+    0.94,
+    0.06,
+    0.35
+   ],
+   "orteilsG": [
+    0.45,
+    -0.88,
+    -0.15
+   ],
+   "effort": {
+    "flechisseurs-hanche": 1,
+    "adducteurs": 0.5,
+    "fessiers": 0.45,
+    "epaules-avant": 0.4
+   }
+  },
+  "e": {
+   "bassin": [
+    0.007,
+    0.339,
+    0
+   ],
+   "tronc": {
+    "incl": 80
+   },
+   "tete": -18,
+   "mainD": [
+    0.377,
+    0.03,
+    0.184
+   ],
+   "poleCoude": [
+    -0.8,
+    0.04,
+    0.6
+   ],
+   "piedD": [
+    0.248,
+    0.121,
+    0.279
+   ],
+   "piedG": [
+    -0.848,
+    0.238,
+    -0.141
+   ],
+   "poleGenou": [
+    0.51,
+    0.85,
+    0.13
+   ],
+   "poleGenouG": [
+    0.11,
+    -0.97,
+    -0.21
+   ],
+   "orteils": [
+    0.94,
+    -0.12,
+    0.31
+   ],
+   "orteilsG": [
+    0.45,
+    -0.88,
+    -0.15
+   ],
+   "effort": {
+    "flechisseurs-hanche": 0.92,
+    "adducteurs": 0.46,
+    "fessiers": 0.42,
+    "epaules-avant": 0.37
+   }
+  },
+  "f": {
+   "bassin": [
+    0.014,
+    0.425,
+    0
+   ],
+   "tronc": {
+    "incl": 80
+   },
+   "tete": -19,
+   "mainD": [
+    0.377,
+    0.03,
+    0.184
+   ],
+   "poleCoude": [
+    -0.8,
+    0.05,
+    0.6
+   ],
+   "piedD": [
+    -0.318,
+    0.315,
+    0.208
+   ],
+   "piedG": [
+    -0.851,
+    0.234,
+    -0.141
+   ],
+   "poleGenou": [
+    0.45,
+    -0.33,
+    0.83
+   ],
+   "poleGenouG": [
+    0.32,
+    -0.88,
+    -0.36
+   ],
+   "orteils": [
+    0.66,
+    -0.73,
+    0.17
+   ],
+   "orteilsG": [
+    0.45,
+    -0.88,
+    -0.15
+   ],
+   "effort": {
+    "flechisseurs-hanche": 0.65,
+    "adducteurs": 0.32,
+    "fessiers": 0.29,
+    "epaules-avant": 0.26
+   }
+  },
+  "g": {
+   "bassin": [
+    -0.02,
+    0.405,
+    0.002
+   ],
+   "tronc": {
+    "incl": 79
+   },
+   "tete": -20,
+   "mainD": [
+    0.377,
+    0.03,
+    0.184
+   ],
+   "poleCoude": [
+    -0.8,
+    -0.01,
+    0.6
+   ],
+   "piedD": [
+    -0.889,
+    0.235,
+    0.135
+   ],
+   "piedG": [
+    -0.653,
+    0.269,
+    -0.165
+   ],
+   "poleGenou": [
+    0.29,
+    -0.9,
+    0.32
+   ],
+   "poleGenouG": [
+    0.23,
+    -0.69,
+    -0.69
+   ],
+   "orteils": [
+    0.43,
+    -0.89,
+    0.15
+   ],
+   "effort": {
+    "flechisseurs-hanche": 0.45,
+    "adducteurs": 0.23,
+    "fessiers": 0.2,
+    "epaules-avant": 0.18
+   }
+  },
+  "h": {
+   "bassin": [
+    0.012,
+    0.381,
+    0
+   ],
+   "tronc": {
+    "incl": 80
+   },
+   "tete": -19,
+   "mainD": [
+    0.377,
+    0.03,
+    0.184
+   ],
+   "poleCoude": [
+    -0.8,
+    0.05,
+    0.6
+   ],
+   "piedD": [
+    -0.848,
+    0.234,
+    0.141
+   ],
+   "piedG": [
+    0.064,
+    0.206,
+    -0.257
+   ],
+   "poleGenou": [
+    0.17,
+    -0.95,
+    0.26
+   ],
+   "poleGenouG": [
+    0.82,
+    0.57,
+    -0.1
+   ],
+   "orteils": [
+    0.45,
+    -0.88,
+    0.15
+   ],
+   "orteilsG": [
+    0.89,
+    -0.36,
+    -0.26
+   ],
+   "effort": {
+    "flechisseurs-hanche": 0.82,
+    "adducteurs": 0.41,
+    "fessiers": 0.37,
+    "epaules-avant": 0.33
+   }
+  },
+  "i": {
+   "bassin": [
+    0.003,
+    0.333,
+    0
+   ],
+   "tronc": {
+    "incl": 80
+   },
+   "tete": -20,
+   "mainD": [
+    0.377,
+    0.03,
+    0.184
+   ],
+   "poleCoude": [
+    -0.8,
+    0.03,
+    0.6
+   ],
+   "piedD": [
+    -0.848,
+    0.239,
+    0.141
+   ],
+   "piedG": [
+    0.395,
+    0.082,
+    -0.297
+   ],
+   "poleGenou": [
+    0.1,
+    -0.98,
+    0.17
+   ],
+   "poleGenouG": [
+    0.38,
+    0.9,
+    -0.21
+   ],
+   "orteils": [
+    0.45,
+    -0.88,
+    0.15
+   ],
+   "orteilsG": [
+    0.94,
+    0.06,
+    -0.35
+   ],
+   "effort": {
+    "flechisseurs-hanche": 0.99,
+    "adducteurs": 0.49,
+    "fessiers": 0.44,
+    "epaules-avant": 0.39
+   }
+  },
+  "j": {
+   "bassin": [
+    0.006,
+    0.331,
+    0
+   ],
+   "tronc": {
+    "incl": 80
+   },
+   "tete": -19,
+   "mainD": [
+    0.377,
+    0.03,
+    0.184
+   ],
+   "poleCoude": [
+    -0.8,
+    0.04,
+    0.6
+   ],
+   "piedD": [
+    -0.848,
+    0.239,
+    0.141
+   ],
+   "piedG": [
+    0.297,
+    0.098,
+    -0.285
+   ],
+   "poleGenou": [
+    0.1,
+    -0.98,
+    0.2
+   ],
+   "poleGenouG": [
+    0.46,
+    0.87,
+    -0.16
+   ],
+   "orteils": [
+    0.45,
+    -0.88,
+    0.15
+   ],
+   "orteilsG": [
+    0.94,
+    -0.06,
+    -0.33
+   ],
+   "effort": {
+    "flechisseurs-hanche": 0.94,
+    "adducteurs": 0.47,
+    "fessiers": 0.42,
+    "epaules-avant": 0.38
+   }
+  },
+  "k": {
+   "bassin": [
+    0.014,
+    0.384,
+    0
+   ],
+   "tronc": {
+    "incl": 80
+   },
+   "tete": -19,
+   "mainD": [
+    0.377,
+    0.03,
+    0.184
+   ],
+   "poleCoude": [
+    -0.8,
+    0.05,
+    0.6
+   ],
+   "piedD": [
+    -0.848,
+    0.234,
+    0.141
+   ],
+   "piedG": [
+    -0.003,
+    0.233,
+    -0.248
+   ],
+   "poleGenou": [
+    0.17,
+    -0.94,
+    0.29
+   ],
+   "poleGenouG": [
+    0.91,
+    0.36,
+    -0.18
+   ],
+   "orteils": [
+    0.45,
+    -0.88,
+    0.15
+   ],
+   "orteilsG": [
+    0.86,
+    -0.45,
+    -0.24
+   ],
+   "effort": {
+    "flechisseurs-hanche": 0.79,
+    "adducteurs": 0.39,
+    "fessiers": 0.35,
+    "epaules-avant": 0.32
+   }
+  },
+  "l": {
+   "bassin": [
+    0.018,
+    0.418,
+    0
+   ],
+   "tronc": {
+    "incl": 80
+   },
+   "tete": -19,
+   "mainD": [
+    0.377,
+    0.03,
+    0.184
+   ],
+   "poleCoude": [
+    -0.8,
+    0.06,
+    0.6
+   ],
+   "piedD": [
+    -0.847,
+    0.234,
+    0.141
+   ],
+   "piedG": [
+    -0.198,
+    0.303,
+    -0.223
+   ],
+   "poleGenou": [
+    0.31,
+    -0.89,
+    0.34
+   ],
+   "poleGenouG": [
+    0.67,
+    -0.2,
+    -0.72
+   ],
+   "orteils": [
+    0.45,
+    -0.88,
+    0.15
+   ],
+   "orteilsG": [
+    0.74,
+    -0.65,
+    -0.18
+   ],
+   "effort": {
+    "flechisseurs-hanche": 0.7,
+    "adducteurs": 0.35,
+    "fessiers": 0.31,
+    "epaules-avant": 0.28
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 0.73,
+   "nom": "étape 1",
+   "legende": "On avance un pied à côté de la main"
+  },
+  {
+   "de": "b",
+   "a": "c",
+   "duree": 0.53,
+   "nom": "étape 1",
+   "legende": "On avance un pied à côté de la main"
+  },
+  {
+   "de": "c",
+   "a": "d",
+   "duree": 0.4,
+   "nom": "étape 1",
+   "legende": "On avance un pied à côté de la main"
+  },
+  {
+   "de": "d",
+   "a": "d",
+   "duree": 0.86,
+   "nom": "étape 2",
+   "legende": "On laisse descendre les hanches, une seconde"
+  },
+  {
+   "de": "d",
+   "a": "e",
+   "duree": 0.46,
+   "nom": "étape 3",
+   "legende": "On revient en planche, puis on change de côté"
+  },
+  {
+   "de": "e",
+   "a": "f",
+   "duree": 0.6,
+   "nom": "étape 3",
+   "legende": "On revient en planche, puis on change de côté"
+  },
+  {
+   "de": "f",
+   "a": "a",
+   "duree": 0.6,
+   "nom": "étape 3",
+   "legende": "On revient en planche, puis on change de côté"
+  },
+  {
+   "de": "a",
+   "a": "g",
+   "duree": 0.26,
+   "nom": "étape 3",
+   "legende": "On revient en planche, puis on change de côté"
+  },
+  {
+   "de": "g",
+   "a": "h",
+   "duree": 0.73,
+   "nom": "étape 1",
+   "legende": "On avance un pied à côté de la main"
+  },
+  {
+   "de": "h",
+   "a": "i",
+   "duree": 0.66,
+   "nom": "étape 1",
+   "legende": "On avance un pied à côté de la main"
+  },
+  {
+   "de": "i",
+   "a": "i",
+   "duree": 0.86,
+   "nom": "étape 2",
+   "legende": "On laisse descendre les hanches, une seconde"
+  },
+  {
+   "de": "i",
+   "a": "j",
+   "duree": 0.4,
+   "nom": "étape 3",
+   "legende": "On revient en planche, puis on change de côté"
+  },
+  {
+   "de": "j",
+   "a": "k",
+   "duree": 0.33,
+   "nom": "étape 3",
+   "legende": "On revient en planche, puis on change de côté"
+  },
+  {
+   "de": "k",
+   "a": "l",
+   "duree": 0.2,
+   "nom": "étape 3",
+   "legende": "On revient en planche, puis on change de côté"
+  },
+  {
+   "de": "l",
+   "a": "a",
+   "duree": 0.8,
+   "nom": "étape 3",
+   "legende": "On revient en planche, puis on change de côté"
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "y-t-incline",
+  "nom": "Y et T, poitrine sur le banc",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "haut-du-dos",
+    "epaules-arriere"
+  ],
+  "musclesSecondaires": [
+    "epaules-milieu"
+  ],
+  "materiel": [
+    "banc-inclinable"
+  ],
+  "dossier": 40,
+  "materielOptionnel": [
+    "halteres"
+  ],
+  "plusFacile": {
+    "id": "y-au-sol"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "elevations-en-y"
+  },
+  "essentiel": "Bras en Y, puis en T, sans hausser les épaules",
+  "depart": "À plat ventre sur le dossier incliné, bras pendants, sans charge pour commencer.",
+  "execution": [
+    "Lève les bras en diagonale devant toi pour former un Y.",
+    "Redescends lentement.",
+    "Lève-les ensuite sur les côtés pour former un T.",
+    "Garde les pouces vers le plafond."
+  ],
+  "respiration": "Souffle en levant, inspire en redescendant.",
+  "erreurs": [
+    "Hausser les épaules vers les oreilles",
+    "Décoller la poitrine",
+    "Aller trop vite"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 8,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

@@ -1,0 +1,190 @@
+{
+ "poses": {
+  "a": {
+   "bassin": [
+    0.123,
+    0.96,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "mainD": {
+    "tronc": [
+     0.09,
+     -0.305,
+     0.304
+    ]
+   },
+   "poleCoude": [
+    -0.24,
+    0.21,
+    0.95
+   ],
+   "mainG": {
+    "tronc": [
+     0.078,
+     -0.272,
+     -0.304
+    ]
+   },
+   "piedD": [
+    0.025,
+    0.08,
+    0.137
+   ],
+   "poleGenou": [
+    0.99,
+    0.05,
+    0.12
+   ],
+   "orteils": [
+    0.97,
+    0,
+    0.24
+   ],
+   "effort": {
+    "ischios": 0.35,
+    "fessiers": 0.32,
+    "lombaires": 0.17
+   },
+   "poleCoudeG": [
+    -0.24,
+    0.21,
+    -0.95
+   ]
+  },
+  "b": {
+   "bassin": [
+    0.024,
+    0.934,
+    0
+   ],
+   "tronc": {
+    "incl": 21
+   },
+   "tete": -7,
+   "mainD": {
+    "tronc": [
+     0.146,
+     -0.273,
+     0.241
+    ]
+   },
+   "poleCoude": [
+    -0.45,
+    0.03,
+    0.89
+   ],
+   "piedD": [
+    0.025,
+    0.08,
+    0.137
+   ],
+   "poleGenou": [
+    0.99,
+    0.03,
+    0.12
+   ],
+   "orteils": [
+    0.97,
+    0,
+    0.24
+   ],
+   "effort": {
+    "ischios": 0.57,
+    "fessiers": 0.53,
+    "lombaires": 0.29
+   }
+  },
+  "c": {
+   "bassin": [
+    -0.123,
+    0.867,
+    0
+   ],
+   "tronc": {
+    "incl": 62
+   },
+   "tete": -14,
+   "mainD": {
+    "tronc": [
+     0.259,
+     -0.121,
+     0.229
+    ]
+   },
+   "poleCoude": [
+    -0.45,
+    0.03,
+    0.89
+   ],
+   "piedD": [
+    0.025,
+    0.08,
+    0.137
+   ],
+   "poleGenou": [
+    0.96,
+    0.24,
+    0.11
+   ],
+   "orteils": [
+    0.97,
+    0,
+    0.24
+   ],
+   "effort": {
+    "ischios": 1,
+    "fessiers": 0.92,
+    "lombaires": 0.5
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 0.92,
+   "nom": "aller",
+   "legende": "On pousse les fesses en arrière, dos plat"
+  },
+  {
+   "de": "b",
+   "a": "c",
+   "duree": 0.92,
+   "nom": "aller",
+   "legende": "On pousse les fesses en arrière, dos plat"
+  },
+  {
+   "de": "c",
+   "a": "c",
+   "duree": 0.39,
+   "nom": "tenue",
+   "legende": "En bas : on sent l'arrière des cuisses"
+  },
+  {
+   "de": "c",
+   "a": "b",
+   "duree": 0.79,
+   "nom": "retour",
+   "legende": "On revient en serrant les fessiers",
+   "intensite": 0.8
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 0.72,
+   "nom": "retour",
+   "legende": "On revient en serrant les fessiers",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.26,
+   "nom": "aller",
+   "legende": "On pousse les fesses en arrière, dos plat"
+  }
+ ]
+}

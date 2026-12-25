@@ -136,18 +136,35 @@ const rangMax = (niveaux: Niveau[]) => Math.max(...niveaux.map(rangNiveau))
 const POUSSER = new Set(['pectoraux', 'triceps', 'epaules-avant'])
 const TIRER = new Set(['dorsaux', 'biceps', 'haut-du-dos', 'epaules-arriere'])
 
-/** « pousser », « tirer » ou rien, d'après les muscles principaux. */
-export function typeMouvement(ex: Exercice): 'pousser' | 'tirer' | null {
-  const p = ex.musclesPrincipaux.filter((m) => POUSSER.has(m)).length
-  const t = ex.musclesPrincipaux.filter((m) => TIRER.has(m)).length
-  if (p > t) return 'pousser'
-  if (t > p) return 'tirer'
-  return null
+interface Fiche {
+  type: 'pousser' | 'tirer' | null
+  /** muscles principaux, un bit par muscle : deux exercices se comparent en une opération */
+  masque: number
+}
+const bits = new Map<string, number>()
+const fiches = new WeakMap<Exercice, Fiche>()
+
+/** Ce que le générateur demande sans arrêt à propos d'un exercice, calculé une seule fois. */
+function fiche(ex: Exercice): Fiche {
+  let f = fiches.get(ex)
+  if (!f) {
+    const p = ex.musclesPrincipaux.filter((m) => POUSSER.has(m)).length
+    const t = ex.musclesPrincipaux.filter((m) => TIRER.has(m)).length
+    let masque = 0
+    for (const m of ex.musclesPrincipaux) {
+      if (!bits.has(m)) bits.set(m, 1 << bits.size)
+      masque |= bits.get(m)!
+    }
+    f = { type: p > t ? 'pousser' : t > p ? 'tirer' : null, masque }
+    fiches.set(ex, f)
+  }
+  return f
 }
 
-export function partageMuscle(a: Exercice, b: Exercice): boolean {
-  return a.musclesPrincipaux.some((m) => b.musclesPrincipaux.includes(m))
-}
+/** « pousser », « tirer » ou rien, d'après les muscles principaux. */
+export const typeMouvement = (ex: Exercice) => fiche(ex).type
+
+export const partageMuscle = (a: Exercice, b: Exercice) => (fiche(a).masque & fiche(b).masque) !== 0
 
 function categorieSlot(c: Exercice['categorie']): string {
   return c === 'Corps entier' ? 'Muscu' : c
@@ -276,30 +293,26 @@ function choisir(
   dejaPris: Set<string>,
   poidsNiveau: (n: Niveau) => number,
 ): { e: Exercice; stricte: boolean } | undefined {
+  const tp = c.precedent && typeMouvement(c.precedent)
+  const zp = p.zone === 'Corps entier' && c.precedent && c.zoneDe ? zonePrincipale(c.precedent, c.zoneDe) : undefined
   const poids = (e: Exercice) => {
     let w = poidsNiveau(e.niveau)
-    const tp = c.precedent && typeMouvement(c.precedent)
     const te = typeMouvement(e)
     if (adapte(e, c.reglage)) w *= 0.4 // on préfère un exercice fait pour ce poids
     if (tp && te && tp !== te) w *= 4 // pousser puis tirer
     if (tp && te && tp === te) w *= 0.3
     // corps entier : on alterne haut et bas du corps
-    if (p.zone === 'Corps entier' && c.precedent && c.zoneDe) {
-      const zp = zonePrincipale(c.precedent, c.zoneDe)
-      const ze = zonePrincipale(e, c.zoneDe)
-      if (zp && ze && zp === ze) w *= 0.2
-    }
+    if (zp && zp === zonePrincipale(e, c.zoneDe!)) w *= 0.2
     return w
   }
   // on garde d'abord la bonne catégorie (quitte à reprendre un exercice déjà fait), puis on élargit
   for (const stricte of [true, false]) {
+    const ctx = { ...c, stricte }
     for (const pool of groupes) {
-      for (const neuf of [true, false]) {
-        const ctx = { ...c, stricte }
-        const liste = pool.filter((e) => (!neuf || !dejaPris.has(e.id)) && admissible(e, ctx))
-        const e = tirer(liste, poids, rnd)
-        if (e) return { e, stricte }
-      }
+      const permis = pool.filter((e) => admissible(e, ctx))
+      const neufs = permis.filter((e) => !dejaPris.has(e.id))
+      const e = tirer(neufs.length ? neufs : permis, poids, rnd)
+      if (e) return { e, stricte }
     }
   }
   return undefined
@@ -344,6 +357,8 @@ interface Preparation {
   pool: Exercice[]
   secours: Exercice[]
   poidsNiveau: (n: Niveau) => number
+  /** durée de l'exercice avec deux séries */
+  dureeMini: (e: Exercice, reglage?: Charge) => number
 }
 
 function preparer(p: Parametres, cat: Catalogue): Preparation {
@@ -351,15 +366,25 @@ function preparer(p: Parametres, cat: Catalogue): Preparation {
   const faisables = cat.exercices.filter((e) => possible(e, p, cat))
   const pool = candidatsCorps(p, cat)
   // autant de chances pour chaque niveau choisi, même s'il compte peu d'exercices
-  const nb = (n: Niveau) => pool.filter((e) => e.niveau === n).length
+  const nb = new Map(NIVEAUX.map((n) => [n, pool.filter((e) => e.niveau === n).length]))
+  const durees = new Map<string, number>()
   return {
+    dureeMini: (e, reglage) => {
+      const cle = e.id + (e.charge && reglage ? reglage : '')
+      let d = durees.get(cle)
+      if (d === undefined) {
+        const b = ajusterDosage(e, p.niveaux, 'corps', reglage)
+        durees.set(cle, (d = dureeBloc({ ...b, series: Math.min(2, b.series) })))
+      }
+      return d
+    },
     parId: new Map(cat.exercices.map((e) => [e.id, e])),
     zoneDe,
     echauffement: faisables.filter(pourEchauffement),
     pool,
     // en dernier recours (peu de matériel) : tout exercice faisable de la bonne zone
     secours: faisables.filter((e) => (p.envie === 'Mobilité' || e.categorie !== 'Mobilité') && correspondZone(e, p.zone, zoneDe)),
-    poidsNiveau: (n) => (p.niveaux.includes(n) ? 10 / Math.max(5, nb(n)) : 0.1),
+    poidsNiveau: (n) => (p.niveaux.includes(n) ? 10 / Math.max(5, nb.get(n)!) : 0.1),
   }
 }
 
@@ -425,20 +450,28 @@ function essai(p: Parametres, prep: Preparation, suite: Charge[], rnd: () => num
     ? parId.get(echauffement[echauffement.length - 1].exerciceId)
     : undefined
   let premierCardio = true
-  // exercices trop longs pour le temps qui reste : on en essaie un autre
-  const tropLongs = new Set<string>()
+  /** Ce qu'il faut en plus pour changer le poids des haltères avant cet exercice. */
+  const surcoutDe = (charge: Charge | undefined, reglage: Charge | undefined) => {
+    const reglee = corps.findLast((x) => x.charge)?.charge
+    return reglage && charge && reglee && charge !== reglee ? DUREE_REGLAGE - transition(corps[corps.length - 1]) : 0
+  }
   for (let i = 0; total < budget - 45 && i < 60; i++) {
     const voulu = motif[corps.length % motif.length]
     // du plus lourd au plus léger : chaque poids a sa part de la séance
     const reglage = suite.length ? suite[Math.min(suite.length - 1, Math.floor((total / budget) * suite.length))] : undefined
     const ctx: Contexte = { precedent, premierCardio, stricte: true, zoneDe, reglage }
-    const possibles = pool.filter((x) => !tropLongs.has(x.id))
+    // seulement ce qui tient, avec deux séries, dans le temps qui reste
+    const surcout = surcoutDe(reglage, reglage)
+    const tient = (x: Exercice) => prep.dureeMini(x, reglage) + (x.charge ? surcout : 0) <= budget - total + 45
+    const possibles = pool.filter(tient)
+    const deCategorie = possibles.filter((x) => categorieSlot(x.categorie) === voulu)
     // séance mixte : le premier cardio et la première muscu passent avant l'alternance des muscles
     const absent = p.envie === 'Mixte' && !corps.some((b) => categorieSlot(parId.get(b.exerciceId)!.categorie) === voulu)
     const trouve =
-      (absent ? choisir([possibles.filter((x) => categorieSlot(x.categorie) === voulu)], ctx, p, rnd, pris, poidsNiveau) : undefined) ??
-      choisir([possibles.filter((x) => categorieSlot(x.categorie) === voulu), possibles], ctx, p, rnd, pris, poidsNiveau) ??
-      choisir([secours.filter((x) => !tropLongs.has(x.id))], ctx, p, rnd, pris, poidsNiveau)
+      (absent ? choisir([deCategorie], ctx, p, rnd, pris, poidsNiveau) : undefined) ??
+      choisir([deCategorie, possibles], ctx, p, rnd, pris, poidsNiveau) ??
+      // rien ne convient, même sans compter le temps : on élargit
+      (pool.some((x) => admissible(x, { ...ctx, stricte: false })) ? undefined : choisir([secours.filter(tient)], ctx, p, rnd, pris, poidsNiveau))
     if (!trouve) break
     // en muscu, mieux vaut une série de plus que deux exercices qui sollicitent les mêmes muscles
     // (tant que des séries en plus suffisent à remplir le temps)
@@ -447,18 +480,12 @@ function essai(p: Parametres, prep: Preparation, suite: Charge[], rnd: () => num
     const e = trouve.e
     const b = ajusterDosage(e, p.niveaux, 'corps', reglage)
     // changer de poids prend du temps
-    const reglee = corps.findLast((x) => x.charge)?.charge
-    const change = reglage && b.charge && reglee && b.charge !== reglee
-    const surcout = change ? DUREE_REGLAGE - transition(corps[corps.length - 1]) : 0
-    const reste = budget - total - surcout
+    const reglageHalteres = surcoutDe(b.charge, reglage)
+    const reste = budget - total - reglageHalteres
     while (dureeBloc(b) > reste + 45 && b.series > 2) b.series--
-    if (dureeBloc(b) > reste + 45) {
-      tropLongs.add(e.id)
-      continue
-    }
     corps.push(b)
     pris.add(e.id)
-    total += dureeBloc(b) + surcout
+    total += dureeBloc(b) + reglageHalteres
     precedent = e
     if (e.categorie === 'Cardio') premierCardio = false
   }
@@ -466,10 +493,15 @@ function essai(p: Parametres, prep: Preparation, suite: Charge[], rnd: () => num
   let manque = budget - total
   for (let tour = 0; manque > 60 && tour < 30; tour++) {
     if (corps.length > 0) {
-      const b = corps[tour % corps.length]
-      if (b.series >= SERIES_MAX) continue
+      const serie = (b: Bloc) => dureeEffort(b) + b.repos
+      const libres = corps.map((_, i) => corps[(tour + i) % corps.length]).filter((b) => b.series < SERIES_MAX)
+      // chacun son tour, sans dépasser ; sinon, la série qui tombe le plus près
+      const b =
+        libres.find((b) => serie(b) <= manque + 30) ??
+        libres.sort((a, b) => serie(a) - serie(b)).find((b) => serie(b) < 2 * manque)
+      if (!b) break
       b.series++
-      manque -= dureeEffort(b) + b.repos
+      manque -= serie(b)
     } else {
       // pas d'exercice possible dans le corps : échauffement plus long
       const tenues = echauffement.filter((b) => b.secondes && b.secondes < 90)

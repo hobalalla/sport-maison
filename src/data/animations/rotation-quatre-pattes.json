@@ -1,0 +1,150 @@
+{
+ "tapis": true,
+ "poses": {
+  "a": {
+   "bassin": [
+    0,
+    0.485,
+    0
+   ],
+   "tronc": {
+    "incl": 84
+   },
+   "torsion": -25,
+   "tete": -10,
+   "regard": -11,
+   "mainD": [
+    0.44,
+    0.03,
+    0.19
+   ],
+   "poleCoude": [
+    -0.8,
+    0.1,
+    0.55
+   ],
+   "mainG": {
+    "tronc": [
+     0.07,
+     0.17,
+     -0.24
+    ]
+   },
+   "poleCoudeG": [
+    -0.01,
+    -0.87,
+    -0.5
+   ],
+   "piedD": [
+    -0.42,
+    0.07,
+    0.1
+   ],
+   "poleGenou": [
+    1,
+    -1,
+    0
+   ],
+   "orteils": [
+    -1,
+    -0.1,
+    0
+   ],
+   "effort": {
+    "haut-du-dos": 0.35,
+    "obliques": 0.17,
+    "epaules-arriere": 0.16
+   },
+   "priseD": "sol",
+   "priseG": "libre"
+  },
+  "b": {
+   "bassin": [
+    0,
+    0.485,
+    0
+   ],
+   "tronc": {
+    "incl": 84
+   },
+   "torsion": 39,
+   "tete": -9,
+   "regard": 21,
+   "mainD": [
+    0.44,
+    0.03,
+    0.19
+   ],
+   "poleCoude": [
+    -0.8,
+    0.1,
+    0.55
+   ],
+   "mainG": {
+    "tronc": [
+     -0.03,
+     0.17,
+     -0.23
+    ]
+   },
+   "piedD": [
+    -0.42,
+    0.07,
+    0.1
+   ],
+   "poleGenou": [
+    1,
+    -1,
+    0
+   ],
+   "orteils": [
+    -1,
+    -0.1,
+    0
+   ],
+   "effort": {
+    "haut-du-dos": 1.0,
+    "obliques": 0.5,
+    "epaules-arriere": 0.45
+   },
+   "poleCoudeG": [
+    -0.08,
+    0.06,
+    -1
+   ],
+   "priseD": "sol",
+   "priseG": "libre"
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.85,
+   "nom": "aller",
+   "legende": "On ouvre le coude vers le plafond, regard qui suit"
+  },
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 1.32,
+   "nom": "aller",
+   "legende": "On ouvre le coude vers le plafond, regard qui suit"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 1.64,
+   "nom": "tenue",
+   "legende": "On reste une seconde, hanches immobiles"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 1.18,
+   "nom": "retour",
+   "legende": "On ramène le coude vers le bras d'appui",
+   "intensite": 0.8
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "elevations-frontales-incline",
+  "nom": "Élévations frontales, poitrine sur le banc",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "epaules-avant"
+  ],
+  "musclesSecondaires": [
+    "haut-du-dos",
+    "epaules-milieu"
+  ],
+  "materiel": [
+    "banc-inclinable",
+    "halteres"
+  ],
+  "charge": "leger",
+  "dossier": 40,
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "elevations-frontales"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Deux secondes de pause en haut."
+  },
+  "essentiel": "Poitrine collée au dossier, sans élan",
+  "depart": "À plat ventre sur le dossier incliné, un haltère léger dans chaque main, bras pendants.",
+  "execution": [
+    "Garde la poitrine collée au dossier.",
+    "Lève les bras devant toi jusqu'à hauteur d'épaules.",
+    "Marque un temps d'arrêt.",
+    "Redescends lentement."
+  ],
+  "respiration": "Souffle en levant, inspire en redescendant.",
+  "erreurs": [
+    "Décoller la poitrine",
+    "Plier les coudes",
+    "Hausser les épaules",
+    "Haltères trop lourds"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

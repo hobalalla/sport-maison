@@ -1,0 +1,49 @@
+{
+  "id": "halo",
+  "nom": "Halo avec haltère",
+  "categorie": "Mobilité",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "epaules-milieu"
+  ],
+  "musclesSecondaires": [
+    "epaules-arriere",
+    "triceps",
+    "abdos"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "charge": "leger",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "cercles-de-bras"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Cercles plus lents, avec un haltère un peu plus lourd."
+  },
+  "essentiel": "L'haltère tourne autour de la tête, pas l'inverse",
+  "depart": "Debout, un haltère léger tenu à deux mains devant la poitrine, ventre serré.",
+  "execution": [
+    "Fais passer l'haltère d'un côté de la tête.",
+    "Continue derrière la nuque, coudes près du visage.",
+    "Reviens devant par l'autre côté.",
+    "La tête et le bassin ne bougent pas."
+  ],
+  "respiration": "Respire régulièrement.",
+  "erreurs": [
+    "Bouger la tête pour éviter l'haltère",
+    "Bas du dos qui se creuse",
+    "Aller trop vite",
+    "Haltère trop lourd"
+  ],
+  "dosageDebutant": {
+    "series": 2,
+    "repetitions": 8,
+    "repos": 45
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

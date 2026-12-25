@@ -1,0 +1,120 @@
+{
+ "tapis": true,
+ "poses": {
+  "a": {
+   "bassin": [
+    0.001,
+    0.189,
+    0
+   ],
+   "tronc": {
+    "incl": 86
+   },
+   "dos": -6,
+   "tete": -13,
+   "mainD": [
+    0.261,
+    0.03,
+    0.232
+   ],
+   "poleCoude": [
+    -0.63,
+    0.67,
+    0.4
+   ],
+   "piedD": [
+    -0.883,
+    0.135,
+    0.133
+   ],
+   "poleGenou": [
+    0.1,
+    -0.99,
+    0
+   ],
+   "orteils": [
+    -0.86,
+    -0.49,
+    0.11
+   ],
+   "effort": {
+    "lombaires": 0.35,
+    "abdos": 0.17,
+    "pectoraux": 0.16
+   }
+  },
+  "b": {
+   "bassin": [
+    -0.001,
+    0.17,
+    0
+   ],
+   "tronc": {
+    "incl": 59
+   },
+   "dos": -33,
+   "tete": -23,
+   "mainD": [
+    0.261,
+    0.03,
+    0.232
+   ],
+   "poleCoude": [
+    -0.89,
+    0.09,
+    0.45
+   ],
+   "piedD": [
+    -0.883,
+    0.144,
+    0.133
+   ],
+   "poleGenou": [
+    0.08,
+    -1,
+    0
+   ],
+   "orteils": [
+    -0.87,
+    -0.48,
+    0.11
+   ],
+   "effort": {
+    "lombaires": 1,
+    "abdos": 0.5,
+    "pectoraux": 0.45
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.85,
+   "nom": "aller",
+   "legende": "On pousse dans les mains, la poitrine se redresse"
+  },
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 1.38,
+   "nom": "aller",
+   "legende": "On pousse dans les mains, la poitrine se redresse"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 0.92,
+   "nom": "tenue",
+   "legende": "En haut : bassin au sol, épaules basses"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 1.45,
+   "nom": "retour",
+   "legende": "On redescend lentement",
+   "intensite": 0.8
+  }
+ ]
+}

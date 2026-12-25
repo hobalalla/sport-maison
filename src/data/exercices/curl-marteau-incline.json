@@ -1,0 +1,48 @@
+{
+  "id": "curl-marteau-incline",
+  "nom": "Curl marteau incliné",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "biceps",
+    "avant-bras"
+  ],
+  "musclesSecondaires": [],
+  "materiel": [
+    "banc-inclinable",
+    "halteres"
+  ],
+  "charge": "moyen",
+  "dossier": 45,
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "curl-marteau"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Descente en 4 secondes."
+  },
+  "essentiel": "Dos calé, coudes vers le sol",
+  "depart": "Dossier à 45 degrés, dos bien calé, bras pendants, un haltère dans chaque main, paumes face à face.",
+  "execution": [
+    "Laisse pendre les bras derrière le corps.",
+    "Monte les haltères, pouces vers le haut, sans avancer les coudes.",
+    "Marque un temps d'arrêt.",
+    "Redescends lentement jusqu'à tendre les bras."
+  ],
+  "respiration": "Souffle en montant, inspire en redescendant.",
+  "erreurs": [
+    "Coudes qui avancent",
+    "Décoller le dos",
+    "Redescendre trop vite",
+    "Haltères trop lourds"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 75
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "saut-etoile",
+  "nom": "Saut en étoile",
+  "categorie": "Cardio",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "quadriceps"
+  ],
+  "musclesSecondaires": [
+    "fessiers",
+    "mollets",
+    "epaules-milieu",
+    "adducteurs"
+  ],
+  "materiel": [],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "jumping-jacks"
+  },
+  "mode": "repetitions",
+  "impact": true,
+  "plusDur": {
+    "id": "saut-groupe"
+  },
+  "essentiel": "Ouvre tout en l'air, referme avant le sol",
+  "depart": "Debout, pieds joints, genoux un peu pliés, bras le long du corps.",
+  "execution": [
+    "Descends en petit squat.",
+    "Saute en ouvrant les bras et les jambes.",
+    "Referme avant de toucher le sol.",
+    "Atterris genoux pliés, sans bruit."
+  ],
+  "respiration": "Souffle en sautant, inspire à la réception.",
+  "erreurs": [
+    "Atterrir jambes écartées et tendues",
+    "Genoux qui rentrent",
+    "Pas assez d'élan pour refermer"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 8,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

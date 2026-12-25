@@ -1,0 +1,475 @@
+{
+ "halteres": "droite",
+ "prise": "neutre",
+ "poses": {
+  "a": {
+   "bassin": [
+    -0.136,
+    0.605,
+    0
+   ],
+   "tronc": {
+    "incl": 55
+   },
+   "tete": -27,
+   "mainD": {
+    "tronc": [
+     0.456,
+     -0.287,
+     0.021
+    ]
+   },
+   "poleCoude": [
+    -0.49,
+    -0.2,
+    0.85
+   ],
+   "mainG": {
+    "tronc": [
+     0.469,
+     -0.258,
+     -0.367
+    ]
+   },
+   "poleCoudeG": [
+    -0.92,
+    -0.02,
+    -0.38
+   ],
+   "piedD": [
+    0.045,
+    0.08,
+    0.22
+   ],
+   "poleGenou": [
+    0.86,
+    0.44,
+    0.25
+   ],
+   "orteils": [
+    0.92,
+    0,
+    0.4
+   ],
+   "effort": {
+    "fessiers": 1.0,
+    "epaules-avant": 0.92,
+    "quadriceps": 0.5,
+    "ischios": 0.45,
+    "triceps": 0.4,
+    "haut-du-dos": 0.35,
+    "abdos": 0.3
+   }
+  },
+  "b": {
+   "bassin": [
+    0.106,
+    0.99,
+    0
+   ],
+   "tronc": {
+    "incl": -1
+   },
+   "epaules": [
+    0,
+    0.021
+   ],
+   "mainD": {
+    "tronc": [
+     0.267,
+     -0.347,
+     0.2
+    ]
+   },
+   "poleCoude": [
+    0.15,
+    0.12,
+    0.98
+   ],
+   "mainG": {
+    "tronc": [
+     0.071,
+     -0.559,
+     -0.352
+    ]
+   },
+   "poleCoudeG": [
+    -0.93,
+    0.08,
+    -0.35
+   ],
+   "piedD": [
+    0.053,
+    0.141,
+    0.223
+   ],
+   "poleGenou": [
+    0.94,
+    -0.01,
+    0.33
+   ],
+   "orteils": [
+    0.87,
+    -0.31,
+    0.39
+   ],
+   "effort": {
+    "fessiers": 0.49,
+    "epaules-avant": 0.45,
+    "quadriceps": 0.24,
+    "ischios": 0.22,
+    "triceps": 0.19,
+    "haut-du-dos": 0.17,
+    "abdos": 0.15
+   }
+  },
+  "c": {
+   "bassin": [
+    0.072,
+    0.864,
+    0
+   ],
+   "tronc": {
+    "incl": 4
+   },
+   "mainD": {
+    "tronc": [
+     0.225,
+     -0.021,
+     0.323
+    ]
+   },
+   "poleCoude": [
+    -0.15,
+    -0.96,
+    0.22
+   ],
+   "mainG": {
+    "tronc": [
+     0.117,
+     -0.551,
+     -0.352
+    ]
+   },
+   "poleCoudeG": [
+    -0.93,
+    0.08,
+    -0.35
+   ],
+   "piedD": [
+    0.045,
+    0.081,
+    0.22
+   ],
+   "poleGenou": [
+    0.95,
+    0.03,
+    0.33
+   ],
+   "orteils": [
+    0.92,
+    -0.01,
+    0.4
+   ],
+   "effort": {
+    "fessiers": 0.52,
+    "epaules-avant": 0.47,
+    "quadriceps": 0.26,
+    "ischios": 0.23,
+    "triceps": 0.21,
+    "haut-du-dos": 0.18,
+    "abdos": 0.15
+   }
+  },
+  "d": {
+   "bassin": [
+    0.116,
+    0.957,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "mainD": {
+    "tronc": [
+     0.194,
+     -0.029,
+     0.297
+    ]
+   },
+   "poleCoude": [
+    -0.11,
+    -0.97,
+    0.23
+   ],
+   "mainG": {
+    "tronc": [
+     0.08,
+     -0.557,
+     -0.352
+    ]
+   },
+   "poleCoudeG": [
+    -0.93,
+    0.08,
+    -0.35
+   ],
+   "piedD": [
+    0.045,
+    0.08,
+    0.22
+   ],
+   "poleGenou": [
+    0.94,
+    0.1,
+    0.31
+   ],
+   "orteils": [
+    0.92,
+    0,
+    0.4
+   ],
+   "effort": {
+    "fessiers": 0.47,
+    "epaules-avant": 0.44,
+    "quadriceps": 0.24,
+    "ischios": 0.21,
+    "triceps": 0.19,
+    "haut-du-dos": 0.17,
+    "abdos": 0.14
+   }
+  },
+  "e": {
+   "bassin": [
+    0.116,
+    0.957,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "mainD": {
+    "tronc": [
+     0.211,
+     -0.066,
+     0.305
+    ]
+   },
+   "poleCoude": [
+    -0.24,
+    -0.96,
+    0.15
+   ],
+   "mainG": {
+    "tronc": [
+     0.08,
+     -0.557,
+     -0.352
+    ]
+   },
+   "poleCoudeG": [
+    -0.93,
+    0.08,
+    -0.35
+   ],
+   "piedD": [
+    0.045,
+    0.08,
+    0.22
+   ],
+   "poleGenou": [
+    0.94,
+    0.1,
+    0.31
+   ],
+   "orteils": [
+    0.92,
+    0,
+    0.4
+   ],
+   "effort": {
+    "fessiers": 0.48,
+    "epaules-avant": 0.44,
+    "quadriceps": 0.24,
+    "ischios": 0.22,
+    "triceps": 0.19,
+    "haut-du-dos": 0.17,
+    "abdos": 0.14
+   }
+  },
+  "f": {
+   "bassin": [
+    0.137,
+    0.955,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "mainD": {
+    "tronc": [
+     -0.013,
+     0.576,
+     0.181
+    ]
+   },
+   "poleCoude": [
+    0.29,
+    0.01,
+    0.96
+   ],
+   "mainG": {
+    "tronc": [
+     0.08,
+     -0.557,
+     -0.352
+    ]
+   },
+   "poleCoudeG": [
+    -0.93,
+    0.08,
+    -0.35
+   ],
+   "piedD": [
+    0.045,
+    0.08,
+    0.22
+   ],
+   "poleGenou": [
+    0.95,
+    0.07,
+    0.32
+   ],
+   "orteils": [
+    0.92,
+    0,
+    0.4
+   ],
+   "effort": {
+    "fessiers": 0.35,
+    "epaules-avant": 0.32,
+    "quadriceps": 0.17,
+    "ischios": 0.16,
+    "triceps": 0.14,
+    "haut-du-dos": 0.12,
+    "abdos": 0.1
+   }
+  },
+  "g": {
+   "bassin": [
+    0.089,
+    0.942,
+    0
+   ],
+   "tronc": {
+    "incl": 5
+   },
+   "mainD": {
+    "tronc": [
+     0.201,
+     -0.171,
+     0.307
+    ]
+   },
+   "poleCoude": [
+    -0.71,
+    -0.5,
+    0.5
+   ],
+   "mainG": {
+    "tronc": [
+     0.126,
+     -0.548,
+     -0.352
+    ]
+   },
+   "poleCoudeG": [
+    -0.93,
+    0.08,
+    -0.35
+   ],
+   "piedD": [
+    0.045,
+    0.08,
+    0.22
+   ],
+   "poleGenou": [
+    0.94,
+    0.01,
+    0.33
+   ],
+   "orteils": [
+    0.92,
+    0,
+    0.4
+   ],
+   "effort": {
+    "fessiers": 0.52,
+    "epaules-avant": 0.48,
+    "quadriceps": 0.26,
+    "ischios": 0.24,
+    "triceps": 0.21,
+    "haut-du-dos": 0.18,
+    "abdos": 0.16
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 0.73,
+   "nom": "étape 1",
+   "legende": "On se redresse d'un coup, l'haltère monte à l'épaule"
+  },
+  {
+   "de": "b",
+   "a": "c",
+   "duree": 0.2,
+   "nom": "étape 1",
+   "legende": "On se redresse d'un coup, l'haltère monte à l'épaule"
+  },
+  {
+   "de": "c",
+   "a": "d",
+   "duree": 0.46,
+   "nom": "étape 1",
+   "legende": "On se redresse d'un coup, l'haltère monte à l'épaule"
+  },
+  {
+   "de": "d",
+   "a": "e",
+   "duree": 0.26,
+   "nom": "étape 1",
+   "legende": "On se redresse d'un coup, l'haltère monte à l'épaule"
+  },
+  {
+   "de": "e",
+   "a": "f",
+   "duree": 0.66,
+   "nom": "étape 2",
+   "legende": "On pousse l'haltère au-dessus de la tête"
+  },
+  {
+   "de": "f",
+   "a": "f",
+   "duree": 0.53,
+   "nom": "étape 2",
+   "legende": "On pousse l'haltère au-dessus de la tête"
+  },
+  {
+   "de": "f",
+   "a": "g",
+   "duree": 0.66,
+   "nom": "étape 3",
+   "legende": "On redescend à l'épaule, puis vers le sol"
+  },
+  {
+   "de": "g",
+   "a": "a",
+   "duree": 1.06,
+   "nom": "étape 3",
+   "legende": "On redescend à l'épaule, puis vers le sol"
+  }
+ ]
+}

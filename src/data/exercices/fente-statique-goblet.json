@@ -1,0 +1,50 @@
+{
+  "id": "fente-statique-goblet",
+  "nom": "Fente statique, haltère à la poitrine",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "quadriceps",
+    "fessiers"
+  ],
+  "musclesSecondaires": [
+    "ischios",
+    "abdos"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "charge": "moyen",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "fentes-arriere"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "squat-bulgare-halteres"
+  },
+  "essentiel": "Monte et descends tout droit",
+  "depart": "En position de fente, un pied devant, un pied derrière sur la pointe, un haltère contre la poitrine.",
+  "execution": [
+    "Garde les pieds à la même place pendant toute la série.",
+    "Descends tout droit jusqu'à ce que le genou arrière frôle le sol.",
+    "Remonte en poussant surtout dans le talon avant.",
+    "Fais toute la série puis change de jambe."
+  ],
+  "respiration": "Inspire en descendant, souffle en remontant.",
+  "erreurs": [
+    "Pieds trop rapprochés",
+    "Genou avant qui rentre",
+    "Buste qui bascule",
+    "Pousser avec la jambe arrière"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 8,
+    "repos": 75,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

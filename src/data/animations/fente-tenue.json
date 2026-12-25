@@ -1,0 +1,136 @@
+{
+ "poses": {
+  "a": {
+   "bassin": [
+    0,
+    0.606,
+    0
+   ],
+   "tronc": {
+    "incl": 4
+   },
+   "mainD": {
+    "tronc": [
+     0.114,
+     -0.291,
+     0.281
+    ]
+   },
+   "poleCoude": [
+    -0.3,
+    0.14,
+    0.94
+   ],
+   "piedD": [
+    -0.349,
+    0.216,
+    0.121
+   ],
+   "piedG": [
+    0.238,
+    0.08,
+    -0.116
+   ],
+   "poleGenou": [
+    0.71,
+    -0.7,
+    0.09
+   ],
+   "poleGenouG": [
+    0.89,
+    0.45,
+    -0.09
+   ],
+   "orteils": [
+    0.65,
+    -0.74,
+    0.16
+   ],
+   "orteilsG": [
+    0.98,
+    0,
+    -0.19
+   ],
+   "effort": {
+    "quadriceps": 1,
+    "fessiers": 0.92,
+    "ischios": 0.5,
+    "abdos": 0.45
+   }
+  },
+  "b": {
+   "bassin": [
+    0,
+    0.612,
+    0
+   ],
+   "tronc": {
+    "incl": 4
+   },
+   "mainD": {
+    "tronc": [
+     0.114,
+     -0.291,
+     0.281
+    ]
+   },
+   "poleCoude": [
+    -0.3,
+    0.14,
+    0.94
+   ],
+   "piedD": [
+    -0.349,
+    0.216,
+    0.121
+   ],
+   "piedG": [
+    0.238,
+    0.08,
+    -0.116
+   ],
+   "poleGenou": [
+    0.71,
+    -0.7,
+    0.09
+   ],
+   "poleGenouG": [
+    0.89,
+    0.45,
+    -0.09
+   ],
+   "orteils": [
+    0.65,
+    -0.74,
+    0.16
+   ],
+   "orteilsG": [
+    0.98,
+    0,
+    -0.19
+   ],
+   "effort": {
+    "quadriceps": 1,
+    "fessiers": 0.92,
+    "ischios": 0.5,
+    "abdos": 0.45
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 2,
+   "nom": "étape 1",
+   "legende": "On tient en bas : genou arrière près du sol, poids sur le pied avant"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 2,
+   "nom": "étape 2",
+   "legende": "Buste droit, on respire calmement sans bloquer"
+  }
+ ]
+}

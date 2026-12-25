@@ -1,0 +1,48 @@
+{
+  "id": "oiseau-assis",
+  "nom": "Oiseau assis",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "epaules-arriere"
+  ],
+  "musclesSecondaires": [
+    "haut-du-dos"
+  ],
+  "materiel": [
+    "banc",
+    "halteres"
+  ],
+  "charge": "leger",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "oiseau-incline-banc"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "oiseau"
+  },
+  "essentiel": "Buste penché, bras qui s'ouvrent",
+  "depart": "Assis au bord du banc, buste penché vers les cuisses, un haltère dans chaque main sous les jambes.",
+  "execution": [
+    "Garde le dos plat et la nuque longue.",
+    "Ouvre les bras sur les côtés, coudes légèrement pliés.",
+    "Serre les omoplates en haut.",
+    "Redescends lentement."
+  ],
+  "respiration": "Souffle en ouvrant, inspire en redescendant.",
+  "erreurs": [
+    "Se redresser pendant le mouvement",
+    "Plier trop les coudes",
+    "Donner de l'élan",
+    "Hausser les épaules"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 12,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

@@ -1,0 +1,110 @@
+{
+ "halteres": "mains",
+ "prise": "dedans",
+ "poses": {
+  "a": {
+   "bassin": [
+    0,
+    0.96,
+    0
+   ],
+   "tronc": {
+    "incl": 2
+   },
+   "mainD": {
+    "tronc": [
+     0.054,
+     0.525,
+     0.383
+    ]
+   },
+   "poleCoude": [
+    0.24,
+    -0.51,
+    0.82
+   ],
+   "piedD": [
+    -0.069,
+    0.08,
+    0.132
+   ],
+   "poleGenou": [
+    0.99,
+    0.12,
+    0.11
+   ],
+   "orteils": [
+    0.97,
+    0,
+    0.25
+   ],
+   "effort": {
+    "epaules-milieu": 1,
+    "epaules-avant": 0.92,
+    "triceps": 0.5,
+    "haut-du-dos": 0.45,
+    "abdos": 0.4
+   }
+  },
+  "b": {
+   "bassin": [
+    0,
+    0.966,
+    0
+   ],
+   "tronc": {
+    "incl": 2
+   },
+   "mainD": {
+    "tronc": [
+     0.054,
+     0.525,
+     0.383
+    ]
+   },
+   "poleCoude": [
+    0.24,
+    -0.51,
+    0.82
+   ],
+   "piedD": [
+    -0.069,
+    0.08,
+    0.132
+   ],
+   "poleGenou": [
+    0.99,
+    0.12,
+    0.11
+   ],
+   "orteils": [
+    0.97,
+    0,
+    0.25
+   ],
+   "effort": {
+    "epaules-milieu": 1,
+    "epaules-avant": 0.92,
+    "triceps": 0.5,
+    "haut-du-dos": 0.45,
+    "abdos": 0.4
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 2.0,
+   "nom": "étape 1",
+   "legende": "On tient les bras tendus, haltères au-dessus des épaules"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 2.0,
+   "nom": "étape 2",
+   "legende": "Ventre et fessiers serrés, on respire calmement"
+  }
+ ]
+}

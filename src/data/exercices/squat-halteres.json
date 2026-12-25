@@ -1,0 +1,50 @@
+{
+  "id": "squat-halteres",
+  "nom": "Squat haltères",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "quadriceps",
+    "fessiers"
+  ],
+  "musclesSecondaires": [
+    "ischios",
+    "avant-bras",
+    "lombaires"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "charge": "lourd",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "squat-poids-corps"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "squat-avant-halteres"
+  },
+  "essentiel": "Dos droit, haltères le long des jambes",
+  "depart": "Debout, pieds largeur de hanches, un haltère dans chaque main, bras tendus le long du corps.",
+  "execution": [
+    "Pousse les fesses en arrière et descends comme pour t'asseoir.",
+    "Garde les haltères près des jambes et le dos droit.",
+    "Descends jusqu'à avoir les cuisses parallèles au sol, si tes talons restent posés.",
+    "Remonte en poussant dans tout le pied."
+  ],
+  "respiration": "Inspire en descendant, souffle en remontant.",
+  "erreurs": [
+    "Dos qui s'arrondit",
+    "Genoux qui rentrent vers l'intérieur",
+    "Talons qui se décollent",
+    "Haltères qui partent vers l'avant"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 75
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

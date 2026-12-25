@@ -1,0 +1,122 @@
+{
+ "banc": {
+  "x": -0.24
+ },
+ "poses": {
+  "a": {
+   "bassin": [
+    0,
+    0.581,
+    0
+   ],
+   "tronc": {
+    "incl": 11
+   },
+   "dos": 19,
+   "mainD": {
+    "tronc": [
+     0.051,
+     0.166,
+     0.149
+    ]
+   },
+   "poleCoude": [
+    0.8,
+    -0.48,
+    0.36
+   ],
+   "piedD": [
+    0.342,
+    0.08,
+    0.176
+   ],
+   "poleGenou": [
+    0.77,
+    0.62,
+    0.15
+   ],
+   "orteils": [
+    0.96,
+    0,
+    0.27
+   ],
+   "effort": {
+    "haut-du-dos": 0.35,
+    "pectoraux": 0.17
+   }
+  },
+  "b": {
+   "bassin": [
+    -0.001,
+    0.581,
+    0
+   ],
+   "tronc": {
+    "incl": -9
+   },
+   "dos": -19,
+   "mainD": {
+    "tronc": [
+     -0.009,
+     0.185,
+     0.149
+    ]
+   },
+   "poleCoude": [
+    0.28,
+    0.23,
+    0.93
+   ],
+   "piedD": [
+    0.342,
+    0.08,
+    0.176
+   ],
+   "poleGenou": [
+    0.77,
+    0.62,
+    0.15
+   ],
+   "orteils": [
+    0.96,
+    0,
+    0.27
+   ],
+   "effort": {
+    "haut-du-dos": 1,
+    "pectoraux": 0.5
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.85,
+   "nom": "aller",
+   "legende": "On lève la poitrine et les coudes vers le plafond"
+  },
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 1.32,
+   "nom": "aller",
+   "legende": "On lève la poitrine et les coudes vers le plafond"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 1.64,
+   "nom": "tenue",
+   "legende": "On reste, ventre serré"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 1.18,
+   "nom": "retour",
+   "legende": "On revient en refermant les coudes",
+   "intensite": 0.8
+  }
+ ]
+}

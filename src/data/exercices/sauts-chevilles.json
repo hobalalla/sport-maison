@@ -1,0 +1,43 @@
+{
+  "id": "sauts-chevilles",
+  "nom": "Sauts sur place, chevilles",
+  "categorie": "Cardio",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "mollets"
+  ],
+  "musclesSecondaires": [
+    "quadriceps"
+  ],
+  "materiel": [],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "talons-fesses"
+  },
+  "mode": "duree",
+  "impact": true,
+  "plusDur": {
+    "id": "corde-a-sauter"
+  },
+  "essentiel": "Petits sauts, genoux presque tendus",
+  "depart": "Debout, pieds largeur de hanches, sur l'avant des pieds, coudes pliés.",
+  "execution": [
+    "Fais de petits sauts en utilisant seulement les chevilles.",
+    "Garde les genoux presque tendus.",
+    "Touche le sol le moins longtemps possible.",
+    "Atterris sur l'avant du pied, sans bruit."
+  ],
+  "respiration": "Respire régulièrement.",
+  "erreurs": [
+    "Plier trop les genoux",
+    "Taper les talons",
+    "Sauter trop haut"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "secondes": 20,
+    "repos": 45
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "squat-avant-halteres",
+  "nom": "Squat avant, haltères aux épaules",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "quadriceps",
+    "fessiers"
+  ],
+  "musclesSecondaires": [
+    "abdos",
+    "haut-du-dos",
+    "epaules-avant"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "charge": "moyen",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "squat-halteres"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "thruster-halteres"
+  },
+  "essentiel": "Coudes hauts, buste droit",
+  "depart": "Debout, pieds largeur de hanches, un haltère posé sur chaque épaule, coudes vers l'avant.",
+  "execution": [
+    "Monte les coudes et garde les haltères posés sur les épaules.",
+    "Descends en gardant le buste le plus droit possible.",
+    "Descends jusqu'à avoir les cuisses parallèles au sol.",
+    "Remonte en poussant dans tout le pied, coudes toujours hauts."
+  ],
+  "respiration": "Inspire en descendant, souffle en remontant.",
+  "erreurs": [
+    "Coudes qui tombent et buste qui bascule",
+    "Dos qui s'arrondit",
+    "Genoux qui rentrent",
+    "Talons qui se décollent"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 8,
+    "repos": 90
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

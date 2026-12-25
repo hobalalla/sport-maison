@@ -1,0 +1,47 @@
+{
+  "id": "sauts-une-jambe",
+  "nom": "Sauts sur une jambe",
+  "categorie": "Cardio",
+  "niveau": "Avancé",
+  "musclesPrincipaux": [
+    "mollets",
+    "quadriceps"
+  ],
+  "musclesSecondaires": [
+    "fessiers",
+    "abdos"
+  ],
+  "materiel": [],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "sauts-chevilles"
+  },
+  "mode": "repetitions",
+  "impact": true,
+  "plusDur": {
+    "texte": "Sauts d'avant en arrière."
+  },
+  "essentiel": "Petit saut, genou dans l'axe",
+  "depart": "Debout sur une jambe, genou un peu plié, l'autre pied derrière.",
+  "execution": [
+    "Fais un petit saut sur place.",
+    "Atterris sur l'avant du pied, genou plié.",
+    "Garde le genou dans l'axe du pied.",
+    "Stabilise-toi, puis change de jambe à la fin de la série."
+  ],
+  "respiration": "Souffle en sautant.",
+  "erreurs": [
+    "Genou qui rentre",
+    "Atterrir jambe tendue",
+    "Sauter trop haut",
+    "Continuer malgré une douleur à la cheville"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 8,
+    "repos": 60,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

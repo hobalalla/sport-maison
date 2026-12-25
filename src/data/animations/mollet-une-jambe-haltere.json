@@ -1,0 +1,175 @@
+{
+ "halteres": "droite",
+ "prise": "devant",
+ "mur": {
+  "axe": "x",
+  "position": 0.5
+ },
+ "poses": {
+  "a": {
+   "bassin": [
+    0,
+    0.96,
+    -0.03
+   ],
+   "tronc": {
+    "incl": 1
+   },
+   "mainD": {
+    "tronc": [
+     0.099,
+     -0.566,
+     0.31
+    ]
+   },
+   "poleCoude": [
+    -0.96,
+    0,
+    0.29
+   ],
+   "mainG": [
+    0.46,
+    1.2,
+    -0.22
+   ],
+   "piedD": [
+    -0.26,
+    0.30000000000000004,
+    0.1
+   ],
+   "piedG": [
+    -0.0,
+    0.08,
+    -0.06
+   ],
+   "poleGenou": [
+    0.89,
+    -0.47,
+    0.02
+   ],
+   "poleGenouG": [
+    1,
+    0,
+    -0.05
+   ],
+   "orteils": [
+    0.25,
+    -0.96,
+    0.12
+   ],
+   "orteilsG": [
+    1,
+    0,
+    -0.1
+   ],
+   "effort": {
+    "mollets": 0.35,
+    "avant-bras": 0.17
+   },
+   "poleCoudeG": [
+    -0.4,
+    -1,
+    -0.3
+   ],
+   "priseG": "mur"
+  },
+  "b": {
+   "bassin": [
+    0,
+    1.045,
+    -0.03
+   ],
+   "tronc": {
+    "incl": 1
+   },
+   "mainD": {
+    "tronc": [
+     0.099,
+     -0.566,
+     0.31
+    ]
+   },
+   "poleCoude": [
+    -0.96,
+    0,
+    0.29
+   ],
+   "mainG": [
+    0.46,
+    1.2,
+    -0.22
+   ],
+   "piedD": [
+    -0.26,
+    0.385,
+    0.1
+   ],
+   "piedG": [
+    0.02,
+    0.165,
+    -0.06
+   ],
+   "poleGenou": [
+    0.89,
+    -0.46,
+    0.02
+   ],
+   "poleGenouG": [
+    1,
+    0.04,
+    -0.05
+   ],
+   "orteils": [
+    0.25,
+    -0.96,
+    0.12
+   ],
+   "orteilsG": [
+    0.85,
+    -0.52,
+    -0.1
+   ],
+   "effort": {
+    "mollets": 1.0,
+    "avant-bras": 0.5
+   },
+   "poleCoudeG": [
+    -0.4,
+    -1,
+    -0.3
+   ],
+   "priseG": "mur"
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 0.85,
+   "nom": "aller",
+   "legende": "On monte haut sur la pointe du pied"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 0.46,
+   "nom": "tenue",
+   "legende": "En haut : une seconde, mollet serré"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 0.98,
+   "nom": "retour",
+   "legende": "On redescend lentement",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.52,
+   "nom": "aller",
+   "legende": "On monte haut sur la pointe du pied"
+  }
+ ]
+}

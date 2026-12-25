@@ -1,0 +1,44 @@
+{
+  "id": "charniere-hanche",
+  "nom": "Charnière de hanche (apprentissage)",
+  "categorie": "Mobilité",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "ischios",
+    "fessiers"
+  ],
+  "musclesSecondaires": [
+    "lombaires"
+  ],
+  "materiel": [],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Fesses vers un mur placé juste derrière toi."
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "good-morning"
+  },
+  "essentiel": "Fesses en arrière, dos plat",
+  "depart": "Debout, pieds largeur de hanches, mains sur les hanches.",
+  "execution": [
+    "Déverrouille légèrement les genoux.",
+    "Pousse les fesses loin derrière toi.",
+    "Penche le buste sans arrondir le dos.",
+    "Reviens en serrant les fessiers."
+  ],
+  "respiration": "Inspire en descendant, souffle en revenant.",
+  "erreurs": [
+    "Dos qui s'arrondit",
+    "Plier les genoux comme un squat",
+    "Descendre trop bas"
+  ],
+  "dosageDebutant": {
+    "series": 2,
+    "repetitions": 10,
+    "repos": 30
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

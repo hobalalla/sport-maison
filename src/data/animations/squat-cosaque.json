@@ -1,0 +1,230 @@
+{
+ "poses": {
+  "a": {
+   "bassin": [
+    0.058,
+    0.876,
+    0
+   ],
+   "tronc": {
+    "incl": 6
+   },
+   "mainD": {
+    "tronc": [
+     0.227,
+     -0.124,
+     0.101
+    ]
+   },
+   "poleCoude": [
+    -0.04,
+    -0.7,
+    0.71
+   ],
+   "mainG": {
+    "tronc": [
+     0.239,
+     -0.174,
+     -0.092
+    ]
+   },
+   "piedD": [
+    0.002,
+    0.08,
+    0.476
+   ],
+   "poleGenou": [
+    0.88,
+    0.32,
+    0.35
+   ],
+   "orteils": [
+    0.89,
+    0,
+    0.47
+   ],
+   "effort": {
+    "quadriceps": 0.35,
+    "fessiers": 0.32,
+    "adducteurs": 0.17,
+    "ischios": 0.16,
+    "abdos": 0.14
+   },
+   "poleCoudeG": [
+    -0.04,
+    -0.7,
+    -0.71
+   ]
+  },
+  "b": {
+   "bassin": [
+    -0.058,
+    0.489,
+    0.363
+   ],
+   "tronc": {
+    "incl": 26
+   },
+   "tete": -9,
+   "mainD": {
+    "tronc": [
+     0.227,
+     -0.062,
+     0.1
+    ]
+   },
+   "poleCoude": [
+    -0.17,
+    -0.76,
+    0.62
+   ],
+   "piedD": [
+    0.002,
+    0.092,
+    0.476
+   ],
+   "poleGenou": [
+    0.77,
+    0.2,
+    0.6
+   ],
+   "poleGenouG": [
+    0.96,
+    0.27,
+    -0.03
+   ],
+   "orteils": [
+    0.83,
+    0,
+    0.56
+   ],
+   "orteilsG": [
+    0.74,
+    0.24,
+    -0.62
+   ],
+   "effort": {
+    "quadriceps": 1,
+    "fessiers": 0.92,
+    "adducteurs": 0.5,
+    "ischios": 0.45,
+    "abdos": 0.4
+   }
+  },
+  "c": {
+   "bassin": [
+    -0.055,
+    0.489,
+    -0.363
+   ],
+   "tronc": {
+    "incl": 26
+   },
+   "tete": -9,
+   "mainD": {
+    "tronc": [
+     0.226,
+     -0.062,
+     0.097
+    ]
+   },
+   "poleCoude": [
+    -0.17,
+    -0.76,
+    0.62
+   ],
+   "piedD": [
+    0.001,
+    0.098,
+    0.475
+   ],
+   "poleGenou": [
+    0.96,
+    0.27,
+    0.03
+   ],
+   "poleGenouG": [
+    0.78,
+    0.2,
+    -0.6
+   ],
+   "orteils": [
+    0.74,
+    0.24,
+    0.62
+   ],
+   "orteilsG": [
+    0.83,
+    0,
+    -0.56
+   ],
+   "effort": {
+    "quadriceps": 1,
+    "fessiers": 0.92,
+    "adducteurs": 0.5,
+    "ischios": 0.45,
+    "abdos": 0.4
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 1.25,
+   "nom": "aller",
+   "legende": "On descend sur une jambe, l'autre reste tendue"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 0.4,
+   "nom": "tenue",
+   "legende": "En bas : talon posé, orteils de l'autre pied vers le haut"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 1.19,
+   "nom": "retour",
+   "legende": "On remonte au centre, puis on change de côté",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.33,
+   "nom": "aller",
+   "legende": "On descend sur une jambe, l'autre reste tendue"
+  },
+  {
+   "de": "a",
+   "a": "c",
+   "duree": 1.25,
+   "nom": "aller",
+   "legende": "On descend sur une jambe, l'autre reste tendue"
+  },
+  {
+   "de": "c",
+   "a": "c",
+   "duree": 0.4,
+   "nom": "tenue",
+   "legende": "En bas : talon posé, orteils de l'autre pied vers le haut"
+  },
+  {
+   "de": "c",
+   "a": "a",
+   "duree": 1.19,
+   "nom": "retour",
+   "legende": "On remonte au centre, puis on change de côté",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.4,
+   "nom": "aller",
+   "legende": "On descend sur une jambe, l'autre reste tendue"
+  }
+ ]
+}

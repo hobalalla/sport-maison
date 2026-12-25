@@ -1,0 +1,45 @@
+{
+  "id": "mollets-assis",
+  "nom": "Mollets assis",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "mollets"
+  ],
+  "musclesSecondaires": [],
+  "materiel": [
+    "banc",
+    "halteres"
+  ],
+  "charge": "lourd",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "mollets-genoux-flechis"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "mollet-une-jambe-haltere"
+  },
+  "essentiel": "Haltères au-dessus des genoux",
+  "depart": "Assis au bord du banc, pieds à plat, un haltère posé à la verticale sur chaque cuisse, près du genou.",
+  "execution": [
+    "Tiens les haltères pour qu'ils restent en place.",
+    "Monte les talons le plus haut possible.",
+    "Tiens une seconde en haut.",
+    "Redescends lentement."
+  ],
+  "respiration": "Souffle en montant, inspire en descendant.",
+  "erreurs": [
+    "Haltères posés sur l'os du genou",
+    "Rebondir en bas",
+    "Mouvement trop court"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 15,
+    "repos": 45
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

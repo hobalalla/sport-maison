@@ -1,0 +1,52 @@
+{
+  "id": "fente-et-curl",
+  "nom": "Fente et curl",
+  "categorie": "Corps entier",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "quadriceps",
+    "biceps"
+  ],
+  "musclesSecondaires": [
+    "fessiers",
+    "ischios",
+    "avant-bras"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "charge": "moyen",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "fentes-arriere-halteres"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "thruster-halteres"
+  },
+  "essentiel": "Descends en fente, puis plie les bras",
+  "depart": "Debout, un haltère dans chaque main, bras le long du corps.",
+  "execution": [
+    "Fais un grand pas en avant et descends en fente.",
+    "En bas, plie les bras pour monter les haltères aux épaules.",
+    "Redescends les haltères.",
+    "Pousse sur la jambe avant pour revenir, puis change de jambe."
+  ],
+  "respiration": "Inspire en descendant, souffle pendant le curl et en revenant.",
+  "erreurs": [
+    "Buste qui bascule pendant le curl",
+    "Pas trop court",
+    "Genou qui rentre",
+    "Balancer les haltères"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 8,
+    "repos": 75,
+    "tempo": 5.0,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

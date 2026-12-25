@@ -1,0 +1,124 @@
+{
+ "tapis": true,
+ "poses": {
+  "a": {
+   "bassin": [
+    0,
+    0.125,
+    0
+   ],
+   "tronc": {
+    "incl": -90
+   },
+   "mainD": {
+    "tronc": [
+     -0.028,
+     0.202,
+     0.181
+    ]
+   },
+   "poleCoude": [
+    0.2,
+    0.1,
+    1
+   ],
+   "piedD": [
+    0.4,
+    0.08,
+    0.039
+   ],
+   "poleGenou": [
+    0.24,
+    0.49,
+    0.84
+   ],
+   "orteils": [
+    0.38,
+    0,
+    0.93
+   ],
+   "effort": {
+    "abdos": 0.35,
+    "obliques": 0.17,
+    "adducteurs": 0.16
+   },
+   "priseD": "libre"
+  },
+  "b": {
+   "bassin": [
+    0,
+    0.125,
+    0
+   ],
+   "tronc": {
+    "incl": -74
+   },
+   "tete": 18,
+   "mainD": {
+    "tronc": [
+     -0.02,
+     0.2,
+     0.18
+    ]
+   },
+   "poleCoude": [
+    0.2,
+    0.1,
+    1
+   ],
+   "piedD": [
+    0.4,
+    0.08,
+    0.039
+   ],
+   "poleGenou": [
+    0.24,
+    0.49,
+    0.84
+   ],
+   "orteils": [
+    0.38,
+    0,
+    0.93
+   ],
+   "effort": {
+    "abdos": 1,
+    "obliques": 0.5,
+    "adducteurs": 0.45
+   },
+   "dos": 32,
+   "priseD": "libre"
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 1,
+   "nom": "aller",
+   "legende": "On enroule les épaules, genoux ouverts"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 0.5,
+   "nom": "tenue",
+   "legende": "En haut : on serre le ventre"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 1.5,
+   "nom": "retour",
+   "legende": "On redescend lentement",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.3,
+   "nom": "aller",
+   "legende": "On enroule les épaules, genoux ouverts"
+  }
+ ]
+}

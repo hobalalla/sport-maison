@@ -1,0 +1,46 @@
+{
+  "id": "curl-marteau-alterne",
+  "nom": "Curl marteau alterné",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "biceps",
+    "avant-bras"
+  ],
+  "musclesSecondaires": [],
+  "materiel": [
+    "halteres"
+  ],
+  "charge": "moyen",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "curl-marteau"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "curl-marteau-croise"
+  },
+  "essentiel": "Pouce vers le haut, un bras après l'autre",
+  "depart": "Debout, un haltère dans chaque main, bras le long du corps, paumes face aux cuisses.",
+  "execution": [
+    "Monte un haltère, pouce vers le haut.",
+    "Garde le coude près du corps.",
+    "Redescends lentement.",
+    "Change de bras."
+  ],
+  "respiration": "Souffle en montant, inspire en redescendant.",
+  "erreurs": [
+    "Balancer le buste",
+    "Tourner le poignet",
+    "Coude qui part vers l'avant"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 60,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "planche-inversee",
+  "nom": "Planche inversée",
+  "categorie": "Gainage",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "fessiers",
+    "epaules-arriere"
+  ],
+  "musclesSecondaires": [
+    "ischios",
+    "triceps",
+    "lombaires"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "pont-fessier"
+  },
+  "mode": "duree",
+  "impact": false,
+  "plusDur": {
+    "texte": "Lever une jambe tendue de quelques centimètres."
+  },
+  "essentiel": "Poitrine ouverte, bassin haut",
+  "depart": "Assis au sol, jambes tendues, mains derrière les hanches, doigts vers les pieds.",
+  "execution": [
+    "Pousse dans les mains et les talons pour monter le bassin.",
+    "Aligne pieds, bassin et épaules.",
+    "Ouvre la poitrine, regard vers le plafond.",
+    "Tiens le temps indiqué."
+  ],
+  "respiration": "Respire calmement, sans bloquer.",
+  "erreurs": [
+    "Bassin qui descend",
+    "Hausser les épaules",
+    "Tête qui tombe en arrière",
+    "Coudes qui cassent"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "secondes": 20,
+    "repos": 45
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

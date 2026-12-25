@@ -1,0 +1,50 @@
+{
+  "id": "burpees-halteres",
+  "nom": "Burpees avec haltères",
+  "categorie": "Cardio",
+  "niveau": "Avancé",
+  "musclesPrincipaux": [
+    "quadriceps",
+    "pectoraux"
+  ],
+  "musclesSecondaires": [
+    "epaules-avant",
+    "abdos",
+    "fessiers",
+    "avant-bras"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "charge": "leger",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "burpees-sans-saut"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "devil-press"
+  },
+  "essentiel": "Mains sur les haltères, corps gainé",
+  "depart": "Debout, un haltère léger dans chaque main, bras le long du corps.",
+  "execution": [
+    "Pose les haltères au sol devant tes pieds.",
+    "Lance les pieds en arrière en planche.",
+    "Ramène les pieds près des haltères.",
+    "Relève-toi, haltères en main, dos plat."
+  ],
+  "respiration": "Souffle en te relevant, respire à chaque étape.",
+  "erreurs": [
+    "Haltères ronds qui roulent",
+    "Bassin qui s'affaisse",
+    "Dos qui s'arrondit en se relevant"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 6,
+    "repos": 90
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

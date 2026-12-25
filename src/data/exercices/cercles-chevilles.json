@@ -1,0 +1,45 @@
+{
+  "id": "cercles-chevilles",
+  "nom": "Cercles de chevilles",
+  "categorie": "Mobilité",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "mollets",
+    "tibias"
+  ],
+  "musclesSecondaires": [],
+  "materiel": [
+    "banc"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Mouvement plus petit."
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "genou-au-mur"
+  },
+  "essentiel": "Grands cercles lents avec le pied",
+  "depart": "Assis au bord du banc, une jambe tendue devant toi, pied décollé du sol.",
+  "execution": [
+    "Tire la pointe du pied vers toi.",
+    "Tourne vers l'intérieur, puis pousse la pointe loin.",
+    "Reviens par l'extérieur.",
+    "Change de sens, puis de pied."
+  ],
+  "respiration": "Respire normalement.",
+  "erreurs": [
+    "Bouger toute la jambe",
+    "Aller trop vite",
+    "Petits mouvements"
+  ],
+  "dosageDebutant": {
+    "series": 2,
+    "repetitions": 10,
+    "repos": 20,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

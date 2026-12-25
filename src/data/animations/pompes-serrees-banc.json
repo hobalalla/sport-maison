@@ -1,0 +1,124 @@
+{
+ "banc": {
+  "x": 1.26,
+  "z": -0.225,
+  "angle": 90
+ },
+ "poses": {
+  "a": {
+   "piedD": [
+    0,
+    0.178,
+    0.1
+   ],
+   "poleGenou": [
+    0,
+    -1,
+    0
+   ],
+   "orteils": [
+    0.3,
+    -1,
+    0
+   ],
+   "poleCoude": [
+    -1,
+    0.2,
+    0.35
+   ],
+   "bassin": [
+    0.704,
+    0.697,
+    0
+   ],
+   "tronc": {
+    "incl": 52.7
+   },
+   "mainD": [
+    1.21,
+    0.47,
+    0.14
+   ],
+   "priseD": "sol",
+   "effort": {
+    "triceps": 0.35,
+    "pectoraux": 0.32,
+    "epaules-avant": 0.17,
+    "abdos": 0.16
+   }
+  },
+  "b": {
+   "piedD": [
+    0,
+    0.178,
+    0.1
+   ],
+   "poleGenou": [
+    0,
+    -1,
+    0
+   ],
+   "orteils": [
+    0.3,
+    -1,
+    0
+   ],
+   "poleCoude": [
+    -1,
+    0.2,
+    0.35
+   ],
+   "bassin": [
+    0.82,
+    0.515,
+    0
+   ],
+   "tronc": {
+    "incl": 67.9
+   },
+   "mainD": [
+    1.21,
+    0.47,
+    0.14
+   ],
+   "priseD": "sol",
+   "effort": {
+    "triceps": 1.0,
+    "pectoraux": 0.92,
+    "epaules-avant": 0.5,
+    "abdos": 0.45
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 1.8,
+   "nom": "aller",
+   "legende": "On descend vers le banc, coudes le long du corps"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 0.4,
+   "nom": "tenue",
+   "legende": "En bas : corps droit, poitrine près du banc"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 1.3,
+   "nom": "retour",
+   "legende": "On pousse en serrant l'arrière des bras",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.4,
+   "nom": "aller",
+   "legende": "On descend vers le banc, coudes le long du corps"
+  }
+ ]
+}

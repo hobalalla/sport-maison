@@ -1,0 +1,171 @@
+{
+ "halteres": "droite",
+ "prise": "neutre",
+ "poses": {
+  "a": {
+   "bassin": [
+    0.03,
+    0.937,
+    -0.007
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "mainD": {
+    "tronc": [
+     -0.005,
+     0.574,
+     0.168
+    ]
+   },
+   "poleCoude": [
+    0.2,
+    0,
+    0.98
+   ],
+   "mainG": {
+    "tronc": [
+     0.079,
+     -0.564,
+     -0.339
+    ]
+   },
+   "poleCoudeG": [
+    -0.93,
+    0.04,
+    -0.36
+   ],
+   "piedD": [
+    -0.057,
+    0.08,
+    0.299
+   ],
+   "poleGenou": [
+    0.99,
+    0.05,
+    0.08
+   ],
+   "poleGenouG": [
+    0.87,
+    0.22,
+    -0.45
+   ],
+   "orteils": [
+    0.99,
+    0,
+    0.13
+   ],
+   "orteilsG": [
+    0.75,
+    0,
+    -0.67
+   ],
+   "effort": {
+    "obliques": 0.35,
+    "epaules-milieu": 0.17,
+    "ischios": 0.16,
+    "fessiers": 0.14
+   }
+  },
+  "b": {
+   "bassin": [
+    -0.032,
+    0.813,
+    0.241
+   ],
+   "tronc": {
+    "incl": 26,
+    "lat": -64
+   },
+   "torsion": 8,
+   "tete": -12,
+   "regard": 20,
+   "mainD": {
+    "tronc": [
+     -0.322,
+     0.221,
+     0.592
+    ]
+   },
+   "poleCoude": [
+    0.2,
+    0,
+    0.98
+   ],
+   "mainG": {
+    "tronc": [
+     0.387,
+     -0.21,
+     -0.562
+    ]
+   },
+   "poleCoudeG": [
+    -0.92,
+    -0.13,
+    -0.38
+   ],
+   "piedD": [
+    -0.057,
+    0.08,
+    0.299
+   ],
+   "poleGenou": [
+    0.99,
+    -0.07,
+    0.1
+   ],
+   "poleGenouG": [
+    0.9,
+    0.38,
+    -0.23
+   ],
+   "orteils": [
+    0.99,
+    0,
+    0.13
+   ],
+   "orteilsG": [
+    0.75,
+    0,
+    -0.67
+   ],
+   "effort": {
+    "obliques": 1.0,
+    "epaules-milieu": 0.5,
+    "ischios": 0.45,
+    "fessiers": 0.4
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 1.78,
+   "nom": "aller",
+   "legende": "On pousse la hanche, la main libre glisse vers le pied"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 0.46,
+   "nom": "tenue",
+   "legende": "En bas : bras tendu vers le plafond, regard sur l'haltère"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 1.97,
+   "nom": "retour",
+   "legende": "On remonte en serrant le ventre",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.99,
+   "nom": "aller",
+   "legende": "On pousse la hanche, la main libre glisse vers le pied"
+  }
+ ]
+}

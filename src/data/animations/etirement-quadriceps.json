@@ -1,0 +1,157 @@
+{
+ "tapis": true,
+ "poses": {
+  "a": {
+   "piedD": [
+    0.42,
+    0.1,
+    -0.02
+   ],
+   "genouD": [
+    0.34,
+    0.1,
+    0.22
+   ],
+   "poleGenouG": [
+    1,
+    0,
+    0.2
+   ],
+   "orteils": [
+    0.4,
+    0,
+    1
+   ],
+   "orteilsG": [
+    -0.9,
+    0,
+    -0.5
+   ],
+   "mainD": [
+    -0.98,
+    0.09,
+    0.08
+   ],
+   "poleCoude": [
+    0,
+    0,
+    1
+   ],
+   "mainG": [
+    -0.03,
+    0.424,
+    -0.243
+   ],
+   "poleCoudeG": [
+    0,
+    0.6,
+    -1
+   ],
+   "priseD": "libre",
+   "tete": 0,
+   "bassin": [
+    0,
+    0.232,
+    0
+   ],
+   "tronc": {
+    "incl": -90,
+    "rot": -90
+   },
+   "piedG": [
+    0,
+    0.34,
+    -0.19
+   ],
+   "effort": {
+    "quadriceps": 1,
+    "flechisseurs-hanche": 0.5
+   },
+   "priseG": "poing"
+  },
+  "b": {
+   "piedD": [
+    0.42,
+    0.1,
+    -0.02
+   ],
+   "genouD": [
+    0.34,
+    0.1,
+    0.22
+   ],
+   "poleGenouG": [
+    1,
+    0,
+    0.2
+   ],
+   "orteils": [
+    0.4,
+    0,
+    1
+   ],
+   "orteilsG": [
+    -0.9,
+    0,
+    -0.5
+   ],
+   "mainD": [
+    -0.98,
+    0.09,
+    0.08
+   ],
+   "poleCoude": [
+    0,
+    0,
+    1
+   ],
+   "mainG": [
+    -0.049,
+    0.406,
+    -0.223
+   ],
+   "poleCoudeG": [
+    0,
+    0.6,
+    -1
+   ],
+   "priseD": "libre",
+   "tete": 0,
+   "bassin": [
+    0,
+    0.232,
+    0
+   ],
+   "tronc": {
+    "incl": -90,
+    "rot": -90
+   },
+   "piedG": [
+    -0.02,
+    0.34,
+    -0.17
+   ],
+   "effort": {
+    "quadriceps": 1,
+    "flechisseurs-hanche": 0.5
+   },
+   "priseG": "poing"
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 2,
+   "nom": "aller",
+   "legende": "On tire doucement le talon vers la fesse"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 2,
+   "nom": "tenue",
+   "legende": "Genoux proches, on respire lentement"
+  }
+ ]
+}

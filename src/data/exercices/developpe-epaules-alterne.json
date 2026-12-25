@@ -1,0 +1,50 @@
+{
+  "id": "developpe-epaules-alterne",
+  "nom": "Développé épaules alterné",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "epaules-avant",
+    "epaules-milieu"
+  ],
+  "musclesSecondaires": [
+    "triceps",
+    "abdos",
+    "obliques"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "charge": "moyen",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "developpe-epaules-neutre"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "developpe-epaules-un-bras"
+  },
+  "essentiel": "Un bras pousse, l'autre attend à l'épaule",
+  "depart": "Debout, un haltère dans chaque main à hauteur d'épaules, coudes sous les mains.",
+  "execution": [
+    "Pousse un seul haltère vers le plafond.",
+    "L'autre reste immobile à l'épaule.",
+    "Redescends lentement.",
+    "Change de bras, le corps reste droit."
+  ],
+  "respiration": "Souffle en poussant, inspire en redescendant.",
+  "erreurs": [
+    "Se balancer d'un côté à l'autre",
+    "Bas du dos qui se creuse",
+    "Le bras qui attend descend"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 8,
+    "repos": 75,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "developpe-epaules-un-bras",
+  "nom": "Développé épaules à un bras",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "epaules-avant",
+    "epaules-milieu"
+  ],
+  "musclesSecondaires": [
+    "triceps",
+    "obliques",
+    "abdos"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "charge": "moyen",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "developpe-epaules-neutre"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "developpe-elan"
+  },
+  "essentiel": "Le corps reste bien droit",
+  "depart": "Debout, un seul haltère à hauteur d'épaule, l'autre main le long du corps ou sur la hanche.",
+  "execution": [
+    "Serre les abdos et les fessiers.",
+    "Pousse l'haltère vers le plafond.",
+    "Le buste ne penche pas sur le côté.",
+    "Redescends lentement à l'épaule."
+  ],
+  "respiration": "Souffle en poussant, inspire en redescendant.",
+  "erreurs": [
+    "Se pencher sur le côté",
+    "Bas du dos qui se creuse",
+    "Pousser vers l'avant",
+    "Donner de l'élan avec les jambes"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 8,
+    "repos": 75,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

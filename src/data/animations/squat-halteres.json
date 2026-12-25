@@ -1,0 +1,179 @@
+{
+ "halteres": "mains",
+ "prise": "neutre",
+ "poses": {
+  "a": {
+   "bassin": [
+    0.097,
+    0.96,
+    0
+   ],
+   "tronc": {
+    "incl": 2
+   },
+   "mainD": {
+    "tronc": [
+     0.062,
+     -0.576,
+     0.346
+    ]
+   },
+   "poleCoude": [
+    -0.96,
+    0.02,
+    0.28
+   ],
+   "piedD": [
+    0.021,
+    0.08,
+    0.15
+   ],
+   "poleGenou": [
+    0.98,
+    0.11,
+    0.19
+   ],
+   "orteils": [
+    0.95,
+    0,
+    0.3
+   ],
+   "effort": {
+    "quadriceps": 0.35,
+    "fessiers": 0.32,
+    "ischios": 0.17,
+    "avant-bras": 0.16,
+    "lombaires": 0.14
+   }
+  },
+  "b": {
+   "bassin": [
+    -0.1,
+    0.545,
+    0
+   ],
+   "tronc": {
+    "incl": 34
+   },
+   "tete": -12,
+   "mainD": {
+    "tronc": [
+     0.36,
+     -0.44,
+     0.365
+    ]
+   },
+   "poleCoude": [
+    -0.96,
+    -0.02,
+    0.29
+   ],
+   "piedD": [
+    0.021,
+    0.08,
+    0.15
+   ],
+   "poleGenou": [
+    0.93,
+    0.33,
+    0.16
+   ],
+   "orteils": [
+    0.95,
+    0,
+    0.3
+   ],
+   "effort": {
+    "quadriceps": 1.0,
+    "fessiers": 0.92,
+    "ischios": 0.5,
+    "avant-bras": 0.45,
+    "lombaires": 0.4
+   }
+  },
+  "c": {
+   "bassin": [
+    -0.029,
+    0.716,
+    0
+   ],
+   "tronc": {
+    "incl": 21
+   },
+   "tete": -8,
+   "mainD": {
+    "tronc": [
+     0.241,
+     -0.511,
+     0.381
+    ]
+   },
+   "poleCoude": [
+    -0.96,
+    0.08,
+    0.27
+   ],
+   "piedD": [
+    0.021,
+    0.08,
+    0.15
+   ],
+   "poleGenou": [
+    0.97,
+    0.12,
+    0.19
+   ],
+   "orteils": [
+    0.95,
+    0,
+    0.3
+   ],
+   "effort": {
+    "quadriceps": 0.74,
+    "fessiers": 0.68,
+    "ischios": 0.37,
+    "avant-bras": 0.33,
+    "lombaires": 0.29
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 1.64,
+   "nom": "aller",
+   "legende": "On descend : fesses en arrière, haltères le long des jambes"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 0.2,
+   "nom": "tenue",
+   "legende": "En bas : cuisses parallèles au sol, dos droit"
+  },
+  {
+   "de": "b",
+   "a": "c",
+   "duree": 0.72,
+   "nom": "retour",
+   "legende": "On remonte en poussant dans tout le pied",
+   "intensite": 0.8
+  },
+  {
+   "de": "c",
+   "a": "a",
+   "duree": 0.79,
+   "nom": "retour",
+   "legende": "On remonte en poussant dans tout le pied",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.66,
+   "nom": "aller",
+   "legende": "On descend : fesses en arrière, haltères le long des jambes"
+  }
+ ]
+}

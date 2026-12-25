@@ -1,0 +1,49 @@
+{
+  "id": "hip-thrust-haltere",
+  "nom": "Hip thrust avec haltère",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "fessiers"
+  ],
+  "musclesSecondaires": [
+    "ischios",
+    "quadriceps"
+  ],
+  "materiel": [
+    "banc",
+    "halteres"
+  ],
+  "charge": "lourd",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "hip-thrust-banc"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "hip-thrust-une-jambe"
+  },
+  "essentiel": "Menton rentré, bassin poussé vers le haut",
+  "depart": "Haut du dos contre le banc, pieds à plat, un haltère posé en travers du bas du ventre, tenu à deux mains.",
+  "execution": [
+    "Pousse dans les talons et monte le bassin.",
+    "Monte jusqu'à aligner genoux, hanches et épaules.",
+    "Serre fort les fessiers une seconde.",
+    "Redescends lentement sans poser les fesses."
+  ],
+  "respiration": "Souffle en montant, inspire en descendant.",
+  "erreurs": [
+    "Bas du dos qui se creuse en haut",
+    "Pieds trop loin ou trop près",
+    "Haltère qui roule : bien le tenir",
+    "Pousser sur la pointe des pieds"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 75
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

@@ -1,0 +1,121 @@
+{
+ "tapis": true,
+ "poses": {
+  "a": {
+   "bassin": [
+    0.029,
+    0.204,
+    0
+   ],
+   "tronc": {
+    "incl": -97
+   },
+   "tete": 11,
+   "mainD": [
+    0.109,
+    0.05,
+    0.309
+   ],
+   "coudeD": [
+    -0.158,
+    0.05,
+    0.268
+   ],
+   "piedD": [
+    0.832,
+    0.102,
+    0.109
+   ],
+   "poleGenou": [
+    0.13,
+    0.99,
+    0.06
+   ],
+   "orteils": [
+    0.87,
+    0.47,
+    0.18
+   ],
+   "effort": {
+    "ischios": 0.35,
+    "fessiers": 0.17,
+    "lombaires": 0.16,
+    "mollets": 0.14
+   }
+  },
+  "b": {
+   "bassin": [
+    -0.028,
+    0.309,
+    0
+   ],
+   "tronc": {
+    "incl": -114
+   },
+   "dos": 5,
+   "tete": 22,
+   "mainD": [
+    0.092,
+    0.05,
+    0.309
+   ],
+   "coudeD": [
+    -0.174,
+    0.05,
+    0.268
+   ],
+   "piedD": [
+    0.577,
+    0.091,
+    0.109
+   ],
+   "poleGenou": [
+    0.37,
+    0.93,
+    0.08
+   ],
+   "orteils": [
+    0.98,
+    0,
+    0.19
+   ],
+   "effort": {
+    "ischios": 1.0,
+    "fessiers": 0.5,
+    "lombaires": 0.45,
+    "mollets": 0.4
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 1.31,
+   "nom": "aller",
+   "legende": "On ramène les talons vers les fesses, bassin haut"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 0.46,
+   "nom": "tenue",
+   "legende": "On serre l'arrière des cuisses et les fessiers"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 1.51,
+   "nom": "retour",
+   "legende": "On laisse glisser les talons lentement",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.72,
+   "nom": "aller",
+   "legende": "On ramène les talons vers les fesses, bassin haut"
+  }
+ ]
+}

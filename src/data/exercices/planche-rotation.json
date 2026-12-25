@@ -1,0 +1,48 @@
+{
+  "id": "planche-rotation",
+  "nom": "Planche avec rotation",
+  "categorie": "Gainage",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "obliques",
+    "abdos"
+  ],
+  "musclesSecondaires": [
+    "epaules-milieu",
+    "fessiers"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "planche"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "planche-laterale-dynamique"
+  },
+  "essentiel": "Le corps tourne d'un seul bloc",
+  "depart": "En planche sur les avant-bras, pieds un peu écartés, corps droit.",
+  "execution": [
+    "Serre les abdos et les fessiers.",
+    "Tourne tout le corps sur un avant-bras et lève l'autre bras vers le plafond.",
+    "Marque un temps d'arrêt en planche latérale.",
+    "Reviens doucement et change de côté."
+  ],
+  "respiration": "Souffle en tournant, inspire en revenant.",
+  "erreurs": [
+    "Bassin qui tombe",
+    "Tourner seulement les épaules",
+    "Aller trop vite"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 6,
+    "repos": 60,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

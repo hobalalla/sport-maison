@@ -1,0 +1,49 @@
+{
+  "id": "elevations-laterales-assis",
+  "nom": "Élévations latérales assis",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "epaules-milieu"
+  ],
+  "musclesSecondaires": [
+    "epaules-avant",
+    "haut-du-dos"
+  ],
+  "materiel": [
+    "banc",
+    "halteres"
+  ],
+  "charge": "leger",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "elevations-laterales"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "elevation-laterale-penchee"
+  },
+  "essentiel": "Assis, sans élan, coudes à peine pliés",
+  "depart": "Assis au bord du banc, dos droit, un haltère dans chaque main, bras le long du corps.",
+  "execution": [
+    "Garde le dos droit et les coudes légèrement pliés.",
+    "Lève les bras sur les côtés jusqu'à hauteur d'épaules.",
+    "Marque un temps d'arrêt.",
+    "Redescends lentement."
+  ],
+  "respiration": "Souffle en levant, inspire en redescendant.",
+  "erreurs": [
+    "Se balancer pour lever",
+    "Monter plus haut que les épaules",
+    "Hausser les épaules",
+    "Haltères trop lourds"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 12,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

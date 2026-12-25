@@ -1,0 +1,120 @@
+{
+ "poses": {
+  "a": {
+   "bassin": [
+    0.012,
+    0.813,
+    0.021
+   ],
+   "tronc": {
+    "incl": 12
+   },
+   "mainD": {
+    "tronc": [
+     0.121,
+     -0.291,
+     0.251
+    ]
+   },
+   "poleCoude": [
+    -0.43,
+    0.04,
+    0.9
+   ],
+   "piedD": [
+    -0.046,
+    0.08,
+    0.502
+   ],
+   "poleGenou": [
+    0.97,
+    0.07,
+    0.25
+   ],
+   "orteils": [
+    0.94,
+    0,
+    0.34
+   ],
+   "effort": {
+    "adducteurs": 0.35,
+    "ischios": 0.17,
+    "fessiers": 0.16
+   }
+  },
+  "b": {
+   "bassin": [
+    -0.012,
+    0.658,
+    0.241
+   ],
+   "tronc": {
+    "incl": 20
+   },
+   "tete": -7,
+   "mainD": {
+    "tronc": [
+     0.14,
+     -0.278,
+     0.242
+    ]
+   },
+   "poleCoude": [
+    -0.45,
+    0.03,
+    0.89
+   ],
+   "piedD": [
+    -0.046,
+    0.08,
+    0.502
+   ],
+   "poleGenou": [
+    0.96,
+    0.05,
+    0.27
+   ],
+   "orteils": [
+    0.94,
+    0,
+    0.34
+   ],
+   "effort": {
+    "adducteurs": 1,
+    "ischios": 0.5,
+    "fessiers": 0.45
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 1.45,
+   "nom": "aller",
+   "legende": "On plie une jambe, l'autre reste tendue"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 2.04,
+   "nom": "tenue",
+   "legende": "On reste, on sent l'intérieur de la cuisse"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 1.45,
+   "nom": "retour",
+   "legende": "On revient doucement au centre",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 1.05,
+   "nom": "aller",
+   "legende": "On plie une jambe, l'autre reste tendue"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "squat-cosaque",
+  "nom": "Squat cosaque",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "quadriceps",
+    "fessiers"
+  ],
+  "musclesSecondaires": [
+    "adducteurs",
+    "ischios",
+    "abdos"
+  ],
+  "materiel": [],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "fentes-laterales"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Avec un haltère tenu contre la poitrine."
+  },
+  "essentiel": "Une jambe pliée, l'autre tendue",
+  "depart": "Debout, pieds très écartés, mains devant la poitrine.",
+  "execution": [
+    "Déplace ton poids sur une jambe et descends dessus.",
+    "L'autre jambe reste tendue, talon au sol, orteils vers le haut.",
+    "Garde le talon de la jambe pliée posé.",
+    "Remonte au centre et change de côté."
+  ],
+  "respiration": "Inspire en descendant, souffle en remontant.",
+  "erreurs": [
+    "Talon de la jambe pliée qui se décolle",
+    "Genou qui rentre",
+    "Buste qui s'écroule vers l'avant",
+    "Descendre trop bas sans mobilité"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 6,
+    "repos": 75,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

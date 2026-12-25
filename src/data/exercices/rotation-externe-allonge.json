@@ -1,0 +1,49 @@
+{
+  "id": "rotation-externe-allonge",
+  "nom": "Rotation externe, allongé sur le côté",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "epaules-arriere"
+  ],
+  "musclesSecondaires": [
+    "haut-du-dos"
+  ],
+  "materiel": [
+    "tapis",
+    "halteres"
+  ],
+  "charge": "leger",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Sans haltère, juste le mouvement."
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Descente en 4 secondes."
+  },
+  "essentiel": "Coude collé au corps",
+  "depart": "Allongé sur le côté, un haltère très léger dans la main du dessus, coude plié à angle droit contre les côtes.",
+  "execution": [
+    "Garde le coude collé au corps.",
+    "Tourne l'avant-bras vers le plafond.",
+    "Arrête-toi avant que le coude se décolle.",
+    "Redescends lentement."
+  ],
+  "respiration": "Souffle en montant, inspire en descendant.",
+  "erreurs": [
+    "Coude qui se décolle",
+    "Haltère trop lourd",
+    "Rouler en arrière",
+    "Aller trop vite"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 12,
+    "repos": 45,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

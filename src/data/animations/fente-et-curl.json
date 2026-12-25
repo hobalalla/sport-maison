@@ -1,0 +1,344 @@
+{
+ "halteres": "mains",
+ "prise": "supination",
+ "poses": {
+  "a": {
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "piedD": [
+    0.02,
+    0.08,
+    0.12
+   ],
+   "mainD": {
+    "tronc": [
+     0.03,
+     -0.585,
+     0.36
+    ]
+   },
+   "effort": {
+    "quadriceps": 0.35,
+    "biceps": 0.32,
+    "fessiers": 0.17,
+    "ischios": 0.16,
+    "avant-bras": 0.14
+   },
+   "coudeD": {
+    "tronc": [
+     0,
+     -0.31,
+     0.25
+    ]
+   }
+  },
+  "b": {
+   "bassin": [
+    0.44,
+    0.54,
+    0
+   ],
+   "tronc": {
+    "incl": 4
+   },
+   "mainD": {
+    "tronc": [
+     0.03,
+     -0.585,
+     0.36
+    ]
+   },
+   "piedG": [
+    -0.14,
+    0.17,
+    -0.13
+   ],
+   "piedD": [
+    0.64,
+    0.08,
+    0.12
+   ],
+   "poleGenouG": [
+    0.2,
+    -1,
+    -0.1
+   ],
+   "poleGenou": [
+    1,
+    0.2,
+    0
+   ],
+   "orteilsG": [
+    0.25,
+    -1,
+    0
+   ],
+   "orteils": [
+    1,
+    -0.15,
+    0.1
+   ],
+   "effort": {
+    "quadriceps": 0.87,
+    "biceps": 0.8,
+    "fessiers": 0.44,
+    "ischios": 0.39,
+    "avant-bras": 0.35
+   },
+   "coudeD": {
+    "tronc": [
+     0,
+     -0.31,
+     0.25
+    ]
+   }
+  },
+  "c": {
+   "bassin": [
+    0.44,
+    0.54,
+    0
+   ],
+   "tronc": {
+    "incl": 4
+   },
+   "mainD": {
+    "tronc": [
+     0.184,
+     -0.124,
+     0.252
+    ]
+   },
+   "piedG": [
+    -0.14,
+    0.17,
+    -0.13
+   ],
+   "piedD": [
+    0.64,
+    0.08,
+    0.12
+   ],
+   "poleGenouG": [
+    0.2,
+    -1,
+    -0.1
+   ],
+   "poleGenou": [
+    1,
+    0.2,
+    0
+   ],
+   "orteilsG": [
+    0.25,
+    -1,
+    0
+   ],
+   "orteils": [
+    1,
+    -0.15,
+    0.1
+   ],
+   "effort": {
+    "quadriceps": 1.0,
+    "biceps": 0.92,
+    "fessiers": 0.5,
+    "ischios": 0.45,
+    "avant-bras": 0.4
+   },
+   "coudeD": {
+    "tronc": [
+     0,
+     -0.32,
+     0.21
+    ]
+   }
+  },
+  "d": {
+   "bassin": [
+    0.44,
+    0.54,
+    0
+   ],
+   "tronc": {
+    "incl": 4
+   },
+   "mainD": {
+    "tronc": [
+     0.03,
+     -0.585,
+     0.36
+    ]
+   },
+   "piedD": [
+    -0.14,
+    0.17,
+    0.13
+   ],
+   "piedG": [
+    0.64,
+    0.08,
+    -0.12
+   ],
+   "poleGenou": [
+    0.2,
+    -1,
+    0.1
+   ],
+   "poleGenouG": [
+    1,
+    0.2,
+    0
+   ],
+   "orteils": [
+    0.25,
+    -1,
+    0
+   ],
+   "orteilsG": [
+    1,
+    -0.15,
+    -0.1
+   ],
+   "effort": {
+    "quadriceps": 0.87,
+    "biceps": 0.8,
+    "fessiers": 0.44,
+    "ischios": 0.39,
+    "avant-bras": 0.35
+   },
+   "coudeD": {
+    "tronc": [
+     0,
+     -0.31,
+     0.25
+    ]
+   }
+  },
+  "e": {
+   "bassin": [
+    0.44,
+    0.54,
+    0
+   ],
+   "tronc": {
+    "incl": 4
+   },
+   "mainD": {
+    "tronc": [
+     0.184,
+     -0.124,
+     0.252
+    ]
+   },
+   "piedD": [
+    -0.14,
+    0.17,
+    0.13
+   ],
+   "piedG": [
+    0.64,
+    0.08,
+    -0.12
+   ],
+   "poleGenou": [
+    0.2,
+    -1,
+    0.1
+   ],
+   "poleGenouG": [
+    1,
+    0.2,
+    0
+   ],
+   "orteils": [
+    0.25,
+    -1,
+    0
+   ],
+   "orteilsG": [
+    1,
+    -0.15,
+    -0.1
+   ],
+   "effort": {
+    "quadriceps": 1.0,
+    "biceps": 0.92,
+    "fessiers": 0.5,
+    "ischios": 0.45,
+    "avant-bras": 0.4
+   },
+   "coudeD": {
+    "tronc": [
+     0,
+     -0.32,
+     0.21
+    ]
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 1.4,
+   "nom": "étape 1",
+   "legende": "On fait un grand pas et on descend en fente"
+  },
+  {
+   "de": "b",
+   "a": "c",
+   "duree": 1.0,
+   "nom": "étape 2",
+   "legende": "En bas, on monte les haltères aux épaules"
+  },
+  {
+   "de": "c",
+   "a": "b",
+   "duree": 1.2,
+   "nom": "étape 3",
+   "legende": "On redescend les bras, puis on pousse pour revenir"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 1.2,
+   "nom": "étape 3",
+   "legende": "On redescend les bras, puis on pousse pour revenir"
+  },
+  {
+   "de": "a",
+   "a": "d",
+   "duree": 1.4,
+   "nom": "étape 1",
+   "legende": "On fait un grand pas et on descend en fente"
+  },
+  {
+   "de": "d",
+   "a": "e",
+   "duree": 1.0,
+   "nom": "étape 2",
+   "legende": "En bas, on monte les haltères aux épaules"
+  },
+  {
+   "de": "e",
+   "a": "d",
+   "duree": 1.2,
+   "nom": "étape 3",
+   "legende": "On redescend les bras, puis on pousse pour revenir"
+  },
+  {
+   "de": "d",
+   "a": "a",
+   "duree": 1.2,
+   "nom": "étape 3",
+   "legende": "On redescend les bras, puis on pousse pour revenir"
+  }
+ ]
+}

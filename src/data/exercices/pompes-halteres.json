@@ -1,0 +1,49 @@
+{
+  "id": "pompes-halteres",
+  "nom": "Pompes sur haltères",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "triceps",
+    "pectoraux"
+  ],
+  "musclesSecondaires": [
+    "epaules-avant",
+    "abdos"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "charge": "lourd",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "pompes-classiques"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "pompes-serrees"
+  },
+  "essentiel": "Poignets droits, coudes près du corps",
+  "depart": "En position de pompe, mains posées sur deux haltères qui ne roulent pas, écartés de la largeur des épaules.",
+  "execution": [
+    "Serre bien les poignées, poignets droits.",
+    "Descends en gardant les coudes près du corps.",
+    "Descends un peu plus bas que d'habitude si tes épaules sont à l'aise.",
+    "Repousse les haltères."
+  ],
+  "respiration": "Inspire en descendant, souffle en poussant.",
+  "erreurs": [
+    "Haltères ronds qui roulent",
+    "Coudes qui s'écartent",
+    "Bassin qui s'affaisse",
+    "Poignets cassés"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 8,
+    "repos": 75
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

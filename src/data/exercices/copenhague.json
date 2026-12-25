@@ -1,0 +1,48 @@
+{
+  "id": "copenhague",
+  "nom": "Planche de Copenhague, jambe sur le banc",
+  "categorie": "Gainage",
+  "niveau": "Avancé",
+  "musclesPrincipaux": [
+    "adducteurs",
+    "obliques"
+  ],
+  "musclesSecondaires": [
+    "abdos",
+    "fessiers"
+  ],
+  "materiel": [
+    "banc"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "planche-laterale-jambe"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Tenir en haut 3 secondes à chaque répétition."
+  },
+  "essentiel": "L'intérieur de la cuisse porte le corps",
+  "depart": "En planche latérale, l'intérieur du pied du dessus posé sur le banc, l'autre jambe en dessous.",
+  "execution": [
+    "Place le coude sous l'épaule.",
+    "Appuie la jambe du dessus sur le banc pour monter le bassin.",
+    "Garde le corps droit.",
+    "Redescends doucement."
+  ],
+  "respiration": "Souffle en montant, inspire en redescendant.",
+  "erreurs": [
+    "Bassin qui tombe",
+    "Commencer trop fort : d'abord genou sur le banc",
+    "Douleur à l'aine (arrêter)"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 6,
+    "repos": 75,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

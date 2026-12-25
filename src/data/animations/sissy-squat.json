@@ -1,0 +1,144 @@
+{
+ "poses": {
+  "a": {
+   "bassin": [
+    0.029,
+    0.975,
+    0
+   ],
+   "tronc": {
+    "incl": -2
+   },
+   "mainD": {
+    "tronc": [
+     0.226,
+     -0.132,
+     0.101
+    ]
+   },
+   "poleCoude": [
+    0.07,
+    -0.64,
+    0.77
+   ],
+   "mainG": {
+    "tronc": [
+     0.232,
+     -0.191,
+     -0.092
+    ]
+   },
+   "piedD": [
+    -0.027,
+    0.107,
+    0.097
+   ],
+   "poleGenou": [
+    0.99,
+    -0.07,
+    0.08
+   ],
+   "orteils": [
+    0.98,
+    -0.14,
+    0.17
+   ],
+   "effort": {
+    "quadriceps": 0.35,
+    "abdos": 0.17,
+    "mollets": 0.16
+   },
+   "poleCoudeG": [
+    0.07,
+    -0.64,
+    -0.77
+   ]
+  },
+  "b": {
+   "bassin": [
+    -0.029,
+    0.675,
+    0
+   ],
+   "tronc": {
+    "incl": -40
+   },
+   "tete": 24,
+   "mainD": {
+    "tronc": [
+     0.226,
+     -0.133,
+     0.101
+    ]
+   },
+   "poleCoude": [
+    0.44,
+    -0.46,
+    0.77
+   ],
+   "mainG": {
+    "tronc": [
+     0.231,
+     -0.191,
+     -0.092
+    ]
+   },
+   "piedD": [
+    0.045,
+    0.23,
+    0.102
+   ],
+   "poleGenou": [
+    0.99,
+    0.12,
+    0.08
+   ],
+   "orteils": [
+    0.52,
+    -0.84,
+    0.14
+   ],
+   "effort": {
+    "quadriceps": 1,
+    "abdos": 0.5,
+    "mollets": 0.45
+   },
+   "poleCoudeG": [
+    0.44,
+    -0.46,
+    -0.77
+   ]
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 1.51,
+   "nom": "aller",
+   "legende": "On avance les genoux, le corps part en arrière"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 0.39,
+   "nom": "tenue",
+   "legende": "Ligne droite des genoux aux épaules"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 1.18,
+   "nom": "retour",
+   "legende": "On remonte en serrant les cuisses",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.72,
+   "nom": "aller",
+   "legende": "On avance les genoux, le corps part en arrière"
+  }
+ ]
+}

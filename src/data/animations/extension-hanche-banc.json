@@ -1,0 +1,166 @@
+{
+ "banc": {
+  "x": 0.02,
+  "z": -0.1,
+  "angle": 180
+ },
+ "poses": {
+  "a": {
+   "bassin": [
+    -0.02,
+    0.94,
+    0
+   ],
+   "tronc": {
+    "incl": 80
+   },
+   "tete": -8,
+   "mainD": [
+    0.45,
+    0.47,
+    0.05
+   ],
+   "mainG": [
+    0.45,
+    0.47,
+    -0.21
+   ],
+   "poleCoude": [
+    -1,
+    0,
+    0.3
+   ],
+   "piedG": [
+    -0.44,
+    0.51,
+    -0.1
+   ],
+   "poleGenouG": [
+    1,
+    -1,
+    0
+   ],
+   "orteilsG": [
+    -1,
+    -0.1,
+    0
+   ],
+   "priseD": "sol",
+   "priseG": "sol",
+   "effort": {
+    "fessiers": 0.35,
+    "ischios": 0.17,
+    "lombaires": 0.16
+   },
+   "piedD": [
+    0.02,
+    0.2,
+    0.16
+   ],
+   "poleGenou": [
+    1,
+    0,
+    0.1
+   ],
+   "orteils": [
+    0.9,
+    -0.5,
+    0.1
+   ]
+  },
+  "b": {
+   "bassin": [
+    -0.02,
+    0.94,
+    0
+   ],
+   "tronc": {
+    "incl": 80
+   },
+   "tete": -8,
+   "mainD": [
+    0.45,
+    0.47,
+    0.05
+   ],
+   "mainG": [
+    0.45,
+    0.47,
+    -0.21
+   ],
+   "poleCoude": [
+    -1,
+    0,
+    0.3
+   ],
+   "piedG": [
+    -0.44,
+    0.51,
+    -0.1
+   ],
+   "poleGenouG": [
+    1,
+    -1,
+    0
+   ],
+   "orteilsG": [
+    -1,
+    -0.1,
+    0
+   ],
+   "priseD": "sol",
+   "priseG": "sol",
+   "effort": {
+    "fessiers": 1.0,
+    "ischios": 0.5,
+    "lombaires": 0.45
+   },
+   "piedD": [
+    -0.84,
+    0.96,
+    0.14
+   ],
+   "poleGenou": [
+    0.1,
+    -1,
+    0
+   ],
+   "orteils": [
+    -0.4,
+    -1,
+    0
+   ]
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 1.1,
+   "nom": "aller",
+   "legende": "On tend la jambe vers l'arrière, dos plat"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 0.5,
+   "nom": "tenue",
+   "legende": "En haut : jambe dans l'axe du dos, fesse serrée"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 1.5,
+   "nom": "retour",
+   "legende": "On ramène le genou lentement",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.3,
+   "nom": "aller",
+   "legende": "On tend la jambe vers l'arrière, dos plat"
+  }
+ ]
+}

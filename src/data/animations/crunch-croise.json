@@ -1,0 +1,177 @@
+{
+ "tapis": true,
+ "poses": {
+  "a": {
+   "bassin": [
+    0,
+    0.125,
+    0
+   ],
+   "tronc": {
+    "incl": -90
+   },
+   "mainD": [
+    -0.35,
+    0.075,
+    0.72
+   ],
+   "poleCoude": [
+    0,
+    -0.2,
+    1
+   ],
+   "piedD": [
+    0.3,
+    0.52,
+    -0.1
+   ],
+   "poleGenou": [
+    0.1,
+    0.3,
+    1
+   ],
+   "orteils": [
+    0.3,
+    0.5,
+    -0.8
+   ],
+   "effort": {
+    "obliques": 0.35,
+    "abdos": 0.32,
+    "flechisseurs-hanche": 0.17
+   },
+   "piedG": [
+    0.45,
+    0.08,
+    -0.12
+   ],
+   "poleGenouG": [
+    0,
+    1,
+    -0.1
+   ],
+   "orteilsG": [
+    1,
+    -0.1,
+    -0.1
+   ],
+   "mainG": {
+    "tronc": [
+     -0.028,
+     0.202,
+     -0.181
+    ]
+   },
+   "poleCoudeG": [
+    0.2,
+    0.1,
+    -1
+   ],
+   "priseG": "libre",
+   "priseD": "libre"
+  },
+  "b": {
+   "bassin": [
+    0,
+    0.125,
+    0
+   ],
+   "tronc": {
+    "incl": -72
+   },
+   "tete": 18,
+   "mainD": [
+    -0.35,
+    0.075,
+    0.72
+   ],
+   "poleCoude": [
+    0,
+    -0.2,
+    1
+   ],
+   "piedD": [
+    0.3,
+    0.52,
+    -0.1
+   ],
+   "poleGenou": [
+    0.1,
+    0.3,
+    1
+   ],
+   "orteils": [
+    0.3,
+    0.5,
+    -0.8
+   ],
+   "effort": {
+    "obliques": 1,
+    "abdos": 0.92,
+    "flechisseurs-hanche": 0.5
+   },
+   "dos": 32,
+   "piedG": [
+    0.45,
+    0.08,
+    -0.12
+   ],
+   "poleGenouG": [
+    0,
+    1,
+    -0.1
+   ],
+   "orteilsG": [
+    1,
+    -0.1,
+    -0.1
+   ],
+   "mainG": {
+    "tronc": [
+     -0.024,
+     0.202,
+     -0.2
+    ]
+   },
+   "poleCoudeG": [
+    0.2,
+    0.1,
+    -1
+   ],
+   "priseG": "libre",
+   "priseD": "libre",
+   "torsion": -26
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 1,
+   "nom": "aller",
+   "legende": "On enroule l'épaule vers le genou opposé"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 0.4,
+   "nom": "tenue",
+   "legende": "En haut : on serre le côté du ventre"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 1.5,
+   "nom": "retour",
+   "legende": "On redescend lentement",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.3,
+   "nom": "aller",
+   "legende": "On enroule l'épaule vers le genou opposé"
+  }
+ ]
+}

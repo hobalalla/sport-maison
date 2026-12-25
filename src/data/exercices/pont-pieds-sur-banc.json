@@ -1,0 +1,50 @@
+{
+  "id": "pont-pieds-sur-banc",
+  "nom": "Pont fessier, pieds sur le banc",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "fessiers",
+    "ischios"
+  ],
+  "musclesSecondaires": [
+    "lombaires"
+  ],
+  "materiel": [
+    "tapis",
+    "banc"
+  ],
+  "materielOptionnel": [
+    "halteres"
+  ],
+  "plusFacile": {
+    "id": "pont-fessier"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "hip-thrust-banc"
+  },
+  "essentiel": "Talons qui poussent dans le banc",
+  "depart": "Sur le dos, talons posés sur le banc, genoux pliés, bras le long du corps ou un haltère léger tenu sur les hanches.",
+  "execution": [
+    "Pousse les talons dans le banc et décolle le bassin.",
+    "Monte jusqu'à aligner genoux, hanches et épaules.",
+    "Serre les fessiers une seconde.",
+    "Redescends lentement."
+  ],
+  "respiration": "Souffle en montant, inspire en descendant.",
+  "erreurs": [
+    "Bas du dos qui se creuse",
+    "Pousser avec les pointes de pieds",
+    "Monter trop vite",
+    "Genoux qui s'écartent"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 12,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

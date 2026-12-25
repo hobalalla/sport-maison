@@ -17,7 +17,7 @@
   "mode": "repetitions",
   "impact": false,
   "plusDur": {
-    "texte": "Rotation thoracique à quatre pattes, main derrière la tête."
+    "id": "rotation-quatre-pattes"
   },
   "essentiel": "Genoux au sol, ouvre lentement",
   "depart": "Allongé sur le côté sur le tapis, genoux pliés à 90° devant toi, bras tendus devant, paumes jointes.",

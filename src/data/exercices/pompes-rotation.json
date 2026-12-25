@@ -1,0 +1,50 @@
+{
+  "id": "pompes-rotation",
+  "nom": "Pompes avec rotation",
+  "categorie": "Muscu",
+  "niveau": "Avancé",
+  "musclesPrincipaux": [
+    "pectoraux",
+    "obliques"
+  ],
+  "musclesSecondaires": [
+    "triceps",
+    "epaules-avant",
+    "epaules-milieu",
+    "abdos"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "pompes-classiques"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Avec un haltère léger dans chaque main."
+  },
+  "essentiel": "Une pompe, puis ouvre un bras vers le plafond",
+  "depart": "En position de pompe, mains sous les épaules, pieds un peu écartés.",
+  "execution": [
+    "Fais une pompe complète.",
+    "En haut, tourne le corps et lève un bras vers le plafond.",
+    "Regarde ta main, bassin haut.",
+    "Repose la main et change de côté à la pompe suivante."
+  ],
+  "respiration": "Inspire en descendant, souffle en poussant et en tournant.",
+  "erreurs": [
+    "Bassin qui tombe pendant la rotation",
+    "Tourner sans les hanches",
+    "Bras d'appui pas sous l'épaule"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 5,
+    "repos": 90,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

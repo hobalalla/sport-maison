@@ -1,0 +1,103 @@
+{
+ "tapis": true,
+ "poses": {
+  "a": {
+   "bassin": [
+    0,
+    0.118,
+    0
+   ],
+   "tronc": {
+    "incl": -38
+   },
+   "tete": 12,
+   "piedD": [
+    0.66,
+    0.63,
+    0.08
+   ],
+   "poleGenou": [
+    -0.6,
+    1,
+    0
+   ],
+   "orteils": [
+    0.8,
+    0.8,
+    0
+   ],
+   "mainD": [
+    0.2,
+    0.56,
+    0.24
+   ],
+   "poleCoude": [
+    0,
+    -1,
+    0.3
+   ],
+   "effort": {
+    "abdos": 1,
+    "flechisseurs-hanche": 0.92,
+    "quadriceps": 0.5
+   }
+  },
+  "b": {
+   "bassin": [
+    0,
+    0.118,
+    0
+   ],
+   "tronc": {
+    "incl": -36
+   },
+   "tete": 12,
+   "piedD": [
+    0.65,
+    0.65,
+    0.08
+   ],
+   "poleGenou": [
+    -0.6,
+    1,
+    0
+   ],
+   "orteils": [
+    0.8,
+    0.8,
+    0
+   ],
+   "mainD": [
+    0.2,
+    0.56,
+    0.24
+   ],
+   "poleCoude": [
+    0,
+    -1,
+    0.3
+   ],
+   "effort": {
+    "abdos": 1,
+    "flechisseurs-hanche": 0.92,
+    "quadriceps": 0.5
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 2.0,
+   "nom": "étape 1",
+   "legende": "On tient en équilibre sur les fesses, dos long"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 2.0,
+   "nom": "étape 2",
+   "legende": "Bras tendus vers l'avant, on respire calmement"
+  }
+ ]
+}

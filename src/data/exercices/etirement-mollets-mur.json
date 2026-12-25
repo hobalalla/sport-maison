@@ -1,0 +1,46 @@
+{
+  "id": "etirement-mollets-mur",
+  "nom": "Étirement des mollets au mur",
+  "categorie": "Mobilité",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "mollets"
+  ],
+  "musclesSecondaires": [
+    "ischios"
+  ],
+  "materiel": [
+    "mur"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Pied arrière plus près du mur."
+  },
+  "mode": "duree",
+  "impact": false,
+  "plusDur": {
+    "id": "genou-au-mur"
+  },
+  "essentiel": "Talon arrière au sol, jambe tendue",
+  "depart": "Mains contre un mur, un pied devant, un pied loin derrière, les deux pointés vers le mur.",
+  "execution": [
+    "Garde le talon arrière bien au sol.",
+    "Tends la jambe arrière.",
+    "Avance doucement le bassin vers le mur.",
+    "Tiens le temps indiqué puis change de jambe."
+  ],
+  "respiration": "Respire lentement et relâche.",
+  "erreurs": [
+    "Talon qui se décolle",
+    "Pied arrière tourné vers l'extérieur",
+    "Dos qui se creuse"
+  ],
+  "dosageDebutant": {
+    "series": 2,
+    "secondes": 30,
+    "repos": 20,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

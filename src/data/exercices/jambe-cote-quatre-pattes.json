@@ -1,0 +1,47 @@
+{
+  "id": "jambe-cote-quatre-pattes",
+  "nom": "Levée de jambe sur le côté, à quatre pattes",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "fessiers"
+  ],
+  "musclesSecondaires": [
+    "obliques",
+    "abdos"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "levees-jambe-cote"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Tenir 3 secondes en haut, ou tendre la jambe sur le côté."
+  },
+  "essentiel": "Le genou s'ouvre, le bassin reste droit",
+  "depart": "À quatre pattes, mains sous les épaules, genoux sous les hanches.",
+  "execution": [
+    "Garde le genou plié à angle droit.",
+    "Lève le genou sur le côté sans basculer le bassin.",
+    "Marque un temps d'arrêt en haut.",
+    "Redescends lentement."
+  ],
+  "respiration": "Souffle en levant, inspire en redescendant.",
+  "erreurs": [
+    "Basculer tout le corps de l'autre côté",
+    "Plier les bras",
+    "Balancer la jambe"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 12,
+    "repos": 45,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

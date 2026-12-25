@@ -1,0 +1,48 @@
+{
+  "id": "equerre-halteres",
+  "nom": "Équerre sur haltères",
+  "categorie": "Gainage",
+  "niveau": "Avancé",
+  "musclesPrincipaux": [
+    "abdos",
+    "flechisseurs-hanche"
+  ],
+  "musclesSecondaires": [
+    "triceps",
+    "quadriceps"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "charge": "lourd",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "position-en-v"
+  },
+  "mode": "duree",
+  "impact": false,
+  "plusDur": {
+    "texte": "Tenir 20 secondes, jambes bien tendues."
+  },
+  "essentiel": "Épaules basses, jambes tendues",
+  "depart": "Assis au sol, mains sur deux haltères stables posés de chaque côté des hanches, jambes tendues devant toi.",
+  "execution": [
+    "Pousse sur les haltères et décolle les fesses.",
+    "Garde les bras tendus et les épaules basses.",
+    "Lève les jambes tendues.",
+    "Tiens quelques secondes, repose et recommence."
+  ],
+  "respiration": "Petites respirations, sans bloquer.",
+  "erreurs": [
+    "Épaules qui remontent vers les oreilles",
+    "Haltères qui roulent",
+    "Plier les bras"
+  ],
+  "dosageDebutant": {
+    "series": 4,
+    "secondes": 8,
+    "repos": 75
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

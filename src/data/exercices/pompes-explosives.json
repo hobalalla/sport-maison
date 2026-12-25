@@ -1,0 +1,47 @@
+{
+  "id": "pompes-explosives",
+  "nom": "Pompes explosives",
+  "categorie": "Muscu",
+  "niveau": "Avancé",
+  "musclesPrincipaux": [
+    "pectoraux",
+    "triceps"
+  ],
+  "musclesSecondaires": [
+    "epaules-avant",
+    "abdos"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "pompes-classiques"
+  },
+  "mode": "repetitions",
+  "impact": true,
+  "plusDur": {
+    "texte": "Taper dans les mains en l'air."
+  },
+  "essentiel": "Pousse fort, atterris en douceur",
+  "depart": "En position de pompe, mains un peu plus larges que les épaules, corps droit.",
+  "execution": [
+    "Descends comme pour une pompe classique.",
+    "Pousse le sol le plus fort possible, les mains décollent.",
+    "Atterris coudes pliés, sans bruit.",
+    "Reprends ta position avant de recommencer."
+  ],
+  "respiration": "Inspire en descendant, souffle en poussant.",
+  "erreurs": [
+    "Atterrir bras tendus",
+    "Bassin qui s'affaisse",
+    "Continuer quand la vitesse baisse"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 4,
+    "repos": 120
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

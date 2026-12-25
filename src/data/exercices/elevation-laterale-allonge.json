@@ -1,0 +1,48 @@
+{
+  "id": "elevation-laterale-allonge",
+  "nom": "Élévation latérale, allongé sur le côté",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "epaules-milieu"
+  ],
+  "musclesSecondaires": [
+    "epaules-arriere"
+  ],
+  "materiel": [
+    "banc",
+    "halteres"
+  ],
+  "charge": "leger",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "elevations-laterales-assis"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "elevation-laterale-penchee"
+  },
+  "essentiel": "Petit poids, mouvement lent",
+  "depart": "Allongé sur le côté sur le banc, un haltère léger dans la main du dessus, bras devant la cuisse.",
+  "execution": [
+    "Garde le bras presque tendu.",
+    "Lève l'haltère vers le plafond.",
+    "Arrête-toi un peu avant la verticale.",
+    "Redescends très lentement."
+  ],
+  "respiration": "Souffle en levant, inspire en redescendant.",
+  "erreurs": [
+    "Haltère trop lourd",
+    "Rouler en arrière",
+    "Aller jusqu'à la verticale : l'épaule se repose"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 60,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

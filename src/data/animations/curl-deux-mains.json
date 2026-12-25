@@ -1,0 +1,100 @@
+{
+ "halteres": "goblet",
+ "poses": {
+  "a": {
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "mainD": {
+    "tronc": [
+     0.31,
+     -0.44,
+     0.068
+    ]
+   },
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "poleCoude": [
+    -1,
+    0,
+    0.5
+   ],
+   "effort": {
+    "biceps": 0.35,
+    "avant-bras": 0.17,
+    "epaules-avant": 0.16
+   }
+  },
+  "b": {
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "mainD": {
+    "tronc": [
+     0.27,
+     -0.1,
+     0.068
+    ]
+   },
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "poleCoude": [
+    -0.3,
+    -1,
+    0.5
+   ],
+   "effort": {
+    "biceps": 1.0,
+    "avant-bras": 0.5,
+    "epaules-avant": 0.45
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 1.2,
+   "nom": "aller",
+   "legende": "On monte l'haltère vers la poitrine, coudes immobiles"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 0.4,
+   "nom": "tenue",
+   "legende": "En haut : on serre les biceps"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 2.0,
+   "nom": "retour",
+   "legende": "On redescend lentement",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.3,
+   "nom": "aller",
+   "legende": "On monte l'haltère vers la poitrine, coudes immobiles"
+  }
+ ]
+}

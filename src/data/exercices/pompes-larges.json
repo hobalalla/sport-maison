@@ -1,0 +1,48 @@
+{
+  "id": "pompes-larges",
+  "nom": "Pompes larges",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "pectoraux"
+  ],
+  "musclesSecondaires": [
+    "epaules-avant",
+    "triceps",
+    "abdos"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "pompes-genoux"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "pompes-archer"
+  },
+  "essentiel": "Mains larges, corps droit",
+  "depart": "En position de pompe, mains plus écartées que les épaules, corps droit de la tête aux talons.",
+  "execution": [
+    "Serre les abdos et les fessiers.",
+    "Descends la poitrine vers le sol en ouvrant les coudes.",
+    "Arrête-toi quand la poitrine frôle le sol.",
+    "Repousse le sol."
+  ],
+  "respiration": "Inspire en descendant, souffle en poussant.",
+  "erreurs": [
+    "Bassin qui s'affaisse",
+    "Mains trop en avant",
+    "Tête qui tombe",
+    "Ne descendre qu'à moitié"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 8,
+    "repos": 75
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

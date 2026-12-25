@@ -1,0 +1,208 @@
+{
+ "tapis": true,
+ "poses": {
+  "a": {
+   "bassin": [
+    0,
+    0.4,
+    0
+   ],
+   "tronc": {
+    "incl": -120
+   },
+   "tete": 35,
+   "mainD": [
+    0.05,
+    0.04,
+    0.27
+   ],
+   "piedD": [
+    0.45,
+    0.08,
+    0.15
+   ],
+   "poleGenou": [
+    0.5,
+    1,
+    0
+   ],
+   "poleCoude": [
+    0,
+    1,
+    0.3
+   ],
+   "orteils": [
+    1,
+    -0.1,
+    0.1
+   ],
+   "effort": {
+    "fessiers": 0.35,
+    "ischios": 0.17,
+    "abdos": 0.16,
+    "lombaires": 0.14,
+    "flechisseurs-hanche": 0.12
+   }
+  },
+  "b": {
+   "bassin": [
+    0,
+    0.4,
+    0
+   ],
+   "tronc": {
+    "incl": -120
+   },
+   "tete": 35,
+   "mainD": [
+    0.05,
+    0.04,
+    0.27
+   ],
+   "piedD": [
+    0.33,
+    0.72,
+    0.13
+   ],
+   "poleGenou": [
+    -0.6,
+    1,
+    0
+   ],
+   "poleCoude": [
+    0,
+    1,
+    0.3
+   ],
+   "orteils": [
+    1,
+    0.1,
+    0
+   ],
+   "effort": {
+    "fessiers": 1.0,
+    "ischios": 0.5,
+    "abdos": 0.45,
+    "lombaires": 0.4,
+    "flechisseurs-hanche": 0.35
+   },
+   "piedG": [
+    0.45,
+    0.08,
+    -0.15
+   ],
+   "poleGenouG": [
+    0.5,
+    1,
+    0
+   ],
+   "orteilsG": [
+    1,
+    -0.1,
+    -0.1
+   ]
+  },
+  "c": {
+   "bassin": [
+    0,
+    0.4,
+    0
+   ],
+   "tronc": {
+    "incl": -120
+   },
+   "tete": 35,
+   "mainD": [
+    0.05,
+    0.04,
+    0.27
+   ],
+   "piedD": [
+    0.45,
+    0.08,
+    0.15
+   ],
+   "poleGenou": [
+    0.5,
+    1,
+    0
+   ],
+   "poleCoude": [
+    0,
+    1,
+    0.3
+   ],
+   "orteils": [
+    1,
+    -0.1,
+    0.1
+   ],
+   "effort": {
+    "fessiers": 1.0,
+    "ischios": 0.5,
+    "abdos": 0.45,
+    "lombaires": 0.4,
+    "flechisseurs-hanche": 0.35
+   },
+   "piedG": [
+    0.33,
+    0.72,
+    -0.13
+   ],
+   "poleGenouG": [
+    -0.6,
+    1,
+    0
+   ],
+   "orteilsG": [
+    1,
+    0.1,
+    0
+   ]
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 0.8,
+   "nom": "étape 1",
+   "legende": "On garde le bassin haut et on lève un genou"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 0.4,
+   "nom": "étape 1",
+   "legende": "On garde le bassin haut et on lève un genou"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 0.8,
+   "nom": "étape 2",
+   "legende": "On repose le pied sans que le bassin tombe"
+  },
+  {
+   "de": "a",
+   "a": "c",
+   "duree": 0.8,
+   "nom": "étape 1",
+   "legende": "On garde le bassin haut et on lève un genou"
+  },
+  {
+   "de": "c",
+   "a": "c",
+   "duree": 0.4,
+   "nom": "étape 1",
+   "legende": "On garde le bassin haut et on lève un genou"
+  },
+  {
+   "de": "c",
+   "a": "a",
+   "duree": 0.8,
+   "nom": "étape 2",
+   "legende": "On repose le pied sans que le bassin tombe"
+  }
+ ]
+}

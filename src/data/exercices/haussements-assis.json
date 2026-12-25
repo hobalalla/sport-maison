@@ -1,0 +1,47 @@
+{
+  "id": "haussements-assis",
+  "nom": "Haussements d'épaules assis",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "haut-du-dos"
+  ],
+  "musclesSecondaires": [
+    "avant-bras"
+  ],
+  "materiel": [
+    "banc",
+    "halteres"
+  ],
+  "charge": "moyen",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "y-au-sol"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "haussements-epaules"
+  },
+  "essentiel": "Dos droit, épaules tout droit vers le haut",
+  "depart": "Assis au bord du banc, dos droit, un haltère dans chaque main, bras tendus sur les côtés.",
+  "execution": [
+    "Garde le dos droit et les bras tendus.",
+    "Monte les épaules vers les oreilles.",
+    "Tiens une seconde.",
+    "Redescends lentement."
+  ],
+  "respiration": "Souffle en montant, inspire en redescendant.",
+  "erreurs": [
+    "Faire rouler les épaules",
+    "Plier les coudes",
+    "Dos qui s'arrondit"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 12,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

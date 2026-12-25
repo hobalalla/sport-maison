@@ -1,0 +1,51 @@
+{
+  "id": "squat-bulgare-halteres",
+  "nom": "Squat bulgare haltères",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "quadriceps",
+    "fessiers"
+  ],
+  "musclesSecondaires": [
+    "ischios",
+    "avant-bras"
+  ],
+  "materiel": [
+    "banc",
+    "halteres"
+  ],
+  "charge": "moyen",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "squat-bulgare"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Descente en 4 secondes avec une pause d'une seconde en bas."
+  },
+  "essentiel": "Tout le poids sur la jambe avant",
+  "depart": "Dos au banc, le dessus du pied arrière posé dessus, un haltère dans chaque main.",
+  "execution": [
+    "Avance assez le pied avant pour garder le talon posé.",
+    "Descends tout droit, haltères le long du corps.",
+    "Arrête-toi quand la cuisse avant est parallèle au sol.",
+    "Remonte en poussant dans le talon avant."
+  ],
+  "respiration": "Inspire en descendant, souffle en remontant.",
+  "erreurs": [
+    "Pied avant trop près du banc",
+    "Genou qui rentre",
+    "Pousser avec la jambe arrière",
+    "Perdre l'équilibre en allant trop vite"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 8,
+    "repos": 90,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

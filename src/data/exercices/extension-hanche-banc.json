@@ -1,0 +1,47 @@
+{
+  "id": "extension-hanche-banc",
+  "nom": "Extension de hanche, appui sur le banc",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "fessiers"
+  ],
+  "musclesSecondaires": [
+    "ischios",
+    "lombaires"
+  ],
+  "materiel": [
+    "banc"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "extension-hanche-sol"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Tenir 3 secondes en haut, sans creuser le dos."
+  },
+  "essentiel": "Jambe dans l'axe du dos, sans creuser",
+  "depart": "Mains et un genou sur le banc, l'autre jambe pliée vers le sol, dos plat.",
+  "execution": [
+    "Serre les abdos pour garder le dos plat.",
+    "Tends la jambe vers l'arrière jusqu'à la hauteur du dos.",
+    "Serre la fesse une seconde.",
+    "Ramène le genou vers le sol lentement."
+  ],
+  "respiration": "Souffle en tendant la jambe, inspire en revenant.",
+  "erreurs": [
+    "Bas du dos qui se creuse",
+    "Ouvrir la hanche sur le côté",
+    "Lancer la jambe"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 12,
+    "repos": 45,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

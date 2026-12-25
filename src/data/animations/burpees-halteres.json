@@ -1,0 +1,219 @@
+{
+ "halteres": "mains",
+ "poses": {
+  "debout": {
+   "bassin": [
+    0,
+    0.95,
+    0
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "mainD": {
+    "tronc": [
+     0.03,
+     -0.57,
+     0.31
+    ]
+   },
+   "poleCoude": [
+    -1,
+    0,
+    0.3
+   ],
+   "effort": {
+    "quadriceps": 0.35,
+    "pectoraux": 0.32,
+    "epaules-avant": 0.17,
+    "abdos": 0.16,
+    "fessiers": 0.14,
+    "avant-bras": 0.12
+   },
+   "priseD": "devant"
+  },
+  "accroupi": {
+   "bassin": [
+    -0.15,
+    0.33,
+    0
+   ],
+   "tronc": {
+    "incl": 62
+   },
+   "tete": -10,
+   "piedD": [
+    0.02,
+    0.103,
+    0.15
+   ],
+   "poleGenou": [
+    1,
+    0.2,
+    0.45
+   ],
+   "orteils": [
+    1,
+    -0.1,
+    0.1
+   ],
+   "mainD": [
+    0.45,
+    0.14,
+    0.24
+   ],
+   "poleCoude": [
+    -0.5,
+    1,
+    0.8
+   ],
+   "effort": {
+    "quadriceps": 0.86,
+    "pectoraux": 0.79,
+    "epaules-avant": 0.43,
+    "abdos": 0.39,
+    "fessiers": 0.34,
+    "avant-bras": 0.3
+   },
+   "priseD": "haut"
+  },
+  "lance": {
+   "bassin": [
+    -0.1,
+    0.62,
+    0
+   ],
+   "tronc": {
+    "incl": 100
+   },
+   "tete": -30,
+   "mainD": [
+    0.45,
+    0.14,
+    0.24
+   ],
+   "poleCoude": [
+    -0.5,
+    1,
+    0.8
+   ],
+   "piedD": [
+    -0.4,
+    0.2,
+    0.12
+   ],
+   "poleGenou": [
+    1,
+    -0.4,
+    0.1
+   ],
+   "orteils": [
+    0.6,
+    -1,
+    0
+   ],
+   "effort": {
+    "quadriceps": 1.0,
+    "pectoraux": 0.92,
+    "epaules-avant": 0.5,
+    "abdos": 0.45,
+    "fessiers": 0.4,
+    "avant-bras": 0.35
+   },
+   "priseD": "haut"
+  },
+  "planche": {
+   "bassin": [
+    -0.02,
+    0.475,
+    0
+   ],
+   "tronc": {
+    "incl": 74
+   },
+   "piedD": [
+    -0.87,
+    0.178,
+    0.1
+   ],
+   "poleGenou": [
+    0,
+    -1,
+    0
+   ],
+   "orteils": [
+    0.3,
+    -1,
+    0
+   ],
+   "mainD": [
+    0.45000000000000007,
+    0.14,
+    0.24
+   ],
+   "poleCoude": [
+    -0.5,
+    1,
+    0.8
+   ],
+   "effort": {
+    "quadriceps": 1.0,
+    "pectoraux": 0.92,
+    "epaules-avant": 0.5,
+    "abdos": 0.45,
+    "fessiers": 0.4,
+    "avant-bras": 0.35
+   },
+   "priseD": "haut"
+  }
+ },
+ "phases": [
+  {
+   "de": "debout",
+   "a": "accroupi",
+   "duree": 1.0,
+   "nom": "étape 1",
+   "legende": "On pose les haltères au sol devant les pieds"
+  },
+  {
+   "de": "accroupi",
+   "a": "lance",
+   "duree": 0.35,
+   "nom": "étape 2",
+   "legende": "On lance les pieds en arrière, en planche"
+  },
+  {
+   "de": "lance",
+   "a": "planche",
+   "duree": 0.35,
+   "nom": "étape 2",
+   "legende": "On lance les pieds en arrière, en planche"
+  },
+  {
+   "de": "planche",
+   "a": "lance",
+   "duree": 0.35,
+   "nom": "étape 3",
+   "legende": "On ramène les pieds et on se relève, dos plat"
+  },
+  {
+   "de": "lance",
+   "a": "accroupi",
+   "duree": 0.35,
+   "nom": "étape 3",
+   "legende": "On ramène les pieds et on se relève, dos plat"
+  },
+  {
+   "de": "accroupi",
+   "a": "debout",
+   "duree": 1.0,
+   "nom": "étape 3",
+   "legende": "On ramène les pieds et on se relève, dos plat"
+  }
+ ]
+}

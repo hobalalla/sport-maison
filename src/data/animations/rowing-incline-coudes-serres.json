@@ -1,0 +1,307 @@
+{
+ "halteres": "mains",
+ "prise": "haut",
+ "banc": {
+  "x": 0,
+  "angle": 180,
+  "dossier": 40
+ },
+ "poses": {
+  "a": {
+   "bassin": [
+    -0.033,
+    0.658,
+    0
+   ],
+   "tronc": {
+    "incl": 50
+   },
+   "tete": -15,
+   "mainD": {
+    "tronc": [
+     0.444,
+     -0.334,
+     0.24
+    ]
+   },
+   "poleCoude": [
+    -0.93,
+    0.03,
+    0.37
+   ],
+   "piedD": [
+    -0.55,
+    0.19,
+    0.33
+   ],
+   "poleGenou": [
+    0.6,
+    -0.3,
+    1
+   ],
+   "orteils": [
+    0.55,
+    -0.8,
+    0.15
+   ],
+   "effort": {
+    "dorsaux": 0.35,
+    "haut-du-dos": 0.17,
+    "biceps": 0.16
+   }
+  },
+  "b": {
+   "bassin": [
+    -0.033,
+    0.658,
+    0
+   ],
+   "tronc": {
+    "incl": 50
+   },
+   "tete": -15,
+   "mainD": {
+    "tronc": [
+     0.224,
+     -0.262,
+     0.308
+    ]
+   },
+   "poleCoude": [
+    -0.85,
+    0.33,
+    0.42
+   ],
+   "piedD": [
+    -0.55,
+    0.19,
+    0.33
+   ],
+   "poleGenou": [
+    0.6,
+    -0.3,
+    1
+   ],
+   "orteils": [
+    0.55,
+    -0.8,
+    0.15
+   ],
+   "effort": {
+    "dorsaux": 0.64,
+    "haut-du-dos": 0.32,
+    "biceps": 0.29
+   }
+  },
+  "c": {
+   "bassin": [
+    -0.033,
+    0.658,
+    0
+   ],
+   "tronc": {
+    "incl": 50
+   },
+   "tete": -15,
+   "epaules": [
+    -0.017,
+    0
+   ],
+   "mainD": {
+    "tronc": [
+     0.036,
+     -0.275,
+     0.278
+    ]
+   },
+   "poleCoude": [
+    -0.66,
+    0.73,
+    0.21
+   ],
+   "piedD": [
+    -0.55,
+    0.19,
+    0.33
+   ],
+   "poleGenou": [
+    0.6,
+    -0.3,
+    1
+   ],
+   "orteils": [
+    0.55,
+    -0.8,
+    0.15
+   ],
+   "effort": {
+    "dorsaux": 0.85,
+    "haut-du-dos": 0.43,
+    "biceps": 0.38
+   }
+  },
+  "d": {
+   "bassin": [
+    -0.033,
+    0.658,
+    0
+   ],
+   "tronc": {
+    "incl": 50
+   },
+   "tete": -15,
+   "epaules": [
+    -0.023,
+    0
+   ],
+   "mainD": {
+    "tronc": [
+     -0.09,
+     -0.28,
+     0.261
+    ]
+   },
+   "poleCoude": [
+    -0.3,
+    0.95,
+    0.11
+   ],
+   "piedD": [
+    -0.55,
+    0.19,
+    0.33
+   ],
+   "poleGenou": [
+    0.6,
+    -0.3,
+    1
+   ],
+   "orteils": [
+    0.55,
+    -0.8,
+    0.15
+   ],
+   "effort": {
+    "dorsaux": 1.0,
+    "haut-du-dos": 0.5,
+    "biceps": 0.45
+   }
+  },
+  "e": {
+   "bassin": [
+    -0.033,
+    0.658,
+    0
+   ],
+   "tronc": {
+    "incl": 50
+   },
+   "tete": -15,
+   "mainD": {
+    "tronc": [
+     0.215,
+     -0.235,
+     0.292
+    ]
+   },
+   "poleCoude": [
+    -0.86,
+    0.28,
+    0.43
+   ],
+   "mainG": {
+    "tronc": [
+     0.196,
+     -0.257,
+     -0.304
+    ]
+   },
+   "piedD": [
+    -0.55,
+    0.19,
+    0.33
+   ],
+   "poleGenou": [
+    0.6,
+    -0.3,
+    1
+   ],
+   "orteils": [
+    0.55,
+    -0.8,
+    0.15
+   ],
+   "effort": {
+    "dorsaux": 0.67,
+    "haut-du-dos": 0.33,
+    "biceps": 0.3
+   },
+   "poleCoudeG": [
+    -0.86,
+    0.28,
+    -0.43
+   ]
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 0.39,
+   "nom": "aller",
+   "legende": "On tire les coudes vers les hanches, près du corps"
+  },
+  {
+   "de": "b",
+   "a": "c",
+   "duree": 0.2,
+   "nom": "aller",
+   "legende": "On tire les coudes vers les hanches, près du corps"
+  },
+  {
+   "de": "c",
+   "a": "d",
+   "duree": 0.33,
+   "nom": "aller",
+   "legende": "On tire les coudes vers les hanches, près du corps"
+  },
+  {
+   "de": "d",
+   "a": "d",
+   "duree": 0.39,
+   "nom": "tenue",
+   "legende": "En haut : on serre le dos"
+  },
+  {
+   "de": "d",
+   "a": "c",
+   "duree": 0.39,
+   "nom": "retour",
+   "legende": "On redescend jusqu'à tendre les bras",
+   "intensite": 0.8
+  },
+  {
+   "de": "c",
+   "a": "e",
+   "duree": 0.2,
+   "nom": "retour",
+   "legende": "On redescend jusqu'à tendre les bras",
+   "intensite": 0.8
+  },
+  {
+   "de": "e",
+   "a": "a",
+   "duree": 0.52,
+   "nom": "retour",
+   "legende": "On redescend jusqu'à tendre les bras",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.78,
+   "nom": "aller",
+   "legende": "On tire les coudes vers les hanches, près du corps"
+  }
+ ]
+}

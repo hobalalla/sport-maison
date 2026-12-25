@@ -1,0 +1,46 @@
+{
+  "id": "saut-en-longueur",
+  "nom": "Saut en longueur",
+  "categorie": "Cardio",
+  "niveau": "Avancé",
+  "musclesPrincipaux": [
+    "fessiers",
+    "quadriceps"
+  ],
+  "musclesSecondaires": [
+    "ischios",
+    "mollets"
+  ],
+  "materiel": [],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "squat-saute"
+  },
+  "mode": "repetitions",
+  "impact": true,
+  "plusDur": {
+    "texte": "Deux sauts à la suite."
+  },
+  "essentiel": "Saute loin, tiens la réception",
+  "depart": "Debout, pieds largeur de hanches, avec au moins deux mètres libres devant toi.",
+  "execution": [
+    "Plie les genoux et envoie les bras en arrière.",
+    "Lance les bras et saute vers l'avant.",
+    "Atterris genoux pliés, talons posés, et tiens une seconde.",
+    "Reviens en marchant."
+  ],
+  "respiration": "Souffle en sautant, reprends ton souffle en revenant.",
+  "erreurs": [
+    "Atterrir jambes tendues",
+    "Genoux qui rentrent",
+    "Tomber vers l'avant",
+    "Pas assez de place devant soi"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 4,
+    "repos": 90
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

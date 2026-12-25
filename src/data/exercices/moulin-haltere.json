@@ -1,0 +1,50 @@
+{
+  "id": "moulin-haltere",
+  "nom": "Moulin avec haltère",
+  "categorie": "Corps entier",
+  "niveau": "Avancé",
+  "musclesPrincipaux": [
+    "obliques"
+  ],
+  "musclesSecondaires": [
+    "epaules-milieu",
+    "ischios",
+    "fessiers"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "charge": "leger",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "inclinaisons-laterales"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "releve-turc"
+  },
+  "essentiel": "Regarde l'haltère, pousse la hanche",
+  "depart": "Debout, pieds écartés, un haltère léger tenu bras tendu au-dessus de la tête, l'autre bras vers le sol.",
+  "execution": [
+    "Regarde l'haltère pendant tout le mouvement.",
+    "Pousse la hanche sur le côté de l'haltère.",
+    "Descends la main libre le long de l'autre jambe.",
+    "Remonte en serrant le ventre."
+  ],
+  "respiration": "Inspire en descendant, souffle en remontant.",
+  "erreurs": [
+    "Plier le bras de l'haltère",
+    "Dos qui s'arrondit",
+    "Descendre trop bas",
+    "Haltère trop lourd"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 5,
+    "repos": 75,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

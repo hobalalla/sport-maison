@@ -1,0 +1,183 @@
+{
+ "tapis": true,
+ "poses": {
+  "a": {
+   "bassin": [
+    0,
+    0.425,
+    0
+   ],
+   "tronc": {
+    "incl": 78
+   },
+   "tete": -18,
+   "mainD": [
+    0.436,
+    0.03,
+    0.261
+   ],
+   "poleCoude": [
+    -0.7,
+    0.05,
+    0.71
+   ],
+   "piedD": [
+    -0.868,
+    0.242,
+    0.126
+   ],
+   "poleGenou": [
+    0.28,
+    -0.96,
+    0
+   ],
+   "orteils": [
+    0.4,
+    -0.91,
+    0.1
+   ],
+   "effort": {
+    "pectoraux": 0.35,
+    "triceps": 0.32,
+    "epaules-avant": 0.17,
+    "abdos": 0.16
+   }
+  },
+  "b": {
+   "bassin": [
+    0.016,
+    0.225,
+    0
+   ],
+   "tronc": {
+    "incl": 90
+   },
+   "tete": -10,
+   "mainD": [
+    0.436,
+    0.03,
+    0.261
+   ],
+   "poleCoude": [
+    -0.71,
+    0.17,
+    0.68
+   ],
+   "piedD": [
+    -0.868,
+    0.242,
+    0.126
+   ],
+   "poleGenou": [
+    0.07,
+    -1,
+    0
+   ],
+   "orteils": [
+    0.4,
+    -0.91,
+    0.1
+   ],
+   "effort": {
+    "pectoraux": 1.0,
+    "triceps": 0.92,
+    "epaules-avant": 0.5,
+    "abdos": 0.45
+   }
+  },
+  "c": {
+   "bassin": [
+    0,
+    0.5,
+    0
+   ],
+   "tronc": {
+    "incl": 71
+   },
+   "tete": -18,
+   "mainD": [
+    0.44,
+    0.13,
+    0.261
+   ],
+   "poleCoude": [
+    -0.7,
+    0.05,
+    0.71
+   ],
+   "piedD": [
+    -0.868,
+    0.242,
+    0.126
+   ],
+   "poleGenou": [
+    0.28,
+    -0.96,
+    0
+   ],
+   "orteils": [
+    0.4,
+    -0.91,
+    0.1
+   ],
+   "effort": {
+    "pectoraux": 0.8,
+    "triceps": 0.74,
+    "epaules-avant": 0.4,
+    "abdos": 0.36
+   },
+   "priseD": "sol"
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 0.8,
+   "nom": "étape 1",
+   "legende": "On descend comme pour une pompe classique"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 0.38,
+   "nom": "étape 2",
+   "legende": "On pousse très fort, les mains décollent du sol"
+  },
+  {
+   "de": "a",
+   "a": "c",
+   "duree": 0.17,
+   "nom": "étape 2",
+   "legende": "On pousse très fort, les mains décollent du sol"
+  },
+  {
+   "de": "c",
+   "a": "a",
+   "duree": 0.17,
+   "nom": "étape 3",
+   "legende": "On atterrit coudes pliés, et on reprend sa position"
+  },
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 0.5,
+   "nom": "étape 3",
+   "legende": "On atterrit coudes pliés, et on reprend sa position"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 0.9,
+   "nom": "étape 3",
+   "legende": "On atterrit coudes pliés, et on reprend sa position"
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.5,
+   "nom": "étape 3",
+   "legende": "On atterrit coudes pliés, et on reprend sa position"
+  }
+ ]
+}

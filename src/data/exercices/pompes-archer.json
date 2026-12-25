@@ -1,0 +1,49 @@
+{
+  "id": "pompes-archer",
+  "nom": "Pompes archer",
+  "categorie": "Muscu",
+  "niveau": "Avancé",
+  "musclesPrincipaux": [
+    "pectoraux"
+  ],
+  "musclesSecondaires": [
+    "triceps",
+    "epaules-avant",
+    "abdos"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "pompes-larges"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Descente en 4 secondes de chaque côté."
+  },
+  "essentiel": "Un bras pousse, l'autre reste tendu",
+  "depart": "En position de pompe, mains très écartées, doigts légèrement tournés vers l'extérieur.",
+  "execution": [
+    "Déplace le corps vers une main en descendant.",
+    "L'autre bras reste presque tendu.",
+    "Garde le bassin droit.",
+    "Repousse vers le centre puis change de côté."
+  ],
+  "respiration": "Inspire en descendant, souffle en poussant.",
+  "erreurs": [
+    "Bassin qui tourne",
+    "Plier les deux bras",
+    "Descendre trop vite",
+    "Coude qui s'écarte trop"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 4,
+    "repos": 90,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "essuie-glaces",
+  "nom": "Essuie-glaces",
+  "categorie": "Gainage",
+  "niveau": "Avancé",
+  "musclesPrincipaux": [
+    "obliques"
+  ],
+  "musclesSecondaires": [
+    "abdos",
+    "flechisseurs-hanche"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "crunch-croise"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Jambes tendues, plus près du sol."
+  },
+  "essentiel": "Les épaules restent collées au sol",
+  "depart": "Sur le dos, bras en croix, jambes levées à la verticale, genoux un peu pliés si besoin.",
+  "execution": [
+    "Descends les jambes sur un côté, lentement.",
+    "Garde les deux épaules au sol.",
+    "Arrête-toi avant que l'épaule se décolle.",
+    "Remonte au centre et change de côté."
+  ],
+  "respiration": "Inspire en descendant, souffle en remontant.",
+  "erreurs": [
+    "Épaule qui se décolle",
+    "Aller trop bas ou trop vite",
+    "Bas du dos qui tire : plier les genoux"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 6,
+    "repos": 75,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

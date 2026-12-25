@@ -1,0 +1,172 @@
+{
+ "tapis": true,
+ "poses": {
+  "a": {
+   "mainD": [
+    0.6,
+    0.03,
+    0.24
+   ],
+   "piedD": [
+    -0.46,
+    0.16,
+    0.12
+   ],
+   "orteils": [
+    0.3,
+    -1,
+    0
+   ],
+   "poleGenou": [
+    0,
+    -1,
+    0
+   ],
+   "poleCoude": [
+    -0.7,
+    0.4,
+    1
+   ],
+   "bassin": [
+    0,
+    0.9,
+    0
+   ],
+   "tronc": {
+    "incl": 145
+   },
+   "effort": {
+    "pectoraux": 0.35,
+    "epaules-avant": 0.32,
+    "triceps": 0.17,
+    "lombaires": 0.16,
+    "abdos": 0.14
+   }
+  },
+  "b": {
+   "mainD": [
+    0.6,
+    0.03,
+    0.24
+   ],
+   "piedD": [
+    -0.46,
+    0.17,
+    0.12
+   ],
+   "orteils": [
+    0.3,
+    -1,
+    0
+   ],
+   "poleGenou": [
+    0,
+    -1,
+    0
+   ],
+   "poleCoude": [
+    -1,
+    0.5,
+    0.4
+   ],
+   "bassin": [
+    0.27,
+    0.42,
+    0
+   ],
+   "tronc": {
+    "incl": 106
+   },
+   "effort": {
+    "pectoraux": 0.63,
+    "epaules-avant": 0.58,
+    "triceps": 0.31,
+    "lombaires": 0.28,
+    "abdos": 0.25
+   },
+   "tete": -25
+  },
+  "c": {
+   "mainD": [
+    0.6,
+    0.03,
+    0.24
+   ],
+   "piedD": [
+    -0.47,
+    0.18,
+    0.12
+   ],
+   "orteils": [
+    0.15,
+    -1,
+    0
+   ],
+   "poleGenou": [
+    0,
+    -1,
+    0
+   ],
+   "poleCoude": [
+    -1,
+    0,
+    0.3
+   ],
+   "bassin": [
+    0.36,
+    0.245,
+    0
+   ],
+   "tronc": {
+    "incl": 38
+   },
+   "effort": {
+    "pectoraux": 1,
+    "epaules-avant": 0.92,
+    "triceps": 0.5,
+    "lombaires": 0.45,
+    "abdos": 0.4
+   },
+   "dos": -32,
+   "tete": -12
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 1.2,
+   "nom": "aller",
+   "legende": "On plonge : la poitrine passe entre les mains en rasant le sol"
+  },
+  {
+   "de": "b",
+   "a": "c",
+   "duree": 0.9,
+   "nom": "aller",
+   "legende": "On plonge : la poitrine passe entre les mains en rasant le sol"
+  },
+  {
+   "de": "c",
+   "a": "c",
+   "duree": 0.5,
+   "nom": "tenue",
+   "legende": "On remonte la poitrine, bras tendus, hanches basses"
+  },
+  {
+   "de": "c",
+   "a": "a",
+   "duree": 1.4,
+   "nom": "retour",
+   "legende": "On repousse les fesses vers le haut",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.4,
+   "nom": "aller",
+   "legende": "On plonge : la poitrine passe entre les mains en rasant le sol"
+  }
+ ]
+}

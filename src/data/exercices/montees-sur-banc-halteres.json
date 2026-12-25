@@ -1,0 +1,52 @@
+{
+  "id": "montees-sur-banc-halteres",
+  "nom": "Montées sur banc haltères",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "quadriceps",
+    "fessiers"
+  ],
+  "musclesSecondaires": [
+    "ischios",
+    "mollets",
+    "avant-bras"
+  ],
+  "materiel": [
+    "banc",
+    "halteres"
+  ],
+  "charge": "moyen",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "montees-sur-banc"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "squat-bulgare-halteres"
+  },
+  "essentiel": "Monte avec la jambe du haut",
+  "depart": "Debout face au banc, un haltère dans chaque main.",
+  "execution": [
+    "Pose tout le pied à plat sur le banc.",
+    "Penche-toi un peu et pousse dans le talon du haut.",
+    "Monte jusqu'à être debout sur le banc.",
+    "Redescends lentement en retenant le mouvement."
+  ],
+  "respiration": "Souffle en montant, inspire en descendant.",
+  "erreurs": [
+    "Se pousser avec la jambe du bas",
+    "Pied à moitié posé sur le banc",
+    "Genou qui rentre",
+    "Redescendre en se laissant tomber"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 8,
+    "repos": 75,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

@@ -1,0 +1,125 @@
+{
+ "tapis": true,
+ "poses": {
+  "a": {
+   "bassin": [
+    0.003,
+    0.416,
+    0
+   ],
+   "tronc": {
+    "incl": 78
+   },
+   "tete": -19,
+   "mainD": [
+    0.439,
+    0.03,
+    0.232
+   ],
+   "poleCoude": [
+    -0.8,
+    0.11,
+    0.6
+   ],
+   "piedD": [
+    -0.865,
+    0.242,
+    0.126
+   ],
+   "poleGenou": [
+    0.29,
+    -0.96,
+    0
+   ],
+   "orteils": [
+    0.4,
+    -0.91,
+    0.1
+   ],
+   "effort": {
+    "pectoraux": 0.35,
+    "epaules-avant": 0.32,
+    "triceps": 0.17,
+    "abdos": 0.16
+   }
+  },
+  "b": {
+   "bassin": [
+    -0.003,
+    0.447,
+    0
+   ],
+   "tronc": {
+    "incl": 78
+   },
+   "dos": 4,
+   "tete": -17,
+   "epaules": [
+    0.059,
+    0
+   ],
+   "mainD": [
+    0.439,
+    0.03,
+    0.232
+   ],
+   "poleCoude": [
+    -0.79,
+    0.02,
+    0.61
+   ],
+   "piedD": [
+    -0.865,
+    0.242,
+    0.126
+   ],
+   "poleGenou": [
+    0.32,
+    -0.95,
+    0
+   ],
+   "orteils": [
+    0.4,
+    -0.91,
+    0.1
+   ],
+   "effort": {
+    "pectoraux": 1.0,
+    "epaules-avant": 0.92,
+    "triceps": 0.5,
+    "abdos": 0.45
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.65,
+   "nom": "aller",
+   "legende": "On repousse le sol, le haut du dos s'arrondit"
+  },
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 0.91,
+   "nom": "aller",
+   "legende": "On repousse le sol, le haut du dos s'arrondit"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 0.46,
+   "nom": "tenue",
+   "legende": "On tient une seconde, bras tendus"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 0.98,
+   "nom": "retour",
+   "legende": "On laisse la poitrine redescendre entre les épaules",
+   "intensite": 0.8
+  }
+ ]
+}

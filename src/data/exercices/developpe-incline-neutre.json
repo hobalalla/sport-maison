@@ -1,0 +1,50 @@
+{
+  "id": "developpe-incline-neutre",
+  "nom": "Développé incliné, prise neutre",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "pectoraux",
+    "epaules-avant"
+  ],
+  "musclesSecondaires": [
+    "triceps"
+  ],
+  "materiel": [
+    "banc-inclinable",
+    "halteres"
+  ],
+  "charge": "lourd",
+  "dossier": 45,
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "developpe-incline-halteres"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Descente en 4 secondes, avec une pause d'une seconde en bas."
+  },
+  "essentiel": "Paumes face à face, coudes près du corps",
+  "depart": "Dossier à 45 degrés, dos bien calé, un haltère dans chaque main, paumes face à face, bras tendus.",
+  "execution": [
+    "Garde les paumes face à face pendant tout le mouvement.",
+    "Descends les haltères de chaque côté de la poitrine, coudes près du corps.",
+    "Marque un temps d'arrêt en bas.",
+    "Pousse vers le plafond."
+  ],
+  "respiration": "Inspire en descendant, souffle en poussant.",
+  "erreurs": [
+    "Bas du dos qui se creuse",
+    "Haltères qui partent vers l'avant",
+    "Coudes qui s'écartent",
+    "Descendre trop vite"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 75
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

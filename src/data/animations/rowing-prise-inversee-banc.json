@@ -1,0 +1,126 @@
+{
+ "halteres": "mains",
+ "prise": "dehors",
+ "banc": {
+  "x": 0,
+  "angle": 180,
+  "dossier": 40
+ },
+ "poses": {
+  "a": {
+   "bassin": [
+    -0.033,
+    0.658,
+    0
+   ],
+   "tronc": {
+    "incl": 50
+   },
+   "tete": -15,
+   "piedD": [
+    -0.55,
+    0.19,
+    0.33
+   ],
+   "poleGenou": [
+    0.6,
+    -0.3,
+    1
+   ],
+   "orteils": [
+    0.55,
+    -0.8,
+    0.15
+   ],
+   "mainD": [
+    0.42,
+    0.36,
+    0.24
+   ],
+   "poleCoude": [
+    -1,
+    0.2,
+    0.4
+   ],
+   "effort": {
+    "dorsaux": 0.35,
+    "biceps": 0.32,
+    "haut-du-dos": 0.17,
+    "avant-bras": 0.16
+   }
+  },
+  "b": {
+   "bassin": [
+    -0.033,
+    0.658,
+    0
+   ],
+   "tronc": {
+    "incl": 50
+   },
+   "tete": -15,
+   "piedD": [
+    -0.55,
+    0.19,
+    0.33
+   ],
+   "poleGenou": [
+    0.6,
+    -0.3,
+    1
+   ],
+   "orteils": [
+    0.55,
+    -0.8,
+    0.15
+   ],
+   "mainD": [
+    0.152,
+    0.709,
+    0.264
+   ],
+   "poleCoude": [
+    -0.7,
+    1,
+    0.1
+   ],
+   "effort": {
+    "dorsaux": 1,
+    "biceps": 0.92,
+    "haut-du-dos": 0.5,
+    "avant-bras": 0.45
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 1.2,
+   "nom": "aller",
+   "legende": "On tire les coudes vers les hanches, paumes vers l'avant"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 0.4,
+   "nom": "tenue",
+   "legende": "En haut : on serre le dos et les biceps"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 2,
+   "nom": "retour",
+   "legende": "On redescend jusqu'à tendre les bras",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.4,
+   "nom": "aller",
+   "legende": "On tire les coudes vers les hanches, paumes vers l'avant"
+  }
+ ]
+}

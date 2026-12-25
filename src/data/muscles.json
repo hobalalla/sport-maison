@@ -15,5 +15,7 @@
   { "id": "quadriceps", "nom": "Quadriceps", "zone": "bas" },
   { "id": "ischios", "nom": "Ischios", "zone": "bas" },
   { "id": "mollets", "nom": "Mollets", "zone": "bas" },
-  { "id": "flechisseurs-hanche", "nom": "Fléchisseurs de hanche", "zone": "bas" }
+  { "id": "flechisseurs-hanche", "nom": "Fléchisseurs de hanche", "zone": "bas" },
+  { "id": "adducteurs", "nom": "Intérieur des cuisses", "zone": "bas" },
+  { "id": "tibias", "nom": "Avant des tibias", "zone": "bas" }
 ]

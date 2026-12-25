@@ -1,0 +1,53 @@
+{
+  "id": "devil-press",
+  "nom": "Devil press",
+  "categorie": "Corps entier",
+  "niveau": "Avancé",
+  "musclesPrincipaux": [
+    "pectoraux",
+    "fessiers",
+    "epaules-avant"
+  ],
+  "musclesSecondaires": [
+    "quadriceps",
+    "ischios",
+    "triceps",
+    "abdos",
+    "lombaires"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "charge": "leger",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "burpees"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "man-maker"
+  },
+  "essentiel": "Dos plat pour soulever les haltères",
+  "depart": "Accroupi, mains sur deux haltères posés au sol, un peu plus écartés que les pieds.",
+  "execution": [
+    "Lance les pieds en arrière et descends la poitrine au sol.",
+    "Repousse et ramène les pieds.",
+    "Balance les haltères entre les jambes puis au-dessus de la tête.",
+    "Repose-les au sol, dos plat."
+  ],
+  "respiration": "Souffle en te relevant, reprends ton souffle debout.",
+  "erreurs": [
+    "Dos qui s'arrondit en soulevant",
+    "Haltères trop lourds",
+    "S'écraser au sol",
+    "Se cambrer bras en l'air"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 5,
+    "repos": 120
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

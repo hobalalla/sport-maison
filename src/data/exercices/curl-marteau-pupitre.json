@@ -1,0 +1,48 @@
+{
+  "id": "curl-marteau-pupitre",
+  "nom": "Curl marteau au pupitre (dossier)",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "biceps",
+    "avant-bras"
+  ],
+  "musclesSecondaires": [],
+  "materiel": [
+    "banc-inclinable",
+    "halteres"
+  ],
+  "charge": "leger",
+  "dossier": 55,
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "curl-marteau"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Descente en 4 secondes."
+  },
+  "essentiel": "Pouce vers le haut, bras collé au dossier",
+  "depart": "Debout derrière le dossier relevé, l'arrière d'un bras posé à plat dessus, un haltère dans la main, pouce vers le haut.",
+  "execution": [
+    "Garde le pouce vers le haut.",
+    "Monte l'haltère vers l'épaule.",
+    "Marque un temps d'arrêt.",
+    "Redescends lentement, sans tendre d'un coup."
+  ],
+  "respiration": "Souffle en montant, inspire en redescendant.",
+  "erreurs": [
+    "Tendre le bras brusquement en bas",
+    "Tourner le poignet",
+    "Décoller le coude"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 60,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

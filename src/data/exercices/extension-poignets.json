@@ -1,0 +1,45 @@
+{
+  "id": "extension-poignets",
+  "nom": "Extension des poignets",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "avant-bras"
+  ],
+  "musclesSecondaires": [],
+  "materiel": [
+    "banc",
+    "halteres"
+  ],
+  "charge": "leger",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "flexion-poignets"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "curl-inverse"
+  },
+  "essentiel": "Dos des mains vers le plafond",
+  "depart": "Assis au bord du banc, avant-bras posés sur les cuisses, mains dans le vide, paumes vers le bas, un haltère léger dans chaque main.",
+  "execution": [
+    "Laisse descendre les mains vers le sol.",
+    "Remonte le dos des mains vers le plafond.",
+    "Marque un temps d'arrêt.",
+    "Les avant-bras restent collés aux cuisses."
+  ],
+  "respiration": "Souffle en montant, inspire en descendant.",
+  "erreurs": [
+    "Décoller les avant-bras",
+    "Haltères trop lourds",
+    "Mouvement trop rapide"
+  ],
+  "dosageDebutant": {
+    "series": 2,
+    "repetitions": 15,
+    "repos": 45
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

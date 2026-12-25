@@ -1,0 +1,53 @@
+{
+  "id": "epaule-developpe-un-bras",
+  "nom": "Épaulé-développé à un bras",
+  "categorie": "Corps entier",
+  "niveau": "Avancé",
+  "musclesPrincipaux": [
+    "fessiers",
+    "epaules-avant"
+  ],
+  "musclesSecondaires": [
+    "quadriceps",
+    "ischios",
+    "triceps",
+    "haut-du-dos",
+    "abdos"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "charge": "moyen",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "thruster-halteres"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "arrache-un-bras"
+  },
+  "essentiel": "À l'épaule, puis au plafond",
+  "depart": "Pieds largeur d'épaules, dos plat, un haltère au sol entre les pieds, tenu d'une main, bras tendu.",
+  "execution": [
+    "Redresse-toi d'un coup, l'haltère monte près du corps.",
+    "Reçois-le à l'épaule, genoux un peu pliés.",
+    "Pousse-le au-dessus de la tête.",
+    "Redescends à l'épaule, puis au sol, dos plat."
+  ],
+  "respiration": "Souffle en tirant et en poussant, inspire en redescendant.",
+  "erreurs": [
+    "Dos qui s'arrondit",
+    "Haltère qui tape l'épaule",
+    "Se cambrer en poussant",
+    "Tirer avec le bras"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 5,
+    "repos": 90,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "dead-bug-halteres",
+  "nom": "Dead bug avec haltères",
+  "categorie": "Gainage",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "abdos"
+  ],
+  "musclesSecondaires": [
+    "flechisseurs-hanche",
+    "epaules-avant"
+  ],
+  "materiel": [
+    "tapis",
+    "halteres"
+  ],
+  "charge": "leger",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "dead-bug"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "hollow-hold"
+  },
+  "essentiel": "Bas du dos collé au sol",
+  "depart": "Sur le dos, bras tendus vers le plafond avec un haltère léger dans chaque main, genoux pliés au-dessus des hanches.",
+  "execution": [
+    "Colle le bas du dos au sol.",
+    "Tends une jambe et descends le bras opposé derrière la tête.",
+    "Arrête-toi avant que le dos se creuse.",
+    "Reviens lentement et change de côté."
+  ],
+  "respiration": "Souffle en allongeant, inspire en revenant.",
+  "erreurs": [
+    "Bas du dos qui se décolle",
+    "Haltères trop lourds",
+    "Aller trop vite",
+    "Bouger le même côté"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 8,
+    "repos": 60,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

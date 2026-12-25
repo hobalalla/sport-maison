@@ -1,0 +1,49 @@
+{
+  "id": "developpe-rotation",
+  "nom": "Développé couché avec rotation",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "pectoraux"
+  ],
+  "musclesSecondaires": [
+    "triceps",
+    "epaules-avant"
+  ],
+  "materiel": [
+    "banc",
+    "halteres"
+  ],
+  "charge": "moyen",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "developpe-couche-halteres"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "developpe-un-bras"
+  },
+  "essentiel": "Paumes face à face en bas, vers les pieds en haut",
+  "depart": "Allongé sur le banc, un haltère dans chaque main de chaque côté de la poitrine, paumes face à face.",
+  "execution": [
+    "Pousse les haltères vers le plafond.",
+    "Tourne les mains pendant la montée : paumes vers les pieds en haut.",
+    "Serre la poitrine en haut.",
+    "Redescends en tournant dans l'autre sens."
+  ],
+  "respiration": "Souffle en poussant, inspire en descendant.",
+  "erreurs": [
+    "Tourner d'un coup",
+    "Coudes trop écartés",
+    "Haltères qui se cognent",
+    "Bas du dos qui se creuse"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 75
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

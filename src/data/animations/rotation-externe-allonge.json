@@ -1,0 +1,178 @@
+{
+ "halteres": "droite",
+ "prise": "neutre",
+ "tapis": true,
+ "poses": {
+  "a": {
+   "bassin": [
+    0,
+    0.241,
+    0
+   ],
+   "tronc": {
+    "incl": -90,
+    "rot": 90
+   },
+   "mainG": [
+    -0.96,
+    0.15,
+    -0.08
+   ],
+   "poleCoudeG": [
+    0,
+    0.35,
+    -1
+   ],
+   "priseG": "libre",
+   "piedG": [
+    0.62,
+    0.09,
+    0.1
+   ],
+   "poleGenouG": [
+    0.2,
+    0,
+    -1
+   ],
+   "orteilsG": [
+    0.4,
+    0,
+    -1
+   ],
+   "piedD": [
+    0.62,
+    0.29,
+    0.1
+   ],
+   "poleGenou": [
+    0.2,
+    0,
+    -1
+   ],
+   "orteils": [
+    0.4,
+    0,
+    -1
+   ],
+   "effort": {
+    "epaules-arriere": 0.35,
+    "haut-du-dos": 0.17
+   },
+   "coudeD": {
+    "tronc": [
+     0,
+     -0.27,
+     0.25
+    ]
+   },
+   "mainD": {
+    "tronc": [
+     0.24,
+     -0.27,
+     0.17
+    ]
+   }
+  },
+  "b": {
+   "bassin": [
+    0,
+    0.241,
+    0
+   ],
+   "tronc": {
+    "incl": -90,
+    "rot": 90
+   },
+   "mainG": [
+    -0.96,
+    0.15,
+    -0.08
+   ],
+   "poleCoudeG": [
+    0,
+    0.35,
+    -1
+   ],
+   "priseG": "libre",
+   "piedG": [
+    0.62,
+    0.09,
+    0.1
+   ],
+   "poleGenouG": [
+    0.2,
+    0,
+    -1
+   ],
+   "orteilsG": [
+    0.4,
+    0,
+    -1
+   ],
+   "piedD": [
+    0.62,
+    0.29,
+    0.1
+   ],
+   "poleGenou": [
+    0.2,
+    0,
+    -1
+   ],
+   "orteils": [
+    0.4,
+    0,
+    -1
+   ],
+   "effort": {
+    "epaules-arriere": 1,
+    "haut-du-dos": 0.5
+   },
+   "coudeD": {
+    "tronc": [
+     0,
+     -0.27,
+     0.25
+    ]
+   },
+   "mainD": {
+    "tronc": [
+     0.13,
+     -0.27,
+     0.47
+    ]
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 1.2,
+   "nom": "aller",
+   "legende": "On tourne l'avant-bras vers le plafond, coude collé"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 0.4,
+   "nom": "tenue",
+   "legende": "En haut : on marque un temps d'arrêt"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 1.8,
+   "nom": "retour",
+   "legende": "On redescend lentement",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.3,
+   "nom": "aller",
+   "legende": "On tourne l'avant-bras vers le plafond, coude collé"
+  }
+ ]
+}

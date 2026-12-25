@@ -1,0 +1,123 @@
+{
+ "halteres": "mains",
+ "banc": {
+  "x": 0
+ },
+ "poses": {
+  "a": {
+   "bassin": [
+    0.12,
+    0.565,
+    0
+   ],
+   "tronc": {
+    "incl": -90
+   },
+   "piedD": [
+    0.6,
+    0.08,
+    0.2
+   ],
+   "poleGenou": [
+    1,
+    1,
+    0.15
+   ],
+   "orteils": [
+    1,
+    -0.1,
+    0.15
+   ],
+   "mainD": [
+    -0.33,
+    1.11,
+    0.17
+   ],
+   "poleCoude": [
+    0.4,
+    0,
+    1
+   ],
+   "effort": {
+    "pectoraux": 0.35,
+    "biceps": 0.17,
+    "triceps": 0.16,
+    "epaules-avant": 0.14
+   },
+   "priseD": "dehors"
+  },
+  "b": {
+   "bassin": [
+    0.12,
+    0.565,
+    0
+   ],
+   "tronc": {
+    "incl": -90
+   },
+   "piedD": [
+    0.6,
+    0.08,
+    0.2
+   ],
+   "poleGenou": [
+    1,
+    1,
+    0.15
+   ],
+   "orteils": [
+    1,
+    -0.1,
+    0.15
+   ],
+   "mainD": [
+    -0.12,
+    0.77,
+    0.27
+   ],
+   "coudeD": [
+    -0.14,
+    0.5,
+    0.27
+   ],
+   "effort": {
+    "pectoraux": 1.0,
+    "biceps": 0.5,
+    "triceps": 0.45,
+    "epaules-avant": 0.4
+   },
+   "priseD": "dehors"
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 2.0,
+   "nom": "aller",
+   "legende": "On descend vers le bas de la poitrine, paumes vers soi"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 0.4,
+   "nom": "tenue",
+   "legende": "En bas : poignets droits, coudes près du corps"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 1.3,
+   "nom": "retour",
+   "legende": "On pousse vers le plafond",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.4,
+   "nom": "aller",
+   "legende": "On descend vers le bas de la poitrine, paumes vers soi"
+  }
+ ]
+}

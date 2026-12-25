@@ -1,0 +1,48 @@
+{
+  "id": "curl-allonge",
+  "nom": "Curl allongé sur le banc",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "biceps"
+  ],
+  "musclesSecondaires": [
+    "avant-bras",
+    "epaules-avant"
+  ],
+  "materiel": [
+    "banc",
+    "halteres"
+  ],
+  "charge": "leger",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "curl-incline"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Descente en 4 secondes."
+  },
+  "essentiel": "Coudes immobiles sous le banc",
+  "depart": "Allongé sur le banc, un haltère léger dans chaque main, bras pendants de chaque côté, paumes vers le plafond.",
+  "execution": [
+    "Laisse les coudes immobiles, un peu sous le banc.",
+    "Plie les bras pour monter les haltères vers les épaules.",
+    "Serre les biceps.",
+    "Redescends lentement."
+  ],
+  "respiration": "Souffle en montant, inspire en redescendant.",
+  "erreurs": [
+    "Coudes qui montent",
+    "Haltères trop lourds",
+    "Descendre trop bas si l'épaule tire"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

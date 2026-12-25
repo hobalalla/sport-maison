@@ -1,0 +1,48 @@
+{
+  "id": "dragon-flag-banc",
+  "nom": "Drapeau du dragon sur le banc",
+  "categorie": "Gainage",
+  "niveau": "Avancé",
+  "musclesPrincipaux": [
+    "abdos"
+  ],
+  "musclesSecondaires": [
+    "dorsaux",
+    "fessiers",
+    "flechisseurs-hanche"
+  ],
+  "materiel": [
+    "banc"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "releve-bassin"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Descente en 5 secondes."
+  },
+  "essentiel": "Corps droit comme une planche",
+  "depart": "Allongé sur le banc, mains qui tiennent solidement le bord derrière la tête, corps monté sur le haut du dos, jambes vers le plafond.",
+  "execution": [
+    "Serre le ventre et les fessiers très fort.",
+    "Descends le corps d'un seul bloc, lentement.",
+    "Arrête-toi dès que le bas du dos se creuse.",
+    "Remonte ou repose-toi et recommence."
+  ],
+  "respiration": "Inspire en descendant, souffle en remontant.",
+  "erreurs": [
+    "Plier aux hanches",
+    "Appuyer sur la nuque",
+    "Descendre trop vite",
+    "Bas du dos qui se creuse"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 3,
+    "repos": 120
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

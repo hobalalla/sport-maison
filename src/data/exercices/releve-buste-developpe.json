@@ -1,0 +1,50 @@
+{
+  "id": "releve-buste-developpe",
+  "nom": "Relevé de buste et développé",
+  "categorie": "Corps entier",
+  "niveau": "Avancé",
+  "musclesPrincipaux": [
+    "abdos"
+  ],
+  "musclesSecondaires": [
+    "flechisseurs-hanche",
+    "epaules-avant",
+    "triceps"
+  ],
+  "materiel": [
+    "tapis",
+    "halteres"
+  ],
+  "charge": "leger",
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "releve-buste-haltere"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Descente en 5 secondes."
+  },
+  "essentiel": "Les haltères montent toujours vers le plafond",
+  "depart": "Sur le dos, genoux pliés, pieds à plat, un haltère léger dans chaque main, bras tendus au-dessus de la poitrine.",
+  "execution": [
+    "Garde les bras tendus vers le plafond.",
+    "Enroule le dos et monte jusqu'à être assis.",
+    "En haut, les haltères sont au-dessus de la tête.",
+    "Redescends lentement, bras toujours vers le plafond."
+  ],
+  "respiration": "Souffle en montant, inspire en redescendant.",
+  "erreurs": [
+    "Haltères qui partent vers l'avant",
+    "Se lancer",
+    "Pieds qui décollent",
+    "Haltères trop lourds"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 6,
+    "repos": 90
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

@@ -1,0 +1,133 @@
+{
+ "halteres": "mains",
+ "prise": "neutre",
+ "banc": {
+  "x": 0,
+  "dossier": 45
+ },
+ "poses": {
+  "a": {
+   "bassin": [
+    0.03,
+    0.585,
+    0
+   ],
+   "tronc": {
+    "incl": -45
+   },
+   "tete": 34,
+   "epaules": [
+    -0.018,
+    0
+   ],
+   "mainD": {
+    "tronc": [
+     -0.401,
+     -0.427,
+     0.281
+    ]
+   },
+   "poleCoude": [
+    -1,
+    0.05,
+    0.04
+   ],
+   "piedD": [
+    0.414,
+    0.08,
+    0.203
+   ],
+   "poleGenou": [
+    0.75,
+    0.62,
+    0.22
+   ],
+   "orteils": [
+    0.94,
+    0,
+    0.34
+   ],
+   "effort": {
+    "biceps": 0.35,
+    "avant-bras": 0.32
+   }
+  },
+  "b": {
+   "bassin": [
+    0.03,
+    0.585,
+    0
+   ],
+   "tronc": {
+    "incl": -45
+   },
+   "tete": 34,
+   "epaules": [
+    -0.016,
+    0
+   ],
+   "mainD": {
+    "tronc": [
+     0.092,
+     -0.267,
+     0.248
+    ]
+   },
+   "poleCoude": [
+    -0.39,
+    -0.9,
+    0.2
+   ],
+   "piedD": [
+    0.414,
+    0.08,
+    0.203
+   ],
+   "poleGenou": [
+    0.75,
+    0.62,
+    0.22
+   ],
+   "orteils": [
+    0.94,
+    0,
+    0.34
+   ],
+   "effort": {
+    "biceps": 1,
+    "avant-bras": 0.92
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 1.31,
+   "nom": "aller",
+   "legende": "On monte les haltères, pouces vers le haut"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 0.35,
+   "nom": "tenue",
+   "legende": "En haut : coudes toujours vers le sol"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 1.37,
+   "nom": "retour",
+   "legende": "On redescend jusqu'à tendre les bras",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.52,
+   "nom": "aller",
+   "legende": "On monte les haltères, pouces vers le haut"
+  }
+ ]
+}

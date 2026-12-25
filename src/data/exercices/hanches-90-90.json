@@ -1,0 +1,47 @@
+{
+  "id": "hanches-90-90",
+  "nom": "Rotations de hanches assis (90-90)",
+  "categorie": "Mobilité",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "fessiers"
+  ],
+  "musclesSecondaires": [
+    "adducteurs",
+    "obliques"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "texte": "Mains plus loin derrière et genoux moins bas."
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Sans les mains, buste bien droit."
+  },
+  "essentiel": "Les genoux passent d'un côté à l'autre",
+  "depart": "Assis au sol, genoux pliés, pieds écartés, mains derrière toi pour t'appuyer.",
+  "execution": [
+    "Laisse tomber les deux genoux du même côté.",
+    "Garde le buste grand.",
+    "Remonte les genoux au centre, pieds au sol.",
+    "Laisse-les tomber de l'autre côté."
+  ],
+  "respiration": "Souffle quand les genoux descendent.",
+  "erreurs": [
+    "S'écrouler sur les mains",
+    "Forcer sur les genoux",
+    "Aller trop vite"
+  ],
+  "dosageDebutant": {
+    "series": 2,
+    "repetitions": 8,
+    "repos": 30,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

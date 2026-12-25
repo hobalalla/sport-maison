@@ -1,0 +1,49 @@
+{
+  "id": "extension-triceps-inclinee",
+  "nom": "Extension triceps inclinée",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "triceps"
+  ],
+  "musclesSecondaires": [
+    "epaules-avant"
+  ],
+  "materiel": [
+    "banc-inclinable",
+    "halteres"
+  ],
+  "charge": "leger",
+  "dossier": 40,
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "extension-triceps-tete"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "extension-triceps-couche"
+  },
+  "essentiel": "Coudes immobiles, haltères derrière la tête",
+  "depart": "Dossier incliné, dos calé, un haltère dans chaque main, bras tendus au-dessus de la tête, paumes face à face.",
+  "execution": [
+    "Garde les coudes immobiles, écartés de la largeur des épaules.",
+    "Plie les bras pour descendre les haltères vers l'arrière de la tête.",
+    "Marque un temps d'arrêt.",
+    "Tends les bras en serrant les triceps."
+  ],
+  "respiration": "Inspire en descendant, souffle en tendant.",
+  "erreurs": [
+    "Coudes qui s'écartent",
+    "Coudes qui avancent",
+    "Bas du dos qui se creuse",
+    "Haltères trop lourds"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

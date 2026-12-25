@@ -1,0 +1,182 @@
+{
+ "banc": {
+  "x": -0.62,
+  "z": -0.225,
+  "angle": 90
+ },
+ "poses": {
+  "a": {
+   "bassin": [
+    0.256,
+    0.485,
+    0.02
+   ],
+   "tronc": {
+    "incl": 85,
+    "rot": -90
+   },
+   "mainD": {
+    "tronc": [
+     0.016,
+     0.047,
+     0.752
+    ]
+   },
+   "poleCoude": [
+    -0.98,
+    0.02,
+    -0.2
+   ],
+   "mainG": [
+    0.711,
+    0.055,
+    0.221
+   ],
+   "coudeG": [
+    0.711,
+    0.055,
+    -0.049
+   ],
+   "piedD": [
+    -0.62,
+    0.557,
+    -0.003
+   ],
+   "piedG": [
+    -0.53,
+    0.25,
+    0.01
+   ],
+   "poleGenou": [
+    0.08,
+    0,
+    1
+   ],
+   "poleGenouG": [
+    -0.01,
+    -0.02,
+    1
+   ],
+   "orteils": [
+    -0.14,
+    0.1,
+    0.98
+   ],
+   "orteilsG": [
+    -0.58,
+    -0.08,
+    0.81
+   ],
+   "effort": {
+    "adducteurs": 0.35,
+    "obliques": 0.32,
+    "abdos": 0.17,
+    "fessiers": 0.16
+   },
+   "priseG": "sol",
+   "priseD": "libre"
+  },
+  "b": {
+   "bassin": [
+    0.269,
+    0.555,
+    0.02
+   ],
+   "tronc": {
+    "incl": 87,
+    "rot": -89
+   },
+   "mainD": {
+    "tronc": [
+     0.006,
+     0.026,
+     0.755
+    ]
+   },
+   "poleCoude": [
+    -0.98,
+    0.02,
+    -0.2
+   ],
+   "mainG": [
+    0.7,
+    0.055,
+    0.221
+   ],
+   "coudeG": [
+    0.7,
+    0.055,
+    -0.049
+   ],
+   "piedD": [
+    -0.62,
+    0.557,
+    -0.003
+   ],
+   "piedG": [
+    -0.53,
+    0.25,
+    0.01
+   ],
+   "poleGenou": [
+    0.08,
+    0,
+    1
+   ],
+   "poleGenouG": [
+    -0.01,
+    -0.01,
+    1
+   ],
+   "orteils": [
+    -0.15,
+    0.09,
+    0.98
+   ],
+   "orteilsG": [
+    -0.57,
+    -0.14,
+    0.81
+   ],
+   "effort": {
+    "adducteurs": 1.0,
+    "obliques": 0.92,
+    "abdos": 0.5,
+    "fessiers": 0.45
+   },
+   "priseG": "sol",
+   "priseD": "libre"
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 0.98,
+   "nom": "aller",
+   "legende": "On appuie sur le banc et on monte le bassin"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 0.65,
+   "nom": "tenue",
+   "legende": "En haut : corps droit, une seconde"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 1.18,
+   "nom": "retour",
+   "legende": "On redescend doucement",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.79,
+   "nom": "aller",
+   "legende": "On appuie sur le banc et on monte le bassin"
+  }
+ ]
+}

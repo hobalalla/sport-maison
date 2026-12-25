@@ -1,0 +1,218 @@
+{
+ "halteres": "goblet",
+ "poses": {
+  "a": {
+   "bassin": [
+    0,
+    0.905,
+    0
+   ],
+   "tronc": {
+    "incl": 4
+   },
+   "mainD": {
+    "tronc": [
+     0.266,
+     -0.151,
+     0.068
+    ]
+   },
+   "poleCoude": [
+    -0.31,
+    -0.79,
+    0.53
+   ],
+   "piedD": [
+    -0.349,
+    0.216,
+    0.121
+   ],
+   "piedG": [
+    0.238,
+    0.08,
+    -0.116
+   ],
+   "poleGenou": [
+    0.88,
+    -0.47,
+    0.06
+   ],
+   "poleGenouG": [
+    0.95,
+    0.3,
+    -0.09
+   ],
+   "orteils": [
+    0.65,
+    -0.74,
+    0.16
+   ],
+   "orteilsG": [
+    0.98,
+    0,
+    -0.19
+   ],
+   "effort": {
+    "quadriceps": 0.35,
+    "fessiers": 0.32,
+    "ischios": 0.17,
+    "abdos": 0.16
+   }
+  },
+  "b": {
+   "bassin": [
+    0.001,
+    0.589,
+    0
+   ],
+   "tronc": {
+    "incl": 6
+   },
+   "mainD": {
+    "tronc": [
+     0.278,
+     -0.156,
+     0.068
+    ]
+   },
+   "poleCoude": [
+    -0.35,
+    -0.77,
+    0.54
+   ],
+   "piedD": [
+    -0.349,
+    0.216,
+    0.121
+   ],
+   "piedG": [
+    0.238,
+    0.08,
+    -0.116
+   ],
+   "poleGenou": [
+    0.69,
+    -0.72,
+    0.09
+   ],
+   "poleGenouG": [
+    0.88,
+    0.46,
+    -0.09
+   ],
+   "orteils": [
+    0.65,
+    -0.74,
+    0.16
+   ],
+   "orteilsG": [
+    0.98,
+    0,
+    -0.19
+   ],
+   "effort": {
+    "quadriceps": 1,
+    "fessiers": 0.92,
+    "ischios": 0.5,
+    "abdos": 0.45
+   }
+  },
+  "c": {
+   "bassin": [
+    0,
+    0.668,
+    0
+   ],
+   "tronc": {
+    "incl": 5
+   },
+   "mainD": {
+    "tronc": [
+     0.283,
+     -0.194,
+     0.068
+    ]
+   },
+   "poleCoude": [
+    -0.39,
+    -0.73,
+    0.56
+   ],
+   "piedD": [
+    -0.349,
+    0.216,
+    0.121
+   ],
+   "piedG": [
+    0.238,
+    0.08,
+    -0.116
+   ],
+   "poleGenou": [
+    0.76,
+    -0.64,
+    0.08
+   ],
+   "poleGenouG": [
+    0.91,
+    0.41,
+    -0.09
+   ],
+   "orteils": [
+    0.65,
+    -0.74,
+    0.16
+   ],
+   "orteilsG": [
+    0.98,
+    0,
+    -0.19
+   ],
+   "effort": {
+    "quadriceps": 0.84,
+    "fessiers": 0.78,
+    "ischios": 0.42,
+    "abdos": 0.38
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 1.57,
+   "nom": "aller",
+   "legende": "On descend tout droit, les pieds ne bougent pas"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 0.35,
+   "nom": "tenue",
+   "legende": "En bas : le genou arrière frôle le sol"
+  },
+  {
+   "de": "b",
+   "a": "c",
+   "duree": 0.72,
+   "nom": "retour",
+   "legende": "On remonte en poussant dans le talon avant",
+   "intensite": 0.8
+  },
+  {
+   "de": "c",
+   "a": "a",
+   "duree": 0.79,
+   "nom": "retour",
+   "legende": "On remonte en poussant dans le talon avant",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.72,
+   "nom": "aller",
+   "legende": "On descend tout droit, les pieds ne bougent pas"
+  }
+ ]
+}

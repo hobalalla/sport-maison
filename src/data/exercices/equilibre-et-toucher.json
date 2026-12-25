@@ -1,0 +1,48 @@
+{
+  "id": "equilibre-et-toucher",
+  "nom": "Équilibre et toucher",
+  "categorie": "Mobilité",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "fessiers",
+    "quadriceps"
+  ],
+  "musclesSecondaires": [
+    "mollets",
+    "abdos",
+    "ischios"
+  ],
+  "materiel": [],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "equilibre-une-jambe"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "souleve-une-jambe"
+  },
+  "essentiel": "Le pied va loin, le genou reste stable",
+  "depart": "Debout sur une jambe, mains sur les hanches.",
+  "execution": [
+    "Plie un peu la jambe d'appui.",
+    "Tends l'autre pied loin devant toi et reviens.",
+    "Puis sur le côté, puis derrière toi.",
+    "Garde le genou d'appui dans l'axe du pied."
+  ],
+  "respiration": "Souffle en tendant la jambe, inspire en revenant.",
+  "erreurs": [
+    "Genou d'appui qui rentre",
+    "S'appuyer sur le pied qui touche",
+    "Buste qui s'effondre"
+  ],
+  "dosageDebutant": {
+    "series": 2,
+    "repetitions": 5,
+    "repos": 45,
+    "tempo": 8.0,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

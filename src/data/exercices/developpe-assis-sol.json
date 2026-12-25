@@ -1,0 +1,52 @@
+{
+  "id": "developpe-assis-sol",
+  "nom": "Développé épaules assis au sol",
+  "categorie": "Muscu",
+  "niveau": "Avancé",
+  "musclesPrincipaux": [
+    "epaules-avant"
+  ],
+  "musclesSecondaires": [
+    "epaules-milieu",
+    "triceps",
+    "abdos",
+    "lombaires"
+  ],
+  "materiel": [
+    "halteres"
+  ],
+  "charge": "moyen",
+  "materielOptionnel": [
+    "tapis"
+  ],
+  "plusFacile": {
+    "id": "developpe-epaules-assis"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "texte": "Descente en 4 secondes."
+  },
+  "essentiel": "Dos droit, jambes tendues au sol",
+  "depart": "Assis au sol, jambes tendues et écartées, un haltère dans chaque main à hauteur d'épaules, dos droit sans appui.",
+  "execution": [
+    "Grandis-toi et serre les abdos.",
+    "Pousse les haltères vers le plafond sans te pencher en arrière.",
+    "Tends les bras au-dessus de la tête.",
+    "Redescends lentement aux épaules."
+  ],
+  "respiration": "Souffle en poussant, inspire en redescendant.",
+  "erreurs": [
+    "Dos qui s'arrondit",
+    "Se pencher en arrière",
+    "Plier les genoux",
+    "Prendre trop lourd"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 8,
+    "repos": 90
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

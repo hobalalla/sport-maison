@@ -1,0 +1,155 @@
+{
+ "poses": {
+  "a": {
+   "bassin": [
+    -0.003,
+    0.957,
+    -0.006
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "mainD": {
+    "tronc": [
+     0.13,
+     -0.189,
+     0.718
+    ]
+   },
+   "poleCoude": [
+    -0.92,
+    -0.38,
+    0.03
+   ],
+   "piedD": [
+    0.2,
+    0.325,
+    0.1
+   ],
+   "piedG": [
+    -0.056,
+    0.08,
+    -0.039
+   ],
+   "poleGenou": [
+    0.95,
+    0.32,
+    0.02
+   ],
+   "poleGenouG": [
+    1,
+    -0.07,
+    -0.05
+   ],
+   "orteils": [
+    0.83,
+    -0.55,
+    0.12
+   ],
+   "orteilsG": [
+    0.99,
+    0,
+    -0.17
+   ],
+   "effort": {
+    "fessiers": 0.35,
+    "mollets": 0.17,
+    "abdos": 0.16
+   }
+  },
+  "b": {
+   "bassin": [
+    0.002,
+    0.961,
+    0.006
+   ],
+   "tronc": {
+    "incl": 0
+   },
+   "mainD": {
+    "tronc": [
+     0.132,
+     -0.138,
+     0.73
+    ]
+   },
+   "poleCoude": [
+    -0.92,
+    -0.39,
+    0.06
+   ],
+   "mainG": {
+    "tronc": [
+     0.127,
+     -0.238,
+     -0.701
+    ]
+   },
+   "piedD": [
+    0.205,
+    0.321,
+    0.111
+   ],
+   "piedG": [
+    -0.056,
+    0.08,
+    -0.039
+   ],
+   "poleGenou": [
+    0.95,
+    0.32,
+    0.02
+   ],
+   "orteils": [
+    0.83,
+    -0.55,
+    0.12
+   ],
+   "orteilsG": [
+    0.99,
+    0,
+    -0.17
+   ],
+   "effort": {
+    "fessiers": 1.0,
+    "mollets": 0.5,
+    "abdos": 0.45
+   },
+   "poleCoudeG": [
+    -0.92,
+    -0.39,
+    -0.06
+   ]
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 1.57,
+   "nom": "étape 1",
+   "legende": "On tient sur une jambe, regard fixe devant soi"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 0.39,
+   "nom": "étape 1",
+   "legende": "On tient sur une jambe, regard fixe devant soi"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 1.57,
+   "nom": "étape 2",
+   "legende": "Bassin droit, on corrige avec de petits mouvements"
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.46,
+   "nom": "étape 2",
+   "legende": "Bassin droit, on corrige avec de petits mouvements"
+  }
+ ]
+}

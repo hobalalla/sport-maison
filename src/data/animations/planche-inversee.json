@@ -1,0 +1,107 @@
+{
+ "tapis": true,
+ "poses": {
+  "a": {
+   "bassin": [
+    0.03,
+    0.42,
+    0
+   ],
+   "tronc": {
+    "incl": -67
+   },
+   "tete": 6,
+   "piedD": [
+    0.86,
+    0.08,
+    0.1
+   ],
+   "poleGenou": [
+    0,
+    1,
+    0
+   ],
+   "orteils": [
+    0.6,
+    0.8,
+    0.1
+   ],
+   "mainD": [
+    -0.43,
+    0.03,
+    0.24
+   ],
+   "poleCoude": [
+    -1,
+    0.2,
+    0.2
+   ],
+   "effort": {
+    "fessiers": 1,
+    "epaules-arriere": 0.92,
+    "ischios": 0.5,
+    "triceps": 0.45,
+    "lombaires": 0.4
+   }
+  },
+  "b": {
+   "bassin": [
+    0.03,
+    0.43,
+    0
+   ],
+   "tronc": {
+    "incl": -68
+   },
+   "tete": 6,
+   "piedD": [
+    0.86,
+    0.08,
+    0.1
+   ],
+   "poleGenou": [
+    0,
+    1,
+    0
+   ],
+   "orteils": [
+    0.6,
+    0.8,
+    0.1
+   ],
+   "mainD": [
+    -0.43,
+    0.03,
+    0.24
+   ],
+   "poleCoude": [
+    -1,
+    0.2,
+    0.2
+   ],
+   "effort": {
+    "fessiers": 1,
+    "epaules-arriere": 0.92,
+    "ischios": 0.5,
+    "triceps": 0.45,
+    "lombaires": 0.4
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 2.0,
+   "nom": "étape 1",
+   "legende": "On tient, bassin haut, corps droit des pieds aux épaules"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 2.0,
+   "nom": "étape 2",
+   "legende": "Poitrine ouverte, on respire calmement"
+  }
+ ]
+}

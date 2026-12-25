@@ -1,0 +1,128 @@
+{
+ "tapis": true,
+ "poses": {
+  "a": {
+   "bassin": [
+    0.846,
+    0.44,
+    0
+   ],
+   "tronc": {
+    "incl": 72
+   },
+   "piedD": [
+    0,
+    0.178,
+    0.1
+   ],
+   "poleGenou": [
+    0,
+    -1,
+    0
+   ],
+   "orteils": [
+    0.3,
+    -1,
+    0
+   ],
+   "mainD": [
+    1.32,
+    0.03,
+    0.24
+   ],
+   "poleCoude": [
+    -0.5,
+    1,
+    0.8
+   ],
+   "effort": {
+    "epaules-avant": 0.35,
+    "haut-du-dos": 0.17,
+    "pectoraux": 0.16,
+    "abdos": 0.14
+   },
+   "epaules": [
+    0.05,
+    0
+   ],
+   "dos": 4
+  },
+  "b": {
+   "bassin": [
+    0.846,
+    0.435,
+    0
+   ],
+   "tronc": {
+    "incl": 75
+   },
+   "piedD": [
+    0,
+    0.178,
+    0.1
+   ],
+   "poleGenou": [
+    0,
+    -1,
+    0
+   ],
+   "orteils": [
+    0.3,
+    -1,
+    0
+   ],
+   "mainD": [
+    1.32,
+    0.03,
+    0.24
+   ],
+   "poleCoude": [
+    -0.5,
+    1,
+    0.8
+   ],
+   "effort": {
+    "epaules-avant": 1.0,
+    "haut-du-dos": 0.5,
+    "pectoraux": 0.45,
+    "abdos": 0.4
+   },
+   "epaules": [
+    -0.035,
+    0
+   ],
+   "dos": -4
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 1.2,
+   "nom": "aller",
+   "legende": "On rapproche les omoplates, bras tendus"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 0.4,
+   "nom": "tenue",
+   "legende": "On marque un temps, le bassin ne bouge pas"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 1.1,
+   "nom": "retour",
+   "legende": "On repousse le sol, les omoplates s'écartent",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.5,
+   "nom": "aller",
+   "legende": "On rapproche les omoplates, bras tendus"
+  }
+ ]
+}

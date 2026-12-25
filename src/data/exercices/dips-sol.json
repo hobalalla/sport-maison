@@ -1,0 +1,47 @@
+{
+  "id": "dips-sol",
+  "nom": "Dips au sol",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "triceps"
+  ],
+  "musclesSecondaires": [
+    "epaules-avant",
+    "epaules-arriere",
+    "fessiers"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "pompes-mur"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "dips-banc"
+  },
+  "essentiel": "Coudes vers l'arrière, fesses décollées",
+  "depart": "Assis au sol, genoux pliés, pieds à plat, mains derrière toi, doigts vers les pieds, fesses décollées.",
+  "execution": [
+    "Plie les coudes vers l'arrière.",
+    "Descends jusqu'à frôler le sol avec les fesses.",
+    "Garde les épaules loin des oreilles.",
+    "Pousse pour tendre les bras."
+  ],
+  "respiration": "Inspire en descendant, souffle en poussant.",
+  "erreurs": [
+    "Coudes qui s'écartent",
+    "Bouger seulement les hanches",
+    "Hausser les épaules"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 60
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

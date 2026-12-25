@@ -1,0 +1,50 @@
+{
+  "id": "curl-pupitre",
+  "nom": "Curl au pupitre (dossier)",
+  "categorie": "Muscu",
+  "niveau": "Intermédiaire",
+  "musclesPrincipaux": [
+    "biceps"
+  ],
+  "musclesSecondaires": [
+    "avant-bras"
+  ],
+  "materiel": [
+    "banc-inclinable",
+    "halteres"
+  ],
+  "charge": "leger",
+  "dossier": 55,
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "curl-concentre"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "curl-marteau-pupitre"
+  },
+  "essentiel": "Bras collé au dossier du début à la fin",
+  "depart": "Debout derrière le dossier relevé, l'arrière d'un bras posé à plat dessus, un haltère dans la main, paume vers le haut.",
+  "execution": [
+    "Garde tout l'arrière du bras collé au dossier.",
+    "Monte l'haltère vers l'épaule.",
+    "Serre le biceps une seconde.",
+    "Redescends lentement, sans tendre d'un coup."
+  ],
+  "respiration": "Souffle en montant, inspire en redescendant.",
+  "erreurs": [
+    "Tendre le bras brusquement en bas",
+    "Décoller le coude",
+    "Haltère trop lourd",
+    "S'aider avec l'épaule"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 10,
+    "repos": 60,
+    "parCote": true
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

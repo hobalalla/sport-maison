@@ -1,0 +1,109 @@
+{
+ "banc": {
+  "x": -0.24
+ },
+ "poses": {
+  "a": {
+   "bassin": [
+    0,
+    0.572,
+    0
+   ],
+   "tronc": {
+    "incl": 5
+   },
+   "dos": -20,
+   "mainD": {
+    "tronc": [
+     0.27,
+     -0.465,
+     0.31
+    ]
+   },
+   "poleCoude": [
+    -0.74,
+    -0.41,
+    0.54
+   ],
+   "piedD": [
+    0.332,
+    0.08,
+    0.176
+   ],
+   "poleGenou": [
+    0.77,
+    0.62,
+    0.14
+   ],
+   "orteils": [
+    0.96,
+    0,
+    0.27
+   ],
+   "effort": {
+    "lombaires": 0.35,
+    "abdos": 0.32,
+    "flechisseurs-hanche": 0.17
+   }
+  },
+  "b": {
+   "bassin": [
+    -0.024,
+    0.588,
+    0
+   ],
+   "tronc": {
+    "incl": -6
+   },
+   "dos": 27,
+   "mainD": {
+    "tronc": [
+     0.358,
+     -0.396,
+     0.302
+    ]
+   },
+   "poleCoude": [
+    -0.73,
+    -0.42,
+    0.54
+   ],
+   "piedD": [
+    0.332,
+    0.08,
+    0.176
+   ],
+   "poleGenou": [
+    0.77,
+    0.62,
+    0.14
+   ],
+   "orteils": [
+    0.96,
+    0,
+    0.27
+   ],
+   "effort": {
+    "lombaires": 1,
+    "abdos": 0.92,
+    "flechisseurs-hanche": 0.5
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 2.17,
+   "nom": "étape 1",
+   "legende": "On bascule le bassin vers l'arrière, dos un peu rond"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 2.23,
+   "nom": "étape 2",
+   "legende": "On bascule le bassin vers l'avant, dos un peu creux"
+  }
+ ]
+}

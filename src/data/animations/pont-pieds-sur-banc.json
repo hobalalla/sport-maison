@@ -1,0 +1,124 @@
+{
+ "tapis": true,
+ "banc": {
+  "x": 0.62,
+  "z": -0.225,
+  "angle": 90
+ },
+ "poses": {
+  "a": {
+   "bassin": [
+    -0.007,
+    0.182,
+    0
+   ],
+   "tronc": {
+    "incl": -93
+   },
+   "tete": 7,
+   "mainD": [
+    0.05,
+    0.037,
+    0.27
+   ],
+   "poleCoude": [
+    0,
+    1,
+    0.3
+   ],
+   "piedD": [
+    0.58,
+    0.52,
+    0.11
+   ],
+   "poleGenou": [
+    -0.39,
+    0.92,
+    0.05
+   ],
+   "orteils": [
+    1,
+    0.15,
+    0.1
+   ],
+   "effort": {
+    "fessiers": 0.35,
+    "ischios": 0.32,
+    "lombaires": 0.17
+   }
+  },
+  "b": {
+   "bassin": [
+    -0.077,
+    0.308,
+    0
+   ],
+   "tronc": {
+    "incl": -114
+   },
+   "dos": 5,
+   "tete": 22,
+   "mainD": [
+    0.05,
+    0.037,
+    0.27
+   ],
+   "poleCoude": [
+    0,
+    1,
+    0.3
+   ],
+   "piedD": [
+    0.58,
+    0.52,
+    0.11
+   ],
+   "poleGenou": [
+    -0.1,
+    0.99,
+    0.06
+   ],
+   "orteils": [
+    1,
+    0.15,
+    0.1
+   ],
+   "effort": {
+    "fessiers": 1.0,
+    "ischios": 0.92,
+    "lombaires": 0.5
+   }
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 1.05,
+   "nom": "aller",
+   "legende": "On pousse les talons dans le banc, le bassin monte"
+  },
+  {
+   "de": "b",
+   "a": "b",
+   "duree": 0.46,
+   "nom": "tenue",
+   "legende": "En haut : fessiers serrés, corps aligné"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 1.24,
+   "nom": "retour",
+   "legende": "On redescend lentement",
+   "intensite": 0.8
+  },
+  {
+   "de": "a",
+   "a": "a",
+   "duree": 0.65,
+   "nom": "aller",
+   "legende": "On pousse les talons dans le banc, le bassin monte"
+  }
+ ]
+}

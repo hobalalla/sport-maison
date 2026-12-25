@@ -1,0 +1,45 @@
+{
+  "id": "pont-grenouille",
+  "nom": "Pont grenouille",
+  "categorie": "Muscu",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "fessiers"
+  ],
+  "musclesSecondaires": [
+    "ischios"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "pont-fessier"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "pont-une-jambe"
+  },
+  "essentiel": "Plantes de pieds collées, genoux ouverts",
+  "depart": "Sur le dos, plantes de pieds l'une contre l'autre, genoux ouverts sur les côtés, bras le long du corps.",
+  "execution": [
+    "Garde les pieds collés l'un contre l'autre.",
+    "Pousse sur le bord des pieds et monte le bassin.",
+    "Serre fort les fessiers en haut.",
+    "Redescends sans relâcher complètement."
+  ],
+  "respiration": "Souffle en montant, inspire en descendant.",
+  "erreurs": [
+    "Creuser le bas du dos",
+    "Resserrer les genoux",
+    "Monter trop haut avec le dos"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 15,
+    "repos": 45
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

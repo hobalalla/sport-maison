@@ -1,0 +1,46 @@
+{
+  "id": "crunch-papillon",
+  "nom": "Crunch papillon",
+  "categorie": "Gainage",
+  "niveau": "Débutant",
+  "musclesPrincipaux": [
+    "abdos"
+  ],
+  "musclesSecondaires": [
+    "obliques",
+    "adducteurs"
+  ],
+  "materiel": [
+    "tapis"
+  ],
+  "materielOptionnel": [],
+  "plusFacile": {
+    "id": "crunch"
+  },
+  "mode": "repetitions",
+  "impact": false,
+  "plusDur": {
+    "id": "releve-buste"
+  },
+  "essentiel": "Plantes de pieds collées, genoux ouverts",
+  "depart": "Sur le dos, plantes de pieds l'une contre l'autre, genoux ouverts, mains près des oreilles.",
+  "execution": [
+    "Garde les genoux ouverts et relâchés.",
+    "Enroule la tête et les épaules.",
+    "Marque un temps d'arrêt en serrant le ventre.",
+    "Redescends lentement."
+  ],
+  "respiration": "Souffle en montant, inspire en redescendant.",
+  "erreurs": [
+    "Tirer sur la nuque",
+    "Décoller les pieds",
+    "Se lancer"
+  ],
+  "dosageDebutant": {
+    "series": 3,
+    "repetitions": 12,
+    "repos": 45
+  },
+  "statutTextes": "à valider",
+  "statutAnimation": "à valider"
+}

@@ -1,0 +1,487 @@
+{
+ "tapis": true,
+ "poses": {
+  "a": {
+   "bassin": [
+    0.846,
+    0.435,
+    0
+   ],
+   "tronc": {
+    "incl": 72
+   },
+   "piedD": [
+    0,
+    0.178,
+    0.16
+   ],
+   "poleGenou": [
+    0,
+    -1,
+    0
+   ],
+   "orteils": [
+    0.3,
+    -1,
+    0
+   ],
+   "mainD": [
+    1.32,
+    0.03,
+    0.24
+   ],
+   "poleCoude": [
+    -0.5,
+    1,
+    0.8
+   ],
+   "effort": {
+    "pectoraux": 0.35,
+    "obliques": 0.32,
+    "triceps": 0.17,
+    "epaules-avant": 0.16,
+    "epaules-milieu": 0.14,
+    "abdos": 0.12
+   }
+  },
+  "b": {
+   "bassin": [
+    0.89,
+    0.199,
+    0
+   ],
+   "tronc": {
+    "incl": 88.3
+   },
+   "piedD": [
+    0,
+    0.178,
+    0.16
+   ],
+   "poleGenou": [
+    0,
+    -1,
+    0
+   ],
+   "orteils": [
+    0.3,
+    -1,
+    0
+   ],
+   "mainD": [
+    1.32,
+    0.03,
+    0.24
+   ],
+   "poleCoude": [
+    -0.5,
+    1,
+    0.8
+   ],
+   "effort": {
+    "pectoraux": 0.48,
+    "obliques": 0.44,
+    "triceps": 0.24,
+    "epaules-avant": 0.22,
+    "epaules-milieu": 0.19,
+    "abdos": 0.17
+   }
+  },
+  "m": {
+   "bassin": [
+    0.825,
+    0.465,
+    0.05
+   ],
+   "tronc": {
+    "incl": 67,
+    "rot": 38
+   },
+   "piedD": [
+    0,
+    0.181,
+    0.14
+   ],
+   "piedG": [
+    0,
+    0.18,
+    -0.12
+   ],
+   "poleGenou": [
+    0,
+    -1,
+    -0.6
+   ],
+   "poleGenouG": [
+    0,
+    -1,
+    -0.6
+   ],
+   "orteils": [
+    0.3,
+    -0.9,
+    -0.5
+   ],
+   "orteilsG": [
+    0.3,
+    -0.9,
+    -0.5
+   ],
+   "mainD": [
+    1.32,
+    0.03,
+    0.24
+   ],
+   "mainG": {
+    "tronc": [
+     0.3,
+     -0.18,
+     -0.17
+    ]
+   },
+   "poleCoude": [
+    -1,
+    0.2,
+    0
+   ],
+   "poleCoudeG": [
+    -1,
+    -0.2,
+    -0.4
+   ],
+   "regard": 20,
+   "priseD": "sol",
+   "priseG": "libre",
+   "effort": {
+    "pectoraux": 0.78,
+    "obliques": 0.71,
+    "triceps": 0.39,
+    "epaules-avant": 0.35,
+    "epaules-milieu": 0.31,
+    "abdos": 0.27
+   }
+  },
+  "c": {
+   "bassin": [
+    0.8,
+    0.5,
+    0.09
+   ],
+   "tronc": {
+    "incl": 62,
+    "rot": 90
+   },
+   "piedD": [
+    0,
+    0.09,
+    0.1
+   ],
+   "piedG": [
+    0,
+    0.12,
+    -0.1
+   ],
+   "poleGenou": [
+    0,
+    0,
+    -1
+   ],
+   "poleGenouG": [
+    0,
+    0,
+    -1
+   ],
+   "orteils": [
+    0.2,
+    -0.1,
+    -1
+   ],
+   "orteilsG": [
+    0.2,
+    -0.1,
+    -1
+   ],
+   "mainD": [
+    1.32,
+    0.03,
+    0.24
+   ],
+   "mainG": {
+    "tronc": [
+     0.02,
+     0.03,
+     -0.75
+    ]
+   },
+   "poleCoude": [
+    -1,
+    0.2,
+    0
+   ],
+   "poleCoudeG": [
+    -0.3,
+    -1,
+    0
+   ],
+   "regard": 50,
+   "priseD": "sol",
+   "priseG": "libre",
+   "effort": {
+    "pectoraux": 1,
+    "obliques": 0.92,
+    "triceps": 0.5,
+    "epaules-avant": 0.45,
+    "epaules-milieu": 0.4,
+    "abdos": 0.35
+   }
+  },
+  "n": {
+   "bassin": [
+    0.825,
+    0.465,
+    -0.05
+   ],
+   "tronc": {
+    "incl": 67,
+    "rot": -38
+   },
+   "piedD": [
+    0,
+    0.185,
+    0.12
+   ],
+   "piedG": [
+    0,
+    0.182,
+    -0.14
+   ],
+   "poleGenou": [
+    0,
+    -1,
+    0.6
+   ],
+   "poleGenouG": [
+    0,
+    -1,
+    0.6
+   ],
+   "orteils": [
+    0.3,
+    -0.9,
+    0.5
+   ],
+   "orteilsG": [
+    0.3,
+    -0.9,
+    0.5
+   ],
+   "mainD": {
+    "tronc": [
+     0.3,
+     -0.18,
+     0.17
+    ]
+   },
+   "mainG": [
+    1.32,
+    0.03,
+    -0.24
+   ],
+   "poleCoude": [
+    -1,
+    -0.2,
+    0.4
+   ],
+   "poleCoudeG": [
+    -1,
+    0.2,
+    0
+   ],
+   "regard": -20,
+   "effort": {
+    "pectoraux": 0.78,
+    "obliques": 0.71,
+    "triceps": 0.39,
+    "epaules-avant": 0.35,
+    "epaules-milieu": 0.31,
+    "abdos": 0.27
+   },
+   "priseD": "libre",
+   "priseG": "sol"
+  },
+  "d": {
+   "bassin": [
+    0.8,
+    0.5,
+    -0.09
+   ],
+   "tronc": {
+    "incl": 62,
+    "rot": -90
+   },
+   "piedD": [
+    0,
+    0.12,
+    0.1
+   ],
+   "piedG": [
+    0,
+    0.09,
+    -0.1
+   ],
+   "poleGenou": [
+    0,
+    0,
+    1
+   ],
+   "poleGenouG": [
+    0,
+    0,
+    1
+   ],
+   "orteils": [
+    0.2,
+    -0.1,
+    1
+   ],
+   "orteilsG": [
+    0.2,
+    -0.1,
+    1
+   ],
+   "mainD": {
+    "tronc": [
+     0.02,
+     0.03,
+     0.75
+    ]
+   },
+   "mainG": [
+    1.32,
+    0.03,
+    -0.24
+   ],
+   "poleCoude": [
+    -0.3,
+    -1,
+    0
+   ],
+   "poleCoudeG": [
+    -1,
+    0.2,
+    0
+   ],
+   "regard": -50,
+   "effort": {
+    "pectoraux": 1,
+    "obliques": 0.92,
+    "triceps": 0.5,
+    "epaules-avant": 0.45,
+    "epaules-milieu": 0.4,
+    "abdos": 0.35
+   },
+   "priseD": "libre",
+   "priseG": "sol"
+  }
+ },
+ "phases": [
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 1.4,
+   "nom": "étape 1",
+   "legende": "On fait une pompe, corps droit"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 1.1,
+   "nom": "étape 1",
+   "legende": "On fait une pompe, corps droit"
+  },
+  {
+   "de": "a",
+   "a": "m",
+   "duree": 0.55,
+   "nom": "étape 2",
+   "legende": "On tourne et on lève un bras vers le plafond"
+  },
+  {
+   "de": "m",
+   "a": "c",
+   "duree": 0.6,
+   "nom": "étape 2",
+   "legende": "On tourne et on lève un bras vers le plafond"
+  },
+  {
+   "de": "c",
+   "a": "c",
+   "duree": 0.5,
+   "nom": "étape 2",
+   "legende": "On tourne et on lève un bras vers le plafond"
+  },
+  {
+   "de": "c",
+   "a": "m",
+   "duree": 0.6,
+   "nom": "étape 3",
+   "legende": "On repose la main, puis on change de côté"
+  },
+  {
+   "de": "m",
+   "a": "a",
+   "duree": 0.55,
+   "nom": "étape 3",
+   "legende": "On repose la main, puis on change de côté"
+  },
+  {
+   "de": "a",
+   "a": "b",
+   "duree": 1.4,
+   "nom": "étape 1",
+   "legende": "On fait une pompe, corps droit"
+  },
+  {
+   "de": "b",
+   "a": "a",
+   "duree": 1.1,
+   "nom": "étape 1",
+   "legende": "On fait une pompe, corps droit"
+  },
+  {
+   "de": "a",
+   "a": "n",
+   "duree": 0.55,
+   "nom": "étape 2",
+   "legende": "On tourne et on lève un bras vers le plafond"
+  },
+  {
+   "de": "n",
+   "a": "d",
+   "duree": 0.6,
+   "nom": "étape 2",
+   "legende": "On tourne et on lève un bras vers le plafond"
+  },
+  {
+   "de": "d",
+   "a": "d",
+   "duree": 0.5,
+   "nom": "étape 2",
+   "legende": "On tourne et on lève un bras vers le plafond"
+  },
+  {
+   "de": "d",
+   "a": "n",
+   "duree": 0.6,
+   "nom": "étape 3",
+   "legende": "On repose la main, puis on change de côté"
+  },
+  {
+   "de": "n",
+   "a": "a",
+   "duree": 0.55,
+   "nom": "étape 3",
+   "legende": "On repose la main, puis on change de côté"
+  }
+ ]
+}
