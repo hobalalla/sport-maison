@@ -153,6 +153,39 @@
     "epaules-avant": 0.3
    }
   },
+  "reception": {
+   "bassin": [
+    -0.1,
+    0.8,
+    0
+   ],
+   "tronc": {
+    "incl": 22
+   },
+   "piedD": [
+    0.02,
+    0.08,
+    0.15
+   ],
+   "mainD": {
+    "tronc": [
+     0.12,
+     -0.5,
+     0.29
+    ]
+   },
+   "poleCoude": [
+    -0.5,
+    0,
+    1
+   ],
+   "effort": {
+    "quadriceps": 0.6,
+    "fessiers": 0.5,
+    "mollets": 0.4,
+    "abdos": 0.3
+   }
+  },
   "lance": {
    "bassin": [
     -0.1,
@@ -257,15 +290,22 @@
   },
   {
    "de": "saut",
-   "a": "debout",
+   "a": "reception",
    "duree": 0.465,
    "nom": "réception",
    "legende": "Réception souple, genoux légèrement fléchis"
   },
   {
+   "de": "reception",
+   "a": "debout",
+   "duree": 0.4,
+   "nom": "debout",
+   "legende": "On se redresse et on enchaîne"
+  },
+  {
    "de": "debout",
    "a": "debout",
-   "duree": 0.3,
+   "duree": 0.2,
    "nom": "debout",
    "legende": "On enchaîne"
   }
@@ -298,7 +338,8 @@
     6,
     7,
     8,
-    9
+    9,
+    10
    ]
   }
  ]

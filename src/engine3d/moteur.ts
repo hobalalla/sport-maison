@@ -4,6 +4,7 @@ import {
 } from 'three'
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js'
 import { chargerCorps } from './corps'
+import type { ZoneDanger } from './danger'
 import { Decor, HAUTEUR_BANC, PROFONDEUR_TABLE, Mannequin } from './mannequin'
 import { creerClip, type Clip } from './squelette'
 import type { Animation } from './types'
@@ -172,6 +173,7 @@ export class Moteur {
     this.vitesse = 1
     this.vue = 'iso'
     this.premiere = true
+    this.mannequin.danger.choisir([])
     if (this.anim !== anim) this.charger(anim)
     this.t = 0
     this.phase = -1
@@ -182,6 +184,21 @@ export class Moteur {
     this.surveilleVisible.observe(conteneur)
     this.visible = true
     this.relancer()
+  }
+
+  /**
+   * Remplace le mouvement affiché par une variante du même exercice (le bon geste ou une erreur), au même moment,
+   * avec les zones en danger en rouge.
+   */
+  remplacer(anim: Animation, zones: ZoneDanger[], vue: Vue) {
+    if (!this.clip) return
+    const part = (this.t % this.clip.duree) / this.clip.duree
+    this.mannequin.danger.choisir(zones)
+    if (this.anim !== anim) {
+      this.charger(anim)
+      this.t = part * this.clip.duree
+    }
+    this.setVue(vue)
   }
 
   /** Retire le moteur de la page (il reste prêt pour l'exercice suivant). */
@@ -204,9 +221,11 @@ export class Moteur {
   allerA(t: number) { this.t = t; this.aDessiner = true }
 
   /** Image fixe d'un exercice (outils : vignettes et contrôle des mouvements). */
-  capturer(anim: Animation, t: number, vue: Vue, largeur: number, hauteur: number, serre = false): HTMLCanvasElement {
+  capturer(anim: Animation, t: number, vue: Vue, largeur: number, hauteur: number, serre = false, zones: ZoneDanger[] = []): HTMLCanvasElement {
     this.quitter()
     if (this.anim !== anim) this.charger(anim)
+    this.mannequin.danger.choisir(zones)
+    this.mannequin.battement.value = 0.4
     this.rendu.setPixelRatio(1)
     this.rendu.setSize(largeur, hauteur, false)
     this.camera.aspect = largeur / hauteur
@@ -311,6 +330,7 @@ export class Moteur {
     this.aDessiner = false
     const clip = this.clip!
     const i = this.mannequin.appliquer(clip, this.t)
+    this.mannequin.battement.value = 0.5 + 0.5 * Math.sin(maintenant / 260)
     this.decor!.appliquer(this.mannequin.os)
     this.rendu.render(this.scene, this.camera)
     if (clip.phase[i] !== this.phase) {

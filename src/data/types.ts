@@ -58,7 +58,7 @@ export interface Exercice {
   /** exécution pas à pas */
   execution: string[]
   respiration: string
-  /** points d'attention et erreurs fréquentes */
+  /** erreurs à éviter (celles montrées en 3D : fautes.json) */
   erreurs: string[]
   dosageDebutant: Dosage
   /** textes relus par l'utilisateur et son ami coach ? */

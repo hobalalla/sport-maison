@@ -20,6 +20,7 @@
   line-height: 1.35;
 }
 * { box-sizing: border-box; }
+[hidden] { display: none !important; }
 body { margin: 0; min-height: 100dvh; -webkit-tap-highlight-color: transparent; }
 a { color: inherit; }
 button, input, select { font: inherit; color: inherit; }
@@ -190,10 +191,13 @@ summary { cursor: pointer; padding: 14px 0; color: var(--texte-2); font-weight: 
 .infos div { background: var(--carte); border-radius: 18px; padding: 10px 16px; }
 .infos dt { font-size: 0.88rem; color: var(--texte-2); }
 .infos dd { margin: 0; }
-.etapes, .erreurs { margin: 0; padding-left: 1.4em; }
-.etapes li, .erreurs li { margin: 6px 0; }
+.etapes { margin: 0; padding-left: 1.4em; }
+.etapes li { margin: 6px 0; }
 .etapes li::marker { font-weight: 700; }
-.erreurs li::marker { color: var(--orange); }
+.erreurs { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.erreurs li { display: flex; align-items: center; justify-content: space-between; gap: 12px; background: var(--carte); border-radius: 18px; padding: 10px 12px 10px 16px; line-height: 1.3; }
+.erreurs .discret { display: block; margin-top: 3px; }
+.erreurs .puce { flex: none; background: var(--carte-2); }
 .variantes { display: grid; gap: 8px; }
 .variante { display: grid; grid-template-columns: 1fr auto; align-items: center; background: var(--carte); border-radius: 18px; padding: 10px 16px; text-decoration: none; }
 .variante .discret { grid-column: 1; }
@@ -226,6 +230,14 @@ summary { cursor: pointer; padding: 14px 0; color: var(--texte-2); font-weight: 
 .remplissage { height: 100%; width: 100%; border-radius: 4px; transform: scaleX(0.02); transform-origin: left; will-change: transform; }
 .commandes { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 .sous-scene .puce:not([aria-pressed='true']) { background: #0d3180; }
+/* une seule rangée qui glisse du doigt : le conseil reste visible sous le mannequin */
+.gestes { display: flex; gap: 8px; overflow-x: auto; margin: 0 -20px; padding: 3px 20px; scrollbar-width: none; }
+.gestes .puce { flex: none; }
+.gestes .puce.faute .icone { color: var(--rouge); }
+.gestes .puce.faute[aria-pressed='true'] { background: var(--rouge); color: #2a0606; }
+.gestes .puce.faute[aria-pressed='true'] .icone { color: inherit; }
+.faute-expliquee { background: rgba(8, 31, 86, 0.6); border-left: 4px solid var(--rouge); border-radius: 4px 16px 16px 4px; padding: 10px 14px; line-height: 1.35; }
+.titre-faute { font-weight: 600; margin-bottom: 3px; }
 .vitesse { display: inline-flex; align-items: center; gap: 8px; font-size: 0.92rem; }
 .vitesse input { width: 110px; accent-color: #fff; }
 .anim-absente { height: 180px; display: grid; place-items: center; color: var(--texte-2); }

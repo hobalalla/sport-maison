@@ -5,5 +5,11 @@
 <script type="module">
   import { obtenirMoteur } from '/src/engine3d/moteur.ts'
   import { animations } from '/src/data/animations.ts'
-  window.atelier = { moteur: await obtenirMoteur(), animations }
+  import { exercices } from '/src/data/index.ts'
+  import { fautesDe } from '/src/data/fautes.ts'
+  import { creerLecteur } from '/src/engine3d/squelette.ts'
+  import { creerFaute } from '/src/engine3d/fautes.ts'
+  // « squat-goblet/0 » : la première erreur de l'exercice
+  const fautes = new Map(exercices.flatMap((e) => fautesDe(e).map((f) => [f.cle, { ...f, anim: creerFaute(animations.get(e.id), f) }])))
+  window.atelier = { moteur: await obtenirMoteur(), animations, fautes, creerLecteur }
 </script>

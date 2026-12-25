@@ -1,4 +1,6 @@
+import { useMemo, useState } from 'react'
 import { exerciceParId } from '../data'
+import { fautesDe, type Faute } from '../data/fautes'
 import type { Statut, Variante } from '../data/types'
 import { lien } from './useRoute'
 import Icone from './Icone'
@@ -37,6 +39,8 @@ function revenir() {
 
 export default function Fiche({ id }: { id: string }) {
   const ex = exerciceParId.get(id)
+  const fautes = useMemo(() => (ex ? fautesDe(ex) : []), [ex])
+  const [faute, setFaute] = useState<Faute | null>(null)
   if (!ex) {
     return (
       <section className="page-vide">
@@ -45,6 +49,15 @@ export default function Fiche({ id }: { id: string }) {
       </section>
     )
   }
+  const montrer = (f: Faute) => {
+    setFaute(f)
+    window.scrollTo({ top: 0, behavior: 'smooth' })
+  }
+  // toutes les erreurs écrites, puis celles qui n'existent qu'en 3D
+  const erreurs: { titre: string; faute?: Faute }[] = [
+    ...ex.erreurs.map((titre, i) => ({ titre, faute: fautes.find((f) => f.erreur === i) })),
+    ...fautes.filter((f) => f.erreur === undefined).map((f) => ({ titre: f.titre, faute: f })),
+  ]
   return (
     <article className="fiche">
       <header className="heros heros-3d">
@@ -53,7 +66,7 @@ export default function Fiche({ id }: { id: string }) {
         </div>
         <h1>{ex.nom}</h1>
         <p className="sous-titre">{ex.categorie}, {ex.niveau.toLowerCase()}{ex.impact ? ', avec sauts' : ''}{ex.adapte ? ', version sans banc' : ''}</p>
-        <Mouvement key={ex.id} id={ex.id} />
+        <Mouvement key={ex.id} id={ex.id} fautes={fautes} faute={faute} choisirFaute={setFaute} />
       </header>
       <div className="panneau">
         <p className="a-retenir"><Icone nom="coche" /><span>{ex.essentiel}</span></p>
@@ -84,9 +97,18 @@ export default function Fiche({ id }: { id: string }) {
         <h2>Respiration</h2>
         <p>{ex.respiration}</p>
 
-        <h2>Points d'attention</h2>
+        <h2>Erreurs à éviter</h2>
         <ul className="erreurs">
-          {ex.erreurs.map((e, i) => <li key={i}>{e}</li>)}
+          {erreurs.map((e) => (
+            <li key={e.titre}>
+              <span>{e.titre}{e.faute && <span className="discret">{e.faute.conseil}</span>}</span>
+              {e.faute && (
+                <button className="puce" onClick={() => montrer(e.faute!)} aria-label={`Voir l'erreur : ${e.titre}`}>
+                  <Icone nom="lire" taille={16} />Voir
+                </button>
+              )}
+            </li>
+          ))}
         </ul>
 
         <h2>Variantes</h2>

@@ -29,7 +29,7 @@ export default function App() {
         {route.page === 'plan' && <Plan seance={seance} setSeance={setSeance} />}
         {route.page === 'pompes' && <Pompes />}
         {route.page === 'catalogue' && <Catalogue />}
-        {route.page === 'exercice' && <Fiche id={route.id} />}
+        {route.page === 'exercice' && <Fiche key={route.id} id={route.id} />}
       </main>
       <nav className="navigation" aria-label="Menu principal">
         {ONGLETS.map((o) => (

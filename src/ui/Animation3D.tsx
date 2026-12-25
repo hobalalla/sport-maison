@@ -1,6 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { animations } from '../data/animations'
 import { exerciceParId } from '../data'
+import type { Faute } from '../data/fautes'
+import { creerFaute } from '../engine3d/fautes'
 import { karaoke, RALENTI } from '../logic/consignes'
 import { couleurEffort } from '../engine3d/couleurs'
 import { estAllongeSurLeDos, obtenirMoteur, webglDisponible, type Moteur, type Vue } from '../engine3d/moteur'
@@ -16,7 +18,15 @@ export async function prechauffer() {
   m.prechauffer(animations.get('developpe-sol-halteres')!)
 }
 
-export default function Animation3D({ id, mode = 'complet' }: { id: string; mode?: ModeAnimation }) {
+interface Props {
+  id: string
+  mode?: ModeAnimation
+  fautes?: Faute[]
+  faute?: Faute | null
+  choisirFaute?: (f: Faute | null) => void
+}
+
+export default function Animation3D({ id, mode = 'complet', fautes, faute = null, choisirFaute }: Props) {
   const anim = animations.get(id)!
   const ex = exerciceParId.get(id)!
   const principaux = ex.musclesPrincipaux
@@ -52,11 +62,15 @@ export default function Animation3D({ id, mode = 'complet' }: { id: string; mode
     if (ici && liste && mode === 'lecture' && liste.scrollHeight > liste.clientHeight + 4) {
       liste.scrollTop = ici.offsetTop - liste.offsetTop - (liste.clientHeight - ici.offsetHeight) / 2
     }
+    if (faute) {
+      moteur.current?.setVitesse(faute.type === 'vite' ? Math.max(1, vitesse) : vitesse)
+      return
+    }
     const lente = mode === 'lecture' || (mode === 'complet' && texte.suivi && vitesse <= RALENTI)
     const base = mode === 'complet' ? vitesse : 1
     moteur.current?.setVitesse(lente ? Math.min(texte.vitesses[p], base) : base)
   }
-  useEffect(() => suivre.current(), [mode, vitesse, texte])
+  useEffect(() => suivre.current(), [mode, vitesse, texte, faute])
 
   useEffect(() => {
     const el = scene.current
@@ -96,6 +110,18 @@ export default function Animation3D({ id, mode = 'complet' }: { id: string; mode
       moteur.current?.quitter(el)
     }
   }, [anim, muscles])
+
+  // le bon geste ou l'une des erreurs, au même moment du mouvement
+  const dejaVue = useRef(false)
+  useEffect(() => {
+    if (!faute && !dejaVue.current) return
+    dejaVue.current = true
+    const v = faute?.vue ?? vue
+    setVue(v)
+    moteur.current?.remplacer(faute ? creerFaute(anim, faute, faute.cle) : anim, faute?.zones ?? [], v)
+    // la vue ne change que si l'erreur change
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [faute, anim])
 
   const consignes = (
     <ol className={texte.suivi ? 'consignes suivi' : 'consignes'}>
@@ -137,8 +163,26 @@ export default function Animation3D({ id, mode = 'complet' }: { id: string; mode
     <div className="anim3d">
       {scene3d}
       <div className="sous-scene">
-      {texte.suivi && consignes}
-      <div className="barres">
+      {fautes && fautes.length > 0 && (
+        <div className="gestes" role="group" aria-label="Le bon geste et les erreurs à éviter">
+          <button className="puce bon" aria-pressed={!faute} onClick={() => choisirFaute?.(null)}>
+            <Icone nom="coche" taille={18} />Bon geste
+          </button>
+          {fautes.map((f) => (
+            <button key={f.cle} className="puce faute" aria-pressed={f.cle === faute?.cle} onClick={() => choisirFaute?.(f)}>
+              <Icone nom="croix" taille={16} />{f.court}
+            </button>
+          ))}
+        </div>
+      )}
+      {faute && (
+        <div className="faute-expliquee" role="status">
+          <p className="titre-faute">{faute.titre}</p>
+          <p>{faute.conseil}</p>
+        </div>
+      )}
+      <div hidden={!!faute}>{texte.suivi && consignes}</div>
+      <div className="barres" hidden={!!faute}>
         {muscles.map((m) => (
           <div key={m} className="barre-muscle">
             <span>{nomMuscle(m)}</span>
@@ -182,7 +226,7 @@ export default function Animation3D({ id, mode = 'complet' }: { id: string; mode
           <span>{vitesse.toFixed(1).replace('.', ',')}x</span>
         </label>
       </div>
-      <p className="discret">Orange : effort modéré. Rouge : effort fort. Glisse sur l'image pour tourner autour, pince pour zoomer.</p>
+      <p className="discret">{faute ? 'Rouge : la zone qui souffre de cette erreur.' : 'Orange : effort modéré. Rouge : effort fort.'} Glisse sur l'image pour tourner autour, pince pour zoomer.</p>
       </div>
     </div>
   )

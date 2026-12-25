@@ -5,6 +5,7 @@ import {
 import { GRIS, ORANGE, ROUGE } from './couleurs'
 import { JOINTS_REPOS, MUSCLES, NB_OS, NOMS_OS, type Clip } from './squelette'
 import corps from './corps.json'
+import { Danger, TACHES } from './danger'
 import type { Animation } from './types'
 
 const couleur = (c: number[]) => new Color(`rgb(${c.join(',')})`)
@@ -26,6 +27,10 @@ export class Mannequin {
 
   /** main droite, main gauche : 0 ouverte, 1 fermée */
   private readonly poigne = new Vector2()
+  /** zones colorées en rouge quand on montre une erreur */
+  readonly danger = new Danger()
+  /** battement de la couleur, de 0 à 1 */
+  readonly battement = { value: 1 }
 
   constructor(geometrie: BufferGeometry) {
     // le maillage a de petits plis sculptés : on dessine les deux faces
@@ -45,21 +50,28 @@ export class Mannequin {
     mat.onBeforeCompile = (s) => {
       s.uniforms.uPoigne = poigne
       s.uniforms.uEffort = effort
+      s.uniforms.uTaches = { value: this.danger.taches }
+      s.uniforms.uBattement = this.battement
       s.uniforms.uGris = { value: couleur(GRIS) }
       s.uniforms.uOrange = { value: couleur(ORANGE) }
       s.uniforms.uRouge = { value: couleur(ROUGE) }
       s.vertexShader = refermer(s.vertexShader)
         .replace('#include <common>', `#include <common>
           uniform float uEffort[${MUSCLES.length}];
+          uniform vec4 uTaches[${TACHES}];
           attribute vec2 aMuscle; attribute vec2 aPoids; attribute float aTon;
-          varying vec2 vMuscle; varying float vTon;`)
+          varying vec2 vMuscle; varying float vTon; varying float vDanger;`)
+        .replace('#include <skinning_vertex>', `#include <skinning_vertex>
+          vDanger = 0.;
+          for (int i = 0; i < ${TACHES}; i++)
+            vDanger = max(vDanger, 1. - smoothstep(uTaches[i].w * .45, uTaches[i].w + .0001, distance(transformed, uTaches[i].xyz)));`)
         .replace('#include <begin_vertex>', `#include <begin_vertex>
           vMuscle = vec2(aPoids.x * uEffort[int(aMuscle.x + .5)] + aPoids.y * uEffort[int(aMuscle.y + .5)], aPoids.x + aPoids.y);
           vTon = aTon;`)
       s.fragmentShader = s.fragmentShader
         .replace('#include <common>', `#include <common>
-          uniform vec3 uGris, uOrange, uRouge;
-          varying vec2 vMuscle; varying float vTon;`)
+          uniform vec3 uGris, uOrange, uRouge; uniform float uBattement;
+          varying vec2 vMuscle; varying float vTon; varying float vDanger;`)
         .replace('#include <color_fragment>', `
           float effort = clamp(vMuscle.x / max(vMuscle.y, .001), 0., 1.);
           float zone = smoothstep(.32, .58, vMuscle.y);
@@ -67,7 +79,10 @@ export class Mannequin {
           vec3 peau = uGris * (1. - .13 * contour);
           vec3 chaud = effort < .5 ? mix(uGris, uOrange, effort * 2.) : mix(uOrange, uRouge, effort * 2. - 1.);
           // relief peint : les creux entre les muscles sont plus sombres
-          diffuseColor.rgb = mix(peau, chaud, zone * smoothstep(.03, .2, effort)) * mix(.2, .84, smoothstep(.45, 1., vTon));`)
+          diffuseColor.rgb = mix(peau, chaud, zone * smoothstep(.03, .2, effort)) * mix(.2, .84, smoothstep(.45, 1., vTon));
+          diffuseColor.rgb = mix(diffuseColor.rgb, vec3(.86, .015, .03), vDanger * .92);`)
+        .replace('#include <emissivemap_fragment>', `#include <emissivemap_fragment>
+          totalEmissiveRadiance += vec3(.75, .02, .04) * vDanger * uBattement;`)
     }
     const ombre = new MeshDepthMaterial({ side: DoubleSide })
     ombre.onBeforeCompile = (s) => {
@@ -130,6 +145,7 @@ export class Mannequin {
       m[e + 15] = 1
       this.tmp.fromArray(m, e).multiply(REPOS_CORPS[k]).toArray(m, e)
     }
+    this.danger.placer(os)
     for (const c of [0, 1]) this.poigne.setComponent(c, clip.poigne[i * 2 + c] * r1 + clip.poigne[((i + 1) % clip.images) * 2 + c] * s)
     const n = MUSCLES.length
     const j = ((i + 1) % clip.images) * n
