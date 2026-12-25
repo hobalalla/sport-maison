@@ -1,4 +1,4 @@
-Sport maison : éléments venant d'autres projets
+﻿Sport maison : éléments venant d'autres projets
 
 Corps du mannequin 3D : TalktoFit 3D exercises, https://github.com/cihataykas/talktofit-3d-exercises
 

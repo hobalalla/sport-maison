@@ -73,7 +73,7 @@ function Plan({ plan, objectif, fermer, regler }: { plan: PlanMarches; objectif:
   return (
     <Feuille titre="Mon plan marches" haute fermer={fermer} pied={<button className="bouton second" onClick={regler}>Changer l'objectif</button>}>
       <p className="discret">
-        On monte petit à petit, en séances de {nombre(1000)} à {nombre(1500)} marches, avec une semaine plus légère de temps en temps. Une seule grande semaine, à la fin.
+        On monte petit à petit, en séances de {nombre(1000)} à {nombre(1500)} marches, avec une semaine plus légère de temps en temps. Une seule grande semaine, à la fin : c'est la seule où deux séances le même jour, matin et soir, sont prévues.
         Le plan se recale chaque semaine sur ce que tu as vraiment fait.
       </p>
       {plan.record > 0 && <p>Ta plus belle séance : <strong>{nombre(plan.record)} marches</strong>.</p>}

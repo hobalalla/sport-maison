@@ -30,7 +30,7 @@ export default defineConfig({
       },
       workbox: {
         // tout est gardé sur l'appareil, 3D comprise : la séance marche en mode avion
-        globPatterns: ['**/*.{js,css,html,svg,png,webp,bin,ico,woff2,webmanifest}'],
+        globPatterns: ['**/*.{js,css,html,svg,png,webp,bin,ico,woff2,webmanifest,txt}'],
         navigateFallback: '/sport-maison/index.html',
         cleanupOutdatedCaches: true,
       },

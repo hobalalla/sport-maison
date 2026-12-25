@@ -1,12 +1,13 @@
 # sport-maison
 
 Application web gratuite pour faire des séances de sport à la maison (haltères, banc, tapis ou sans matériel) :
-catalogue d'exercices, fiches avec animation 3D, générateur de séance adapté aux courbatures du jour et séance guidée.
+catalogue d'exercices, fiches avec animation 3D, générateur de séance adapté aux courbatures du jour, séance guidée et suivi de la semaine.
 
 - Adresse publique : https://hobalalla.github.io/sport-maison/
 - Cahier des charges : [docs/cahier-des-charges-v1.md](docs/cahier-des-charges-v1.md)
 - Prototype 3D de référence : [docs/prototype-3d-developpe-couche.html](docs/prototype-3d-developpe-couche.html)
 - Guide de test : [docs/guide-de-test.md](docs/guide-de-test.md)
+- À relire avec le coach : [docs/a-relire-coach.md](docs/a-relire-coach.md)
 
 ## Technique
 
@@ -39,5 +40,11 @@ npm run zones      # corps cliquable des courbatures (Playwright nécessaire)
 | Ajout : nombre de changements de poids des haltères | à tester, poids conseillés à relire avec le coach |
 | Ajout : carte des muscles travaillés | à tester |
 | Ajout : programme « Objectif pompes » et 7 exercices | à tester, paliers et textes à relire avec le coach |
+| Grand chantier : nouveau mannequin sur tous les exercices, positions contrôlées | à tester |
+| Grand chantier : 141 exercices de plus (271 au total) | à tester, à relire avec le coach |
+| Grand chantier : erreurs à éviter en 3D | à tester, à relire avec le coach |
+| Grand chantier : technique et effort personnel | à tester, réglages à relire avec le coach |
+| Grand chantier : « Ma semaine », marches, « Je l'ai faite » | à tester |
 
-Le corps du mannequin vient de MakeHuman (CC0, domaine public) : voir [outils/mannequin](outils/mannequin/README.md).
+Le corps du mannequin vient de [TalktoFit 3D exercises](https://github.com/cihataykas/talktofit-3d-exercises) (licence MIT), son squelette de
+MakeHuman (CC0, domaine public) : voir [public/licences.txt](public/licences.txt) et [outils/mannequin](outils/mannequin/README.md).

@@ -112,7 +112,7 @@ describe('objectif marches', () => {
     expect(meilleurs7Jours(j)).toEqual({ total: 10000, fin: '2027-01-07' })
     expect(planMarches(o, j, '2027-01-08').atteint).toBe(true)
     expect(planMarches(o, j, '2027-01-08').sur7).toBe(6500)
-    expect(planMarches({ ...o, record: 1600 }, [marches('2027-01-01', 1000)], '2027-01-08').record).toBe(1600)
+    expect(planMarches({ ...o, record: 1450 }, [marches('2027-01-01', 1000)], '2027-01-08').record).toBe(1450)
   })
 
   it('découpe le reste de la semaine en séances de 1 000 à 1 500 marches', () => {

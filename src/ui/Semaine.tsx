@@ -133,6 +133,7 @@ export default function Semaine() {
         <div className="rangees">
           <button className="rangee" onClick={() => setOuvert({ quoi: 'copie' })} aria-haspopup="dialog"><Icone nom="copie" /><span>Sauvegarder mes données</span><Icone nom="suite" taille={18} /></button>
         </div>
+        <a className="discret credits" href={`${import.meta.env.BASE_URL}licences.txt`} target="_blank" rel="noreferrer">Crédits du mannequin 3D</a>
       </div>
       <div className="action">
         {message && <p className="message" role="status">{message.texte}{message.annuler && <button onClick={message.annuler}>Annuler</button>}</p>}

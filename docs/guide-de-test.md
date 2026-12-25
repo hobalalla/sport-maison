@@ -1,8 +1,43 @@
-# Guide de test (étapes 2 à 7)
+# Guide de test
 
 Adresse : https://hobalalla.github.io/sport-maison/
 
-## Nouveautés à tester en premier
+## Le grand chantier : à tester en premier
+
+**Ma semaine** (nouvel onglet)
+- [ ] « Ajouter une séance » : choisir le jour et un ou plusieurs types, puis « Enregistrer ». Le total augmente de 1, même avec deux types.
+- [ ] Toucher « Objectif marches », vérifier le nombre et la date, écrire ton record si tu veux, puis « C'est parti ».
+- [ ] « Ajouter des marches » : taper le nombre. La barre avance et l'appli dit ce qu'il reste cette semaine. Toucher l'objectif montre tout le plan.
+- [ ] Ajouter une ancienne séance avec « Autre jour », ou en touchant un jour en haut de l'écran.
+- [ ] Toucher une séance, « Supprimer », puis « Annuler » : elle revient.
+- [ ] Toucher une barre des 8 dernières semaines : la semaine s'affiche en haut.
+- [ ] « Mon rythme » : choisir un nombre de séances par semaine. Facultatif, jamais de reproche.
+- [ ] Tout en bas, « Sauvegarder mes données » : « Enregistrer une copie » crée un fichier. À faire de temps en temps, car tout est gardé seulement sur le téléphone.
+
+**Faire la séance à son rythme**
+- [ ] Préparer une séance, puis « Je l'ai faite » à côté de « Lancer » : choisir le jour, décocher ce qui n'a pas été fait. Elle arrive dans « Ma semaine ».
+- [ ] « À mon rythme, sans minuteur » : cocher les exercices un par un, puis « J'ai fini ».
+- [ ] Finir une séance guidée : « Ajoutée à ma semaine » s'affiche tout seul si au moins la moitié est faite.
+- [ ] Le lendemain d'une séance du haut du corps, l'accueil propose « Plutôt le bas ». Après 1 000 marches ou plus, une séance « corps entier » ménage les jambes.
+- [ ] Supprimer une séance de pompes : le programme pompes revient à la marche d'avant.
+
+**Difficulté**
+- [ ] Accueil : la case « Intensité » (tranquille, normale, intense) remplace le niveau. La technique des mouvements est dans la liste en dessous.
+- [ ] Pendant un repos : « Trop facile », « Bien » ou « Trop dur », en un appui. L'appli dit ce qui changera. Sans réponse, rien ne change.
+- [ ] Sur une fiche, « Ma dose » : les boutons − et + la règlent à la main.
+- [ ] Ouvrir « Pompes classiques » : « Je sais déjà le faire » autorise l'appli à les proposer.
+
+**Erreurs à éviter en 3D**
+- [ ] Ouvrir « Squat goblet » : sous le mannequin, toucher une erreur. Le mannequin la fait, la zone en danger bat en rouge et un conseil s'affiche. « Bon geste » revient.
+
+**Mannequin et 141 nouveaux exercices (271 au total)**
+- [ ] Regarder quelques fiches : le nouveau corps est sur tous les exercices.
+- [ ] Vérifier que la 3D reste fluide sur le téléphone, surtout pendant une séance.
+- [ ] Avec le coach : [la liste des points à relire](a-relire-coach.md).
+
+**Revenir en arrière** : la version d'avant est gardée sur GitHub, dans la branche `sauvegarde/avant-grand-chantier`. Il suffit de demander.
+
+## Nouveautés précédentes
 **Consignes qui se lisent enfin**
 - [ ] Lancer une séance : avant chaque nouvel exercice, les consignes entières s'affichent sous le mannequin, qui bouge au ralenti. La ligne du moment est éclairée avec un trait orange.
 - [ ] Le temps suffit pour lire (20 secondes avant le premier exercice, 15 entre deux échauffements). Sinon : « + 15 s » pendant un repos.
@@ -11,16 +46,16 @@ Adresse : https://hobalalla.github.io/sport-maison/
 - [ ] Sur une fiche d'exercice : même principe. Au-dessus de 0,5x, le mannequin reprend sa vitesse normale.
 - [ ] À relire avec le coach : la phrase courte de chaque exercice.
 
-**54 nouveaux exercices (130 au total)**
+**54 exercices ajoutés avant le grand chantier**
 - [ ] Onglet « Exercices » : regarder les nouveaux, par exemple Développé Arnold, Rowing en planche, Crunch vélo, Fentes latérales, Swing avec haltère, Chenille, Coups de pied avant.
 - [ ] Préparer plusieurs séances de suite : les exercices changent, y compris à l'échauffement.
-- [ ] Choisir « Intermédiaire » seul, zone « Bas du corps » : tous les exercices de la séance sont intermédiaires (avec haltères, tapis et banc).
+- [ ] Technique « À apprendre » seule, zone « Bas du corps » : tous les exercices de la séance sont de cette sorte (avec haltères, tapis et banc).
 - [ ] Noter les fiches à corriger ou à retirer. À relire avec le coach en priorité : Swing, Épaulé et développé, Soulevé de terre (les deux), Rowing vertical, Pompes en V, et les exercices sautés.
 
 **Nouveau visuel « Grand bleu »**
-- [ ] En bas, trois onglets : Séance, Pompes, Exercices. Le retour du téléphone revient toujours à la page d'avant.
-- [ ] Accueil : les quatre cases (durée, envie, zone, niveau) s'ouvrent d'un appui. « Préparer ma séance » se voit sans faire défiler.
-- [ ] La séance préparée a sa page : durée, corps colorés, liste. « Lancer la séance » reste toujours en bas.
+- [ ] En bas, quatre onglets : Séance, Ma semaine, Pompes, Exercices. Le retour du téléphone revient toujours à la page d'avant.
+- [ ] Accueil : les quatre cases (durée, envie, zone, intensité) s'ouvrent d'un appui. « Préparer ma séance » se voit sans faire défiler.
+- [ ] La séance préparée a sa page : durée, corps colorés, liste. « Lancer » reste toujours en bas.
 - [ ] Pendant la séance : un grand chiffre, un seul gros bouton blanc, les commandes toujours au même endroit.
 - [ ] Lire l'écran à 3 m, téléphone au sol puis couché.
 - [ ] Si l'ancien visuel reste affiché : fermer l'appli et la rouvrir.
@@ -59,7 +94,7 @@ Adresse : https://hobalalla.github.io/sport-maison/
 - [ ] Les haltères restent bien dans les mains.
 
 **Banc**
-- [ ] Cocher « Banc plat » : 17 exercices de plus. Cocher « Banc inclinable » : 23 de plus (il sert aussi de banc plat).
+- [ ] Cocher « Banc plat », puis « Banc inclinable » : le nombre d'exercices augmente à chaque fois (l'inclinable sert aussi de banc plat).
 - [ ] Relire les 20 fiches avec le coach (textes et mouvements « à valider »).
 
 **Courbatures**
@@ -73,15 +108,14 @@ Adresse : https://hobalalla.github.io/sport-maison/
 - [ ] Revenir d'une fiche à la liste : on retrouve le même endroit.
 
 ## Étape 2 : catalogue et filtres
-- [ ] Le catalogue affiche 107 exercices (haltères et tapis cochés).
 - [ ] Décocher « Haltères » : plus aucun exercice qui *exige* des haltères. Ceux qui se font « aucun ou haltères » (fentes, mollets, shadow boxing) restent, car ils se font sans charge.
 - [ ] Tout décocher : il reste les exercices sans matériel, au mur ou à la chaise.
-- [ ] Ouvrir « Filtres » et combiner catégorie + niveau + muscle : le nombre d'exercices change, chaque carte correspond.
+- [ ] Ouvrir « Filtres » et combiner catégorie + technique + muscle : le nombre d'exercices change, chaque carte correspond.
 - [ ] Rechercher « elevation » (sans accent) : les deux élévations sortent.
 - [ ] Fermer puis rouvrir l'appli : le matériel coché et les filtres sont gardés.
 
 ## Étape 3 : fiches exercice
-- [ ] Chaque fiche a : départ, exécution, respiration, points d'attention, variantes, dosage débutant.
+- [ ] Chaque fiche a : départ, exécution, respiration, erreurs à éviter, variantes, dose.
 - [ ] Sur « Pompes sur genoux », les variantes « Pompes au mur » et « Pompes classiques » s'ouvrent d'un appui ; le bouton retour du téléphone revient.
 - [ ] Relecture avec le coach : noter les corrections fiche par fiche (les consignes sont toutes « à valider »).
 
@@ -101,7 +135,7 @@ Squat goblet, pompes sur genoux, développé au sol haltères, rowing buste penc
 
 ## Étape 6 : générateur et séance guidée
 - [ ] Accueil : choisir 20 min, « Préparer ma séance ». Échauffement puis séance, sans étirements à la fin.
-- [ ] Cocher deux niveaux (Débutant et Intermédiaire) : la séance mélange les deux, jamais d'exercice avancé.
+- [ ] Cocher deux techniques (Simple et À apprendre) : la séance mélange les deux, jamais de mouvement technique.
 - [ ] « ⇄ » ouvre une liste d'exercices pour les mêmes muscles : en choisir un, le mouvement s'anime, puis « Prendre cet exercice ».
 - [ ] Pendant un repos : « + 15 s » l'allonge, « Passer le repos » l'arrête sans sauter l'exercice.
 - [ ] Pendant la séance : « Changer » remplace l'exercice et garde ta place.
@@ -112,7 +146,7 @@ Squat goblet, pompes sur genoux, développé au sol haltères, rowing buste penc
 - [ ] Pause / Retour / Passer ; l'écran ne se met pas en veille.
 - [ ] Sur la télé : plein écran (icône en haut), nom et minuteur lisibles à 3 m. Avec un clavier ou une télécommande : Espace / OK = pause ou série faite, flèches = retour / passer.
 - [ ] Une séance de 20 minutes de bout en bout, téléphone au sol ou sur la télé.
-- [ ] Récapitulatif à la fin (rien n'est enregistré).
+- [ ] Récapitulatif à la fin, ajouté à « Ma semaine ».
 
 ## Étape 7 : installation et hors ligne
 - [ ] Chrome sur Android : menu ⋮ → « Ajouter à l'écran d'accueil » (ou « Installer l'application »). L'icône bleue apparaît.
